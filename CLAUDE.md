@@ -73,6 +73,10 @@
   passes; the site rebuilds daily. Weekly and monthly syncs (to be built) also re-check terms and
   pull new dates. One rule, one helper: `lib/dates.ts`. Full rule: `docs/site-rules.md`.
 
+## Rate years (James, 27 Nov 2026)
+- The site goes live 31 Dec 2026, so no 2026 rates are filed. File 2027, and 2028 wherever the partner's own rate sheet
+  gives it, for every stay, lodge and cruise. Never estimate a year the sheet does not print.
+
 ## Where the house sells (James, 1 Nov 2026)
 - No Habitas properties anywhere (Habitas closed Tulum and Namibia; records are excluded in the library).
 - No Middle East stays, pages or maps (e.g. UAE, Oman, Jordan, Saudi Arabia, Qatar, Israel). Turkey may be added later.

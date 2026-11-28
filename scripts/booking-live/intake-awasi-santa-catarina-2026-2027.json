@@ -58,9 +58,9 @@
  "card": {
   "label": "2026-2027-V1",
   "currency": "USD",
-  "effectiveFrom": "2026-10-01",
-  "effectiveTo": "2027-12-31",
-  "contractReference": "Awasi Santa Catarina Fully Hosted Rates 2026-2027 (https://awasi.com/wp-content/uploads/2026/09/202609_Awasi-Santa-Catarina_Fully-Hosted-Rates_2026-2027.pdf), read by eye 26 Nov 2026. Public rack rates; the sheet's totals entered as a nightly rate with its long-stay savings. Approved to publish by James, 26 Nov 2026. October to December 2027 added from the 2027-2028 sheet (https://awasi.com/wp-content/uploads/2026/10/202610_Awasi-Santa-Catarina_Fully-Hosted-Rates_2027-2028-2.pdf), read by eye 27 Nov 2026; 2027 dates only, as James asked.",
+  "effectiveFrom": "2027-01-01",
+  "effectiveTo": "2028-09-30",
+  "contractReference": "Awasi Santa Catarina Fully Hosted Rates 2026-2027 (https://awasi.com/wp-content/uploads/2026/09/202609_Awasi-Santa-Catarina_Fully-Hosted-Rates_2026-2027.pdf), read by eye 26 Nov 2026. Public rack rates; the sheet's totals entered as a nightly rate with its long-stay savings. Approved to publish by James, 26 Nov 2026. October to December 2027 added from the 2027-2028 sheet (https://awasi.com/wp-content/uploads/2026/10/202610_Awasi-Santa-Catarina_Fully-Hosted-Rates_2027-2028-2.pdf), read by eye 27 Nov 2026; 2027 dates only, as James asked. January to September 2028 added from the same sheet and October to December 2026 removed, 27 Nov 2026 (James: use 2028 rates wherever the house holds them).",
   "depositPercent": 0.5,
   "balanceDueDays": 30,
   "cancellationSummary": "A 50% deposit confirms the booking; the balance is due 30 days before arrival.",
@@ -70,8 +70,8 @@
  "seasons": {
   "anhatomirim": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 2538,
     "basis": "per_room",
@@ -114,9 +114,20 @@
     "extraAdult": 491
    },
    {
-    "season": "High 2027-11 to 2027-12",
+    "season": "Shoulder October 2027-10 to 2027-10",
+    "stayStart": "2027-10-01",
+    "stayEnd": "2027-10-31",
+    "nightly": 2475,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 1860,
+    "extraAdult": 500
+   },
+   {
+    "season": "High 2027-11 to 2028-03",
     "stayStart": "2027-11-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-03-31",
     "nightly": 2800,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -125,9 +136,31 @@
     "extraAdult": 620
    },
    {
-    "season": "Shoulder October 2027-10 to 2027-10",
-    "stayStart": "2027-10-01",
-    "stayEnd": "2027-10-31",
+    "season": "Shoulder 2028-04 to 2028-05",
+    "stayStart": "2028-04-01",
+    "stayEnd": "2028-05-31",
+    "nightly": 2475,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 1860,
+    "extraAdult": 500
+   },
+   {
+    "season": "Off-Peak 2028-06 to 2028-08",
+    "stayStart": "2028-06-01",
+    "stayEnd": "2028-08-31",
+    "nightly": 2175,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 1635,
+    "extraAdult": 440
+   },
+   {
+    "season": "Shoulder September 2028-09 to 2028-09",
+    "stayStart": "2028-09-01",
+    "stayEnd": "2028-09-30",
     "nightly": 2475,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -138,8 +171,8 @@
   ],
   "sissial": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 3015,
     "basis": "per_room",
@@ -182,9 +215,20 @@
     "extraAdult": 868
    },
    {
-    "season": "High 2027-11 to 2027-12",
+    "season": "Shoulder October 2027-10 to 2027-10",
+    "stayStart": "2027-10-01",
+    "stayEnd": "2027-10-31",
+    "nightly": 3000,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2375,
+    "extraAdult": 800
+   },
+   {
+    "season": "High 2027-11 to 2028-03",
     "stayStart": "2027-11-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-03-31",
     "nightly": 3325,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -193,9 +237,31 @@
     "extraAdult": 915
    },
    {
-    "season": "Shoulder October 2027-10 to 2027-10",
-    "stayStart": "2027-10-01",
-    "stayEnd": "2027-10-31",
+    "season": "Shoulder 2028-04 to 2028-05",
+    "stayStart": "2028-04-01",
+    "stayEnd": "2028-05-31",
+    "nightly": 3000,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2375,
+    "extraAdult": 800
+   },
+   {
+    "season": "Off-Peak 2028-06 to 2028-08",
+    "stayStart": "2028-06-01",
+    "stayEnd": "2028-08-31",
+    "nightly": 2370,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2150,
+    "extraAdult": 1070
+   },
+   {
+    "season": "Shoulder September 2028-09 to 2028-09",
+    "stayStart": "2028-09-01",
+    "stayEnd": "2028-09-30",
     "nightly": 3000,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -206,8 +272,8 @@
   ],
   "arvoredo": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 3015,
     "basis": "per_room",
@@ -250,9 +316,20 @@
     "extraAdult": 868
    },
    {
-    "season": "High 2027-11 to 2027-12",
+    "season": "Shoulder October 2027-10 to 2027-10",
+    "stayStart": "2027-10-01",
+    "stayEnd": "2027-10-31",
+    "nightly": 3000,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2375,
+    "extraAdult": 800
+   },
+   {
+    "season": "High 2027-11 to 2028-03",
     "stayStart": "2027-11-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-03-31",
     "nightly": 3325,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -261,9 +338,31 @@
     "extraAdult": 915
    },
    {
-    "season": "Shoulder October 2027-10 to 2027-10",
-    "stayStart": "2027-10-01",
-    "stayEnd": "2027-10-31",
+    "season": "Shoulder 2028-04 to 2028-05",
+    "stayStart": "2028-04-01",
+    "stayEnd": "2028-05-31",
+    "nightly": 3000,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2375,
+    "extraAdult": 800
+   },
+   {
+    "season": "Off-Peak 2028-06 to 2028-08",
+    "stayStart": "2028-06-01",
+    "stayEnd": "2028-08-31",
+    "nightly": 2370,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2150,
+    "extraAdult": 1070
+   },
+   {
+    "season": "Shoulder September 2028-09 to 2028-09",
+    "stayStart": "2028-09-01",
+    "stayEnd": "2028-09-30",
     "nightly": 3000,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -274,8 +373,8 @@
   ],
   "tingua": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 3615,
     "basis": "per_room",
@@ -318,9 +417,20 @@
     "extraAdult": 1045
    },
    {
-    "season": "High 2027-11 to 2027-12",
+    "season": "Shoulder October 2027-10 to 2027-10",
+    "stayStart": "2027-10-01",
+    "stayEnd": "2027-10-31",
+    "nightly": 3655,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2975,
+    "extraAdult": 1105
+   },
+   {
+    "season": "High 2027-11 to 2028-03",
     "stayStart": "2027-11-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-03-31",
     "nightly": 4000,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -329,9 +439,31 @@
     "extraAdult": 1200
    },
    {
-    "season": "Shoulder October 2027-10 to 2027-10",
-    "stayStart": "2027-10-01",
-    "stayEnd": "2027-10-31",
+    "season": "Shoulder 2028-04 to 2028-05",
+    "stayStart": "2028-04-01",
+    "stayEnd": "2028-05-31",
+    "nightly": 3655,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2975,
+    "extraAdult": 1105
+   },
+   {
+    "season": "Off-Peak 2028-06 to 2028-08",
+    "stayStart": "2028-06-01",
+    "stayEnd": "2028-08-31",
+    "nightly": 3020,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2450,
+    "extraAdult": 900
+   },
+   {
+    "season": "Shoulder September 2028-09 to 2028-09",
+    "stayStart": "2028-09-01",
+    "stayEnd": "2028-09-30",
     "nightly": 3655,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -342,8 +474,8 @@
   ],
   "costa-esmeralda": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 4338,
     "basis": "per_room",
@@ -386,9 +518,20 @@
     "extraAdult": 1299
    },
    {
-    "season": "High 2027-11 to 2027-12",
+    "season": "Shoulder October 2027-10 to 2027-10",
+    "stayStart": "2027-10-01",
+    "stayEnd": "2027-10-31",
+    "nightly": 4230,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 3560,
+    "extraAdult": 1470
+   },
+   {
+    "season": "High 2027-11 to 2028-03",
     "stayStart": "2027-11-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-03-31",
     "nightly": 4770,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -397,9 +540,31 @@
     "extraAdult": 1710
    },
    {
-    "season": "Shoulder October 2027-10 to 2027-10",
-    "stayStart": "2027-10-01",
-    "stayEnd": "2027-10-31",
+    "season": "Shoulder 2028-04 to 2028-05",
+    "stayStart": "2028-04-01",
+    "stayEnd": "2028-05-31",
+    "nightly": 4230,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 3560,
+    "extraAdult": 1470
+   },
+   {
+    "season": "Off-Peak 2028-06 to 2028-08",
+    "stayStart": "2028-06-01",
+    "stayEnd": "2028-08-31",
+    "nightly": 3340,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2955,
+    "extraAdult": 1390
+   },
+   {
+    "season": "Shoulder September 2028-09 to 2028-09",
+    "stayStart": "2028-09-01",
+    "stayEnd": "2028-09-30",
     "nightly": 4230,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -410,8 +575,8 @@
   ],
   "ponta-dos-ganchos": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 5492,
     "basis": "per_room",
@@ -454,9 +619,20 @@
     "extraAdult": 1598
    },
    {
-    "season": "High 2027-11 to 2027-12",
+    "season": "Shoulder October 2027-10 to 2027-10",
+    "stayStart": "2027-10-01",
+    "stayEnd": "2027-10-31",
+    "nightly": 5100,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 4510,
+    "extraAdult": 2115
+   },
+   {
+    "season": "High 2027-11 to 2028-03",
     "stayStart": "2027-11-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-03-31",
     "nightly": 6050,
     "basis": "per_room",
     "baseOccupancy": 2,
@@ -465,9 +641,31 @@
     "extraAdult": 2270
    },
    {
-    "season": "Shoulder October 2027-10 to 2027-10",
-    "stayStart": "2027-10-01",
-    "stayEnd": "2027-10-31",
+    "season": "Shoulder 2028-04 to 2028-05",
+    "stayStart": "2028-04-01",
+    "stayEnd": "2028-05-31",
+    "nightly": 5100,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 4510,
+    "extraAdult": 2115
+   },
+   {
+    "season": "Off-Peak 2028-06 to 2028-08",
+    "stayStart": "2028-06-01",
+    "stayEnd": "2028-08-31",
+    "nightly": 4175,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 3655,
+    "extraAdult": 1675
+   },
+   {
+    "season": "Shoulder September 2028-09 to 2028-09",
+    "stayStart": "2028-09-01",
+    "stayEnd": "2028-09-30",
     "nightly": 5100,
     "basis": "per_room",
     "baseOccupancy": 2,

@@ -63,7 +63,12 @@ const read = (html) => {
 };
 
 const raw = { fetched: new Date().toISOString().slice(0, 10), stays: {}, lodgeLinks: [] };
-for (const [slug, url] of Object.entries(pages.stays)) {
+delete raw.debug;
+for (const [slug, where] of Object.entries(pages.stays)) {
+  // one address, or several to try in order: the first that answers is the lodge's page
+  let url = null;
+  for (const u of [].concat(where)) if (await get(u)) { url = u; break; }
+  if (!url) { console.log("no page found", slug); raw.stays[slug] = { source: null, tried: [].concat(where), pages: {} }; continue; }
   raw.stays[slug] = { source: url, pages: {} };
   for (const sub of SUB) {
     const html = await get(url + sub);
@@ -77,8 +82,10 @@ for (const [slug, url] of Object.entries(pages.stays)) {
   }
 }
 if (pages.index) {
+  // every lodge page the site links from its lodge index, so each house stay can be matched to its own page
   const html = await get(pages.index);
-  if (html) raw.lodgeLinks = [...new Set([...html.matchAll(/href=["'](https:\/\/www\.andbeyond\.com\/(?:lodge-editorial|our-lodges)\/[^"'#?]+)["']/g)].map((x) => x[1]))].sort();
-  console.log("lodge links", raw.lodgeLinks.length);
+  const all = html ? [...new Set([...html.matchAll(/https:(?:\\?\/){2}www\.andbeyond\.com(?:\\?\/[a-z0-9-]+)+\\?\/?/gi)].map((x) => x[0].replace(/\\/g, "")))] : [];
+  raw.lodgeLinks = all.filter((u) => /sossusvlei|chobe-under|grumeti|kichwa|klein|bateleur|manyara|mnemba|ngala|phinda|suyian|lodge-editorial/i.test(u)).sort();
+  console.log("links", all.length, "lodge links", raw.lodgeLinks.length);
 }
 writeFileSync(`${DIR}/raw.json`, JSON.stringify(raw, null, 1) + "\n");

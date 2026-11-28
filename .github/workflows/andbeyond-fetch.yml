@@ -1,12 +1,12 @@
 # andBeyond lodge pages. Reads the public lodge pages on andbeyond.com listed in scripts/data/andbeyond/pages.json
 # (rooms, experiences, gallery: words and photograph addresses) and commits scripts/data/andbeyond/raw.json to the
-# branch it ran on. Brand's own site only (James, 31 Oct 2026). Runs by hand or when the list or the script changes.
+# branch it ran on. A commit marked [photos] uploads the photographs listed in photos.json to Cloudinary instead. Brand's own site only (James, 31 Oct 2026). Runs by hand or when the list or the script changes.
 name: andBeyond fetch
 
 on:
   workflow_dispatch:
   push:
-    paths: [scripts/partners/andbeyond-fetch.mjs, scripts/data/andbeyond/pages.json, .github/workflows/andbeyond-fetch.yml]
+    paths: [scripts/partners/andbeyond-fetch.mjs, scripts/partners/andbeyond-photos.mjs, scripts/data/andbeyond/pages.json, scripts/data/andbeyond/photos.json, .github/workflows/andbeyond-fetch.yml]
 
 permissions:
   contents: write
@@ -21,7 +21,13 @@ jobs:
         with:
           node-version: 22
       - name: Fetch
+        if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[photos]')
         run: node scripts/partners/andbeyond-fetch.mjs
+      - name: Photographs
+        if: contains(github.event.head_commit.message, '[photos]')
+        env:
+          CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
+        run: node scripts/partners/andbeyond-photos.mjs
       - name: Commit
         run: |
           git config user.name "jwco-bot"

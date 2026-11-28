@@ -9311,6 +9311,7 @@
     "lede": "An open-sided beach banda in the trees behind the sand, a few steps from the sea.",
     "features": [],
     "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-mnemba-by-and-beyond/rooms/banda-1",
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-mnemba-by-and-beyond/rooms/banda-3",
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-mnemba-by-and-beyond/rooms/banda-2",
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-mnemba-by-and-beyond/rooms/banda-4"
@@ -9330,6 +9331,51 @@
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-mnemba-by-and-beyond/rooms/family-banda-1",
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-mnemba-by-and-beyond/rooms/family-banda-2",
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-mnemba-by-and-beyond/rooms/family-banda-4"
+    ]
+   }
+  ]
+ },
+ "beyond-kleins-camp": {
+  "rooms": [
+   {
+    "name": "Cottage",
+    "sleeps": null,
+    "facts": [
+     "10 cottages"
+    ],
+    "lede": "A thatched cottage on the edge of the Kuka Hills, with a veranda that looks down the valley.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-kleins-camp/rooms/cottage-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-kleins-camp/rooms/cottage-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-kleins-camp/rooms/cottage-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/beyond-kleins-camp/rooms/cottage-4"
+    ]
+   },
+   {
+    "name": "Family Cottage",
+    "sleeps": null,
+    "facts": [
+     "1 family cottage",
+     "Two cottages joined by a walkway"
+    ],
+    "lede": "Two cottages joined by an interleading walkway.",
+    "features": [],
+    "photos": []
+   }
+  ]
+ },
+ "manyara-tree-lodge-by-and-beyond": {
+  "rooms": [
+   {
+    "name": "Treehouse Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A treehouse suite on stilts in the mahogany forest.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/manyara-tree-lodge-by-and-beyond/rooms/treehouse-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/manyara-tree-lodge-by-and-beyond/rooms/treehouse-suite-2"
     ]
    }
   ]

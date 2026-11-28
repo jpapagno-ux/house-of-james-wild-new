@@ -88,4 +88,13 @@ if (pages.index) {
   raw.lodgeLinks = all.filter((u) => /sossusvlei|chobe-under|grumeti|kichwa|klein|bateleur|manyara|mnemba|ngala|phinda|suyian|lodge-editorial/i.test(u)).sort();
   console.log("links", all.length, "lodge links", raw.lodgeLinks.length);
 }
+if (pages.offers) {
+  // andBeyond's own offers: the index, then each offer page it links (title, dates, terms as the page words them)
+  const html = await get(pages.offers);
+  const links = html ? [...new Set([...html.matchAll(/https:(?:\\?\/){2}www\.andbeyond\.com\\?\/offers\\?\/[a-z0-9-]+\\?\/?/gi)].map((x) => x[0].replace(/\\/g, "").replace(/\/?$/, "/")))].filter((u) => u !== pages.offers).sort() : [];
+  raw.offers = {};
+  // the index fills its list in the browser, so the offer pages known so far are also listed in pages.json
+  for (const u of [...new Set([...links, ...(pages.offerPages ?? [])])].filter((x) => !/\/feed\/$/.test(x))) { const h = await get(u); if (h) raw.offers[u] = read(h).filter((x) => x.t !== "img" && x.t !== "file"); }
+  console.log("offers", links.length, Object.keys(raw.offers).length);
+}
 writeFileSync(`${DIR}/raw.json`, JSON.stringify(raw, null, 1) + "\n");

@@ -7793,296 +7793,472 @@
    }
   },
   "beyond-kleins-camp": {
-   "source": "https://www.andbeyond.com/lodge-editorial/kleins-camp/",
+   "source": "https://www.andbeyond.com/our-lodges/africa/tanzania/serengeti-national-park/andbeyond-kleins-camp/",
    "pages": {
     "home": [
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "about/": [
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "accommodation/": [
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "experiences/": [
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "gallery/": [
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Bar-view-andBeyond-Kleins-Camp-Serengeti-Tanzania.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 0
+     },
      {
       "t": "h1",
-      "text": "Come inside."
+      "text": "&Beyond Klein's Camp"
      },
      {
-      "t": "p",
-      "text": "From still moments to sweeping views, every image captures the feeling of being here. Let our lodge gallery take you beyond what you imagined and closer to what you’re seeking."
-     },
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1752590748/Collateral/Lodge-Brochure-Suyian-Lodge.pdf"
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Bar-View-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "Boma and Patio view at Suyian Lodge in Kenya",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Aerial-View-1_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "Suyian-Lodge-Aerial-View",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Wine-Room-5_Website-portrait-762x1080-fill-gravityauto.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Horseriding-7-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Exterior-Editorial2-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Guest-Kitchen-2_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Upper-Terrace-9.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Library-1-Website-portrait-762x1080-fill-gravityauto.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Dining-Area-8-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Game-Drive-Cheetah-13-Website-1920x1080-fill-gravityauto-Q_AutoBest-1.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Guest-Area-Lounge-5-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Firepit-1_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Walk-with-Camels-14-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Wellness-Centre-1-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Aerial-4-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Yoga-Gym-Studio-1_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bedroom-5-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "Suyian bedroom suite",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Lounge-portrait.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bathroom-3-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bathroom-4-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Nature-Walk-15-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Guided-safari-walk-21-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Pool-Loungers-4-Website-portrait-762x1080-fill-gravityauto.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Wellness-Centre-2-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Gym-1-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
+      "t": "h2",
+      "text": "Magnificent views of a private Serengeti concession from the edge of the Kuka Hills"
      },
      {
       "t": "h3",
-      "text": "Discover more."
+      "text": "SAFARI GAME DRIVES"
+     },
+     {
+      "t": "h4",
+      "text": "Big Five and iconic wildlife encounters and track nocturnal wildlife in the dark"
+     },
+     {
+      "t": "h3",
+      "text": "BIRD WATCHING"
+     },
+     {
+      "t": "h4",
+      "text": "Exceptionally rewarding in seasonal marshlands"
+     },
+     {
+      "t": "h3",
+      "text": "CULTURAL INTERACTION"
+     },
+     {
+      "t": "h4",
+      "text": "Gain insight into the noble Maasai tribes"
+     },
+     {
+      "t": "h3",
+      "text": "BUSH WALKS ADVENTURE"
+     },
+     {
+      "t": "h4",
+      "text": "Connect with the African bush"
+     },
+     {
+      "t": "h3",
+      "text": "AL FRESCO DINING"
+     },
+     {
+      "t": "h4",
+      "text": "Feast beneath a canvas of stars"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Game-Drive-Cheetah-11_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "game dive cheetah sightseeing",
-      "w": 1080,
-      "h": 1080,
-      "at": 4
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Aerial-View-1-Website-square-800x800-fill-gravityauto.jpg",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Tanzania-map.jpg",
       "alt": "",
-      "w": 1080,
-      "h": 1080,
-      "at": 4
+      "w": 800,
+      "h": 500,
+      "at": 12
+     },
+     {
+      "t": "h3",
+      "text": "Location:"
+     },
+     {
+      "t": "p",
+      "text": "Deep in a remote corner of the game-rich Serengeti National Park, a 10,000 hectare (24,700 acre) wildlife concession leased from Maasai landlords offers guests the ultimate, exclusive, Tanzanian safari at &Beyond Klein’s Camp."
+     },
+     {
+      "t": "h3",
+      "text": "Getting to Klein's Camp:"
+     },
+     {
+      "t": "p",
+      "text": "A number of airlines operate scheduled flights from Arusha to Lobo airstrip each morning, followed by a leisurely one and a half to two hour drive to camp, with game viewing en route"
+     },
+     {
+      "t": "h3",
+      "text": "LUXURIOUS COTTAGES"
+     },
+     {
+      "t": "h4",
+      "text": "10 Cottages at the camp"
+     },
+     {
+      "t": "h3",
+      "text": "FAMILY COTTAGES"
+     },
+     {
+      "t": "h4",
+      "text": "One Family Cottage (Two cottages with interleading walkway)"
+     },
+     {
+      "t": "h3",
+      "text": "PRIVATE BUTLER"
+     },
+     {
+      "t": "h4",
+      "text": "Private butlers to take care of your every whim"
+     },
+     {
+      "t": "h3",
+      "text": "WELCOMING CHILD POLICY"
+     },
+     {
+      "t": "h4",
+      "text": "All ages welcome, introduce children to the bush early"
+     },
+     {
+      "t": "h3",
+      "text": "WILDCHILD PROGRAMME"
+     },
+     {
+      "t": "h4",
+      "text": "Fun, interactive activities to discover new experiences and cultures"
+     },
+     {
+      "t": "h3",
+      "text": "IN-ROOM MASSAGE"
+     },
+     {
+      "t": "h4",
+      "text": "Tranquil holistic massages in the quiet of your room"
+     },
+     {
+      "t": "h3",
+      "text": "SPARKLING LODGE POOL"
+     },
+     {
+      "t": "h4",
+      "text": "Overlooking smoky views of distant hills"
+     },
+     {
+      "t": "h3",
+      "text": "SIGNATURE SHOP"
+     },
+     {
+      "t": "h4",
+      "text": "Authentic, handcrafted items from the region"
+     },
+     {
+      "t": "h3",
+      "text": "WIFI AVAILABLE"
+     },
+     {
+      "t": "h4",
+      "text": "Connect with the outside world with network throughout"
+     },
+     {
+      "t": "h3",
+      "text": "SWAROVSKI BINOCULARS"
+     },
+     {
+      "t": "h4",
+      "text": "Complimentary use for the duration of your safari"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Bar-View-2_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "outdoor lounge and bar view",
-      "w": 1080,
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Cottage-interior-andBeyond-Kleins-Camp-Serengeti-Tanzania.jpg",
+      "alt": "",
+      "w": 1920,
       "h": 1080,
-      "at": 4
+      "at": 36
+     },
+     {
+      "t": "h3",
+      "text": "COTTAGE"
+     },
+     {
+      "t": "h4",
+      "text": "2026: From USD 1,050 per person per night"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bedroom-4_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "Suyian Lodge Bedroom suite",
-      "w": 1080,
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/intimate-thatched-cottages-at-andBeyond-Kleins-Camp-on-tanzania-luxury-safari-with-magnificent-views-of-the-serengeti.jpg",
+      "alt": "Suite overlooking the serengeti plains at andbeyond kleins camp",
+      "w": 1920,
       "h": 1080,
-      "at": 4
+      "at": 38
+     },
+     {
+      "t": "h3",
+      "text": "FAMILY COTTAGE"
+     },
+     {
+      "t": "h4",
+      "text": "2026: From USD 3,675 per Family Cottage per night"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Horseriding-5_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "Horse riding experience at Suyian Lodge",
-      "w": 1080,
-      "h": 1080,
-      "at": 4
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Intro.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 506,
+      "at": 40
+     },
+     {
+      "t": "h3",
+      "text": "Welcome to Klein’s Camp"
+     },
+     {
+      "t": "h4",
+      "text": "In a remote corner of the game-rich Serengeti National Park, a 10,000 hectare (24,700 acre) wildlife concession leased from Maasai landlords offers guests an exclusive, Tanzanian safari at Klein’s Camp."
+     },
+     {
+      "t": "p",
+      "text": "Perched on the edge of the Kuka Hills, the Camp commands breathtaking views down the valley that borders the Serengeti and the Masai Mara National Reserve. Enjoy exclusive game viewing, thrilling night game drives, bush dining, Maasai culture and old-fashioned safari luxury."
+     },
+     {
+      "t": "p",
+      "text": "Embodying the very soul of the Serengeti, this private and remote camp offers guests the spirit of wild Africa. Set in a landscape that is gentle yet rugged, this Camp reflects the heart of this untamed land with a vintage safari style. The stone interiors of the guest areas open up to breathtaking panoramas, with open fireplaces to keep the chill away. Featuring a beautifully furnished bar and sitting area, stone floors and deep leather armchairs invite you to while away the hours."
+     },
+     {
+      "t": "p",
+      "text": "Boasting one of the finest views in Africa, spend afternoons on your personal verandah overlooking smoky views of distant hills. Wooded hillsides, rolling grasslands and forested river banks, all teem with rich wildlife in this natural haven. Browse in the beautiful Safari Shop that displaying locally-made Maasai crafts. Fresh vegetables picked from the camp’s organic vegetable garden, are used to create wholesome dishes. Meals are served in the main dining area, or under the stars on the concession."
+     },
+     {
+      "t": "h3",
+      "text": "Why we love it"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Suyian-Website-PNG-1080x1080px.png",
-      "alt": "&Beyond Suyian Lodge Brochure",
-      "w": 1080,
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-Game-viewing.png",
+      "alt": "Kleins Camp Why we love it Game viewing",
+      "w": 800,
+      "h": 800,
+      "at": 46
+     },
+     {
+      "t": "h3",
+      "text": "EXCLUSIVE GAME VIEWING"
+     },
+     {
+      "t": "p",
+      "text": "Escape the crowds on this private concession with access to the Serengeti. This strategic wildlife sanctuary borders the Serengeti, with wildlife moving through these areas. With only &Beyond vehicles on sightings, sensitive offroad driving, enables us to get closer to the game."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-private-consession.png",
+      "alt": "Kleins Camp Why we love it private concession",
+      "w": 800,
+      "h": 800,
+      "at": 48
+     },
+     {
+      "t": "h3",
+      "text": "PRIVATE CONCESSION"
+     },
+     {
+      "t": "p",
+      "text": "Take advantage of the opportunity to experience our 10,000 hectare (24,700 acre) wilderness concession. Explore Africa on foot, free from the constraints of roads and vehicles. Or, go on a night drive, discovering the extraordinary feeling of being out in the untouched terrain at night."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-bush-dining.png",
+      "alt": "Kleins Camp Why we love it bush dining",
+      "w": 800,
+      "h": 800,
+      "at": 50
+     },
+     {
+      "t": "h3",
+      "text": "AL FRESCO BUSH DINING"
+     },
+     {
+      "t": "p",
+      "text": "Revel in the wide open landscapes of Africa as you savour a meal served just like African explorers of old. Indulge in a Klein’s Camps culinary experience, focused around wholesome goodness in a bush setting with open-air breakfast, lunch or dinner out on the private concession."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-Maasai-culture.png",
+      "alt": "Kleins Camp Why we love it Maasai culture",
+      "w": 800,
+      "h": 800,
+      "at": 52
+     },
+     {
+      "t": "h3",
+      "text": "AUTHENTIC MAASAI EXPOSURE"
+     },
+     {
+      "t": "p",
+      "text": "Intertwined with the local Maasai communities, from whom the land is leased, be exposed to this culture in an authentic way. Interact with Maasai people daily and visit a boma not far from the Camp, and learn about the day to day activities, responsibilities and culture of this tribe."
+     },
+     {
+      "t": "h3",
+      "text": "Rates & Offers"
+     },
+     {
+      "t": "h2",
+      "text": "Tailormake your stay"
+     },
+     {
+      "t": "h3",
+      "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+     },
+     {
+      "t": "h3",
+      "text": "Gallery"
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-welcome.jpg",
+      "alt": "Kleins camp serengeti welcome",
+      "w": 1920,
       "h": 1080,
-      "at": 4
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-360-Sept-2020.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-game-drive.jpg",
+      "alt": "Kleins camp serengeti game drive",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-guest-room-verandah.jpg",
+      "alt": "Kleins camp serengeti guest room verandah",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-romantic-dinner.jpg",
+      "alt": "Kleins camp serengeti romantic dinner",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-bar-andbeyonders.jpg",
+      "alt": "Kleins camp serengeti bar andbeyonders",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-cocktails.jpg",
+      "alt": "Kleins camp serengeti bush cocktails",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-massage.jpg",
+      "alt": "A woman receiving a back massage in the lush green trees of Kleins camp",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-safari-game-drive.jpg",
+      "alt": "Kleins camp serengeti safari game drive",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-guest-room-2.jpg",
+      "alt": "Kleins camp serengeti guest room 2",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-bush-lunch.jpg",
+      "alt": "Kleins camp serengeti bush lunch",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-bush-dining.jpg",
+      "alt": "Kleins camp serengeti bush dining",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Africa-sustainability-2.png",
+      "alt": "",
+      "w": 1920,
+      "h": 945,
+      "at": 58
+     },
+     {
+      "t": "h4",
+      "text": "LEAVING OUR WORLD A BETTER PLACE"
+     },
+     {
+      "t": "p",
+      "text": "Sharing responsibility of the protection of the land we have a close relationship to the community of which 92% of our staff come from. We have invested in a clinic and schools, eliminated the use of plastic water bottles and source vegetables from our garden."
+     },
+     {
+      "t": "h3",
+      "text": "Experience Klein's Camp"
+     },
+     {
+      "t": "h4",
+      "text": "Visiting Klein's Camp allows access to a range of unique included and excluded experiences"
+     },
+     {
+      "t": "h3",
+      "text": "Explore Serengeti sightings"
+     },
+     {
+      "t": "h5",
+      "text": "Our guides and guests' best safari moments"
+     },
+     {
+      "t": "h3",
+      "text": "Tailormade tours"
+     },
+     {
+      "t": "h4",
+      "text": "Stay here on these inspirational journeys"
+     },
+     {
+      "t": "h3",
+      "text": "Frequently asked questions"
+     },
+     {
+      "t": "h3",
+      "text": "Keep connected"
+     },
+     {
+      "t": "h3",
+      "text": "Care of the Land, Wildlife & People"
+     },
+     {
+      "t": "h4",
+      "text": "&Beyond 's impact in conservation & community"
+     },
+     {
+      "t": "h3",
+      "text": "Awards and acknowledgements"
+     },
+     {
+      "t": "h3",
+      "text": "Download useful documents"
      }
     ]
    }
@@ -9595,36 +9771,288 @@
    }
   },
   "manyara-tree-lodge-by-and-beyond": {
-   "source": "https://www.andbeyond.com/lodge-editorial/lake-manyara-tree-lodge/",
+   "source": "https://www.andbeyond.com/our-lodges/africa/tanzania/lake-manyara-national-park/andbeyond-lake-manyara-tree-lodge/",
    "pages": {
     "home": [
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "about/": [
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Manyara-Banner-2.jpg",
+      "alt": "Manyara Banner 2",
+      "w": 1920,
+      "h": 1080,
+      "at": 0
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "accommodation/": [
+      "t": "h1",
+      "text": "&Beyond Lake Manyara Tree Lodge"
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "experiences/": [
+      "t": "h2",
+      "text": "Treehouse sanctuary surrounded by towering mahogany"
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "gallery/": [
+      "t": "h3",
+      "text": "Suspended in the forest canopy"
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
+      "t": "h4",
+      "text": "A treetop retreat shaped by light, leaf and quiet discovery."
+     },
+     {
+      "t": "p",
+      "text": "Tucked into the upper branches of an ancient mahogany grove and embraced by the dramatic Rift Valley, &Beyond Lake Manyara Tree Lodge offers a deeply immersive escape into one of Tanzania’s most biodiverse national parks. Elevated on stilts and crafted from natural materials, ten treehouse suites overlook dappled glades where elephants sometimes wander below."
+     },
+     {
+      "t": "p",
+      "text": "This is the only permanent lodge within Lake Manyara National Park , offering rare access to its diverse habitats—from soda lake to groundwater forest—and a front-row seat to tree-climbing lions and abundant birdlife. Days here move gently, with healing therapies, fresh seasonal menus, and space to reconnect. The lodge’s graceful, low-impact design lets nature lead, while warm Tanzanian hospitality brings soul to every detail."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-diversity-of-habitats.png",
+      "alt": "Lake Manyara Why we love it diversity of habitats",
+      "w": 800,
+      "h": 800,
+      "at": 6
+     },
+     {
+      "t": "h3",
+      "text": "A world of habitats"
+     },
+     {
+      "t": "p",
+      "text": "From lake to forest to grassy floodplains, Lake Manyara is one of East Africa’s most ecologically diverse safari landscapes."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-Sunsets.png",
+      "alt": "Lake Manyara Why we love it Sunsets",
+      "w": 800,
+      "h": 800,
+      "at": 8
+     },
+     {
+      "t": "h3",
+      "text": "Private skies"
+     },
+     {
+      "t": "p",
+      "text": "Sunrise and sunset shimmer across the soda lake, their beauty best savoured in near solitude from the park’s only lodge."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-Tree-climbing-lions.png",
+      "alt": "Lake Manyara Why we love it Tree climbing lions",
+      "w": 800,
+      "h": 800,
+      "at": 10
+     },
+     {
+      "t": "h3",
+      "text": "Full of surprises"
+     },
+     {
+      "t": "p",
+      "text": "Famous for its tree-climbing lions and large elephant herds, the park also attracts over 400 bird species to its shores."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-sleep-in-a-treehouse.png",
+      "alt": "Lake Manyara Why we love it sleep in a treehouse",
+      "w": 800,
+      "h": 800,
+      "at": 12
+     },
+     {
+      "t": "h3",
+      "text": "Among the leaves"
+     },
+     {
+      "t": "p",
+      "text": "Stilted treehouse suites offer immersive forest living, with birdsong, rustling leaves and starlight as part of the experience."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-360-Sept-2020.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Video-image-2023.png",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-room-treehouse.jpg",
+      "alt": "Lake Manyara Tree Lodge guest room treehouse",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-room-interior.jpg",
+      "alt": "Lake Manyara Tree Lodge guest room",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-area.jpg",
+      "alt": "Lake Manyara Tree Lodge guest area",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-new-pool.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-massage.jpg",
+      "alt": "Lake Manyara Tree Lodge massage",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-photography.jpg",
+      "alt": "Lake Manyara Tree Lodge photography",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-coffee.jpg",
+      "alt": "Lake Manyara Tree Lodge coffee",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-food.jpg",
+      "alt": "Lake Manyara Tree Lodge food",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-boma-evening.jpg",
+      "alt": "Lake Manyara Tree Lodge boma evening",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-bubble-bath.jpg",
+      "alt": "Lake Manyara Tree Lodge bubble bath",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-area-2.jpg",
+      "alt": "Lake Manyara Tree Lodge guest area 2",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "h2",
+      "text": "Tailormake your stay"
+     },
+     {
+      "t": "h3",
+      "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+     },
+     {
+      "t": "h3",
+      "text": "Plan your treetop retreat"
+     },
+     {
+      "t": "h4",
+      "text": "Explore lodge rates and seasonal offers for your forest stay."
+     },
+     {
+      "t": "h3",
+      "text": "Living the landscape"
+     },
+     {
+      "t": "h4",
+      "text": "A stay that brings you closer—to nature, to culture, and to the quiet power of place."
+     },
+     {
+      "t": "h3",
+      "text": "Explore Lake Manyara sightings"
+     },
+     {
+      "t": "h4",
+      "text": "Our guides and guests' best safari moments"
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Africa-sustainability-2.png",
+      "alt": "",
+      "w": 1920,
+      "h": 945,
+      "at": 22
+     },
+     {
+      "t": "h4",
+      "text": "LEAVING OUR WORLD A BETTER PLACE"
+     },
+     {
+      "t": "p",
+      "text": "Working closely with local communities, our focus is on locally sourced fresh produce and products and sustainable food. Not only are 70% of our staff local, but with Wild Impact we have invested in conservation lessons, health care and education."
+     },
+     {
+      "t": "h3",
+      "text": "Part of something greater"
+     },
+     {
+      "t": "h4",
+      "text": "Let Lake Manyara Tree Lodge anchor a journey crafted across Tanzania’s wildest and most storied landscapes."
+     },
+     {
+      "t": "h3",
+      "text": "Rooted in purpose"
+     },
+     {
+      "t": "h4",
+      "text": "Discover how your visit supports conservation of Lake Manyara’s wildlife and the surrounding Maasai communities."
+     },
+     {
+      "t": "h3",
+      "text": "Frequently asked questions"
+     },
+     {
+      "t": "h3",
+      "text": "Awards and acknowledgements"
+     },
+     {
+      "t": "p",
+      "text": "PROULDLY ONE OF PLANET EARTH’S MOST SUSTAINABLE HOTELS"
+     },
+     {
+      "t": "p",
+      "text": "LEARN MORE"
      }
     ]
    }
@@ -16196,5 +16624,1259 @@
  },
  "lodgeLinks": [
   "https://www.andbeyond.com/destinations/africa/namibia/sossusvlei-desert/"
- ]
+ ],
+ "offers": {
+  "https://www.andbeyond.com/offers/island-honeymoon-offer/": [
+   {
+    "t": "h1",
+    "text": "Island Honeymoon"
+   },
+   {
+    "t": "h2",
+    "text": "Save 50% on one partner's accommodation"
+   },
+   {
+    "t": "p",
+    "text": "Celebrate your newly wedded bliss with these honeymoon ideas"
+   },
+   {
+    "t": "h3",
+    "text": "Islands some of the best places to go for a honeymoon"
+   },
+   {
+    "t": "h4",
+    "text": "What is the Number 1 honeymoon destination? For us, we can’t settle on just one... so we’ll give you two of our island favourites..."
+   },
+   {
+    "t": "p",
+    "text": "&Beyond Mnemba Island , the quintessential and oh-so romantic Zanzibar honeymoon destination, and &Beyond Benguerra Island , the perfect Mozambican retreat for an adventure-filled beach honeymoon. These two pristine and award-winning island havens are ranked amongst the world’s best, exotic honeymoon destinations. To help you celebrate your nuptials, we’re offering an island honeymoon package that can be applied to either destination."
+   },
+   {
+    "t": "p",
+    "text": "This exclusive offer includes a 50% saving on your OR your partner’s luxurious accommodation at &Beyond Benguerra Island or &Beyond Mnemba Island; valid for 6 months after the marriage date."
+   },
+   {
+    "t": "p",
+    "text": "Each island lodge has its own unique take on a romantic turndown and offers various opportunities to connect with your loved one, ensuring an exclusive honeymoon experience. This, combined with thrilling island adventures, will leave you with memories to last a lifetime."
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "Stay here to use this offer"
+   },
+   {
+    "t": "h3",
+    "text": "You might also be interested in"
+   },
+   {
+    "t": "h3",
+    "text": "Luxury Honeymoons"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/fly-me-to-the-beach-benguerra-island/": [
+   {
+    "t": "h1",
+    "text": "Fly Me to Benguerra Island"
+   },
+   {
+    "t": "h2",
+    "text": "Stay 4 nights from USD 4,800"
+   },
+   {
+    "t": "p",
+    "text": "Let your island adventure begin long before you arrive."
+   },
+   {
+    "t": "h3",
+    "text": "Travel to paradise with the ease and grace of island time."
+   },
+   {
+    "t": "h4",
+    "text": "Because the journey should feel like part of the escape."
+   },
+   {
+    "t": "p",
+    "text": "Stay four nights at &Beyond Benguerra Island and save up to USD 1,725. That’s a 24% saving per person."
+   },
+   {
+    "t": "p",
+    "text": "This seamless offer includes return flights from O.R. Tambo International Airport in Johannesburg, South Africa, to Vilanculos, the gateway to Mozambique’s coastline. From Vilanculos, a helicopter transfer whisks you directly to the island, setting the tone for the extraordinary adventure that awaits. Return helicopter transfers are included. With this offer, getting to paradise is now as effortless as being there."
+   },
+   {
+    "t": "h3",
+    "text": "What to expect:"
+   },
+   {
+    "t": "p",
+    "text": "Savings"
+   },
+   {
+    "t": "p",
+    "text": "You’ll not only benefit from flight savings, but also enjoy a range of included accommodation and experiences. Stay four nights and save up to USD 1,725 (that's a 24% saving per person)."
+   },
+   {
+    "t": "p",
+    "text": "Flexibility and convenience"
+   },
+   {
+    "t": "h3",
+    "text": "What are the primary inclusions in this package deal?"
+   },
+   {
+    "t": "p",
+    "text": "Accommodation"
+   },
+   {
+    "t": "p",
+    "text": "Your 4-night stay will be accommodated in a Cabana , Casinha or the Casa Familia ."
+   },
+   {
+    "t": "p",
+    "text": "Guest services and amenities"
+   },
+   {
+    "t": "p",
+    "text": "Three meals a day; soft drinks; tea and coffee; house wines; local-brand spirits and beers; refreshments on lodge activities; and laundry."
+   },
+   {
+    "t": "p",
+    "text": "Insurance"
+   },
+   {
+    "t": "p",
+    "text": "Flights and transfers"
+   },
+   {
+    "t": "p",
+    "text": "Your journey begins with return flights from O.R. Tambo International Airport to Vilanculos. From Vilanculos, take to the skies on a breathtaking helicopter transfer, arriving on Benguerra Island in true island style."
+   },
+   {
+    "t": "p",
+    "text": "Travel dates"
+   },
+   {
+    "t": "p",
+    "text": "Conditions:"
+   },
+   {
+    "t": "h3",
+    "text": "Rates"
+   },
+   {
+    "t": "h3",
+    "text": "Stay here to use this offer"
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "You might also like"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/mozambique-long-stay-offer/": [
+   {
+    "t": "h1",
+    "text": "Stay longer for less in Mozambique"
+   },
+   {
+    "t": "h2",
+    "text": "Stay for 8+ nights and save 25%"
+   },
+   {
+    "t": "p",
+    "text": "Discover an exquisite piece of Indian Ocean paradise"
+   },
+   {
+    "t": "h3",
+    "text": "Stay longer for even less"
+   },
+   {
+    "t": "p",
+    "text": "Nourish your soul and save up to 25% with a captivating visit to Mozambique. The unspoiled natural beauty and rich marine life will leave you spellbound. Soft, white sand beaches lined with coconut palms stretch as far as the eye can see."
+   },
+   {
+    "t": "p",
+    "text": "Stay at &Beyond Benguerra Island, a tropical paradise tucked into the only indigenous forest on the island, looking out over a permanent water channel and a picturesque crescent of sandy beach."
+   },
+   {
+    "t": "p",
+    "text": "This offer is based per person per night off our published rates with longer than a 5-night stay at &Beyond ’s Benguerra Island lodge and any other &Beyond lodges in Africa."
+   },
+   {
+    "t": "h3",
+    "text": "Stay here to use this offer"
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "You might also like"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/anniversary/": [
+   {
+    "t": "h1",
+    "text": "Anniversary Offer"
+   },
+   {
+    "t": "h2",
+    "text": "Save 20% on your accommodation"
+   },
+   {
+    "t": "p",
+    "text": "So much more than a calendar date"
+   },
+   {
+    "t": "h3",
+    "text": "Adventure together in style"
+   },
+   {
+    "t": "h4",
+    "text": "Africa, Asia and South America"
+   },
+   {
+    "t": "p",
+    "text": "Travel, celebrate and save. Your timing could be an extra win; simply by travelling six months before or after your wedding anniversary you'll enjoy a 20% discount on your accommodation when staying at any of our &Beyond lodges, camps or yachts."
+   },
+   {
+    "t": "h3",
+    "text": "Choose your perfect moment"
+   },
+   {
+    "t": "p",
+    "text": "Whatever dates you decide on for your anniversary travel, each month offers perfect moments. Here’s a selection to get your imagination racing; from being a breath away from the Big Five, to taking front-row seats to the Great Migration; summiting an active volcano or laughing at the giddy pleasure of festivals alive with colour and dance. A world of choice for your luxury getaway."
+   },
+   {
+    "t": "h4",
+    "text": "Africa’s greatest spectacle"
+   },
+   {
+    "t": "p",
+    "text": "For the first few weeks of each year, the southern Serengeti is alive with young wildebeest as thousands of calves are born each day. Not far behind are an overwhelming number of predators optimistically prowling the lush plains watching and waiting as the newborns take their first steps. This dynamic, and at times heartbreaking, interplay of predator-prey is one of the Great Migration’s most memorable showstoppers."
+   },
+   {
+    "t": "h4",
+    "text": "Feeling festive in Punakha"
+   },
+   {
+    "t": "p",
+    "text": "Two of Punakha’s most popular festivals, the Punakha Drubchen and Punakha Tshechu take place each year in February, set in the beautiful courtyard of the Punakha Dzong just as the jacarandas begin to bloom. During this period the fortress comes alive with colourful costumes, historic performances and lively folk dances as Bhutanese people from across the valley come together to celebrate their faith and heritage."
+   },
+   {
+    "t": "h4",
+    "text": "Chile’s adventure capital"
+   },
+   {
+    "t": "p",
+    "text": "A serene and thrilling haven devoid of crowds, &Beyond Vira Vira is the perfect getaway in March for any celebration. Immersed on an expansive, forested estate with breathtaking views of the surrounding snow-capped peaks, the lodge is themed in beauty. The dry, warm weather is ideal for ascending the awe-inspiring Villarrica Volcano or embarking on a range for water activities, such as rafting, stand-up paddle boarding and kayaking."
+   },
+   {
+    "t": "h4",
+    "text": "Spots in the Sabi"
+   },
+   {
+    "t": "p",
+    "text": "If viewing leopard on safari is on your bucket list, the Sabi Sand Nature Reserve is certainly one of the top destinations in Africa to do so. In fact, its arguably one of the best places to see the Big Five up close. April’s cooler temperatures along with the once thick vegetation beginning to thin makes animals easier to spot, ensuring a truly memorable safari experience. Can you think of a better way to celebrate your milestone?"
+   },
+   {
+    "t": "h4",
+    "text": "Intimate island retreat"
+   },
+   {
+    "t": "p",
+    "text": "Although the Bazaruto Archipelago is beautiful year-round with its tropical climate, the weather hits its peak during the dry season from May to November. Take a breathtakingly scenic helicopter flip from the Mozambican coastline to the luxurious island of Benguerra. Clear blue skies coupled with a gentle sea breeze make for magnificent beach days spent relaxing on the soft white sand or riding horses bareback into the ocean."
+   },
+   {
+    "t": "h4",
+    "text": "Best of both worlds"
+   },
+   {
+    "t": "p",
+    "text": "Phinda Private Game Reserve is ideally situated in close proximity to the unspoiled beaches of the Indian Ocean, offering an unmatched combination of bush and beach adventures. This time of year you can enjoy incredible Big Five sightings in the sparse vegetation on the reserve as well as witness large pods of humpback whales migrate to the warmer waters of the Indian Ocean for their annual mating and calving season."
+   },
+   {
+    "t": "h4",
+    "text": "Chasing Delta sunsets"
+   },
+   {
+    "t": "p",
+    "text": "There’s something profoundly magical about the sunsets in the Okavango Delta. Whether seen from the water’s edge while gently floating in a traditional mokoro or with your favourite sundowner in hand while out on safari, witnessing the golden glow of the setting sun dip below the Delta horizon, transforming the evening sky into a canvas of vibrant hues streaked with orange, pink and purple, is a view not easily forgotten."
+   },
+   {
+    "t": "h4",
+    "text": "Stars, sand and solitude"
+   },
+   {
+    "t": "p",
+    "text": "Cool and dry, with cloudless skies, Namibia in August is a wintery wonderland. Days are mild and sunny, ideal for summiting the towering ‘Big Daddy’ – the tallest sand dune in the Sossusvlei area. It’s also the perfect time to witness colourful wildflowers blossoming in what seems like an impossibly desolate and arid region. And with the evening skies generally clear, stargazing is also excellent this time of year."
+   },
+   {
+    "t": "h4",
+    "text": "Float above the Migration"
+   },
+   {
+    "t": "p",
+    "text": "By September, the wildebeest are congregating in the northern Serengeti, with the mighty Mara River in sight. Flowing through the northern Serengeti from the Masai Mara, this river presents a formidable task. Witnessing the dramatic showing as the vast herds face the gushing river water, filled with hungry crocodile, from the vantage point of a hot air balloon is one of the best ways to truly grasp the magnitude of this natural phenomenon."
+   },
+   {
+    "t": "h4",
+    "text": "Scuba and snorkelling"
+   },
+   {
+    "t": "p",
+    "text": "Now is an idyllic time on Zanzibar Island. Not too hot and not too rainy with fewer crowds, allowing for a more relaxed celebratory retreat with a mild temperament. October still forms part of the ‘dry season’ (from June to October), which means cool winds, calm seas and clear skies. The warmer ocean is also ideal for swimming, offering some of the best snorkelling and scuba diving opportunities with excellent visibility."
+   },
+   {
+    "t": "h4",
+    "text": "Turtle nesting season"
+   },
+   {
+    "t": "p",
+    "text": "Every year, between November and January, enormous leatherback and loggerhead turtles emerge from the Indian Ocean to lay their precious eggs at Sodwana Bay in South Africa. An awe-inspiring, humbling experience, a milestone occasion in its own right, set out on a thrilling nighttime adventure in search of these gentle giants as they ride the waves to shore to dig their nests at one of Africa’s last key nesting sites."
+   },
+   {
+    "t": "h4",
+    "text": "Celebrate under the stars"
+   },
+   {
+    "t": "p",
+    "text": "Why not spend the evening toasting to your milestone under a blanket of a million stars on an unforgettable sleepout adventure in the Lake Manyara National Park? A truly once-in-a-lifetime experience, this is one celebration you will never forget. What’s more, Lake Manyara is also well-known for its tree-climbing lion – just one of nature’s greatest marvels you may be lucky to experience on your journey."
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "Couple travel destinations, tours, itineraries and packages"
+   },
+   {
+    "t": "h4",
+    "text": "Browse some of our favourite journeys for two"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/birthday/": [
+   {
+    "t": "h1",
+    "text": "Birthday Offer"
+   },
+   {
+    "t": "h2",
+    "text": "Save 20% on your accommodation"
+   },
+   {
+    "t": "p",
+    "text": "So much more than cake and candles"
+   },
+   {
+    "t": "h3",
+    "text": "Time to celebrate ‘you’ in style"
+   },
+   {
+    "t": "h4",
+    "text": "Africa, Asia and South America"
+   },
+   {
+    "t": "p",
+    "text": "Here’s to making your day extraordinary. And if your birthday travel is six months before or after a ‘milestone’ birthday, then there’s an extra gift: 20% discount on your &Beyond lodge accommodation when staying at any one of our lodges, camps, or yachts."
+   },
+   {
+    "t": "h3",
+    "text": "Choose your perfect adventure"
+   },
+   {
+    "t": "p",
+    "text": "Whether you decide to travel in your birthday month or at some other time, each month of the year is filled with possibilities for your unique birthday celebration. Here’s a getaway selection to dream on; from a sunrise drift over the Serengeti in a hot air balloon, to the adrenaline rush of wild dogs on the hunt; the heights of Bhutan’s Tiger’s Nest monastery beckon, while Chile calls you to explore, Summer or Winter."
+   },
+   {
+    "t": "h4",
+    "text": "Africa’s greatest spectacle"
+   },
+   {
+    "t": "p",
+    "text": "For the first few weeks of each year, the southern Serengeti is alive with young wildebeest as thousands of calves are born each day. Not far behind are an overwhelming number of predators optimistically prowling the lush plains watching and waiting as the newborns take their first steps. This dynamic, and at times heartbreaking, interplay of predator-prey is one of the Great Migration’s most memorable showstoppers."
+   },
+   {
+    "t": "h4",
+    "text": "Feeling festive in Punakha"
+   },
+   {
+    "t": "p",
+    "text": "Two of Punakha’s most popular festivals, the Punakha Drubchen and Punakha Tshechu take place each year in February, set in the beautiful courtyard of the Punakha Dzong just as the jacarandas begin to bloom. During this period the fortress comes alive with colourful costumes, historic performances and lively folk dances as Bhutanese people from across the valley come together to celebrate their faith and heritage."
+   },
+   {
+    "t": "h4",
+    "text": "Chile’s adventure capital"
+   },
+   {
+    "t": "p",
+    "text": "A serene and thrilling haven devoid of crowds, &Beyond Vira Vira is the perfect getaway in March for any celebration. Immersed on an expansive, forested estate with breathtaking views of the surrounding snow-capped peaks, the lodge is themed in beauty. The dry, warm weather is ideal for ascending the awe-inspiring Villarrica Volcano or embarking on a range for water activities, such as rafting, stand-up paddle boarding and kayaking."
+   },
+   {
+    "t": "h4",
+    "text": "Spots in the Sabi"
+   },
+   {
+    "t": "p",
+    "text": "If viewing leopard on safari is on your bucket list, the Sabi Sand Nature Reserve is certainly one of the top destinations in Africa to do so. In fact, its arguably one of the best places to see the Big Five up close. April’s cooler temperatures along with the once thick vegetation beginning to thin makes animals easier to spot, ensuring a truly memorable safari experience. Can you think of a better way to celebrate your milestone?"
+   },
+   {
+    "t": "h4",
+    "text": "Intimate island retreat"
+   },
+   {
+    "t": "p",
+    "text": "Although the Bazaruto Archipelago is beautiful year-round with its tropical climate, the weather hits its peak during the dry season from May to November. Take a breathtakingly scenic helicopter flip from the Mozambican coastline to the luxurious island of Benguerra. Clear blue skies coupled with a gentle sea breeze make for magnificent beach days spent relaxing on the soft white sand or riding horses bareback into the ocean."
+   },
+   {
+    "t": "h4",
+    "text": "Best of both worlds"
+   },
+   {
+    "t": "p",
+    "text": "Phinda Private Game Reserve is ideally situated in close proximity to the unspoiled beaches of the Indian Ocean, offering an unmatched combination of bush and beach adventures. This time of year you can enjoy incredible Big Five sightings in the sparse vegetation on the reserve as well as witness large pods of humpback whales migrate to the warmer waters of the Indian Ocean for their annual mating and calving season."
+   },
+   {
+    "t": "h4",
+    "text": "Chasing Delta sunsets"
+   },
+   {
+    "t": "p",
+    "text": "There’s something profoundly magical about the sunsets in the Okavango Delta. Whether seen from the water’s edge while gently floating in a traditional mokoro or with your favourite sundowner in hand while out on safari, witnessing the golden glow of the setting sun dip below the Delta horizon, transforming the evening sky into a canvas of vibrant hues streaked with orange, pink and purple, is a view not easily forgotten."
+   },
+   {
+    "t": "h4",
+    "text": "Stars, sand and solitude"
+   },
+   {
+    "t": "p",
+    "text": "Cool and dry, with cloudless skies, Namibia in August is a wintery wonderland. Days are mild and sunny, ideal for summiting the towering ‘Big Daddy’ – the tallest sand dune in the Sossusvlei area. It’s also the perfect time to witness colourful wildflowers blossoming in what seems like an impossibly desolate and arid region. And with the evening skies generally clear, stargazing is also excellent this time of year."
+   },
+   {
+    "t": "h4",
+    "text": "Float above the Migration"
+   },
+   {
+    "t": "p",
+    "text": "By September, the wildebeest are congregating in the northern Serengeti, with the mighty Mara River in sight. Flowing through the northern Serengeti from the Masai Mara, this river presents a formidable task. Witnessing the dramatic showing as the vast herds face the gushing river water, filled with hungry crocodile, from the vantage point of a hot air balloon is one of the best ways to truly grasp the magnitude of this natural phenomenon."
+   },
+   {
+    "t": "h4",
+    "text": "Scuba and snorkelling"
+   },
+   {
+    "t": "p",
+    "text": "Now is an idyllic time on Zanzibar Island. Not too hot and not too rainy with fewer crowds, allowing for a more relaxed celebratory retreat with a mild temperament. October still forms part of the ‘dry season’ (from June to October), which means cool winds, calm seas and clear skies. The warmer ocean is also ideal for swimming, offering some of the best snorkelling and scuba diving opportunities with excellent visibility."
+   },
+   {
+    "t": "h4",
+    "text": "Turtle nesting season"
+   },
+   {
+    "t": "p",
+    "text": "Every year, between November and January, enormous leatherback and loggerhead turtles emerge from the Indian Ocean to lay their precious eggs at Sodwana Bay in South Africa. An awe-inspiring, humbling experience, a milestone occasion in its own right, set out on a thrilling nighttime adventure in search of these gentle giants as they ride the waves to shore to dig their nests at one of Africa’s last key nesting sites."
+   },
+   {
+    "t": "h4",
+    "text": "Celebrate under the stars"
+   },
+   {
+    "t": "p",
+    "text": "Why not spend the evening toasting to your milestone under a blanket of a million stars on an unforgettable sleepout adventure in the Lake Manyara National Park? A truly once-in-a-lifetime experience, this is one celebration you will never forget. What’s more, Lake Manyara is also well-known for its tree-climbing lion – just one of nature’s greatest marvels you may be lucky to experience on your journey."
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "Birthday travel destinations, tours, itineraries and packages"
+   },
+   {
+    "t": "h4",
+    "text": "Browse some of our favourite journeys"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/more-mara-less-park-fees/": [
+   {
+    "t": "h1",
+    "text": "More Mara, less Park Fees"
+   },
+   {
+    "t": "h2",
+    "text": "Save USD 100 on park fees"
+   },
+   {
+    "t": "p",
+    "text": "Enjoy reduced park fees at the Masai Mara National Reserve."
+   },
+   {
+    "t": "h3",
+    "text": "An offer as extraordinary as the destination."
+   },
+   {
+    "t": "h4",
+    "text": "Save 50% on your Masai Mara National Reserve park entry."
+   },
+   {
+    "t": "p",
+    "text": "Between 01 July and 31 December 2026, we will cover 50% of the daily park fees for the Masai Mara National Reserve in Kenya. That’s a saving of USD 100 per adult, for every day you explore this remarkable landscape. This offer is available for guests staying at both &Beyond Bateleur Camp and Kichwa Tembo Tented Camp ."
+   },
+   {
+    "t": "p",
+    "text": "This offer also applies to children’s park fees, with a saving of USD 25 per day."
+   },
+   {
+    "t": "p",
+    "text": "Conditions:"
+   },
+   {
+    "t": "h3",
+    "text": "Available at our award-winning lodges"
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "More ways to experience the Mara"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/fly-me-around-east-africa/": [
+   {
+    "t": "h1",
+    "text": "Fly Me around East Africa"
+   },
+   {
+    "t": "h2",
+    "text": "Stay 7+ nights from USD 9,705"
+   },
+   {
+    "t": "p",
+    "text": "You choose the adventure. We’ll cover the distance."
+   },
+   {
+    "t": "h3",
+    "text": "Go further, effortlessly"
+   },
+   {
+    "t": "h4",
+    "text": "Move through East Africa’s wild heart with ease and enjoy up to 18% in savings. Flights are included. So is the freedom to go your own way."
+   },
+   {
+    "t": "p",
+    "text": "With our all-inclusive 7-night offer, your safari flows just as it should: with comfort, flexibility, and a choice of routes. Combine selected &Beyond lodges and camps across Kenya and Tanzania (excluding &Beyond Kichwa Tembo Tented Camp , &Beyond Suyian Homestead and Mnemba Island ) and explore some of the continent’s most storied landscapes."
+   },
+   {
+    "t": "p",
+    "text": "Add even more to your adventure: Extend with 3 nights at &Beyond Mnemba Island and unlock our Fly Me to Mnemba Island offer, because barefoot paradise should be the next chapter, not the last."
+   },
+   {
+    "t": "p",
+    "text": "Subject to availability and standard Terms and Conditions. Additional nights can be added at Long Stay rates."
+   },
+   {
+    "t": "p",
+    "text": "It’s all in the details"
+   },
+   {
+    "t": "p",
+    "text": "Seven night’s accommodation at any combination of the following &BEYOND lodges and camps in Kenya and Tanzania:"
+   },
+   {
+    "t": "p",
+    "text": "NOTE : &Beyond Ngorongoro Crater Lodge is closed until December 2027 for refurbishment. During the lodge’s closure period, guests can choose to stay at one of our preferred partner properties in the Ngorongoro Crater, Lemala Osonjoi Lodge or Nomad Entamanu Ngorongoro as part of this offer."
+   },
+   {
+    "t": "p",
+    "text": "Soft drinks, tea and coffee, game drives with refreshments, and lodge-specific alcoholic beverages are included (please refer to the Terms section for the full list of inclusions)"
+   },
+   {
+    "t": "p",
+    "text": "Emergency medical evacuation coverage"
+   },
+   {
+    "t": "h3",
+    "text": "Travel for less from October"
+   },
+   {
+    "t": "p",
+    "text": "Low-season rates are now available for travel from 01 October to 20 December 2026. These revised rates apply to new bookings made on or after 01 August 2026 for travel during this period only."
+   },
+   {
+    "t": "p",
+    "text": "Existing confirmed bookings remain subject to the rates and conditions in their original booking confirmation."
+   },
+   {
+    "t": "h3",
+    "text": "Rates"
+   },
+   {
+    "t": "p",
+    "text": "Enquire with your Travel Specialist to tailor your journey."
+   },
+   {
+    "t": "h3",
+    "text": "Rates"
+   },
+   {
+    "t": "p",
+    "text": "Enquire with your Travel Specialist to tailor your journey."
+   },
+   {
+    "t": "h4",
+    "text": "FLIGHTS:"
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "You might also like"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/fly-me-to-phinda/": [
+   {
+    "t": "h1",
+    "text": "Fly Me to Phinda"
+   },
+   {
+    "t": "h2",
+    "text": "Stay 3+ nights and save on travel"
+   },
+   {
+    "t": "p",
+    "text": "Stay for more than 3 nights at selected Phinda lodges, and receive credits to the value of ZAR 5,250 per Federal Air flight leg or complimentary private road transfers."
+   },
+   {
+    "t": "h3",
+    "text": "Fly to Phinda, and save on travel"
+   },
+   {
+    "t": "p",
+    "text": "Discover one of the continent’s finest game viewing experiences at Phinda Private Game Reserve , which is home to Africa’s Big Five and more than 436 bird species. The reserve is particularly well known for close-up sightings of the elegant yet elusive cheetah, as well as the rare black rhino."
+   },
+   {
+    "t": "p",
+    "text": "Stay for more than 3 nights at any combination of the below Phinda lodges, and receive credits to the value of ZAR 5,250 per Federal Air flight leg (to or from the Phinda airstrip)."
+   },
+   {
+    "t": "p",
+    "text": "Alternatively, if you choose not to fly directly into the game reserve’s airstrip with Federal Air, we will provide you with complimentary private road transfers between Durban (King Shaka International Airport) / Richards Bay Airport and Phinda."
+   },
+   {
+    "t": "p",
+    "text": "What's more, we give you extra flexibility so that additional nights may be added by using our applicable long-stay rates."
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "You might also like"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/stay-4-pay-3-at-lake-manyara/": [
+   {
+    "t": "h1",
+    "text": "Stay 4, Pay 3 at Lake Manyara Tree Lodge"
+   },
+   {
+    "t": "h2",
+    "text": "Enjoy a complimentary night"
+   },
+   {
+    "t": "p",
+    "text": "Stay four nights and pay for three at &Beyond Lake Manyara Tree Lodge"
+   },
+   {
+    "t": "h3",
+    "text": "A Forested Escape at &Beyond Lake Manyara Tree Lodge"
+   },
+   {
+    "t": "h4",
+    "text": "An Extra Night in Your Own Canopy Sanctuary"
+   },
+   {
+    "t": "p",
+    "text": "Stay four consecutive nights at &Beyond Lake Manyara Tree Lodge and enjoy a complimentary night."
+   },
+   {
+    "t": "p",
+    "text": "Tucked deep within a mahogany forest, this elevated lodge offers a private, immersive safari experience above the forest floor, where sunlight filters through the canopy and elephants move quietly through the trees below."
+   },
+   {
+    "t": "h4",
+    "text": "Offer Details:"
+   },
+   {
+    "t": "h3",
+    "text": "Valid for travel:"
+   },
+   {
+    "t": "p",
+    "text": "11 January – 30 April 2026 and 2027 01 November – 20 December 2026 and 2027"
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "You might also like"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/stay-4-pay-3-at-serengeti-under-canvas/": [
+   {
+    "t": "h1",
+    "text": "Stay 4, Pay 3 at Serengeti Under Canvas"
+   },
+   {
+    "t": "h2",
+    "text": "Enjoy a complimentary night"
+   },
+   {
+    "t": "p",
+    "text": "Stay four nights and pay for three at &Beyond Serengeti Under Canvas"
+   },
+   {
+    "t": "h3",
+    "text": "A Mobile Safari Under Canvas in the Serengeti"
+   },
+   {
+    "t": "h4",
+    "text": "An Extra Night in the Heart of the Migration"
+   },
+   {
+    "t": "p",
+    "text": "Stay four consecutive nights at &Beyond Serengeti Under Canvas and enjoy a complimentary night."
+   },
+   {
+    "t": "p",
+    "text": "Set in the Serengeti’s most wildlife-rich regions, this intimate mobile camp moves seasonally to ensure exceptional game viewing and front-row access to the Great Migration."
+   },
+   {
+    "t": "h4",
+    "text": "Offer Details:"
+   },
+   {
+    "t": "h3",
+    "text": "Valid for travel:"
+   },
+   {
+    "t": "p",
+    "text": "11 January – 30 April 2026 and 2027 01 November – 20 December 2026 and 2027"
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "You might also like"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/fly-me-at-a-fixed-price/": [
+   {
+    "t": "h1",
+    "text": "Fly Me at a Fixed Price"
+   },
+   {
+    "t": "h2",
+    "text": "3 nights city or winelands | 5 nights safari"
+   },
+   {
+    "t": "p",
+    "text": "Combine the thrill of an African safari with a dazzling Cape Town city or winelands stay."
+   },
+   {
+    "t": "h3",
+    "text": "Two iconic destinations. One unforgettable adventure."
+   },
+   {
+    "t": "h4",
+    "text": "Pair the coastal charm of Cape Town, or the vineyard allure of the Cape Winelands, with the untamed beauty of an African safari."
+   },
+   {
+    "t": "p",
+    "text": "Spend three nights in the heart of the city or surrounded by the quiet elegance of wine country. Then swap bustling streets for starlit skies and the call of the wild with a five-night safari. Your journey includes accommodation, flights and transfers — all for one fixed price."
+   },
+   {
+    "t": "h3",
+    "text": "Fly Me at a Fixed Price"
+   },
+   {
+    "t": "h4",
+    "text": "What benefits can you expect from this offer?"
+   },
+   {
+    "t": "p",
+    "text": "Great SAVINGS OF UP TO USD 4,090 per person (season and itinerary dependent)."
+   },
+   {
+    "t": "p",
+    "text": "Eight nights' accommodation across a combination of the following hotels and camps:"
+   },
+   {
+    "t": "p",
+    "text": "The essential conveniences lie in the certainty of this fixed-price offer, together with the number of choices and flexibility that it includes:"
+   },
+   {
+    "t": "h3",
+    "text": "Stay here to take advantage of this offer"
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "You might also be interested in"
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ],
+  "https://www.andbeyond.com/offers/more-family-for-less-at-phinda-zuka-lodge/": [
+   {
+    "t": "h1",
+    "text": "More family, for less at Phinda Zuka Lodge"
+   },
+   {
+    "t": "h2",
+    "text": "Book Phinda Zuka Lodge on a sole-use basis and up to two children stay free in the Family Suite."
+   },
+   {
+    "t": "h3",
+    "text": "More safari. More privacy. More people to share it with."
+   },
+   {
+    "t": "h4",
+    "text": "Book Phinda Zuka Lodge on a sole-use basis and up to two children stay free in the Family Suite."
+   },
+   {
+    "t": "p",
+    "text": "There is something rare about having the wild all to yourselves. Book all four rooms at &Beyond Phinda Zuka Lodge and gather your favourite people for a private safari, with up to two children aged 16 and under staying free in the Family Suite when sharing with two full-paying adults."
+   },
+   {
+    "t": "p",
+    "text": "Whether travelling with family, friends or both, you’ll have the lodge entirely to yourselves, along with a dedicated guide and tracker, a lodge team and all the space, ease and warmth of a safari made for sharing."
+   },
+   {
+    "t": "h3",
+    "text": "TAILORMAKE YOUR STAY"
+   },
+   {
+    "t": "p",
+    "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+   },
+   {
+    "t": "h3",
+    "text": "Stay with us to enjoy this offer."
+   },
+   {
+    "t": "p",
+    "text": "Made up of just four individual thatched Zululand bush suites, &Beyond Phinda Zuka Lodge offers families and small groups complete privacy in the heart of the bush when reserved on a sole-use basis."
+   },
+   {
+    "t": "p",
+    "text": "Explore the lodge"
+   },
+   {
+    "t": "h3",
+    "text": "For moments worth lingering."
+   },
+   {
+    "t": "p",
+    "text": "From longer stays to limited-time savings, our offers are designed for travellers who want more than just time away. They want time that stays with them."
+   },
+   {
+    "t": "h3",
+    "text": "I dream of travel that leaves our world a better place"
+   },
+   {
+    "t": "p",
+    "text": "You’re just 5 easy (and fun) steps away from creating your ideal Travel Dream Board."
+   },
+   {
+    "t": "p",
+    "text": "Step 1: Start with where"
+   },
+   {
+    "t": "p",
+    "text": "Step 2: Clarify what kind of traveller you are"
+   },
+   {
+    "t": "p",
+    "text": "Step 3: Tick off those grand bucket list experiences that will fire your imagination"
+   },
+   {
+    "t": "p",
+    "text": "Step 4: Log in to create and add to your Dream Board"
+   },
+   {
+    "t": "p",
+    "text": "Step 5: Share & start dreaming"
+   }
+  ]
+ }
 }

@@ -476,32 +476,56 @@
       {
         "title": "Base Torres Trek",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-base-torres-trek",
+          "alt": "Granite towers above a turquoise glacial lake at sunrise in Patagonia (AI generated picture)"
+        }
       },
       {
         "title": "Puma Spotting Safari",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-puma-tracking",
+          "alt": "A puma walking a grass ridge below snowy Patagonian peaks (AI generated picture)"
+        }
       },
       {
         "title": "Grey Glacier Expedition",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
+          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
+        }
       },
       {
         "title": "Horseback Riding With Gauchos",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
+          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
+        }
       },
       {
         "title": "Sierra Baguales Fossil Adventure",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-fossil-valley",
+          "alt": "A dry valley of layered rock with a fossil shell in the foreground, southern Patagonia (AI generated picture)"
+        }
       },
       {
         "title": "French Valley Trek",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-forest-valley-trek",
+          "alt": "A forested Patagonian valley below a hanging glacier and granite walls (AI generated picture)"
+        }
       }
     ],
     "features": [

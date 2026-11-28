@@ -213,5 +213,51 @@
     "photo": null
    }
   ]
+ },
+ "beyond-kleins-camp": {
+  "experiences": [
+   {
+    "title": "Morning and Afternoon Game Drives",
+    "line": "On a private concession beside the Serengeti.",
+    "photo": "exp-game-drive-2"
+   },
+   {
+    "title": "Night Drives",
+    "line": "After dark, on the concession.",
+    "photo": null,
+    "ai": {
+     "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+     "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+    }
+   },
+   {
+    "title": "Birding",
+    "photo": null,
+    "ai": {
+     "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+     "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+    }
+   },
+   {
+    "title": "Bush Breakfasts and Sundowners",
+    "line": "A table set out on the concession.",
+    "photo": "exp-bush-dining"
+   },
+   {
+    "title": "Private Vehicles on Request",
+    "photo": "exp-game-drive"
+   },
+   {
+    "title": "Guided Bush Walks",
+    "line": "On foot on the concession.",
+    "photo": null
+   },
+   {
+    "title": "Maasai Community Visits",
+    "line": "The land is leased from Maasai landlords.",
+    "photo": null
+   }
+  ],
+  "features": []
  }
 }

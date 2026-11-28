@@ -11842,7 +11842,28 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/beyond-kleins-camp/exp-game-drive-2",
+    "alt": "A lion walking past a game drive vehicle in green grass near Klein's Camp, Serengeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kleins-camp/exp-game-drive",
+    "alt": "A game drive vehicle beside an acacia at sunset near Klein's Camp, Serengeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kleins-camp/exp-bush-dining",
+    "alt": "A table set under an acacia at dusk with Maasai in red standing by, Klein's Camp, Serengeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kleins-camp/exp-bush-lunch",
+    "alt": "A picnic laid out under a tree on the concession at Klein's Camp, Serengeti",
+    "section": "experiences"
+   }
+  ]
  },
  "angama-amboseli": {
   "describe": {

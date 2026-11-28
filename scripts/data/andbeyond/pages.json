@@ -36,5 +36,19 @@
       "https://www.andbeyond.com/lodge-editorial/suyian-lodge/"
     ]
   },
-  "offers": "https://www.andbeyond.com/offers/"
+  "offers": "https://www.andbeyond.com/offers/",
+  "offerPages": [
+    "https://www.andbeyond.com/offers/island-honeymoon-offer/",
+    "https://www.andbeyond.com/offers/fly-me-to-the-beach-benguerra-island/",
+    "https://www.andbeyond.com/offers/mozambique-long-stay-offer/",
+    "https://www.andbeyond.com/offers/anniversary/",
+    "https://www.andbeyond.com/offers/birthday/",
+    "https://www.andbeyond.com/offers/more-mara-less-park-fees/",
+    "https://www.andbeyond.com/offers/fly-me-around-east-africa/",
+    "https://www.andbeyond.com/offers/fly-me-to-phinda/",
+    "https://www.andbeyond.com/offers/stay-4-pay-3-at-lake-manyara/",
+    "https://www.andbeyond.com/offers/stay-4-pay-3-at-serengeti-under-canvas/",
+    "https://www.andbeyond.com/offers/fly-me-at-a-fixed-price/",
+    "https://www.andbeyond.com/offers/more-family-for-less-at-phinda-zuka-lodge/"
+  ]
 }

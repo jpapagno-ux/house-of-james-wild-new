@@ -93,7 +93,8 @@ if (pages.offers) {
   const html = await get(pages.offers);
   const links = html ? [...new Set([...html.matchAll(/https:(?:\\?\/){2}www\.andbeyond\.com\\?\/offers\\?\/[a-z0-9-]+\\?\/?/gi)].map((x) => x[0].replace(/\\/g, "").replace(/\/?$/, "/")))].filter((u) => u !== pages.offers).sort() : [];
   raw.offers = {};
-  for (const u of links) { const h = await get(u); if (h) raw.offers[u] = read(h).filter((x) => x.t !== "img" && x.t !== "file"); }
+  // the index fills its list in the browser, so the offer pages known so far are also listed in pages.json
+  for (const u of [...new Set([...links, ...(pages.offerPages ?? [])])].filter((x) => !/\/feed\/$/.test(x))) { const h = await get(u); if (h) raw.offers[u] = read(h).filter((x) => x.t !== "img" && x.t !== "file"); }
   console.log("offers", links.length, Object.keys(raw.offers).length);
 }
 writeFileSync(`${DIR}/raw.json`, JSON.stringify(raw, null, 1) + "\n");

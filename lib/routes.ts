@@ -691,6 +691,7 @@ export const STAY_SLUGS: string[] = [
   "serengeti-lamai-camp-by-serian",
   "shawa-luangwa-camp",
   "sheldon-chalet",
+  "shinta-mani-mustang",
   "shinta-mani-wild",
   "shipwreck-lodge-namibia",
   "siempang-forest-lodge",

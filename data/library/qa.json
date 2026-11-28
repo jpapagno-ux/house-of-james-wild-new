@@ -5067,6 +5067,16 @@
    "released": true
   },
   {
+   "stay_id": "6b0b4fd46de584fb1378a41b",
+   "slug": "shinta-mani-mustang",
+   "name": "Shinta Mani Mustang",
+   "country": "Nepal",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff99f",
    "slug": "shinta-mani-wild",
    "name": "Shinta Mani Wild",

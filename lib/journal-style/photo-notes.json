@@ -19646,5 +19646,30 @@
         "section": "dining"
       }
     ]
+  },
+  "casa-de-sao-lourenco": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/casa-de-sao-lourenco/brand-0",
+        "alt": "Casa de São Lourenço on its hillside above the pines of the Serra da Estrela",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/casa-de-sao-lourenco/brand-4",
+        "alt": "Ridges of the Serra da Estrela fading into the dusk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/casa-de-sao-lourenco/brand-11",
+        "alt": "The heated outdoor pool from above",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/casa-de-sao-lourenco/brand-8",
+        "alt": "The indoor pool with windows onto the pines",
+        "section": "pool"
+      }
+    ]
   }
 }

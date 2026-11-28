@@ -7374,6 +7374,16 @@
         "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/palazzo-avino/brand-56",
         "alt": "The pool among the gardens high above the sea"
       }
+    ],
+    "stay:casa-de-sao-lourenco": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/casa-de-sao-lourenco/brand-0",
+        "alt": "Casa de São Lourenço on its hillside above the pines of the Serra da Estrela"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/casa-de-sao-lourenco/brand-4",
+        "alt": "Ridges of the Serra da Estrela fading into the dusk"
+      }
     ]
   }
 }

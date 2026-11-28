@@ -63,6 +63,7 @@ const read = (html) => {
 };
 
 const raw = { fetched: new Date().toISOString().slice(0, 10), stays: {}, lodgeLinks: [] };
+delete raw.debug;
 for (const [slug, url] of Object.entries(pages.stays)) {
   raw.stays[slug] = { source: url, pages: {} };
   for (const sub of SUB) {
@@ -77,8 +78,10 @@ for (const [slug, url] of Object.entries(pages.stays)) {
   }
 }
 if (pages.index) {
+  // every lodge page the site links from its lodge index, so each house stay can be matched to its own page
   const html = await get(pages.index);
-  if (html) raw.lodgeLinks = [...new Set([...html.matchAll(/href=["'](https:\/\/www\.andbeyond\.com\/(?:lodge-editorial|our-lodges)\/[^"'#?]+)["']/g)].map((x) => x[1]))].sort();
-  console.log("lodge links", raw.lodgeLinks.length);
+  const all = html ? [...new Set([...html.matchAll(/https:(?:\\?\/){2}www\.andbeyond\.com(?:\\?\/[a-z0-9-]+)+\\?\/?/gi)].map((x) => x[0].replace(/\\/g, "")))] : [];
+  raw.lodgeLinks = all.filter((u) => /sossusvlei|chobe-under|grumeti|kichwa|klein|bateleur|manyara|mnemba|ngala|phinda|suyian|lodge-editorial/i.test(u)).sort();
+  console.log("links", all.length, "lodge links", raw.lodgeLinks.length);
 }
 writeFileSync(`${DIR}/raw.json`, JSON.stringify(raw, null, 1) + "\n");

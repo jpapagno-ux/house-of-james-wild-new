@@ -271,7 +271,7 @@ export function SampleExpect({ v, cards, children }: { v: View; cards: { title: 
               {c.photo
                 ? <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={c.photo.url} alt={c.photo.alt} fill sizes="(min-width:768px) 340px, 70vw" className="object-cover" />
                     {/* an AI picture says so on the picture: white lettering, no box (James, 28 Nov 2026) */}
-                    {c.photo.ai && <figcaption data-ai-picture className={`${T.label} absolute bottom-3 left-3 right-3 text-white [text-shadow:0_1px_6px_rgba(0,0,0,.55)]`}>Image coming soon · AI generated</figcaption>}
+                    {c.photo.ai && <figcaption data-ai-picture className={`${T.label} absolute bottom-3 left-3 right-3 text-white [text-shadow:0_1px_2px_rgba(0,0,0,.85),0_0_10px_rgba(0,0,0,.6)]`}>Image coming soon · AI generated</figcaption>}
                   </figure>
                 : <div data-image-missing={c.title} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Image coming soon</p></div>}
               {/* the description folds under the name (James, 28 Nov 2026); the words stay in the page source */}

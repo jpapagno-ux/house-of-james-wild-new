@@ -86,7 +86,7 @@
 ## Stay template, locked (James, 22 Nov 2026: "fix this as the template and lock in the template")
 - Stays listed in `lib/journal-style/template-stays.json` render the locked layout, in this order: full-screen hero (film
   where filed) with the pathway colour rising behind the title and the pathway stamp in white, legible on phone and
-  desktop; Why We Added It to the Portfolio (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
+  desktop; Why I Added It (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
   as swipe cards with filed prices; a photo chapter; What You Can Expect (experiences and features, once); offers; Iggi in
   his card, above the map; map; How to Reserve (no sample quote; one line for the host call); questions; the pathway.
 - Say each thing once. One house icon and one heading style per section. No advisor line or pathway chips under the hero.
@@ -113,6 +113,14 @@
   picture of the activity or the setting may stand in (James, 28 Nov 2026), filed as `ai` in that file: never the
   property, its rooms, pool or people; it prints "Image coming soon · AI generated" on the picture in white lettering,
   no box; a brand photograph replaces it when filed. Each card's line folds under its name. Stays not filed there keep the folds.
+- Why I Added It (James, 28 Nov 2026: "it has to come from the heart"): the opening heading is "Why I Added It", in the house italic. The
+  introduction is James's own voice, first person, signed JW: where he has stayed, say so with the year; where he has not,
+  say that James and his team have vetted it and know the people who run it. Only what James has stated or the stay has
+  filed; never an invented memory. Each one is approved by James before it is filed.
+- Rooms (James, 28 Nov 2026: "always do this with every stay or lodge"): use the brand's own room names, from its own site
+  or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site.
+- One stay at a time (James, 28 Nov 2026): finish a stay in full, James reviews it, then one email to the partner for what
+  is still missing. No piecemeal roll-outs across regions.
 - New stays join by adding their slug to that file and an introduction to `intros.json` (`tests/journal-style.test.ts`
   fails without one). Change the template only when James asks.
 - No vertical lines (James, 23 Nov 2026: "I do not want any vertical lines on the site anywhere"): no accent bar beside

@@ -48,12 +48,12 @@ export function efEdition(ledgerId: string | null | undefined): ExceptionalFew |
   return exceptionalFewFor(ledgerId);
 }
 
-function Head({ icon, label, title }: { icon: FieldIconName; label: React.ReactNode; title: string }) {
+function Head({ icon, label, title, italic }: { icon: FieldIconName; label: React.ReactNode; title: string; italic?: boolean }) {
   return (
     <>
       <FieldIcon name={icon} height={28} className="text-graphite" />
       <p className={`${T.label} mt-4 text-stone-text`}>{label}</p>
-      <h2 className={`${T.h2} mt-3 text-graphite`}>{title}</h2>
+      <h2 className={`${T.h2} mt-3 text-graphite${italic ? " italic" : ""}`}>{title}</h2>
     </>
   );
 }
@@ -150,8 +150,9 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
     ...(pwName ? [{ icon: "wave" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
   ];
   const cut = (ef?.whyItMadeTheCut ?? []).map((x) => { const m = /^([^.]{2,24})\.\s+(.*)$/.exec(x); return m ? { title: m[1], body: m[2] } : { title: "", body: x }; });
-  const introParts = v.intro.match(/[^.!?]+[.!?]+(?:\s+|$)/g) ?? [v.intro];
-  const introFirst = introParts[0].trim(), introRest = introParts.slice(1).join("").trim();
+  // split only where a sentence ends before a space, so a decimal ("6.5 miles") never breaks the opening line
+  const introParts = v.intro.split(/(?<=[.!?])\s+/);
+  const introFirst = introParts[0].trim(), introRest = introParts.slice(1).join(" ").trim();
   const used = new Set<string>([v.frames[0].url]);
   const pool: ViewerPhoto[] = v.photos;
   const take = (...keys: (SectionKey | null)[]): Shot | null => {
@@ -211,7 +212,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
       <section id="why" aria-label="Why it is here" className={`${WRAP} pt-8 md:pt-10 pb-[72px] md:pb-[120px] scroll-mt-32`}>
         {ef
           ? <Head icon="sun" label={<><span className="text-house">The Exceptional Few · {collectionNo(ef.collectionNumber)}</span> · Hand-numbered, signed J.W.</>} title="Why It Made the Cut" />
-          : <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"} · Vetted by the house</>} title="Why We Added It to the Portfolio" />}
+          : <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"} · Vetted by the house</>} title="Why I Added It" italic />}
         {/* At a glance (James, 23 Nov 2026): the quick facts beside the words, from the record only; nothing shows that is not filed. */}
         <div className="mt-5 grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
           {/* The introduction, set as an opening (James, 24 Nov 2026): the first sentence large with a drop capital, the rest in the house italic.

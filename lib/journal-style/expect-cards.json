@@ -362,32 +362,56 @@
       {
         "title": "Astronomical Observation",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-night-sky",
+          "alt": "The Milky Way over the Atacama Desert at night (AI generated picture)"
+        }
       },
       {
         "title": "Rainbow Valley",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-rainbow-valley",
+          "alt": "Striped red, green and white mineral hills in the Atacama Desert (AI generated picture)"
+        }
       },
       {
         "title": "Horseback Riding",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-horses-in-the-canyon",
+          "alt": "Saddled horses in a dry canyon of dunes and red rock, Atacama (AI generated picture)"
+        }
       },
       {
         "title": "Tatio Geysers",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-geysers-at-dawn",
+          "alt": "Steam rising from a high altitude geyser field at dawn in the Andes (AI generated picture)"
+        }
       },
       {
         "title": "Chaxa Lagoon",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-flamingo-lagoon",
+          "alt": "Flamingos wading in a salt lagoon below volcanoes at sunset, Atacama (AI generated picture)"
+        }
       },
       {
         "title": "Licancabur Sunrise",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-volcano-sunrise",
+          "alt": "A conical volcano at sunrise above the Atacama Desert (AI generated picture)"
+        }
       }
     ],
     "features": [

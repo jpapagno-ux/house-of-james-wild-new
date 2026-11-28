@@ -28,7 +28,7 @@ const normRoom = (n: string) => n.toLowerCase().replace(/\btwo\b/g, "2").replace
 /** The library's rooms for a stay, and the library room that a rate-card room name refers to. */
 export function libraryRooms(slug: string) {
   const e = LIB[slug];
-  const rooms = e && typeof e === "object" ? e.rooms.filter((r) => r.photos.length > 0 || r.features.length > 0 || r.lede) : [];
+  const rooms = e && typeof e === "object" ? e.rooms.filter((r) => r.photos.length > 0 || r.features.length > 0 || r.lede || r.facts.length > 0) : [];
   const aliases = e && typeof e === "object" ? e.aliases ?? {} : {};
   const find = (name: string) => rooms.find((r) => r.name === aliases[name]) ?? rooms.find((r) => normRoom(r.name) === normRoom(name)) ?? null;
   return { rooms, find, ratesNote: e && typeof e === "object" ? e.ratesNote ?? null : null };

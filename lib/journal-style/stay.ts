@@ -36,7 +36,9 @@ export function libraryRooms(slug: string) {
 import PHOTO_NOTES from "./photo-notes.json";
 import EXPECT from "./expect-cards.json";
 
-type ExpectRow = { title: string; line?: string; photo?: string | null };
+// ai: a house picture made by AI for a card with no photograph yet (James, 28 Nov 2026). It shows the activity or the
+// setting only, never the property; the card prints "Image coming soon · AI generated" on it. A filed photograph wins.
+type ExpectRow = { title: string; line?: string; photo?: string | null; ai?: { id: string; alt: string } };
 type ExpectEntry = { experiences: ExpectRow[]; features: ExpectRow[]; also?: string };
 
 const CLOUD = "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto";
@@ -183,7 +185,7 @@ export function journalStay(slug: string, record?: StayData) {
   // What You Can Expect as picture cards, where filed (expect-cards.json): each card's photograph is looked up among the
   // stay's own photographs; a card with none prints the "Image coming soon" panel.
   const ex = (EXPECT as unknown as Record<string, ExpectEntry | string>)[s.slug];
-  const card = (r: ExpectRow) => { const p = r.photo ? photos.find((x) => lastPart(x.url) === r.photo) : undefined; return { title: r.title, line: r.line ?? null, photo: p ? { url: p.url, alt: p.alt } : null }; };
+  const card = (r: ExpectRow) => { const p = r.photo ? photos.find((x) => lastPart(x.url) === r.photo) : undefined; return { title: r.title, line: r.line ?? null, photo: p ? { url: p.url, alt: p.alt, ai: false } : r.ai ? { url: `${CLOUD}/${r.ai.id}`, alt: r.ai.alt, ai: true } : null }; };
   const expect = ex && typeof ex === "object" ? { experiences: ex.experiences.map(card), features: ex.features.map(card), also: ex.also ?? null } : null;
   const offers = offersFor(s.slug);
   const features = momentsFor(s.slug, rowsFrom(s.features.items, s.features.paras), filed.slice(1));

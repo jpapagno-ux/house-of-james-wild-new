@@ -105,7 +105,10 @@
   capital stays upright (James, 27 Nov 2026: "use the better font on intro"). What You Can Expect is picture cards where a stay is filed in
   `lib/journal-style/expect-cards.json`: "Things to do" then "At the stay", each card a photograph, a name and one line
   from the stay's own filed text, in a sideways scroll like the rooms. A card with no photograph prints "Image coming
-  soon" so the gap is seen; never borrow a photograph that does not show the thing. Stays not filed there keep the folds.
+  soon" so the gap is seen; never borrow a photograph that does not show the thing. Where no photograph is filed, an AI
+  picture of the activity or the setting may stand in (James, 28 Nov 2026), filed as `ai` in that file: never the
+  property, its rooms, pool or people; it prints "Image coming soon · AI generated" on the picture in white lettering,
+  no box; a brand photograph replaces it when filed. Each card's line folds under its name. Stays not filed there keep the folds.
 - New stays join by adding their slug to that file and an introduction to `intros.json` (`tests/journal-style.test.ts`
   fails without one). Change the template only when James asks.
 - No vertical lines (James, 23 Nov 2026: "I do not want any vertical lines on the site anywhere"): no accent bar beside

@@ -17,15 +17,11 @@
       "https://www.andbeyond.com/lodge-editorial/kichwa-tembo-tented-camp/",
       "https://www.andbeyond.com/lodge-editorial/kichwa-tembo/"
     ],
-    "beyond-kleins-camp": [
-      "https://www.andbeyond.com/lodge-editorial/kleins-camp/"
-    ],
+    "beyond-kleins-camp": "https://www.andbeyond.com/our-lodges/africa/tanzania/serengeti-national-park/andbeyond-kleins-camp/",
     "bateleur-camp-by-and-beyond": [
       "https://www.andbeyond.com/lodge-editorial/bateleur-camp/"
     ],
-    "manyara-tree-lodge-by-and-beyond": [
-      "https://www.andbeyond.com/lodge-editorial/lake-manyara-tree-lodge/"
-    ],
+    "manyara-tree-lodge-by-and-beyond": "https://www.andbeyond.com/our-lodges/africa/tanzania/lake-manyara-national-park/andbeyond-lake-manyara-tree-lodge/",
     "beyond-mnemba-by-and-beyond": [
       "https://www.andbeyond.com/lodge-editorial/mnemba-island/"
     ],
@@ -39,5 +35,6 @@
     "suyian-lodge-by-and-beyond": [
       "https://www.andbeyond.com/lodge-editorial/suyian-lodge/"
     ]
-  }
+  },
+  "offers": "https://www.andbeyond.com/offers/"
 }

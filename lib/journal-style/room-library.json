@@ -9084,6 +9084,220 @@
    }
   ]
  },
+ "amangiri": {
+  "rooms": [
+   {
+    "name": "Suites",
+    "sleeps": null,
+    "facts": [
+     "34 suites"
+    ],
+    "lede": null,
+    "features": [
+     "Architecture poured low into the rock"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Camp Sarika",
+    "sleeps": null,
+    "facts": [
+     "Ten tented pavilions",
+     "Can be taken in full"
+    ],
+    "lede": null,
+    "features": [
+     "Private pool"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Four-Bedroom Mesa Home",
+    "sleeps": 8,
+    "facts": [
+     "Four bedrooms"
+    ],
+    "lede": null,
+    "features": [
+     "Private infinity pool"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Six-Bedroom Ridge Villa",
+    "sleeps": 12,
+    "facts": [
+     "Six bedrooms",
+     "On its own nine acre plot"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "como-parrot-cay": {
+  "rooms": [
+   {
+    "name": "Beach Villas",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [
+     "Private pool",
+     "Direct beach access"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Beach Houses",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [
+     "Private pool",
+     "Direct beach access"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Residences",
+    "sleeps": null,
+    "facts": [
+     "Multi-room",
+     "Can be booked whole"
+    ],
+    "lede": null,
+    "features": [
+     "Private pool"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Estate Homes",
+    "sleeps": null,
+    "facts": [
+     "Can be booked whole"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "como-castello-del-nero": {
+  "rooms": [
+   {
+    "name": "Estate and Tavarnelle Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Tavarnelle and Loft Suites",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Heritage Suites",
+    "sleeps": null,
+    "facts": [
+     "Renaissance frescoes"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "COMO Suite and COMO Terrace Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Villa San Luigi",
+    "sleeps": null,
+    "facts": [
+     "Five bedrooms"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-brando-tetiaroa": {
+  "rooms": [
+   {
+    "name": "One Bedroom Villa",
+    "sleeps": 4,
+    "facts": [
+     "96 m²",
+     "2 adults and 2 children under 12"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family One Bedroom Villa",
+    "sleeps": 4,
+    "facts": [
+     "96 m²",
+     "2 adults and 2 children under 18"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Villa",
+    "sleeps": 4,
+    "facts": [
+     "168 m²",
+     "4 adults"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Three Bedroom Villa",
+    "sleeps": 6,
+    "facts": [
+     "246 m²",
+     "6 adults"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
  "beyond-mnemba-by-and-beyond": {
   "rooms": [
    {

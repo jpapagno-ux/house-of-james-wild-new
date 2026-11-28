@@ -7793,296 +7793,472 @@
    }
   },
   "beyond-kleins-camp": {
-   "source": "https://www.andbeyond.com/lodge-editorial/kleins-camp/",
+   "source": "https://www.andbeyond.com/our-lodges/africa/tanzania/serengeti-national-park/andbeyond-kleins-camp/",
    "pages": {
     "home": [
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "about/": [
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "accommodation/": [
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "experiences/": [
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1755711969/Collateral/Lodge-Brochure-Kleins-Camp.pdf"
-     }
-    ],
-    "gallery/": [
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Bar-view-andBeyond-Kleins-Camp-Serengeti-Tanzania.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 0
+     },
      {
       "t": "h1",
-      "text": "Come inside."
+      "text": "&Beyond Klein's Camp"
      },
      {
-      "t": "p",
-      "text": "From still moments to sweeping views, every image captures the feeling of being here. Let our lodge gallery take you beyond what you imagined and closer to what you’re seeking."
-     },
-     {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1752590748/Collateral/Lodge-Brochure-Suyian-Lodge.pdf"
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Bar-View-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "Boma and Patio view at Suyian Lodge in Kenya",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Aerial-View-1_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "Suyian-Lodge-Aerial-View",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Wine-Room-5_Website-portrait-762x1080-fill-gravityauto.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Horseriding-7-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Exterior-Editorial2-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Guest-Kitchen-2_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Upper-Terrace-9.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Library-1-Website-portrait-762x1080-fill-gravityauto.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Dining-Area-8-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Game-Drive-Cheetah-13-Website-1920x1080-fill-gravityauto-Q_AutoBest-1.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Guest-Area-Lounge-5-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Firepit-1_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Walk-with-Camels-14-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Wellness-Centre-1-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Aerial-4-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Yoga-Gym-Studio-1_Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bedroom-5-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "Suyian bedroom suite",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Lounge-portrait.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bathroom-3-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bathroom-4-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Nature-Walk-15-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Guided-safari-walk-21-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Pool-Loungers-4-Website-portrait-762x1080-fill-gravityauto.jpg",
-      "alt": "",
-      "w": 762,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Wellness-Centre-2-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Gym-1-Website-1920x1080-fill-gravityauto-Q_AutoBest.jpg",
-      "alt": "",
-      "w": 1920,
-      "h": 1080,
-      "at": 3
+      "t": "h2",
+      "text": "Magnificent views of a private Serengeti concession from the edge of the Kuka Hills"
      },
      {
       "t": "h3",
-      "text": "Discover more."
+      "text": "SAFARI GAME DRIVES"
+     },
+     {
+      "t": "h4",
+      "text": "Big Five and iconic wildlife encounters and track nocturnal wildlife in the dark"
+     },
+     {
+      "t": "h3",
+      "text": "BIRD WATCHING"
+     },
+     {
+      "t": "h4",
+      "text": "Exceptionally rewarding in seasonal marshlands"
+     },
+     {
+      "t": "h3",
+      "text": "CULTURAL INTERACTION"
+     },
+     {
+      "t": "h4",
+      "text": "Gain insight into the noble Maasai tribes"
+     },
+     {
+      "t": "h3",
+      "text": "BUSH WALKS ADVENTURE"
+     },
+     {
+      "t": "h4",
+      "text": "Connect with the African bush"
+     },
+     {
+      "t": "h3",
+      "text": "AL FRESCO DINING"
+     },
+     {
+      "t": "h4",
+      "text": "Feast beneath a canvas of stars"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Game-Drive-Cheetah-11_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "game dive cheetah sightseeing",
-      "w": 1080,
-      "h": 1080,
-      "at": 4
-     },
-     {
-      "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Aerial-View-1-Website-square-800x800-fill-gravityauto.jpg",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Tanzania-map.jpg",
       "alt": "",
-      "w": 1080,
-      "h": 1080,
-      "at": 4
+      "w": 800,
+      "h": 500,
+      "at": 12
+     },
+     {
+      "t": "h3",
+      "text": "Location:"
+     },
+     {
+      "t": "p",
+      "text": "Deep in a remote corner of the game-rich Serengeti National Park, a 10,000 hectare (24,700 acre) wildlife concession leased from Maasai landlords offers guests the ultimate, exclusive, Tanzanian safari at &Beyond Klein’s Camp."
+     },
+     {
+      "t": "h3",
+      "text": "Getting to Klein's Camp:"
+     },
+     {
+      "t": "p",
+      "text": "A number of airlines operate scheduled flights from Arusha to Lobo airstrip each morning, followed by a leisurely one and a half to two hour drive to camp, with game viewing en route"
+     },
+     {
+      "t": "h3",
+      "text": "LUXURIOUS COTTAGES"
+     },
+     {
+      "t": "h4",
+      "text": "10 Cottages at the camp"
+     },
+     {
+      "t": "h3",
+      "text": "FAMILY COTTAGES"
+     },
+     {
+      "t": "h4",
+      "text": "One Family Cottage (Two cottages with interleading walkway)"
+     },
+     {
+      "t": "h3",
+      "text": "PRIVATE BUTLER"
+     },
+     {
+      "t": "h4",
+      "text": "Private butlers to take care of your every whim"
+     },
+     {
+      "t": "h3",
+      "text": "WELCOMING CHILD POLICY"
+     },
+     {
+      "t": "h4",
+      "text": "All ages welcome, introduce children to the bush early"
+     },
+     {
+      "t": "h3",
+      "text": "WILDCHILD PROGRAMME"
+     },
+     {
+      "t": "h4",
+      "text": "Fun, interactive activities to discover new experiences and cultures"
+     },
+     {
+      "t": "h3",
+      "text": "IN-ROOM MASSAGE"
+     },
+     {
+      "t": "h4",
+      "text": "Tranquil holistic massages in the quiet of your room"
+     },
+     {
+      "t": "h3",
+      "text": "SPARKLING LODGE POOL"
+     },
+     {
+      "t": "h4",
+      "text": "Overlooking smoky views of distant hills"
+     },
+     {
+      "t": "h3",
+      "text": "SIGNATURE SHOP"
+     },
+     {
+      "t": "h4",
+      "text": "Authentic, handcrafted items from the region"
+     },
+     {
+      "t": "h3",
+      "text": "WIFI AVAILABLE"
+     },
+     {
+      "t": "h4",
+      "text": "Connect with the outside world with network throughout"
+     },
+     {
+      "t": "h3",
+      "text": "SWAROVSKI BINOCULARS"
+     },
+     {
+      "t": "h4",
+      "text": "Complimentary use for the duration of your safari"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Bar-View-2_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "outdoor lounge and bar view",
-      "w": 1080,
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Cottage-interior-andBeyond-Kleins-Camp-Serengeti-Tanzania.jpg",
+      "alt": "",
+      "w": 1920,
       "h": 1080,
-      "at": 4
+      "at": 36
+     },
+     {
+      "t": "h3",
+      "text": "COTTAGE"
+     },
+     {
+      "t": "h4",
+      "text": "2026: From USD 1,050 per person per night"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Lodge-Suite-Bedroom-4_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "Suyian Lodge Bedroom suite",
-      "w": 1080,
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/intimate-thatched-cottages-at-andBeyond-Kleins-Camp-on-tanzania-luxury-safari-with-magnificent-views-of-the-serengeti.jpg",
+      "alt": "Suite overlooking the serengeti plains at andbeyond kleins camp",
+      "w": 1920,
       "h": 1080,
-      "at": 4
+      "at": 38
+     },
+     {
+      "t": "h3",
+      "text": "FAMILY COTTAGE"
+     },
+     {
+      "t": "h4",
+      "text": "2026: From USD 3,675 per Family Cottage per night"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kenya-Suyian-Conservancy-Horseriding-5_Website-square-800x800-fill-gravityauto.jpg",
-      "alt": "Horse riding experience at Suyian Lodge",
-      "w": 1080,
-      "h": 1080,
-      "at": 4
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Intro.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 506,
+      "at": 40
+     },
+     {
+      "t": "h3",
+      "text": "Welcome to Klein’s Camp"
+     },
+     {
+      "t": "h4",
+      "text": "In a remote corner of the game-rich Serengeti National Park, a 10,000 hectare (24,700 acre) wildlife concession leased from Maasai landlords offers guests an exclusive, Tanzanian safari at Klein’s Camp."
+     },
+     {
+      "t": "p",
+      "text": "Perched on the edge of the Kuka Hills, the Camp commands breathtaking views down the valley that borders the Serengeti and the Masai Mara National Reserve. Enjoy exclusive game viewing, thrilling night game drives, bush dining, Maasai culture and old-fashioned safari luxury."
+     },
+     {
+      "t": "p",
+      "text": "Embodying the very soul of the Serengeti, this private and remote camp offers guests the spirit of wild Africa. Set in a landscape that is gentle yet rugged, this Camp reflects the heart of this untamed land with a vintage safari style. The stone interiors of the guest areas open up to breathtaking panoramas, with open fireplaces to keep the chill away. Featuring a beautifully furnished bar and sitting area, stone floors and deep leather armchairs invite you to while away the hours."
+     },
+     {
+      "t": "p",
+      "text": "Boasting one of the finest views in Africa, spend afternoons on your personal verandah overlooking smoky views of distant hills. Wooded hillsides, rolling grasslands and forested river banks, all teem with rich wildlife in this natural haven. Browse in the beautiful Safari Shop that displaying locally-made Maasai crafts. Fresh vegetables picked from the camp’s organic vegetable garden, are used to create wholesome dishes. Meals are served in the main dining area, or under the stars on the concession."
+     },
+     {
+      "t": "h3",
+      "text": "Why we love it"
      },
      {
       "t": "img",
-      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Suyian-Website-PNG-1080x1080px.png",
-      "alt": "&Beyond Suyian Lodge Brochure",
-      "w": 1080,
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-Game-viewing.png",
+      "alt": "Kleins Camp Why we love it Game viewing",
+      "w": 800,
+      "h": 800,
+      "at": 46
+     },
+     {
+      "t": "h3",
+      "text": "EXCLUSIVE GAME VIEWING"
+     },
+     {
+      "t": "p",
+      "text": "Escape the crowds on this private concession with access to the Serengeti. This strategic wildlife sanctuary borders the Serengeti, with wildlife moving through these areas. With only &Beyond vehicles on sightings, sensitive offroad driving, enables us to get closer to the game."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-private-consession.png",
+      "alt": "Kleins Camp Why we love it private concession",
+      "w": 800,
+      "h": 800,
+      "at": 48
+     },
+     {
+      "t": "h3",
+      "text": "PRIVATE CONCESSION"
+     },
+     {
+      "t": "p",
+      "text": "Take advantage of the opportunity to experience our 10,000 hectare (24,700 acre) wilderness concession. Explore Africa on foot, free from the constraints of roads and vehicles. Or, go on a night drive, discovering the extraordinary feeling of being out in the untouched terrain at night."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-bush-dining.png",
+      "alt": "Kleins Camp Why we love it bush dining",
+      "w": 800,
+      "h": 800,
+      "at": 50
+     },
+     {
+      "t": "h3",
+      "text": "AL FRESCO BUSH DINING"
+     },
+     {
+      "t": "p",
+      "text": "Revel in the wide open landscapes of Africa as you savour a meal served just like African explorers of old. Indulge in a Klein’s Camps culinary experience, focused around wholesome goodness in a bush setting with open-air breakfast, lunch or dinner out on the private concession."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-Camp-Why-we-love-it-Maasai-culture.png",
+      "alt": "Kleins Camp Why we love it Maasai culture",
+      "w": 800,
+      "h": 800,
+      "at": 52
+     },
+     {
+      "t": "h3",
+      "text": "AUTHENTIC MAASAI EXPOSURE"
+     },
+     {
+      "t": "p",
+      "text": "Intertwined with the local Maasai communities, from whom the land is leased, be exposed to this culture in an authentic way. Interact with Maasai people daily and visit a boma not far from the Camp, and learn about the day to day activities, responsibilities and culture of this tribe."
+     },
+     {
+      "t": "h3",
+      "text": "Rates & Offers"
+     },
+     {
+      "t": "h2",
+      "text": "Tailormake your stay"
+     },
+     {
+      "t": "h3",
+      "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+     },
+     {
+      "t": "h3",
+      "text": "Gallery"
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-welcome.jpg",
+      "alt": "Kleins camp serengeti welcome",
+      "w": 1920,
       "h": 1080,
-      "at": 4
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-360-Sept-2020.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-game-drive.jpg",
+      "alt": "Kleins camp serengeti game drive",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-guest-room-verandah.jpg",
+      "alt": "Kleins camp serengeti guest room verandah",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-romantic-dinner.jpg",
+      "alt": "Kleins camp serengeti romantic dinner",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-bar-andbeyonders.jpg",
+      "alt": "Kleins camp serengeti bar andbeyonders",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-cocktails.jpg",
+      "alt": "Kleins camp serengeti bush cocktails",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-massage.jpg",
+      "alt": "A woman receiving a back massage in the lush green trees of Kleins camp",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-safari-game-drive.jpg",
+      "alt": "Kleins camp serengeti safari game drive",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-guest-room-2.jpg",
+      "alt": "Kleins camp serengeti guest room 2",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-bush-lunch.jpg",
+      "alt": "Kleins camp serengeti bush lunch",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Kleins-camp-serengeti-bush-dining.jpg",
+      "alt": "Kleins camp serengeti bush dining",
+      "w": 1920,
+      "h": 1080,
+      "at": 58
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Africa-sustainability-2.png",
+      "alt": "",
+      "w": 1920,
+      "h": 945,
+      "at": 58
+     },
+     {
+      "t": "h4",
+      "text": "LEAVING OUR WORLD A BETTER PLACE"
+     },
+     {
+      "t": "p",
+      "text": "Sharing responsibility of the protection of the land we have a close relationship to the community of which 92% of our staff come from. We have invested in a clinic and schools, eliminated the use of plastic water bottles and source vegetables from our garden."
+     },
+     {
+      "t": "h3",
+      "text": "Experience Klein's Camp"
+     },
+     {
+      "t": "h4",
+      "text": "Visiting Klein's Camp allows access to a range of unique included and excluded experiences"
+     },
+     {
+      "t": "h3",
+      "text": "Explore Serengeti sightings"
+     },
+     {
+      "t": "h5",
+      "text": "Our guides and guests' best safari moments"
+     },
+     {
+      "t": "h3",
+      "text": "Tailormade tours"
+     },
+     {
+      "t": "h4",
+      "text": "Stay here on these inspirational journeys"
+     },
+     {
+      "t": "h3",
+      "text": "Frequently asked questions"
+     },
+     {
+      "t": "h3",
+      "text": "Keep connected"
+     },
+     {
+      "t": "h3",
+      "text": "Care of the Land, Wildlife & People"
+     },
+     {
+      "t": "h4",
+      "text": "&Beyond 's impact in conservation & community"
+     },
+     {
+      "t": "h3",
+      "text": "Awards and acknowledgements"
+     },
+     {
+      "t": "h3",
+      "text": "Download useful documents"
      }
     ]
    }
@@ -9595,36 +9771,288 @@
    }
   },
   "manyara-tree-lodge-by-and-beyond": {
-   "source": "https://www.andbeyond.com/lodge-editorial/lake-manyara-tree-lodge/",
+   "source": "https://www.andbeyond.com/our-lodges/africa/tanzania/lake-manyara-national-park/andbeyond-lake-manyara-tree-lodge/",
    "pages": {
     "home": [
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "about/": [
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Manyara-Banner-2.jpg",
+      "alt": "Manyara Banner 2",
+      "w": 1920,
+      "h": 1080,
+      "at": 0
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "accommodation/": [
+      "t": "h1",
+      "text": "&Beyond Lake Manyara Tree Lodge"
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "experiences/": [
+      "t": "h2",
+      "text": "Treehouse sanctuary surrounded by towering mahogany"
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
-     }
-    ],
-    "gallery/": [
+      "t": "h3",
+      "text": "Suspended in the forest canopy"
+     },
      {
-      "t": "file",
-      "src": "https://assets.andbeyond.com/image/upload/v1724268460/Collateral/Lodge-Brochure-Lake-Manyara-Tree-Lodge.pdf"
+      "t": "h4",
+      "text": "A treetop retreat shaped by light, leaf and quiet discovery."
+     },
+     {
+      "t": "p",
+      "text": "Tucked into the upper branches of an ancient mahogany grove and embraced by the dramatic Rift Valley, &Beyond Lake Manyara Tree Lodge offers a deeply immersive escape into one of Tanzania’s most biodiverse national parks. Elevated on stilts and crafted from natural materials, ten treehouse suites overlook dappled glades where elephants sometimes wander below."
+     },
+     {
+      "t": "p",
+      "text": "This is the only permanent lodge within Lake Manyara National Park , offering rare access to its diverse habitats—from soda lake to groundwater forest—and a front-row seat to tree-climbing lions and abundant birdlife. Days here move gently, with healing therapies, fresh seasonal menus, and space to reconnect. The lodge’s graceful, low-impact design lets nature lead, while warm Tanzanian hospitality brings soul to every detail."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-diversity-of-habitats.png",
+      "alt": "Lake Manyara Why we love it diversity of habitats",
+      "w": 800,
+      "h": 800,
+      "at": 6
+     },
+     {
+      "t": "h3",
+      "text": "A world of habitats"
+     },
+     {
+      "t": "p",
+      "text": "From lake to forest to grassy floodplains, Lake Manyara is one of East Africa’s most ecologically diverse safari landscapes."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-Sunsets.png",
+      "alt": "Lake Manyara Why we love it Sunsets",
+      "w": 800,
+      "h": 800,
+      "at": 8
+     },
+     {
+      "t": "h3",
+      "text": "Private skies"
+     },
+     {
+      "t": "p",
+      "text": "Sunrise and sunset shimmer across the soda lake, their beauty best savoured in near solitude from the park’s only lodge."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-Tree-climbing-lions.png",
+      "alt": "Lake Manyara Why we love it Tree climbing lions",
+      "w": 800,
+      "h": 800,
+      "at": 10
+     },
+     {
+      "t": "h3",
+      "text": "Full of surprises"
+     },
+     {
+      "t": "p",
+      "text": "Famous for its tree-climbing lions and large elephant herds, the park also attracts over 400 bird species to its shores."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Why-we-love-it-sleep-in-a-treehouse.png",
+      "alt": "Lake Manyara Why we love it sleep in a treehouse",
+      "w": 800,
+      "h": 800,
+      "at": 12
+     },
+     {
+      "t": "h3",
+      "text": "Among the leaves"
+     },
+     {
+      "t": "p",
+      "text": "Stilted treehouse suites offer immersive forest living, with birdsong, rustling leaves and starlight as part of the experience."
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-360-Sept-2020.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Video-image-2023.png",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-room-treehouse.jpg",
+      "alt": "Lake Manyara Tree Lodge guest room treehouse",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-room-interior.jpg",
+      "alt": "Lake Manyara Tree Lodge guest room",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-area.jpg",
+      "alt": "Lake Manyara Tree Lodge guest area",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-new-pool.jpg",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-massage.jpg",
+      "alt": "Lake Manyara Tree Lodge massage",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-photography.jpg",
+      "alt": "Lake Manyara Tree Lodge photography",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-coffee.jpg",
+      "alt": "Lake Manyara Tree Lodge coffee",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-food.jpg",
+      "alt": "Lake Manyara Tree Lodge food",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-boma-evening.jpg",
+      "alt": "Lake Manyara Tree Lodge boma evening",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-bubble-bath.jpg",
+      "alt": "Lake Manyara Tree Lodge bubble bath",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Lake-Manyara-Tree-Lodge-guest-area-2.jpg",
+      "alt": "Lake Manyara Tree Lodge guest area 2",
+      "w": 1920,
+      "h": 1080,
+      "at": 14
+     },
+     {
+      "t": "h2",
+      "text": "Tailormake your stay"
+     },
+     {
+      "t": "h3",
+      "text": "Talk to one of our travel specialists to tailormake your stay to any of our destinations"
+     },
+     {
+      "t": "h3",
+      "text": "Plan your treetop retreat"
+     },
+     {
+      "t": "h4",
+      "text": "Explore lodge rates and seasonal offers for your forest stay."
+     },
+     {
+      "t": "h3",
+      "text": "Living the landscape"
+     },
+     {
+      "t": "h4",
+      "text": "A stay that brings you closer—to nature, to culture, and to the quiet power of place."
+     },
+     {
+      "t": "h3",
+      "text": "Explore Lake Manyara sightings"
+     },
+     {
+      "t": "h4",
+      "text": "Our guides and guests' best safari moments"
+     },
+     {
+      "t": "img",
+      "src": "https://www.andbeyond.com/wp-content/uploads/sites/5/Africa-sustainability-2.png",
+      "alt": "",
+      "w": 1920,
+      "h": 945,
+      "at": 22
+     },
+     {
+      "t": "h4",
+      "text": "LEAVING OUR WORLD A BETTER PLACE"
+     },
+     {
+      "t": "p",
+      "text": "Working closely with local communities, our focus is on locally sourced fresh produce and products and sustainable food. Not only are 70% of our staff local, but with Wild Impact we have invested in conservation lessons, health care and education."
+     },
+     {
+      "t": "h3",
+      "text": "Part of something greater"
+     },
+     {
+      "t": "h4",
+      "text": "Let Lake Manyara Tree Lodge anchor a journey crafted across Tanzania’s wildest and most storied landscapes."
+     },
+     {
+      "t": "h3",
+      "text": "Rooted in purpose"
+     },
+     {
+      "t": "h4",
+      "text": "Discover how your visit supports conservation of Lake Manyara’s wildlife and the surrounding Maasai communities."
+     },
+     {
+      "t": "h3",
+      "text": "Frequently asked questions"
+     },
+     {
+      "t": "h3",
+      "text": "Awards and acknowledgements"
+     },
+     {
+      "t": "p",
+      "text": "PROULDLY ONE OF PLANET EARTH’S MOST SUSTAINABLE HOTELS"
+     },
+     {
+      "t": "p",
+      "text": "LEARN MORE"
      }
     ]
    }
@@ -16196,5 +16624,8 @@
  },
  "lodgeLinks": [
   "https://www.andbeyond.com/destinations/africa/namibia/sossusvlei-desert/"
- ]
+ ],
+ "offers": {
+  "https://www.andbeyond.com/offers/feed/": []
+ }
 }

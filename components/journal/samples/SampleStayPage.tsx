@@ -8,7 +8,6 @@ import { pathwayStays } from "@/lib/content/pathways";
 import { PATHWAYS_ON } from "@/lib/content/pathways/flag";
 import TEMPLATE from "@/lib/journal-style/template-stays.json";
 import { journalStay, type SectionKey, type ViewerPhoto } from "@/lib/journal-style/stay";
-import { JOURNAL_SWITCH_ALLOWED } from "@/lib/journal-style/flag";
 import { collectionNo, exceptionalFewFor, SIGNAL_LABEL, type ExceptionalFew } from "@/lib/content/exceptional-few";
 import { EFStamp } from "@/components/exceptional-few/EFBadge";
 import Signature from "@/components/record/Signature";
@@ -43,10 +42,10 @@ const SCRIM = "linear-gradient(180deg,rgba(26,24,22,.5) 0,rgba(26,24,22,0) 22%,r
 
 type Shot = { url: string; alt: string };
 
-// The Exceptional Few edition of the locked template (proposed 28 Nov 2026, preview only until James approves):
-// the same order and the same type, with the designation carried through. Off on the production deployment.
+// The Exceptional Few edition of the locked template (James approved it to go live, 28 Nov 2026: "Yes go do it merge
+// all"): the same order and the same type, with the designation carried through. Stays only; never a vessel.
 export function efEdition(ledgerId: string | null | undefined): ExceptionalFew | null {
-  return JOURNAL_SWITCH_ALLOWED ? exceptionalFewFor(ledgerId) : null;
+  return exceptionalFewFor(ledgerId);
 }
 
 function Head({ icon, label, title }: { icon: FieldIconName; label: React.ReactNode; title: string }) {

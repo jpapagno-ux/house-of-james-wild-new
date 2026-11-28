@@ -7384,6 +7384,58 @@
         "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/casa-de-sao-lourenco/brand-4",
         "alt": "Ridges of the Serra da Estrela fading into the dusk"
       }
+    ],
+    "stay:amangiri": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/usa/utah/amangiri/amangiri-hero-mesa-landscape",
+        "alt": "The mesas of the Colorado Plateau around Amangiri"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/usa/utah/amangiri/amangiri-aerial-resort-in-rock",
+        "alt": "Amangiri set low into the rock, from the air"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/usa/utah/amangiri/amangiri-exterior-dusk-pavilions",
+        "alt": "The pavilions at dusk against the rock"
+      }
+    ],
+    "stay:como-parrot-cay": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/turks-and-caicos/parrot-cay/parrot-cay-beach-houses-and-trees",
+        "alt": "Beach houses among the trees above the sand"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/turks-and-caicos/parrot-cay/parrot-cay-dock-over-the-water",
+        "alt": "The dock reaching out over clear water"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/turks-and-caicos/parrot-cay/parrot-cay-building-on-the-beach",
+        "alt": "A house on the beach"
+      }
+    ],
+    "stay:como-castello-del-nero": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/italy/tuscany/como-castello-del-nero/como-castello-del-nero-pool-castle-trees",
+        "alt": "The pool below the castle and its trees"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/wildco/italy/tuscany/como-castello-del-nero/como-castello-del-nero-estate-fields",
+        "alt": "The estate fields in Chianti"
+      }
+    ],
+    "stay:the-brando-tetiaroa": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/the-brando-tetiaroa/brand-11",
+        "alt": "The villas along the white sand point between reef and lagoon, from the air"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/the-brando-tetiaroa/brand-0",
+        "alt": "Tetiaroa atoll ringed by its lagoon from the air"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/the-brando-tetiaroa/brand-32",
+        "alt": "The pool facing the lagoon through the palms"
+      }
     ]
   }
 }

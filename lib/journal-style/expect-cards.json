@@ -362,32 +362,56 @@
       {
         "title": "Astronomical Observation",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-night-sky",
+          "alt": "The Milky Way over the Atacama Desert at night (AI generated picture)"
+        }
       },
       {
         "title": "Rainbow Valley",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-rainbow-valley",
+          "alt": "Striped red, green and white mineral hills in the Atacama Desert (AI generated picture)"
+        }
       },
       {
         "title": "Horseback Riding",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-horses-in-the-canyon",
+          "alt": "Saddled horses in a dry canyon of dunes and red rock, Atacama (AI generated picture)"
+        }
       },
       {
         "title": "Tatio Geysers",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-geysers-at-dawn",
+          "alt": "Steam rising from a high altitude geyser field at dawn in the Andes (AI generated picture)"
+        }
       },
       {
         "title": "Chaxa Lagoon",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-flamingo-lagoon",
+          "alt": "Flamingos wading in a salt lagoon below volcanoes at sunset, Atacama (AI generated picture)"
+        }
       },
       {
         "title": "Licancabur Sunrise",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-volcano-sunrise",
+          "alt": "A conical volcano at sunrise above the Atacama Desert (AI generated picture)"
+        }
       }
     ],
     "features": [
@@ -476,32 +500,56 @@
       {
         "title": "Base Torres Trek",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-base-torres-trek",
+          "alt": "Granite towers above a turquoise glacial lake at sunrise in Patagonia (AI generated picture)"
+        }
       },
       {
         "title": "Puma Spotting Safari",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-puma-tracking",
+          "alt": "A puma walking a grass ridge below snowy Patagonian peaks (AI generated picture)"
+        }
       },
       {
         "title": "Grey Glacier Expedition",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
+          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
+        }
       },
       {
         "title": "Horseback Riding With Gauchos",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
+          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
+        }
       },
       {
         "title": "Sierra Baguales Fossil Adventure",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-fossil-valley",
+          "alt": "A dry valley of layered rock with a fossil shell in the foreground, southern Patagonia (AI generated picture)"
+        }
       },
       {
         "title": "French Valley Trek",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-forest-valley-trek",
+          "alt": "A forested Patagonian valley below a hanging glacier and granite walls (AI generated picture)"
+        }
       }
     ],
     "features": [

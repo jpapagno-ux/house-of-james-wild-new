@@ -153,5 +153,65 @@
     }
    }
   ]
+ },
+ "beyond-mnemba-by-and-beyond": {
+  "experiences": [
+   {
+    "title": "Snorkelling and Scuba Diving the Reefs",
+    "line": "The reefs that ring the island.",
+    "photo": "exp-snorkelling"
+   },
+   {
+    "title": "Glass-Bottom Sea Kayaking and Paddle Boarding",
+    "line": "On the lagoon, at your own pace.",
+    "photo": "exp-kayak"
+   },
+   {
+    "title": "Green Turtle Nesting",
+    "line": "Green turtles nest on the island beaches.",
+    "photo": "exp-turtle"
+   },
+   {
+    "title": "Sunset Dhow Cruises",
+    "line": "Under sail at the end of the day.",
+    "photo": "exp-dhow"
+   },
+   {
+    "title": "Yoga and Wellness",
+    "line": "On the sand or in the spa.",
+    "photo": "exp-yoga"
+   },
+   {
+    "title": "Sand Flat Picnics",
+    "line": "Set out on the sand at low tide.",
+    "photo": null
+   }
+  ],
+  "features": [
+   {
+    "title": "Private Island Setting with Only 12 Bandas",
+    "line": "Eleven bandas and one Family Banda.",
+    "photo": "feat-beach"
+   },
+   {
+    "title": "Wellness Treatments",
+    "line": "In the open-sided spa.",
+    "photo": "feat-spa"
+   },
+   {
+    "title": "Turtle Nesting and Marine Conservation",
+    "line": "A coral nursery and turtle programme.",
+    "photo": "feat-conservation"
+   },
+   {
+    "title": "Reef Snorkelling Straight from the Shore",
+    "photo": null
+   },
+   {
+    "title": "Fresh Island Dining",
+    "line": "Sushi under the stars.",
+    "photo": null
+   }
+  ]
  }
 }

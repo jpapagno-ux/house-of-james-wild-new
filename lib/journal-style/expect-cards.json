@@ -556,25 +556,51 @@
       {
         "title": "Private guide and 4x4 vehicle for every villa",
         "line": null,
-        "photo": null
-      },
-      {
-        "title": "Only 14 stand-alone luxury villas",
-        "line": null,
-        "photo": null
-      },
-      {
-        "title": "Tailor-made private itineraries",
-        "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-steppe-track",
+          "alt": "An empty gravel track crossing the Patagonian steppe toward snowy mountains (AI generated picture)"
+        }
       },
       {
         "title": "Direct Torres del Paine views",
         "line": null,
-        "photo": null
+        "photo": "e9ee199b7_807612a77_6a220313a03cd874b2cf4bd7_p_mv-1.webp"
+      },
+      {
+        "title": "Relais & Châteaux culinary experience",
+        "line": null,
+        "photo": "f30d857f8_51b367563_6a149ab565babcd5dc581ed1_AWASI-PATAGONIA-DEZ-2025-255-2048x1365.jpg"
+      },
+      {
+        "title": "Protected wilderness reserve surroundings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-private-reserve",
+          "alt": "Open grassland, a blue lake and a snowy range on a Patagonian reserve (AI generated picture)"
+        }
+      },
+      {
+        "title": "Native lenga forest immersion",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-lenga-forest",
+          "alt": "A trail through mossy lenga beech forest in Patagonia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Exceptional wildlife encounters",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-guanacos",
+          "alt": "Guanacos on a grass ridge below snowy Patagonian peaks (AI generated picture)"
+        }
       }
     ],
-    "also": "Also at the stay: Relais & Châteaux culinary experience; Protected wilderness reserve surroundings; Native lenga forest immersion; Exceptional wildlife encounters."
+    "also": "Also at the stay: Only 14 stand-alone luxury villas; Tailor-made private itineraries."
   },
   "awasi-santa-catarina": {
     "experiences": [

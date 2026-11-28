@@ -7436,6 +7436,20 @@
         "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/the-brando-tetiaroa/brand-32",
         "alt": "The pool facing the lagoon through the palms"
       }
+    ],
+    "stay:shinta-mani-mustang": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/nepal/shinta-mani-mustang/hero-kali-gandaki-valley",
+        "alt": "The Kali Gandaki valley and its villages beneath the snow peaks of Mustang"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/nepal/shinta-mani-mustang/pool-facing-nilgiri",
+        "alt": "The pool facing the snow-capped Nilgiri range"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/nepal/shinta-mani-mustang/courtyard-and-mountains",
+        "alt": "The stone courtyard with the mountains beyond"
+      }
     ]
   }
 }

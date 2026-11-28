@@ -19893,5 +19893,60 @@
     "section": "dining"
    }
   ]
+ },
+ "shinta-mani-mustang": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/hero-kali-gandaki-valley",
+    "alt": "The Kali Gandaki valley and its villages beneath the snow peaks of Mustang",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/pool-facing-nilgiri",
+    "alt": "The pool facing the snow-capped Nilgiri range",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/courtyard-and-mountains",
+    "alt": "The stone courtyard with the mountains beyond",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/stone-resort-exterior",
+    "alt": "The stone building with its carved doors",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/prayer-flags-trek",
+    "alt": "Walking past prayer flags with the Himalaya beyond",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/suite-window-to-the-mountains",
+    "alt": "A suite with floor to ceiling windows facing the mountains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/dal-bhat",
+    "alt": "A brass plate of dal bhat",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/riding",
+    "alt": "Riding Mustang horses along a village track",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/helicopter",
+    "alt": "A helicopter lifting off below the peaks",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nepal/shinta-mani-mustang/mountain-biking",
+    "alt": "Mountain biking in the high valley",
+    "section": "experiences"
+   }
+  ]
  }
 }

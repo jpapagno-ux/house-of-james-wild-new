@@ -9379,5 +9379,22 @@
     ]
    }
   ]
+ },
+ "shinta-mani-mustang": {
+  "rooms": [
+   {
+    "name": "Suites",
+    "sleeps": null,
+    "facts": [
+     "Floor to ceiling windows on the Nilgiri range"
+    ],
+    "lede": "Carved wood furniture, Tibet-inspired art and hand-woven blankets.",
+    "features": [
+     "Mountain views"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

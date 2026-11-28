@@ -8744,5 +8744,344 @@
         ]
       }
     ]
+  },
+  "areias-do-seixo": {
+    "rooms": [
+      {
+        "name": "Suites",
+        "sleeps": null,
+        "facts": [
+          "15 suites",
+          "The Shelter, a charm tent",
+          "4 Love Superior Ocean Suites and 9 Tree Ocean Suites",
+          "A Land Garden Suite"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Pool Villas",
+        "sleeps": 8,
+        "facts": [
+          "3 Ocean Signature Superior Pool Villas, 4 bedrooms",
+          "Ocean Signature, Ocean Superior and Pool Villas"
+        ],
+        "lede": null,
+        "features": [
+          "Private pool"
+        ],
+        "photos": [],
+        "plungePool": true
+      },
+      {
+        "name": "Plunge Pool Townhouses",
+        "sleeps": 6,
+        "facts": [
+          "6 townhouses, 3 bedrooms each"
+        ],
+        "lede": null,
+        "features": [
+          "Plunge pool"
+        ],
+        "photos": [],
+        "plungePool": true
+      }
+    ]
+  },
+  "castle-leslie": {
+    "rooms": [
+      {
+        "name": "Castle Rooms",
+        "sleeps": null,
+        "facts": [
+          "In the original castle"
+        ],
+        "lede": "Suites with antiques and lake views.",
+        "features": [
+          "Lake views"
+        ],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Lodge Rooms",
+        "sleeps": null,
+        "facts": [
+          "In the modern lodge"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Village Cottages",
+        "sleeps": null,
+        "facts": [],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Exclusive Castle Hire",
+        "sleeps": null,
+        "facts": [
+          "The whole castle"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      }
+    ]
+  },
+  "dexamenes-seaside-hotel": {
+    "rooms": [
+      {
+        "name": "Beachfront WineTank Suites",
+        "sleeps": null,
+        "facts": [
+          "9 suites facing the sea"
+        ],
+        "lede": null,
+        "features": [
+          "Sea view"
+        ],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Courtyard and Backyard WineTank Suites",
+        "sleeps": null,
+        "facts": [
+          "17 Courtyard suites facing the silo tanks, lake and vineyard",
+          "8 Backyard suites with quieter patios"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Seaview Terrace Suites",
+        "sleeps": null,
+        "facts": [
+          "8 suites on top of the Beachfront tanks"
+        ],
+        "lede": "An infinity lake at the balcony edge.",
+        "features": [
+          "Sea view"
+        ],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Seaview ChemLab Suites",
+        "sleeps": null,
+        "facts": [
+          "The 2 largest",
+          "In a neoclassical building on the beach"
+        ],
+        "lede": null,
+        "features": [
+          "Sea view"
+        ],
+        "photos": [],
+        "plungePool": false
+      }
+    ]
+  },
+  "eremito-hotelito-del-alma": {
+    "rooms": [
+      {
+        "name": "Celluzza Garden",
+        "sleeps": 1,
+        "facts": [
+          "9 m²",
+          "120 cm French bed",
+          "Rose garden view"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Celluzza Valley",
+        "sleeps": 1,
+        "facts": [
+          "9 m²",
+          "120 cm French bed",
+          "Umbrian valley view"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Celluzza Priore",
+        "sleeps": 2,
+        "facts": [
+          "18 m²",
+          "180 cm king bed",
+          "Umbrian valley view"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      }
+    ]
+  },
+  "hotel-villa-honegg": {
+    "rooms": [
+      {
+        "name": "Classic and Superior Rooms",
+        "sleeps": null,
+        "facts": [
+          "Classic 24 m², with balcony",
+          "Classic Top Floor 31 m², Alpine panorama",
+          "Superior 31 m², with balcony"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Junior Suite Alpine Panorama",
+        "sleeps": null,
+        "facts": [
+          "44 m²"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Corner Suite",
+        "sleeps": null,
+        "facts": [
+          "51 m²",
+          "Lake or Alpine views"
+        ],
+        "lede": null,
+        "features": [
+          "Balcony"
+        ],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Master Suite Lake View",
+        "sleeps": null,
+        "facts": [
+          "92 m²"
+        ],
+        "lede": null,
+        "features": [
+          "Balcony",
+          "Lake view"
+        ],
+        "photos": [],
+        "plungePool": false
+      }
+    ]
+  },
+  "machaba": {
+    "rooms": [
+      {
+        "name": "Classic Tents",
+        "sleeps": 2,
+        "facts": [
+          "8 double or twin tents"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Family Tents",
+        "sleeps": null,
+        "facts": [
+          "2 tents with two bedrooms"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "The Whole Camp",
+        "sleeps": null,
+        "facts": [
+          "Taken whole for a group"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      }
+    ]
+  },
+  "palazzo-avino": {
+    "rooms": [
+      {
+        "name": "Sea View Rooms",
+        "sleeps": null,
+        "facts": [
+          "Deluxe and Acquamarine Deluxe"
+        ],
+        "lede": "Furnished with antiques.",
+        "features": [
+          "Sea view"
+        ],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Mountain Side Rooms",
+        "sleeps": null,
+        "facts": [
+          "Queen, Sand King, Superior and King"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Junior Suites and Suites",
+        "sleeps": null,
+        "facts": [
+          "Junior, Superior Junior, Deluxe and Coral Deluxe Suites",
+          "Immenso Suite"
+        ],
+        "lede": null,
+        "features": [],
+        "photos": [],
+        "plungePool": false
+      },
+      {
+        "name": "Sea View Terrace Suites",
+        "sleeps": null,
+        "facts": [
+          "Belvedere and Infinito Suites, sea view and terrace",
+          "Orizzonte Suite, sea view and balcony"
+        ],
+        "lede": null,
+        "features": [
+          "Sea view"
+        ],
+        "photos": [],
+        "plungePool": false
+      }
+    ]
   }
 }

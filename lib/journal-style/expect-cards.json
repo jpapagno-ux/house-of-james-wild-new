@@ -1,263 +1,1969 @@
 {
- "note": "What You Can Expect as picture cards (James, 24 Nov 2026). One entry per stay: experiences and features, each a name, one line and a photograph. Names and lines come only from the stay's own filed experiences and features text. photo is the last part of a filed photograph's address (as in photo-notes.json) or null; null prints the 'Image coming soon' panel so the missing photograph is seen. also is one closing line for things with no picture. A stay with no entry keeps the earlier layout. ai (James, 28 Nov 2026): where a card has no photograph, an AI picture of the activity or setting, never of the property, may stand in; the card prints 'Image coming soon · AI generated' on it in white. A filed photograph always replaces it.",
- "aguas-claras": {
-  "experiences": [
-   {
-    "title": "Snorkeling at Punta Uva and Cahuita",
-    "line": "Mornings at Punta Uva or along the coral reef in Cahuita National Park, 25 minutes away.",
-    "photo": "hero-cahuita-beach"
-   },
-   {
-    "title": "Surf Lessons at Playa Cocles",
-    "line": "A morning lesson on the next beach along.",
-    "photo": null
-   },
-   {
-    "title": "Bike, Hike and Kayak Tours",
-    "line": "How the afternoons can be spent.",
-    "photo": "g8"
-   },
-   {
-    "title": "Talamanca Bribrí Reserve and Cacao Tour",
-    "line": "The cultural day out.",
-    "photo": null
-   },
-   {
-    "title": "Live Music, Bonfires and Theme Nights",
-    "line": "Evenings of live local music at Papaya.",
-    "photo": null
-   },
-   {
-    "title": "Yoga Sessions",
-    "line": "Optional, for the slower days.",
-    "photo": "hero-yoga-casa-gandhi"
-   },
-   {
-    "title": "Spa and Wellness Therapies",
-    "line": "Arranged in the privacy of your bungalow, on your own veranda.",
-    "photo": null
-   }
-  ],
-  "features": [
-   {
-    "title": "Papaya Restaurant",
-    "line": "With optional full or half board plans.",
-    "photo": "g1"
-   },
-   {
-    "title": "DaLime Beach Club",
-    "line": "On Playa Chiquita.",
-    "photo": null
-   },
-   {
-    "title": "The Pool",
-    "line": "In the gardens below the main house.",
-    "photo": "g4"
-   },
-   {
-    "title": "Private Plunge Pools",
-    "line": "In the two-bedroom Deluxe Bungalows.",
-    "photo": "hero-deluxe-bungalow"
-   }
-  ],
-  "also": "Also at the stay: complimentary bicycles and free Wi-Fi. The property's small size enables tailored itineraries, with sustainable sourcing and community partnerships woven into operations."
- },
- "benguerra-island-by-and-beyond": {
-  "experiences": [
-   {
-    "title": "Snorkelling and Diving the Reefs",
-    "line": "Reefs just offshore, inside the marine reserve.",
-    "photo": "exp-snorkelling"
-   },
-   {
-    "title": "Scuba Certification",
-    "line": "A PADI dive centre at the lodge, at extra cost.",
-    "photo": "exp-scuba"
-   },
-   {
-    "title": "Horseback Riding on the Beach",
-    "line": "Beach and inland rides, and a swim with the horses.",
-    "photo": "exp-swimming-with-horses"
-   },
-   {
-    "title": "Dhow Cruises",
-    "line": "Across the bay under a traditional sail.",
-    "photo": "exp-dhow-cruise"
-   },
-   {
-    "title": "Island Picnics",
-    "line": "A castaway picnic on a quiet stretch of shore.",
-    "photo": "exp-castaway-picnic"
-   },
-   {
-    "title": "Kayaking and Paddleboarding",
-    "line": "Calm water, at your own pace.",
-    "photo": "exp-kayak"
-   },
-   {
-    "title": "Wellness Spa",
-    "line": "Treatments in a forest setting, at extra cost.",
-    "photo": "exp-massage"
-   },
-   {
-    "title": "Deep Sea Fishing",
-    "line": "Offshore for game fish, at extra cost.",
-    "photo": null,
-    "ai": {
-     "id": "jwco/illustrations/stay-cards/indian-ocean-deep-sea-fishing",
-     "alt": "A sport fishing boat on open blue water off a low sandy island (AI generated picture)"
-    }
-   },
-   {
-    "title": "Local Community Visits",
-    "line": "Time with island residents.",
-    "photo": null,
-    "ai": {
-     "id": "jwco/illustrations/stay-cards/indian-ocean-island-village",
-     "alt": "Fishing dhows on the beach beside a palm thatched island village (AI generated picture)"
-    }
-   }
-  ],
-  "features": [
-   {
-    "title": "White Sand Beaches and Turquoise Lagoons",
-    "line": "The Bazaruto Archipelago, off Vilanculos.",
-    "photo": "feat-beach-walk"
-   },
-   {
-    "title": "Private Plunge Pools",
-    "line": "One at every cabana, casinha and the Casa Familia.",
-    "photo": "4e99a5407_a66e8d613_69c0db255b5065b4ae5bdb18_Southern-Africa-Mozambique-andBeyond-Benguerra-Island-C."
-   },
-   {
-    "title": "Seafood Feasts and Island Dining",
-    "line": "Dinner on the beach by lantern light.",
-    "photo": "feat-beach-dining"
-   },
-   {
-    "title": "Family Friendly, with Children's Activities",
-    "line": "The three bedroom Casa Familia sleeps four adults and two children.",
-    "photo": "feat-wildchild"
-   },
-   {
-    "title": "Personal Butler Service",
-    "photo": null
-   },
-   {
-    "title": "Marine Conservation Projects",
-    "line": "Inside a protected marine reserve.",
-    "photo": null,
-    "ai": {
-     "id": "jwco/illustrations/stay-cards/indian-ocean-sea-turtle-reef",
-     "alt": "A green sea turtle over a shallow reef and seagrass (AI generated picture)"
-    }
-   }
-  ]
- },
- "beyond-mnemba-by-and-beyond": {
-  "experiences": [
-   {
-    "title": "Snorkelling and Scuba Diving the Reefs",
-    "line": "The reefs that ring the island.",
-    "photo": "exp-snorkelling"
-   },
-   {
-    "title": "Glass-Bottom Sea Kayaking and Paddle Boarding",
-    "line": "On the lagoon, at your own pace.",
-    "photo": "exp-kayak"
-   },
-   {
-    "title": "Green Turtle Nesting",
-    "line": "Green turtles nest on the island beaches.",
-    "photo": "exp-turtle"
-   },
-   {
-    "title": "Sunset Dhow Cruises",
-    "line": "Under sail at the end of the day.",
-    "photo": "exp-dhow"
-   },
-   {
-    "title": "Yoga and Wellness",
-    "line": "On the sand or in the spa.",
-    "photo": "exp-yoga"
-   },
-   {
-    "title": "Sand Flat Picnics",
-    "line": "Set out on the sand at low tide.",
-    "photo": null
-   }
-  ],
-  "features": [
-   {
-    "title": "Private Island Setting with Only 12 Bandas",
-    "line": "Eleven bandas and one Family Banda.",
-    "photo": "feat-beach"
-   },
-   {
-    "title": "Wellness Treatments",
-    "line": "In the open-sided spa.",
-    "photo": "feat-spa"
-   },
-   {
-    "title": "Turtle Nesting and Marine Conservation",
-    "line": "A coral nursery and turtle programme.",
-    "photo": "feat-conservation"
-   },
-   {
-    "title": "Reef Snorkelling Straight from the Shore",
-    "photo": null
-   },
-   {
-    "title": "Fresh Island Dining",
-    "line": "Sushi under the stars.",
-    "photo": null
-   }
-  ]
- },
- "beyond-kleins-camp": {
-  "experiences": [
-   {
-    "title": "Morning and Afternoon Game Drives",
-    "line": "On a private concession beside the Serengeti.",
-    "photo": "exp-game-drive-2"
-   },
-   {
-    "title": "Night Drives",
-    "line": "After dark, on the concession.",
-    "photo": null,
-    "ai": {
-     "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
-     "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
-    }
-   },
-   {
-    "title": "Birding",
-    "photo": null,
-    "ai": {
-     "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
-     "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
-    }
-   },
-   {
-    "title": "Bush Breakfasts and Sundowners",
-    "line": "A table set out on the concession.",
-    "photo": "exp-bush-dining"
-   },
-   {
-    "title": "Private Vehicles on Request",
-    "photo": "exp-game-drive"
-   },
-   {
-    "title": "Guided Bush Walks",
-    "line": "On foot on the concession.",
-    "photo": null
-   },
-   {
-    "title": "Maasai Community Visits",
-    "line": "The land is leased from Maasai landlords.",
-    "photo": null
-   }
-  ],
-  "features": []
- }
+  "note": "What You Can Expect as picture cards (James, 24 Nov 2026). One entry per stay: experiences and features, each a name, one line and a photograph. Names and lines come only from the stay's own filed experiences and features text. photo is the last part of a filed photograph's address (as in photo-notes.json) or null; null prints the 'Image coming soon' panel so the missing photograph is seen. also is one closing line for things with no picture. A stay with no entry keeps the earlier layout. ai (James, 28 Nov 2026): where a card has no photograph, an AI picture of the activity or setting, never of the property, may stand in; the card prints 'Image coming soon · AI generated' on it in white. A filed photograph always replaces it.",
+  "aguas-claras": {
+    "experiences": [
+      {
+        "title": "Snorkeling at Punta Uva and Cahuita",
+        "line": "Mornings at Punta Uva or along the coral reef in Cahuita National Park, 25 minutes away.",
+        "photo": "hero-cahuita-beach"
+      },
+      {
+        "title": "Surf Lessons at Playa Cocles",
+        "line": "A morning lesson on the next beach along.",
+        "photo": null
+      },
+      {
+        "title": "Bike, Hike and Kayak Tours",
+        "line": "How the afternoons can be spent.",
+        "photo": "g8"
+      },
+      {
+        "title": "Talamanca Bribrí Reserve and Cacao Tour",
+        "line": "The cultural day out.",
+        "photo": null
+      },
+      {
+        "title": "Live Music, Bonfires and Theme Nights",
+        "line": "Evenings of live local music at Papaya.",
+        "photo": null
+      },
+      {
+        "title": "Yoga Sessions",
+        "line": "Optional, for the slower days.",
+        "photo": "hero-yoga-casa-gandhi"
+      },
+      {
+        "title": "Spa and Wellness Therapies",
+        "line": "Arranged in the privacy of your bungalow, on your own veranda.",
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Papaya Restaurant",
+        "line": "With optional full or half board plans.",
+        "photo": "g1"
+      },
+      {
+        "title": "DaLime Beach Club",
+        "line": "On Playa Chiquita.",
+        "photo": null
+      },
+      {
+        "title": "The Pool",
+        "line": "In the gardens below the main house.",
+        "photo": "g4"
+      },
+      {
+        "title": "Private Plunge Pools",
+        "line": "In the two-bedroom Deluxe Bungalows.",
+        "photo": "hero-deluxe-bungalow"
+      }
+    ],
+    "also": "Also at the stay: complimentary bicycles and free Wi-Fi. The property's small size enables tailored itineraries, with sustainable sourcing and community partnerships woven into operations."
+  },
+  "benguerra-island-by-and-beyond": {
+    "experiences": [
+      {
+        "title": "Snorkelling and Diving the Reefs",
+        "line": "Reefs just offshore, inside the marine reserve.",
+        "photo": "exp-snorkelling"
+      },
+      {
+        "title": "Scuba Certification",
+        "line": "A PADI dive centre at the lodge, at extra cost.",
+        "photo": "exp-scuba"
+      },
+      {
+        "title": "Horseback Riding on the Beach",
+        "line": "Beach and inland rides, and a swim with the horses.",
+        "photo": "exp-swimming-with-horses"
+      },
+      {
+        "title": "Dhow Cruises",
+        "line": "Across the bay under a traditional sail.",
+        "photo": "exp-dhow-cruise"
+      },
+      {
+        "title": "Island Picnics",
+        "line": "A castaway picnic on a quiet stretch of shore.",
+        "photo": "exp-castaway-picnic"
+      },
+      {
+        "title": "Kayaking and Paddleboarding",
+        "line": "Calm water, at your own pace.",
+        "photo": "exp-kayak"
+      },
+      {
+        "title": "Wellness Spa",
+        "line": "Treatments in a forest setting, at extra cost.",
+        "photo": "exp-massage"
+      },
+      {
+        "title": "Deep Sea Fishing",
+        "line": "Offshore for game fish, at extra cost.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/indian-ocean-deep-sea-fishing",
+          "alt": "A sport fishing boat on open blue water off a low sandy island (AI generated picture)"
+        }
+      },
+      {
+        "title": "Local Community Visits",
+        "line": "Time with island residents.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/indian-ocean-island-village",
+          "alt": "Fishing dhows on the beach beside a palm thatched island village (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "White Sand Beaches and Turquoise Lagoons",
+        "line": "The Bazaruto Archipelago, off Vilanculos.",
+        "photo": "feat-beach-walk"
+      },
+      {
+        "title": "Private Plunge Pools",
+        "line": "One at every cabana, casinha and the Casa Familia.",
+        "photo": "4e99a5407_a66e8d613_69c0db255b5065b4ae5bdb18_Southern-Africa-Mozambique-andBeyond-Benguerra-Island-C."
+      },
+      {
+        "title": "Seafood Feasts and Island Dining",
+        "line": "Dinner on the beach by lantern light.",
+        "photo": "feat-beach-dining"
+      },
+      {
+        "title": "Family Friendly, with Children's Activities",
+        "line": "The three bedroom Casa Familia sleeps four adults and two children.",
+        "photo": "feat-wildchild"
+      },
+      {
+        "title": "Personal Butler Service",
+        "photo": null
+      },
+      {
+        "title": "Marine Conservation Projects",
+        "line": "Inside a protected marine reserve.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/indian-ocean-sea-turtle-reef",
+          "alt": "A green sea turtle over a shallow reef and seagrass (AI generated picture)"
+        }
+      }
+    ]
+  },
+  "beyond-mnemba-by-and-beyond": {
+    "experiences": [
+      {
+        "title": "Snorkelling and Scuba Diving the Reefs",
+        "line": "The reefs that ring the island.",
+        "photo": "exp-snorkelling"
+      },
+      {
+        "title": "Glass-Bottom Sea Kayaking and Paddle Boarding",
+        "line": "On the lagoon, at your own pace.",
+        "photo": "exp-kayak"
+      },
+      {
+        "title": "Green Turtle Nesting",
+        "line": "Green turtles nest on the island beaches.",
+        "photo": "exp-turtle"
+      },
+      {
+        "title": "Sunset Dhow Cruises",
+        "line": "Under sail at the end of the day.",
+        "photo": "exp-dhow"
+      },
+      {
+        "title": "Yoga and Wellness",
+        "line": "On the sand or in the spa.",
+        "photo": "exp-yoga"
+      },
+      {
+        "title": "Sand Flat Picnics",
+        "line": "Set out on the sand at low tide.",
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Private Island Setting with Only 12 Bandas",
+        "line": "Eleven bandas and one Family Banda.",
+        "photo": "feat-beach"
+      },
+      {
+        "title": "Wellness Treatments",
+        "line": "In the open-sided spa.",
+        "photo": "feat-spa"
+      },
+      {
+        "title": "Turtle Nesting and Marine Conservation",
+        "line": "A coral nursery and turtle programme.",
+        "photo": "feat-conservation"
+      },
+      {
+        "title": "Reef Snorkelling Straight from the Shore",
+        "photo": null
+      },
+      {
+        "title": "Fresh Island Dining",
+        "line": "Sushi under the stars.",
+        "photo": null
+      }
+    ]
+  },
+  "beyond-kleins-camp": {
+    "experiences": [
+      {
+        "title": "Morning and Afternoon Game Drives",
+        "line": "On a private concession beside the Serengeti.",
+        "photo": "exp-game-drive-2"
+      },
+      {
+        "title": "Night Drives",
+        "line": "After dark, on the concession.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Breakfasts and Sundowners",
+        "line": "A table set out on the concession.",
+        "photo": "exp-bush-dining"
+      },
+      {
+        "title": "Private Vehicles on Request",
+        "photo": "exp-game-drive"
+      },
+      {
+        "title": "Guided Bush Walks",
+        "line": "On foot on the concession.",
+        "photo": null
+      },
+      {
+        "title": "Maasai Community Visits",
+        "line": "The land is leased from Maasai landlords.",
+        "photo": null
+      }
+    ],
+    "features": []
+  },
+  "aguas-arriba-lodge": {
+    "experiences": [
+      {
+        "title": "Hikes on the lodge's private trails, out each day",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "High mountain hikes with specialist guides, by arrangement",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Fly fishing on the lake",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Yoga and meditation",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Bird watching and photography",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Boat transfers across the lake, in and out",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "A main room with a fireplace and a library",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Minimum stay three nights. Guests aged over 12",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Smoke free. Satellite Wi-Fi",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "amazon-field-station-byinkaterra": {
+    "experiences": [
+      {
+        "title": "Rainforest Expeditions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wildlife Observation Trails",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "River Canoe Navigation",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Canopy Ecology LearningNight Jungle Walks",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Conservation Workshops",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Deep rainforest immersion",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Scientific field learning baseRiver-access only environment",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Guided biodiversity interpretationConservation-focused programming",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "awasi-atacama": {
+    "experiences": [
+      {
+        "title": "Astronomical Observation",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Rainbow Valley",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Horseback Riding",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Tatio Geysers",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Chaxa Lagoon",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Licancabur Sunrise",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Private guide and 4x4 vehicle for every stay",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Adobe architecture inspired by ancient desert traditions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Exclusive Relais & Châteaux dining",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "World-class stargazing conditions",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Tailor-made private excursions; Immersive desert and volcanic landscapes; Locally inspired gastronomy; Walking distance to San Pedro de Atacama."
+  },
+  "awasi-mendoza": {
+    "experiences": [
+      {
+        "title": "Private Winery Experiences",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andes Mountain Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Horseback Riding Adventures",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Argentine Culinary Journeys",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Vineyard Wellness Experiences",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Tailor-Made Wine Country Excursions",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Stand-alone luxury villas",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Private tailor-made itineraries",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Exclusive winery access",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andes Mountain views",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Personalized luxury service; Outdoor fire pits and plunge pools; Immersive wine-country experiences; Refined Argentine culinary program."
+  },
+  "awasi-patagonia": {
+    "experiences": [
+      {
+        "title": "Base Torres Trek",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Puma Spotting Safari",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Grey Glacier Expedition",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Horseback Riding With Gauchos",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Sierra Baguales Fossil Adventure",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "French Valley Trek",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Private guide and 4x4 vehicle for every villa",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Only 14 stand-alone luxury villas",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Tailor-made private itineraries",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Direct Torres del Paine views",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Relais & Châteaux culinary experience; Protected wilderness reserve surroundings; Native lenga forest immersion; Exceptional wildlife encounters."
+  },
+  "awasi-santa-catarina": {
+    "experiences": [
+      {
+        "title": "Private Boat Excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Atlantic Forest Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wildlife Observation",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Coastal Hiking",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Local Culinary Journeys",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Oceanfront Wellness Experiences",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Private coastal accommodations",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Tailor-made itineraries",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Atlantic rainforest surroundings",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Secluded beach access",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Personalized luxury service; Immersive nature experiences; Ocean-view relaxation spaces; Exclusive culinary experiences."
+  },
+  "bahia-bustamante-lodge": {
+    "experiences": [],
+    "features": [
+      {
+        "title": "La Prove, the guests only restaurant, with a fixed menu",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Living room, terrace and fire pit facing the sea",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "A museum and interpretation centre in the village",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Solar power for almost the whole day. Wi-Fi. No mobile signal",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: The whole village can be taken for a private gathering."
+  },
+  "beckon-tierra-atacama": {
+    "experiences": [
+      {
+        "title": "Geyser Expeditions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Salt Flat Adventures",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Astronomy Experiences",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Horseback Riding",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Volcano Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Spa & Wellness",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "All-inclusive luxury lodge",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Expert-guided desert excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Uma Spa & wellness facilities",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Outdoor swimming pools",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Traditional adobe-inspired architecture; Authentic Chilean cuisine; Personalised adventure itineraries; Stargazing in one of the world's clearest night skies; Volcano and salt flat exploration; Boutique desert hospitality."
+  },
+  "belmond-monasterio": {
+    "experiences": [
+      {
+        "title": "Inti Raymi and the other Cusco festivals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Dinner at El Tupay",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Peruvian cooking at Oqre",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Live music in the hotel",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The Cusco School paintings and the chapel",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The train to Machu Picchu, three and a half hours away",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "97 rooms and 20 suites in a former monastery",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "A courtyard with a 300 year old Andean cedar",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The baroque San Antonio de Abad Chapel",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Two restaurants, Oqre and El Tupay, and the Oqre Bar",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: A collection of Cusco School art; A spa treatment suite; 20 minutes by road from Cusco airport."
+  },
+  "chez-georges": {
+    "experiences": [
+      {
+        "title": "The pool, with a counter-current jet, over the forest canopy",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Santa Teresa's streets, studios and bars on the doorstep",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Yoga by the pool",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Furniture by Ricardo Fasanello in the dining room and suites",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Breakfast in the house",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "A street-level garage for two cars with a glass lift to the house",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Events hosted by arrangement",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "ecocamp-patagonia": {
+    "experiences": [
+      {
+        "title": "Torres del Paine Trekking",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wildlife Watching",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Yoga Classes",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Photography",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Guided Excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Mountain Biking",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Pumas & Condors Safari",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": []
+  },
+  "el-mapi-byinkaterra": {
+    "experiences": [
+      {
+        "title": "Machu Picchu sunrise journeys",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cloud forest exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean wellness rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cultural immersion",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Sacred Valley discovery",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Local gastronomy experiences",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Panoramic windows",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Contemporary eco-inspired interiors",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Spa and wellness treatments",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Central Machu Picchu Pueblo location",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Natural eucalyptus design elements; Walking access to transport and excursions."
+  },
+  "explora-el-chalten": {
+    "experiences": [],
+    "features": [
+      {
+        "title": "Located inside Los Huemules Conservation Reserve",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Direct access to Patagonia trekking routes",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Views of Mount Fitz Roy and surrounding peaks",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Minimal-impact architecture immersed in nature",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: All-inclusive guided explorations; Spa and wellness recovery spaces; Remote mountain immersion experience; Expert local exploration teams."
+  },
+  "explora-rapa-nui": {
+    "experiences": [],
+    "features": [
+      {
+        "title": "Located on remote Easter Island",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Immersive Moai and archaeological explorations",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Pacific Ocean panoramic views",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Polynesian-inspired architecture",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: All-inclusive guided adventures; Remote island immersion; Spa and wellness facilities; Cultural and ecological exploration programs."
+  },
+  "explora-sacred-valley": {
+    "experiences": [],
+    "features": [
+      {
+        "title": "Located in the Sacred Valley of the Incas",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Curated Machu Picchu exploration experiences",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Immersive archaeological expeditions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean-inspired architecture and interiors",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: All-inclusive guided adventures; Remote mountain and valley immersion; Traditional Peruvian cultural experiences; Spa and wellness recovery spaces."
+  },
+  "explora-torres-del-paine": {
+    "experiences": [],
+    "features": [
+      {
+        "title": "Located inside Torres del Paine National Park",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Views of the Paine Massif and Lake Pehoé",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "More than 40 guided explorations",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Award-winning minimalist architecture",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Spa and wellness facilities; Private horse stables and riding programs; All-inclusive exploration philosophy; Remote Patagonia immersion."
+  },
+  "fazenda-moreias": {
+    "experiences": [
+      {
+        "title": "Downwind runs from Jericoacoara, Preá, Guriú and Tatajuba",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Horse riding, quad bikes, land yachts and jeep rides on the dunes",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Kayaking and paddling on the Coreaú River",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Fishing with a local fisherman and gathering oysters in the mangrove",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Yoga on the deck and more than 50 km of trails",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "A pool at every bungalow and house",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Solar power throughout",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wind every day from July to January",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "felissimo-exclusive-hotel": {
+    "experiences": [],
+    "features": [
+      {
+        "title": "Heated floors and hydromassage baths in many suites",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Nespresso machine, minibar and high-speed Wi-Fi",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Free parking",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "futangue-hotel-spa": {
+    "experiences": [
+      {
+        "title": "Self-guided trails through the reserve, included with every stay",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Fly fishing in the park's lagoons and on the Calcurrupe river",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "E-bike rides to Piedras Quemadas and Sendero del Cielo",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Rafting on the Río Bueno and kayaking the Calcurrupe",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Helicopter flights over the Caulle range and boat trips on Lake Ranco",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": []
+  },
+  "iguana-crossing": {
+    "experiences": [
+      {
+        "title": "Snorkelling at Las Tintoreras",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Sierra Negra and Volcán Chico",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Campo Duro, Sucre's Cave and Mirador El Mango",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The beach at Puerto Villamil, a short walk from town",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Pool with loungers above the beach",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Open lounge facing the sea",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Weddings and honeymoons arranged by the hotel",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "iguazu": {
+    "experiences": [
+      {
+        "title": "Private Iguazú Falls Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Atlantic Rainforest Wildlife Safaris",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Birdwatching Adventures",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cultural & Yerba Mate Experiences",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Kayaking & River Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Jungle Wellness Experiences",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Stand-alone luxury villas",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Private plunge pools",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Tailor-made private excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Atlantic rainforest immersion",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Exceptional birdwatching opportunities; Personalized guide and vehicle; Luxury jungle dining experiences; Wildlife-rich natural surroundings."
+  },
+  "inkaterra-cabo-blanco": {
+    "experiences": [
+      {
+        "title": "Surf coastline sessions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Fishing heritage excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Ocean-view yoga",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Beach picnics",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Sunset terrace dining",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wild coastal exploration",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Private plunge pools",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Ocean-facing terraces",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Outdoor showers",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Firepit lounges",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Organic amenities; Minimalist coastal architecture."
+  },
+  "inkaterra-hacienda-concepcion": {
+    "experiences": [
+      {
+        "title": "Canopy walkway exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wildlife observation",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Amazon river excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Night jungle safaris",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Rainforest wellness rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Conservation immersion",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Remote rainforest location",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Suspension canopy bridge system",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Guided biodiversity experiences",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Thatched eco-luxury cabanas",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Tambopata National Reserve access; Nature-integrated wellness experiences."
+  },
+  "inkaterra-hacienda-urubamba": {
+    "experiences": [
+      {
+        "title": "Sacred Valley exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Organic farming immersion",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean wellness rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cultural encounters",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Mountain hiking adventures",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Peruvian culinary discovery",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Panoramic Andes mountain views",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Organic plantation and gardens",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Standalone luxury casitas",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Traditional hacienda architecture",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Wellness and relaxation spaces; Immersive Sacred Valley location."
+  },
+  "inkaterra-la-casona": {
+    "experiences": [
+      {
+        "title": "Sacred Valley Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Machu Picchu Journeys",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean Cultural Encounters",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cusco Historical Walks",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Luxury Wellness Rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Peruvian Culinary Discovery",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "17th-century colonial manor restoration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Luxury suites with fireplaces and soaking tubs",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Private courtyard sanctuary",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean-inspired spa treatments",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Historic Cusco location; Personalized concierge journeys; Authentic Peruvian gastronomy; Intimate boutique atmosphere."
+  },
+  "inkaterra-machu-picchu-pueblo-hotel": {
+    "experiences": [
+      {
+        "title": "Machu Picchu Guided Journeys",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cloud Forest Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Orchid Garden Tours",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Birdwatching Safaris",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean Wellness Rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Sacred Valley Cultural Experiences",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Private cloud forest reserve",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Orchid conservation sanctuary",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Luxury casitas immersed in nature",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean-inspired spa",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Direct access to Machu Picchu routes; Eco-luxury sustainability model; Wildlife-rich botanical gardens; Fine Peruvian dining."
+  },
+  "inkaterra-reserva-amazonica": {
+    "experiences": [
+      {
+        "title": "Canopy walkway exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wildlife observation",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Amazon river excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Night jungle safaris",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Rainforest wellness rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Conservation immersion",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Remote rainforest location",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Suspension canopy bridge system",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Guided biodiversity experiences",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Thatched eco-luxury cabanas",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Tambopata National Reserve access; Nature-integrated wellness experiences."
+  },
+  "la-ferme-de-georges": {
+    "experiences": [
+      {
+        "title": "The dunes and lagoons of the Lençóis Maranhenses",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Kitesurfing off Atins beach",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The pool and pool bar under the cashew trees",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Excursions arranged by the pousada",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Restaurant supplied by the organic vegetable gardens",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The Forum, an open-air lounge under a thatched roof",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Air conditioning in every lodge",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "There are no cash machines in Atins: bring cash",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "luna-volcan": {
+    "experiences": [
+      {
+        "title": "Four pools and a hot tub of volcanic water, with the valley below",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Adventure activities and birdwatching from the hotel",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The hotel's own organic gardens",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Café del Cielo, with terraces over Baños",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Luna Restaurante, Ecuadorian cooking with vegetables from the gardens",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Luna Bar Rooftop, beside the pools",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Year-round temperatures of about 17 to 25 degrees",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "mashpi-lodge": {
+    "experiences": [
+      {
+        "title": "The Dragonfly canopy gondola",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The Sky Bike, pedalled across the forest canopy",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The observation tower",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Guided walks to the reserve's waterfalls",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Birdwatching and the hummingbird garden",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The Life Centre and butterfly farm",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Resident biologists and naturalist guides",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Floor-to-ceiling windows in every room",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "No malaria or yellow fever vaccines are needed at this altitude",
+        "line": null,
+        "photo": null
+      }
+    ]
+  },
+  "napo-wildlife-center": {
+    "experiences": [
+      {
+        "title": "Paddled canoe trips on Añangu creek and the lagoon",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The parrot and parakeet clay licks",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The observation towers",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Guided forest walks by day and at night",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "A visit with the Kichwa Añangu community",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Birding and photography tours of four to six days",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": []
+  },
+  "nayara-alto-atacama": {
+    "experiences": [
+      {
+        "title": "Stargazing observatory sessions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Salt flats & canyon expeditions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean highland excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Spa rituals inspired by the desert",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Llama encounters & cultural walks",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Six swimming pools across desert terrace",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Award-winning spa sanctuary",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Private guided excursions program",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Andean-inspired architecture",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Outdoor terraces with volcano views."
+  },
+  "nayara-hangaroa": {
+    "experiences": [
+      {
+        "title": "Moai Exploration",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Sacred Site Excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Pacific Ocean Adventures",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Polynesian Cultural Immersion",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Island Wellness Rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Volcanic Landscape Discovery",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Oceanfront volcanic architecture",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Traditional Rapa Nui-inspired design",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Infinity pool overlooking the Pacific",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cultural immersion experiences",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Spa and wellness sanctuary; Locally inspired gastronomy; Sustainable island hospitality; Guided archaeological adventures."
+  },
+  "pikaia-lodge": {
+    "experiences": [],
+    "features": [
+      {
+        "title": "Its own giant tortoise reserve on the property",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The Sumaq Spa",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "A swimming pool",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Starlink Wi-Fi at the lodge and aboard the yacht",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": "Also at the stay: Transfers and the Baltra VIP lounge included."
+  },
+  "sacha-lodge": {
+    "experiences": [
+      {
+        "title": "The canopy walk above the forest",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The canopy exploration crane",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Canoe trips on the lake and the blackwater creeks",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Forest walks by day and at night",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Birdwatching, with a private birding guide on request",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "The butterfly house and the cacao experience",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": []
+  },
+  "the-singular-patagonia": {
+    "experiences": [
+      {
+        "title": "Boat trips to the Serrano and Balmaceda glaciers",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Hikes in Sierra Baguales",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Horseback rides across the steppe",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "E-biking, kayaking and wildlife watching",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Bilingual guides in English and Spanish",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": []
+  },
+  "tierra-patagonia": {
+    "experiences": [
+      {
+        "title": "Hiking",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Horseback riding",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Wildlife tracking",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Glacier excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Spa rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Scenic drives",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Photography",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": []
+  },
+  "uxua-casa-hotel-spa": {
+    "experiences": [
+      {
+        "title": "Capoeira",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Beach horseback riding",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Spa rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Bahian cooking",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Yoga",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cultural walks",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Surfing",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Fishing",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": []
+  }
 }

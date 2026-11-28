@@ -59,18 +59,18 @@ function Head({ icon, label, title }: { icon: FieldIconName; label: React.ReactN
   );
 }
 
-function Chapter({ no, label, title, text, photo }: { no: string; label: string; title: string; text: string[]; photo: Shot }) {
+function Chapter({ no, label, title, text, photo, grand = false }: { no: string; label: string; title: string; text: string[]; photo: Shot; /** The Exceptional Few: a longer hold and the title at display size, no tape (James, 28 Nov 2026) */ grand?: boolean }) {
   // Pinned (James, 23 Nov 2026): the photograph holds full screen while its words pass up over it.
   return (
-    <section aria-label={title} className="relative isolate h-[150svh] min-h-[820px] bg-ink-deep text-white">
+    <section aria-label={title} className={`relative isolate ${grand ? "h-[180svh] min-h-[960px]" : "h-[150svh] min-h-[820px]"} bg-ink-deep text-white`}>
       <div className="sticky top-0 h-[100svh] min-h-[520px] overflow-hidden">
         <Image src={photo.url} alt={photo.alt} fill sizes="100vw" className="object-cover" />
         <span aria-hidden className="absolute inset-0" style={{ background: SCRIM }} />
       </div>
       <div className={`${WRAP} jw-chapter-text absolute inset-x-0 bottom-0 pb-24 md:pb-28`}>
         <p className={`${T.label} text-white/80`}>{no} · {label}</p>
-        <h2 className={`${T.h2} mt-3 max-w-3xl`}>{title}</h2>
-        <div className={`${T.lead} mt-4 max-w-xl space-y-1 text-white/90`}>{text.map((x) => <p key={x}>{x}</p>)}</div>
+        <h2 className={`${grand ? T.display : T.h2} mt-3 max-w-4xl`}>{title}</h2>
+        <div className={`${T.lead} mt-4 ${grand ? "max-w-2xl" : "max-w-xl"} space-y-1 text-white/90`}>{text.map((x) => <p key={x}>{x}</p>)}</div>
       </div>
     </section>
   );
@@ -139,15 +139,17 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   const { s } = v;
   const priced = rooms.map((r) => r.now ?? r.list).filter(Boolean) as string[];
   const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === s.slug)?.primary.name ?? null : null;
+  const ef = efEdition(s.ledgerId);
+  // The Exceptional Few (James, 28 Nov 2026): the six signals sit in the at-a-glance grid, first, then the usual facts.
   const glance: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] = [
-    ...(v.suited.length ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
+    ...(ef ? ef.signals.map((g) => ({ icon: "frond" as FieldIconName, label: SIGNAL_LABEL[g.key], value: g.line, wide: true })) : []),
+    ...(v.suited.length && !ef ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
     ...(s.bestMonths ? [{ icon: "sun" as FieldIconName, label: "Best months", value: s.bestMonths }] : []),
     ...(stays ? [{ icon: "porthole" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "porthole" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
     ...(stays ? (stays.from ? [{ icon: "anchor" as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "anchor" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
     ...(s.airport ? [{ icon: "signal-flag" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
     ...(pwName ? [{ icon: "wave" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
   ];
-  const ef = efEdition(s.ledgerId);
   const cut = (ef?.whyItMadeTheCut ?? []).map((x) => { const m = /^([^.]{2,24})\.\s+(.*)$/.exec(x); return m ? { title: m[1], body: m[2] } : { title: "", body: x }; });
   const introParts = v.intro.match(/[^.!?]+[.!?]+(?:\s+|$)/g) ?? [v.intro];
   const introFirst = introParts[0].trim(), introRest = introParts.slice(1).join("").trim();
@@ -169,6 +171,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   const chapters = [
     s.onlyHere[0] ? { label: s.country ?? "The place", title: "Only Here", text: [s.onlyHere[0]], photo: take("exterior", null) } : null,
     s.onlyHere[1] ? { label: "Before you go", title: "Good to Know", text: s.onlyHere.slice(1), photo: take("exterior", "pool", null) } : null,
+    // a third full-bleed chapter on The Exceptional Few: a photograph and the designation, nothing said twice
+    ef ? { label: `${collectionNo(ef.collectionNumber)} · Hand-numbered, signed J.W.`, title: "The Exceptional Few", text: [] as string[], photo: take("pool", "exterior", null) } : null,
   ].filter((c): c is { label: string; title: string; text: string[]; photo: Shot } => !!c && !!c.photo);
 
   // no room cards filed: the house room record or the filed rooms text, in the same place
@@ -238,16 +242,6 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
             ))}
           </ol>
         )}
-        {ef && ef.signals.length > 0 && (
-          <dl aria-label="The signals" className="mt-12 grid grid-cols-1 gap-x-8 sm:grid-cols-2 lg:grid-cols-5">
-            {ef.signals.map((g) => (
-              <div key={g.key} className="border-t border-[color:var(--jw-hairline)] py-4">
-                <dt className={`${T.label} flex items-center gap-2 text-stone-text`}><FieldIcon name="frond" height={14} />{SIGNAL_LABEL[g.key]}</dt>
-                <dd className="mt-2 font-display text-[19px] leading-snug text-graphite">{g.line}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
         {ef?.jamesNote && (
           <figure className="mt-14 max-w-3xl border-t border-[color:var(--jw-hairline)] pt-8">
             <p className={`${T.label} text-stone-text`}>From the founder</p>
@@ -263,9 +257,9 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
         )}
       </section>
       {(variant === "a" || variant === "d") && <>
-        {chapters.slice(0, 1).map((c, i) => <Chapter key={c.label} no={`0${i + 1}`} {...c} />)}
+        {chapters.slice(0, 1).map((c, i) => <Chapter key={c.label} no={`0${i + 1}`} grand={!!ef} {...c} />)}
         {Rooms}
-        {chapters.slice(1).map((c, i) => <Chapter key={c.label} no={`0${i + 2}`} {...c} />)}
+        {chapters.slice(1).map((c, i) => <Chapter key={c.label} no={`0${i + 2}`} grand={!!ef} {...c} />)}
       </>}
       {variant === "b" && <>
         <div className={`${WRAP} space-y-[72px] md:space-y-[120px] pb-[72px] md:pb-[120px]`}>

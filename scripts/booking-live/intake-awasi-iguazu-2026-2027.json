@@ -30,9 +30,9 @@
  "card": {
   "label": "2026-2027-V1",
   "currency": "USD",
-  "effectiveFrom": "2026-10-01",
-  "effectiveTo": "2027-12-31",
-  "contractReference": "Awasi Iguazú Fully Hosted Rates 2026-2027 (https://awasi.com/wp-content/uploads/2026/09/202609_Awasi-Iguazu_Fully-Hosted-Rates_2026-2027.pdf), read by eye 26 Nov 2026. Public rack rates; the sheet's totals entered as a nightly rate with its long-stay savings. Approved to publish by James, 26 Nov 2026. October to December 2027 added from the 2027-2028 sheet (https://awasi.com/wp-content/uploads/2026/10/202610_Awasi-Iguazu_Fully-Hosted-Rates_2027-2028.pdf), read by eye 27 Nov 2026; 2027 dates only, as James asked.",
+  "effectiveFrom": "2027-01-01",
+  "effectiveTo": "2028-09-30",
+  "contractReference": "Awasi Iguazú Fully Hosted Rates 2026-2027 (https://awasi.com/wp-content/uploads/2026/09/202609_Awasi-Iguazu_Fully-Hosted-Rates_2026-2027.pdf), read by eye 26 Nov 2026. Public rack rates; the sheet's totals entered as a nightly rate with its long-stay savings. Approved to publish by James, 26 Nov 2026. October to December 2027 added from the 2027-2028 sheet (https://awasi.com/wp-content/uploads/2026/10/202610_Awasi-Iguazu_Fully-Hosted-Rates_2027-2028.pdf), read by eye 27 Nov 2026; 2027 dates only, as James asked. January to September 2028 added from the same sheet and October to December 2026 removed, 27 Nov 2026 (James: use 2028 rates wherever the house holds them).",
   "depositPercent": 0.5,
   "balanceDueDays": 30,
   "cancellationSummary": "A 50% deposit confirms the booking; the balance is due 30 days before arrival.",
@@ -42,8 +42,8 @@
  "seasons": {
   "villa": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 3390,
     "basis": "per_room",
@@ -64,21 +64,32 @@
     "extraAdult": 585
    },
    {
-    "season": "High 2027-10 to 2027-12",
+    "season": "High 2027-10 to 2028-04",
     "stayStart": "2027-10-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-04-30",
     "nightly": 3725,
     "basis": "per_room",
     "baseOccupancy": 2,
     "minNights": 2,
     "single": 2800,
     "extraAdult": 755
+   },
+   {
+    "season": "Shoulder 2028-05 to 2028-09",
+    "stayStart": "2028-05-01",
+    "stayEnd": "2028-09-30",
+    "nightly": 3170,
+    "basis": "per_room",
+    "baseOccupancy": 2,
+    "minNights": 2,
+    "single": 2385,
+    "extraAdult": 645
    }
   ],
   "master-villa": [
    {
-    "season": "High 2026-10 to 2027-04",
-    "stayStart": "2026-10-01",
+    "season": "High 2027-01 to 2027-04",
+    "stayStart": "2027-01-01",
     "stayEnd": "2027-04-30",
     "nightly": 5800,
     "basis": "per_room",
@@ -97,10 +108,19 @@
     "extraAdult": 1225
    },
    {
-    "season": "High 2027-10 to 2027-12",
+    "season": "High 2027-10 to 2028-04",
     "stayStart": "2027-10-01",
-    "stayEnd": "2027-12-31",
+    "stayEnd": "2028-04-30",
     "nightly": 6350,
+    "basis": "per_room",
+    "baseOccupancy": 4,
+    "minNights": 2
+   },
+   {
+    "season": "Shoulder 2028-05 to 2028-09",
+    "stayStart": "2028-05-01",
+    "stayEnd": "2028-09-30",
+    "nightly": 5385,
     "basis": "per_room",
     "baseOccupancy": 4,
     "minNights": 2

@@ -64,7 +64,11 @@ const read = (html) => {
 
 const raw = { fetched: new Date().toISOString().slice(0, 10), stays: {}, lodgeLinks: [] };
 delete raw.debug;
-for (const [slug, url] of Object.entries(pages.stays)) {
+for (const [slug, where] of Object.entries(pages.stays)) {
+  // one address, or several to try in order: the first that answers is the lodge's page
+  let url = null;
+  for (const u of [].concat(where)) if (await get(u)) { url = u; break; }
+  if (!url) { console.log("no page found", slug); raw.stays[slug] = { source: null, tried: [].concat(where), pages: {} }; continue; }
   raw.stays[slug] = { source: url, pages: {} };
   for (const sub of SUB) {
     const html = await get(url + sub);

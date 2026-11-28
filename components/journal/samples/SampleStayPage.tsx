@@ -8,6 +8,9 @@ import { pathwayStays } from "@/lib/content/pathways";
 import { PATHWAYS_ON } from "@/lib/content/pathways/flag";
 import TEMPLATE from "@/lib/journal-style/template-stays.json";
 import { journalStay, type SectionKey, type ViewerPhoto } from "@/lib/journal-style/stay";
+import { collectionNo, exceptionalFewFor, SIGNAL_LABEL, type ExceptionalFew } from "@/lib/content/exceptional-few";
+import { EFStamp } from "@/components/exceptional-few/EFBadge";
+import Signature from "@/components/record/Signature";
 
 type View = NonNullable<ReturnType<typeof journalStay>>;
 
@@ -39,6 +42,12 @@ const SCRIM = "linear-gradient(180deg,rgba(26,24,22,.5) 0,rgba(26,24,22,0) 22%,r
 
 type Shot = { url: string; alt: string };
 
+// The Exceptional Few edition of the locked template (James approved it to go live, 28 Nov 2026: "Yes go do it merge
+// all"): the same order and the same type, with the designation carried through. Stays only; never a vessel.
+export function efEdition(ledgerId: string | null | undefined): ExceptionalFew | null {
+  return exceptionalFewFor(ledgerId);
+}
+
 function Head({ icon, label, title }: { icon: FieldIconName; label: React.ReactNode; title: string }) {
   return (
     <>
@@ -49,18 +58,18 @@ function Head({ icon, label, title }: { icon: FieldIconName; label: React.ReactN
   );
 }
 
-function Chapter({ no, label, title, text, photo }: { no: string; label: string; title: string; text: string[]; photo: Shot }) {
+function Chapter({ no, label, title, text, photo, grand = false }: { no: string; label: string; title: string; text: string[]; photo: Shot; /** The Exceptional Few: a longer hold and the title at display size, no tape (James, 28 Nov 2026) */ grand?: boolean }) {
   // Pinned (James, 23 Nov 2026): the photograph holds full screen while its words pass up over it.
   return (
-    <section aria-label={title} className="relative isolate h-[150svh] min-h-[820px] bg-ink-deep text-white">
+    <section aria-label={title} className={`relative isolate ${grand ? "h-[180svh] min-h-[960px]" : "h-[150svh] min-h-[820px]"} bg-ink-deep text-white`}>
       <div className="sticky top-0 h-[100svh] min-h-[520px] overflow-hidden">
         <Image src={photo.url} alt={photo.alt} fill sizes="100vw" className="object-cover" />
         <span aria-hidden className="absolute inset-0" style={{ background: SCRIM }} />
       </div>
       <div className={`${WRAP} jw-chapter-text absolute inset-x-0 bottom-0 pb-24 md:pb-28`}>
         <p className={`${T.label} text-white/80`}>{no} · {label}</p>
-        <h2 className={`${T.h2} mt-3 max-w-3xl`}>{title}</h2>
-        <div className={`${T.lead} mt-4 max-w-xl space-y-1 text-white/90`}>{text.map((x) => <p key={x}>{x}</p>)}</div>
+        <h2 className={`${grand ? T.display : T.h2} mt-3 max-w-4xl`}>{title}</h2>
+        <div className={`${T.lead} mt-4 ${grand ? "max-w-2xl" : "max-w-xl"} space-y-1 text-white/90`}>{text.map((x) => <p key={x}>{x}</p>)}</div>
       </div>
     </section>
   );
@@ -98,6 +107,7 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
   const pw = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === s.slug) ?? null : null;
   const hero = v.frames[0];
   const film = (variant === "c" || variant === "d") && v.heroFilm?.kind === "mp4" ? v.heroFilm : null;
+  const ef = efEdition(s.ledgerId);
   return (
     <section id="journal-hero" aria-label={s.name} className="jw-onphoto relative isolate h-[100svh] min-h-[600px] overflow-hidden bg-ink-deep text-white">
       {film
@@ -105,15 +115,16 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
         : <Image src={hero.url} alt={hero.alt} fill priority sizes="100vw" className="object-cover" />}
       <span aria-hidden className="absolute inset-0" style={{ background: SCRIM }} />
       <div className={`${WRAP} relative flex h-full flex-col justify-end pb-28 md:pb-20`}>
-        <p className={`${T.label} text-white/85`}>{eyebrow ?? `Volume I · Stays${s.country ? ` · ${s.country}` : ""}`}</p>
+        <p className={`${T.label} text-white/85`}>{ef ? `The Exceptional Few · ${collectionNo(ef.collectionNumber)}${s.country ? ` · ${s.country}` : ""}` : eyebrow ?? `Volume I · Stays${s.country ? ` · ${s.country}` : ""}`}</p>
         <h1 className={`${T.display} mt-4 max-w-5xl`}>{s.name}</h1>
-        {s.tagline && <p className={`${T.lead} mt-4 max-w-2xl text-white/90`}>{s.tagline}</p>}
+        {(ef?.heroLine ?? s.tagline) && <p className={`${T.lead} mt-4 max-w-2xl text-white/90`}>{ef?.heroLine ?? s.tagline}</p>}
         <div className="mt-8 flex flex-wrap items-center gap-5">
           <a href="#reserve" className="ledger-btn ledger-btn--house">Check your dates</a>
           {film && <p className={`${T.label} text-white/70`}>{film.credit}</p>}
         </div>
       </div>
-      {pw && <div aria-hidden className="pointer-events-none absolute right-4 top-24 md:top-auto md:right-10 md:bottom-20 [filter:drop-shadow(0_1px_10px_rgba(0,0,0,.6))]"><span className="block md:hidden"><PathwayStamp id={pw.primary.id} size={104} rotate={6} ink="#ffffff" /></span><span className="hidden md:block"><PathwayStamp id={pw.primary.id} size={156} rotate={6} ink="#ffffff" /></span></div>}
+      {ef && <div aria-hidden className="pointer-events-none absolute right-4 top-24 md:top-auto md:right-10 md:bottom-20"><span className="block md:hidden"><EFStamp no={ef.collectionNumber} size={150} rotate={-6} seed={ef.collectionNumber * 7 + 3} onPhoto /></span><span className="hidden md:block"><EFStamp no={ef.collectionNumber} size={230} rotate={-6} seed={ef.collectionNumber * 7 + 3} onPhoto /></span></div>}
+      {pw && !ef && <div aria-hidden className="pointer-events-none absolute right-4 top-24 md:top-auto md:right-10 md:bottom-20 [filter:drop-shadow(0_1px_10px_rgba(0,0,0,.6))]"><span className="block md:hidden"><PathwayStamp id={pw.primary.id} size={104} rotate={6} ink="#ffffff" /></span><span className="hidden md:block"><PathwayStamp id={pw.primary.id} size={156} rotate={6} ink="#ffffff" /></span></div>}
     </section>
   );
 }
@@ -127,14 +138,18 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   const { s } = v;
   const priced = rooms.map((r) => r.now ?? r.list).filter(Boolean) as string[];
   const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === s.slug)?.primary.name ?? null : null;
+  const ef = efEdition(s.ledgerId);
+  // The Exceptional Few (James, 28 Nov 2026): the six signals sit in the at-a-glance grid, first, then the usual facts.
   const glance: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] = [
-    ...(v.suited.length ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
+    ...(ef ? ef.signals.map((g) => ({ icon: "frond" as FieldIconName, label: SIGNAL_LABEL[g.key], value: g.line, wide: true })) : []),
+    ...(v.suited.length && !ef ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
     ...(s.bestMonths ? [{ icon: "sun" as FieldIconName, label: "Best months", value: s.bestMonths }] : []),
     ...(stays ? [{ icon: "porthole" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "porthole" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
     ...(stays ? (stays.from ? [{ icon: "anchor" as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "anchor" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
     ...(s.airport ? [{ icon: "signal-flag" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
     ...(pwName ? [{ icon: "wave" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
   ];
+  const cut = (ef?.whyItMadeTheCut ?? []).map((x) => { const m = /^([^.]{2,24})\.\s+(.*)$/.exec(x); return m ? { title: m[1], body: m[2] } : { title: "", body: x }; });
   const introParts = v.intro.match(/[^.!?]+[.!?]+(?:\s+|$)/g) ?? [v.intro];
   const introFirst = introParts[0].trim(), introRest = introParts.slice(1).join("").trim();
   const used = new Set<string>([v.frames[0].url]);
@@ -155,6 +170,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   const chapters = [
     s.onlyHere[0] ? { label: s.country ?? "The place", title: "Only Here", text: [s.onlyHere[0]], photo: take("exterior", null) } : null,
     s.onlyHere[1] ? { label: "Before you go", title: "Good to Know", text: s.onlyHere.slice(1), photo: take("exterior", "pool", null) } : null,
+    // a third full-bleed chapter on The Exceptional Few: a photograph and the designation, nothing said twice
+    ef ? { label: `${collectionNo(ef.collectionNumber)} · Hand-numbered, signed J.W.`, title: "The Exceptional Few", text: [] as string[], photo: take("pool", "exterior", null) } : null,
   ].filter((c): c is { label: string; title: string; text: string[]; photo: Shot } => !!c && !!c.photo);
 
   // no room cards filed: the house room record or the filed rooms text, in the same place
@@ -192,7 +209,9 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   return (
     <>
       <section id="why" aria-label="Why it is here" className={`${WRAP} pt-8 md:pt-10 pb-[72px] md:pb-[120px] scroll-mt-32`}>
-        <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"} · Vetted by the house</>} title="Why We Added It to the Portfolio" />
+        {ef
+          ? <Head icon="sun" label={<><span className="text-house">The Exceptional Few · {collectionNo(ef.collectionNumber)}</span> · Hand-numbered, signed J.W.</>} title="Why It Made the Cut" />
+          : <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"} · Vetted by the house</>} title="Why We Added It to the Portfolio" />}
         {/* At a glance (James, 23 Nov 2026): the quick facts beside the words, from the record only; nothing shows that is not filed. */}
         <div className="mt-5 grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
           {/* The introduction, set as an opening (James, 24 Nov 2026): the first sentence large with a drop capital, the rest in the house italic.
@@ -212,17 +231,34 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
             </dl>
           )}
         </div>
-        {s.why.filter((w) => !w.title).length > 0 && <div className={`${T.body} mt-6 max-w-[62ch] space-y-4 text-graphite`}>{s.why.filter((w) => !w.title).map((w) => <p key={w.body}>{w.body}</p>)}</div>}
-        {s.why.filter((w) => w.title).length > 0 && (
+        {ef && cut.length > 0 && (
+          <ol aria-label="Why it made the cut" className="mt-12 grid gap-8 border-t-2 border-[color:var(--jw-stone)] pt-8 md:grid-cols-3 md:gap-10">
+            {cut.map((c, i) => (
+              <li key={c.body}>
+                <p className={`${T.label} text-house`}>{String(i + 1).padStart(2, "0")}{c.title ? ` · ${c.title}` : ""}</p>
+                <p className={`${T.body} mt-3 text-graphite`}>{c.body}</p>
+              </li>
+            ))}
+          </ol>
+        )}
+        {ef?.jamesNote && (
+          <figure className="mt-14 max-w-3xl border-t border-[color:var(--jw-hairline)] pt-8">
+            <p className={`${T.label} text-stone-text`}>From the founder</p>
+            <blockquote className="mt-4 font-display italic text-[26px] leading-[1.25] md:text-[34px] text-graphite">&ldquo;{ef.jamesNote.text}&rdquo;</blockquote>
+            <figcaption className="mt-5 flex items-end justify-between gap-6"><span className={`${T.label} text-stone-text`}>James Papagno · {ef.jamesNote.where} · {ef.jamesNote.when}</span><Signature className="w-20" /></figcaption>
+          </figure>
+        )}
+        {!ef && s.why.filter((w) => !w.title).length > 0 && <div className={`${T.body} mt-6 max-w-[62ch] space-y-4 text-graphite`}>{s.why.filter((w) => !w.title).map((w) => <p key={w.body}>{w.body}</p>)}</div>}
+        {!ef && s.why.filter((w) => w.title).length > 0 && (
           <div className="mt-10 max-w-3xl border-b border-[color:var(--jw-hairline)] [&>div]:!bg-transparent [&_h3_span]:italic">
             {s.why.filter((w) => w.title).map((w, i) => <AccordionRow key={w.title} as="h3" title={w.title} defaultOpen={i === 0} icon={<FieldIcon name={ICONS[i % ICONS.length]} height={18} />}>{w.body}</AccordionRow>)}
           </div>
         )}
       </section>
       {(variant === "a" || variant === "d") && <>
-        {chapters.slice(0, 1).map((c, i) => <Chapter key={c.label} no={`0${i + 1}`} {...c} />)}
+        {chapters.slice(0, 1).map((c, i) => <Chapter key={c.label} no={`0${i + 1}`} grand={!!ef} {...c} />)}
         {Rooms}
-        {chapters.slice(1).map((c, i) => <Chapter key={c.label} no={`0${i + 2}`} {...c} />)}
+        {chapters.slice(1).map((c, i) => <Chapter key={c.label} no={`0${i + 2}`} grand={!!ef} {...c} />)}
       </>}
       {variant === "b" && <>
         <div className={`${WRAP} space-y-[72px] md:space-y-[120px] pb-[72px] md:pb-[120px]`}>

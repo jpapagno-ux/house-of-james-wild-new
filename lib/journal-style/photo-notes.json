@@ -19671,5 +19671,165 @@
         "section": "pool"
       }
     ]
+  },
+  "amangiri": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "wildco/usa/utah/amangiri/amangiri-hero-mesa-landscape",
+        "alt": "The mesas of the Colorado Plateau around Amangiri",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/amangiri-aerial-resort-in-rock",
+        "alt": "Amangiri set low into the rock, from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/amangiri-exterior-dusk-pavilions",
+        "alt": "The pavilions at dusk against the rock",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/canyon-point-red-rock-golden-hour",
+        "alt": "Red rock at Canyon Point in the golden hour",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/amangiri-desert-suite-window",
+        "alt": "A suite window looking out over the desert",
+        "section": "rooms"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/amangiri-slot-canyon",
+        "alt": "Light in a slot canyon",
+        "section": "experiences"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/amangiri-via-ferrata-climb",
+        "alt": "Climbing the via ferrata on the formations",
+        "section": "experiences"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/lake-powell-from-the-air",
+        "alt": "Lake Powell from the air",
+        "section": "experiences"
+      },
+      {
+        "id": "wildco/usa/utah/amangiri/amangiri-riders-crossing-desert",
+        "alt": "Riders crossing the desert",
+        "section": "experiences"
+      }
+    ]
+  },
+  "como-parrot-cay": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "wildco/turks-and-caicos/parrot-cay/parrot-cay-beach-houses-and-trees",
+        "alt": "Beach houses among the trees above the sand",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/turks-and-caicos/parrot-cay/parrot-cay-dock-over-the-water",
+        "alt": "The dock reaching out over clear water",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/turks-and-caicos/parrot-cay/parrot-cay-building-on-the-beach",
+        "alt": "A house on the beach",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/turks-and-caicos/parrot-cay/parrot-cay-walking-the-beach",
+        "alt": "Walking the long beach",
+        "section": "experiences"
+      },
+      {
+        "id": "wildco/turks-and-caicos/parrot-cay/parrot-cay-swimmer-clear-water",
+        "alt": "Swimming in clear water",
+        "section": "experiences"
+      },
+      {
+        "id": "wildco/turks-and-caicos/parrot-cay/parrot-cay-the-sanctuary-pool",
+        "alt": "The pool at the Sanctuary",
+        "section": "pool"
+      },
+      {
+        "id": "wildco/turks-and-caicos/parrot-cay/parrot-cay-como-shambhala",
+        "alt": "The COMO Shambhala Retreat",
+        "section": "experiences"
+      }
+    ]
+  },
+  "como-castello-del-nero": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "wildco/italy/tuscany/como-castello-del-nero/como-castello-del-nero-pool-castle-trees",
+        "alt": "The pool below the castle and its trees",
+        "section": "pool"
+      },
+      {
+        "id": "wildco/italy/tuscany/como-castello-del-nero/como-castello-del-nero-estate-fields",
+        "alt": "The estate fields in Chianti",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/italy/tuscany/como-castello-del-nero/como-castello-del-nero-dining-room-chandelier",
+        "alt": "The dining room beneath its chandelier",
+        "section": "dining"
+      },
+      {
+        "id": "wildco/italy/tuscany/como-castello-del-nero/como-castello-del-nero-como-shambhala",
+        "alt": "The COMO Shambhala Retreat",
+        "section": "experiences"
+      }
+    ]
+  },
+  "the-brando-tetiaroa": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-11",
+        "alt": "The villas along the white sand point between reef and lagoon, from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-0",
+        "alt": "Tetiaroa atoll ringed by its lagoon from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-5",
+        "alt": "A paddleboard on the clear lagoon below the palms",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-6",
+        "alt": "Coral heads in the shallow lagoon from above",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-7",
+        "alt": "Standing in the turquoise water of the Queen's Bath beside a bleached tree",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-28",
+        "alt": "A villa's plunge pool and deck among the palms",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-32",
+        "alt": "The pool facing the lagoon through the palms",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/the-brando-tetiaroa/brand-24",
+        "alt": "Bob's Bar beneath its thatch on the sand",
+        "section": "dining"
+      }
+    ]
   }
 }

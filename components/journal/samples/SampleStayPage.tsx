@@ -260,7 +260,7 @@ export function SampleExpect({ v, cards, children }: { v: View; cards: { title: 
   ];
   if (v.expect) {
     // Picture cards (James, 24 Nov 2026): each experience and each feature is a photograph, its name and one line, in a
-    // sideways scroll like the rooms. No box, no fold. A card with no photograph filed says so.
+    // sideways scroll like the rooms. No box. The line folds under the name. A card with no photograph filed says so.
     const lead = (s.experiences.paras[0]?.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? "").trim();
     const row = (label: string, list: NonNullable<View["expect"]>["experiences"]) => list.length === 0 ? null : (
       <div className="mt-10 border-t-2 border-[color:var(--jw-stone)] pt-5">
@@ -269,10 +269,21 @@ export function SampleExpect({ v, cards, children }: { v: View; cards: { title: 
           {list.map((c) => (
             <li key={c.title} className="w-[70vw] max-w-[340px] shrink-0 snap-start">
               {c.photo
-                ? <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={c.photo.url} alt={c.photo.alt} fill sizes="(min-width:768px) 340px, 70vw" className="object-cover" /></figure>
+                ? <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={c.photo.url} alt={c.photo.alt} fill sizes="(min-width:768px) 340px, 70vw" className="object-cover" />
+                    {/* an AI picture says so on the picture: white lettering, no box (James, 28 Nov 2026) */}
+                    {c.photo.ai && <figcaption data-ai-picture className={`${T.label} absolute bottom-3 left-3 right-3 text-white [text-shadow:0_1px_6px_rgba(0,0,0,.55)]`}>Image coming soon · AI generated</figcaption>}
+                  </figure>
                 : <div data-image-missing={c.title} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Image coming soon</p></div>}
-              <h3 className="mt-4 font-display font-medium text-[22px] leading-tight text-graphite">{c.title}</h3>
-              {c.line && <p className={`${T.body} mt-2 text-stone-text`}>{c.line}</p>}
+              {/* the description folds under the name (James, 28 Nov 2026); the words stay in the page source */}
+              {c.line
+                ? <details className="group mt-4 border-b border-[color:var(--jw-border,#DCD7D0)] pb-3">
+                    <summary className="flex cursor-pointer list-none items-baseline justify-between gap-3 [&::-webkit-details-marker]:hidden">
+                      <h3 className="font-display font-medium text-[22px] leading-tight text-graphite">{c.title}</h3>
+                      <span aria-hidden className="font-mono text-[18px] leading-none text-stone-text transition-transform group-open:rotate-45 motion-reduce:transition-none">+</span>
+                    </summary>
+                    <p className={`${T.body} mt-2 text-stone-text`}>{c.line}</p>
+                  </details>
+                : <h3 className="mt-4 font-display font-medium text-[22px] leading-tight text-graphite">{c.title}</h3>}
             </li>
           ))}
         </ul>

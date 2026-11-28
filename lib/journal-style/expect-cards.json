@@ -1,5 +1,5 @@
 {
- "note": "What You Can Expect as picture cards (James, 24 Nov 2026). One entry per stay: experiences and features, each a name, one line and a photograph. Names and lines come only from the stay's own filed experiences and features text. photo is the last part of a filed photograph's address (as in photo-notes.json) or null; null prints the 'Image coming soon' panel so the missing photograph is seen. also is one closing line for things with no picture. A stay with no entry keeps the earlier layout.",
+ "note": "What You Can Expect as picture cards (James, 24 Nov 2026). One entry per stay: experiences and features, each a name, one line and a photograph. Names and lines come only from the stay's own filed experiences and features text. photo is the last part of a filed photograph's address (as in photo-notes.json) or null; null prints the 'Image coming soon' panel so the missing photograph is seen. also is one closing line for things with no picture. A stay with no entry keeps the earlier layout. ai (James, 28 Nov 2026): where a card has no photograph, an AI picture of the activity or setting, never of the property, may stand in; the card prints 'Image coming soon · AI generated' on it in white. A filed photograph always replaces it.",
  "aguas-claras": {
   "experiences": [
    {
@@ -102,12 +102,20 @@
    {
     "title": "Deep Sea Fishing",
     "line": "Offshore for game fish, at extra cost.",
-    "photo": null
+    "photo": null,
+    "ai": {
+     "id": "jwco/illustrations/stay-cards/indian-ocean-deep-sea-fishing",
+     "alt": "A sport fishing boat on open blue water off a low sandy island (AI generated picture)"
+    }
    },
    {
     "title": "Local Community Visits",
     "line": "Time with island residents.",
-    "photo": null
+    "photo": null,
+    "ai": {
+     "id": "jwco/illustrations/stay-cards/indian-ocean-island-village",
+     "alt": "Fishing dhows on the beach beside a palm thatched island village (AI generated picture)"
+    }
    }
   ],
   "features": [
@@ -138,7 +146,11 @@
    {
     "title": "Marine Conservation Projects",
     "line": "Inside a protected marine reserve.",
-    "photo": null
+    "photo": null,
+    "ai": {
+     "id": "jwco/illustrations/stay-cards/indian-ocean-sea-turtle-reef",
+     "alt": "A green sea turtle over a shallow reef and seagrass (AI generated picture)"
+    }
    }
   ]
  }

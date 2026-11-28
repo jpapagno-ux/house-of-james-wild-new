@@ -8715,57 +8715,49 @@
     "extra": []
   },
   "lion-sands": {
-    "describe": {
-      "ce289d7f4_7a7e962d3_67b4da19a458b2047e2bd54c_lion-sands": {
-        "alt": "The boma deck lit with lanterns and a fire at dusk at Lion Sands",
-        "section": "dining"
-      },
-      "ae53a68fb_bb7b63fcc_6833b696b37e3f9a4432c9bb_Akita_20Female_20Kruger": {
-        "alt": "A leopard resting on a branch in the Sabi Sand",
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/lion-sands/b4-1",
+        "alt": "A leopard resting in a tree",
         "section": "experiences"
       },
-      "a19e01159_46336d9b2_684827d2599f8a52c4468548_Lion_20Sands_20_River_20Lodge_3__20Luxury_20Suite_Twin_.": {
-        "alt": "A suite bedroom under a thatched roof at Lion Sands River Lodge",
+      {
+        "id": "jwco/stays/lion-sands/b4-2",
+        "alt": "A suite beneath its high thatch",
         "section": "rooms"
       },
-      "681249520_e60be0071_6833b6168ae6ec31a572a5e2_Lion_20Sands_Safari_4_Game_20Drive-3": {
-        "alt": "A male lion walking ahead of a game drive vehicle in golden dust at Lion Sands",
+      {
+        "id": "jwco/stays/lion-sands/b4-3",
+        "alt": "A lion walking ahead of a game drive at dawn",
         "section": "experiences"
       },
-      "597868105_86ad58e9e_6833b86790c60fba011752cf_Tinyeletei_20Treehouse_20_1_": {
-        "alt": "Two guests on a suite deck looking over the bush to the Sabie River at Lion Sands",
+      {
+        "id": "jwco/stays/lion-sands/b4-4",
+        "alt": "Looking out over the river bush from a deck",
         "section": "exterior"
       },
-      "9880cb4f3_e5bfb4e83_6833b651d24c86c11207d288_Lion_20Sands_Safari_4_Bush_20Walk-3": {
-        "alt": "A guided bush walk crossing the Sabie River at Lion Sands",
+      {
+        "id": "jwco/stays/lion-sands/b4-5",
+        "alt": "Walking the Sabie River bank",
         "section": "experiences"
       },
-      "966a95728_f2bc00c0f_67b37380e362896dfa08c232_andrew-liu-EunFGVJLPmQ-unsplash": {
-        "alt": "A white rhino and her calf in the grass at Lion Sands",
-        "section": "experiences"
-      },
-      "b378c4d12_02cdc59a7_684827dfba5a025b97ec003f_Lion_20Sands_River_Lodge_Facilities_Guest_20Dining_20Ar.": {
-        "alt": "The River Lodge pool and dining pavilion lit at dusk at Lion Sands",
+      {
+        "id": "jwco/stays/lion-sands/b4-7",
+        "alt": "A lodge and its pool lit at dusk",
         "section": "pool"
       },
-      "678f3c9d3_2e6110884_6833b5e28ae6ec31a5728604_IVORY_20LODGE_20GAME_20DRIVE_20BUSH_20STOP_20_1_": {
-        "alt": "A bush breakfast among the granite boulders beside a game drive vehicle at Lion Sands",
-        "section": "dining"
-      },
-      "654b10460_5f059b176_683457d03b1765fb446b403a_Lion_20Sands_20River_20Lodge_20Fire_20deck-1": {
-        "alt": "The sunken boma with its fire under the trees at night at Lion Sands",
-        "section": "dining"
-      },
-      "724c1f96b_41a8d97bf_6833b683207bd25151e1216d_Akita_20females_20cub_205": {
-        "alt": "A leopard cub on the rocks in the Sabi Sand",
+      {
+        "id": "jwco/stays/lion-sands/b4-8",
+        "alt": "Drinks among the boulders on a game drive",
         "section": "experiences"
       },
-      "6848271b4fafe5adcc668e9c_Lion%20Sands%20River%20Lodge%20Superior%20Luxury%20suite%20Room%20exterior%20(1)": {
-        "alt": "Guests on the deck of the Tinyeleti treehouse among the trees at Lion Sands",
-        "section": "exterior"
+      {
+        "id": "jwco/stays/lion-sands/b4-9",
+        "alt": "The fire pit lounge at night",
+        "section": "dining"
       }
-    },
-    "extra": []
+    ]
   },
   "lion-sands-ivory-lodge": {
     "describe": {
@@ -9160,49 +9152,54 @@
     ]
   },
   "londolozi-reserve": {
-    "describe": {
-      "681cbfa0b_d1752420d_682dcf2de25f02c9a0908c21_Londolozi__2018_Londolozi-Game-Reserve_-Private-Granite.": {
-        "alt": "The Granite Suites bar deck in the late sun above the Sand River, Londolozi",
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-0",
+        "alt": "The deck dining room above the river",
         "section": "dining"
       },
-      "4cedca427_465cee065_683f57ebc8ac68f06acb51dc_Londolozi-Varty-Camp-Exterior_20_1_": {
-        "alt": "Varty Camp in the canopy of the riverine forest, Londolozi",
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-1",
+        "alt": "A camp hidden in the riverine forest",
         "section": "exterior"
       },
-      "19f194a5f_877070f71_683f66f6cd0542c4fa1b8841_Londolozi-Private-Granite-Suite-PoolExteriorView_20_1_.": {
-        "alt": "A Granite Suite lounge open to its pool and the river, Londolozi",
-        "section": "pool"
-      },
-      "39ba130c1_e1f290e07_683f66f6d152ed7b9b2a36ba_Londolozi-Private-Granite-Suite-PoolDeck_20_1_": {
-        "alt": "A Granite Suite deck on the granite rocks, Londolozi",
-        "section": "exterior"
-      },
-      "3b33103f1_66aced96b_683f66f6a53520d30355c90d_Londolozi-Private-Granite-Suite-Mainroom_20_1_": {
-        "alt": "The Granite Suites main room under thatch and stone",
-        "section": "dining"
-      },
-      "df5a72e77_3e04e1114_683f598ca9efb65bff1744c3_Londolozi-Varty-Camp-Superior-Chalet-Room_20_1_": {
-        "alt": "A Varty Camp Superior Chalet bedroom with a window onto the bush",
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-2",
+        "alt": "A suite lounge opening to its pool and the bush",
         "section": "rooms"
       },
-      "2cfca10df_198af2b8e_683f598ca9efb65bff1744cd_Londolozi-Varty-Camp-Standard-Chalet-Pool_20_1_": {
-        "alt": "A Varty Camp chalet deck and plunge pool",
-        "section": "pool"
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-3",
+        "alt": "A suite deck beneath the thatch",
+        "section": "exterior"
       },
-      "f19fc5650_b33e4a4b1_683f5800e8d275cab4129570_Londolozi-Varty-Camp-Mainarea_20_1_": {
-        "alt": "The Varty Camp main deck under the old trees above the river",
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-5",
+        "alt": "The camp lounge with its stone pillars",
         "section": "dining"
       },
-      "82af470e8_1a4b9f7a5_683f57eb380f2d209b717883_Londolozi-Varty-Camp-River-Overlook_20_1_": {
-        "alt": "The Varty Camp river overlook under thatch above the Sand River",
-        "section": "exterior"
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-6",
+        "alt": "A suite bedroom with a window to the bush",
+        "section": "rooms"
       },
-      "ad7ad3bb1_30b0d02f0_683f52d3ee555fbcf5739797_Londolozi-Tree-Camp-View_20_1_": {
-        "alt": "Tree Camp raised in the trees above the riverine bush, Londolozi",
-        "section": "exterior"
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-7",
+        "alt": "A plunge pool on a suite deck",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-8",
+        "alt": "The lounge deck beneath a tree, looking over the river",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/londolozi-reserve/b4-9",
+        "alt": "A dining deck in the trees above the bush",
+        "section": "dining"
       }
-    },
-    "extra": []
+    ]
   },
   "londolozi-reserve-founders-camp": {
     "describe": {
@@ -9450,49 +9447,54 @@
     "extra": []
   },
   "lalibela-reserve": {
-    "describe": {
-      "3251b8987_a7c3251be_688fe8f7f86eae61565d1bb3_Lalibela_Inzolo_Aerial2": {
-        "alt": "A Lalibela suite and its pool from above in the bush",
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-0",
+        "alt": "A lodge pool in the bush from above",
         "section": "pool"
       },
-      "d63280581_7f8658f84_688feb2101fe67ebf4d5cd76_Lalibela_MarksCamp_Exterior": {
-        "alt": "The Mark's Camp deck and walkway lit at dusk, Lalibela",
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-1",
+        "alt": "The lodge deck and pool at dusk",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-2",
+        "alt": "Thatched suites and their pools in the bush from above",
         "section": "exterior"
       },
-      "06fd6fa6b_7a5db0146_688fefe9f67c40b7a3b598ff_Lalibela_TreeTops_Aerial": {
-        "alt": "Tree Tops Safari Lodge and its pool from above in the forest, Lalibela",
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-3",
+        "alt": "A lodge on the open grassland from the air",
         "section": "exterior"
       },
-      "b3b49ee94_2dba371db_688fec15b9efd80f80a9e240_Lalibela_MillsManor_Aerial": {
-        "alt": "Mills Manor and its gardens from above, Lalibela",
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-5",
+        "alt": "The camp in the valley from the air",
         "section": "exterior"
       },
-      "3f86c1fdf_8b52cacc6_688fe8fbc3a40ec8b92e424f_Lalibela_Inzolo_Aerial": {
-        "alt": "A Lalibela lodge in its green valley above a waterhole",
-        "section": "exterior"
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-6",
+        "alt": "The boma and fire pit facing the hills",
+        "section": "dining"
       },
-      "2f969f8de_5b053f155_688feb3373066eb8c9a9e3e9_Lalibela_MarksCamp_Exterior2": {
-        "alt": "The fire pit at Mark's Camp above the hills",
-        "section": "exterior"
-      },
-      "a43d2be8d_cb1e2aeaa_688feff2ffd5a1b246206432_Lalibela_TreeTops_Pool": {
-        "alt": "The Tree Tops pool deck in the sun, Lalibela",
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-7",
+        "alt": "A pool deck among the trees",
         "section": "pool"
       },
-      "8719d62cf_e4e189bdc_688fe9f9629a2784c13325be_Lalibela_Kichaka_Livingroom2": {
-        "alt": "The lounge and fireplace at Kichaka Lodge",
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-8",
+        "alt": "A lodge lounge with its stone fireplace",
         "section": "dining"
       },
-      "93b1f04c8_a1f9e6ba0_688fe90e5b562db6bb680638_Lalibela_Inzolo_Livingroom": {
-        "alt": "The Inzolo Lodge lounge",
+      {
+        "id": "jwco/stays/lalibela-reserve/b4-9",
+        "alt": "The main lounge beneath its thatched roof",
         "section": "dining"
-      },
-      "f1feed142_f9806b9c4_688fe8ffb26f26166bb2792c_Lalibela_Inzolo_Patio": {
-        "alt": "A suite deck at Inzolo Lodge above the valley",
-        "section": "exterior"
       }
-    },
-    "extra": []
+    ]
   },
   "lalibela-reserve-marks-camp": {
     "describe": {
@@ -9797,49 +9799,54 @@
     "extra": []
   },
   "tswalu-reserve": {
-    "describe": {
-      "da29b879e_b8e57bff0_67e2fb586fb457d27739577c_tswalu": {
-        "alt": "Loapi lit at dusk below the red Kalahari dunes, Tswalu",
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-1",
+        "alt": "Loapi's homesteads lit at dusk below the Korannaberg",
         "section": "exterior"
       },
-      "278cb0feb_33a5ad5db_68883d25f7d080537b1869bd_Loapi_20Lounge_20at_20Dusk_20-_20Andrew_20Morgan": {
-        "alt": "A Loapi lounge with glass walls onto the Kalahari",
-        "section": "rooms"
-      },
-      "325270122_32895f822_68883d234e7e5c66e342fb34_Loapi_20bedroom_202_20-_20Andrew_20Morgan": {
-        "alt": "A Loapi bedroom opening to the Kalahari",
-        "section": "rooms"
-      },
-      "f106ad525_152fa0e24_68883d30382be55d549a9548_Tswalu_20Kalahari_20-_20Loapi_20deck": {
-        "alt": "A Loapi deck and day bed facing the Korannaberg in the late sun",
-        "section": "exterior"
-      },
-      "9036ae6ff_7b2c1dc64_68883843e7bd92c984b44f02_Tswalu_Motse_Patio": {
-        "alt": "The shaded lounge at The Motse",
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-2",
+        "alt": "A homestead lounge looking out to the Kalahari",
         "section": "dining"
       },
-      "4285c4934_adc3640b2_688838434a395ce3ebabd100_Tswalu_Motse_Daybed": {
-        "alt": "An outdoor lounge at The Motse on the red sand",
-        "section": "exterior"
-      },
-      "338971afe_741225972_688838432ac356e47a556d3f_Tswalu_Motse_Pool": {
-        "alt": "The pool deck at The Motse above the Kalahari",
-        "section": "pool"
-      },
-      "bb0da11de_e0c313dbc_68883832cdbfec3e1e45a219_Tswalu_Motse_Suite": {
-        "alt": "A Motse suite bedroom",
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-3",
+        "alt": "A bedroom open to the Kalahari",
         "section": "rooms"
       },
-      "0b90d4c5c_a10995e49_6888384377fcbd5f339e451d_Tswalu_Motse_Walkway": {
-        "alt": "A walkway lit by lanterns at The Motse at dusk",
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-4",
+        "alt": "A shaded deck facing the red dunes and the mountains",
         "section": "exterior"
       },
-      "d0b042dd0_1893e5640_688836dac4bbad742f33ce64_Tswalu_20Kalahari_20-_20Tarkuni": {
-        "alt": "Tarkuni and its boma from above in the Kalahari",
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-5",
+        "alt": "A stone-walled terrace beneath the thatch",
         "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-6",
+        "alt": "A deck in the shade looking over the savanna",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-7",
+        "alt": "The pool deck at Tswalu",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-8",
+        "alt": "A suite bedroom beneath its canopy",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/tswalu-reserve/b4-9",
+        "alt": "The lantern-lit walkway at night",
+        "section": "dining"
       }
-    },
-    "extra": []
+    ]
   },
   "tswalu-reserve-motse": {
     "describe": {
@@ -10143,21 +10150,39 @@
     "extra": []
   },
   "jao-reserve": {
-    "describe": {
-      "hero": {
-        "alt": "Jacana Camp on its island across the water",
+    "describe": {},
+    "extra": [
+      {
+        "id": "f_auto,q_auto/jwco/safaris/botswana/jao-reserve/hero",
+        "alt": "Wildebeest crossing the water below the lodge",
         "section": "exterior"
       },
-      "g1": {
-        "alt": "Pelo island from above, Jao Reserve",
+      {
+        "id": "f_auto,q_auto/jwco/safaris/botswana/jao-reserve/g1",
+        "alt": "The lodge across the floodplain, wildebeest wading",
         "section": "exterior"
       },
-      "g3": {
-        "alt": "Wild dogs in the shallows, Jao Reserve",
+      {
+        "id": "f_auto,q_auto/jwco/safaris/botswana/jao-reserve/jao-camp/g1",
+        "alt": "A villa and its plunge pool beneath a woven dome",
+        "section": "exterior"
+      },
+      {
+        "id": "f_auto,q_auto/jwco/safaris/botswana/jao-reserve/pelo-camp/g1",
+        "alt": "The island of Jao in the Okavango from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "f_auto,q_auto/jwco/safaris/botswana/jao-reserve/jacana-camp/hero",
+        "alt": "The lodge among the trees above a lagoon",
+        "section": "exterior"
+      },
+      {
+        "id": "f_auto,q_auto/jwco/safaris/botswana/jao-reserve/tubu-tree-camp/g3",
+        "alt": "African wild dogs at the water's edge",
         "section": "experiences"
       }
-    },
-    "extra": []
+    ]
   },
   "madikwe": {
     "describe": {
@@ -13808,7 +13833,63 @@
         "section": "pool"
       }
     },
-    "extra": []
+    "extra": [
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-snorkelling",
+        "alt": "Snorkellers over the reef in clear turquoise water off Benguerra Island, Mozambique",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-scuba",
+        "alt": "A scuba diver beside a coral head on the reef off Benguerra Island, Mozambique",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-swimming-with-horses",
+        "alt": "A rider swimming a horse in the shallows off Benguerra Island, with dhows at anchor behind",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-dhow-cruise",
+        "alt": "A traditional dhow under sail in the bay off Benguerra Island, Mozambique",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-castaway-picnic",
+        "alt": "A castaway picnic table set on a sandbank beside a dhow, Bazaruto Archipelago, Mozambique",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-kayak",
+        "alt": "Two guests in a sea kayak on calm turquoise water off Benguerra Island, Mozambique",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-massage",
+        "alt": "A massage on a deck above the beach at Benguerra Island, Mozambique",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/exp-island-drive",
+        "alt": "A guide on a dune above an inland lake on Benguerra Island, Mozambique",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/feat-beach-walk",
+        "alt": "A couple walking a white sand spit into the turquoise sea at Benguerra Island, Mozambique",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/feat-beach-dining",
+        "alt": "Lantern lit dinner tables under the palms on the beach at dusk, Benguerra Island, Mozambique",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/benguerra-island-by-and-beyond/feat-wildchild",
+        "alt": "Two children with nets in the shallows at Benguerra Island, Mozambique",
+        "section": "experiences"
+      }
+    ]
   },
   "blue-safari-seychelles": {
     "describe": {
@@ -16928,6 +17009,2391 @@
         "id": "jwco/stays/great-plains/dhow-suite/pool-dusk",
         "alt": "The Dhow Suite and its pool lit at dusk",
         "section": "pool"
+      }
+    ]
+  },
+  "anantara-ubud-bali": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/anantara-ubud-bali/resort-pool-valley",
+        "alt": "Anantara Ubud and its pools above the rainforest valley",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/resort-air",
+        "alt": "Anantara Ubud from the air among the forest of Payangan",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/resort-facade",
+        "alt": "The resort rising from the rainforest beside the pool",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/forest-mist",
+        "alt": "Morning mist over the rainforest below the resort",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/mount-agung",
+        "alt": "Mount Agung at dusk from Anantara Ubud",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/deck-volcano",
+        "alt": "The lobby deck looking out to the volcanoes",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/deck-evening",
+        "alt": "The lobby deck in the evening light over the forest",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/pool-jungle",
+        "alt": "The Anantara Ubud pool terraces stepping down into the Payangan rainforest",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/pool-dusk",
+        "alt": "The pool at dusk under the forest canopy",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/heated-pool",
+        "alt": "The heated pool among the palms",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/pool-air",
+        "alt": "The family pool deck from above",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/villa-pool",
+        "alt": "A villa infinity pool above the rainforest",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/two-bedroom-villa-pool",
+        "alt": "The infinity pool of a Two Bedroom Forest View Pool Villa among the treetops",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/waterfall",
+        "alt": "A sacred waterfall on a signature Anantara journey",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/mount-abang",
+        "alt": "Rainforest on the Mount Abang exploration",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/dinner-pool",
+        "alt": "Dinner by candlelight beside the pool at dusk",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/sulang-bar",
+        "alt": "The Sulang bar terrace over the pool",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/amerta",
+        "alt": "Amerta restaurant open to the forest",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/forest-view-suite",
+        "alt": "A Forest View Suite bedroom with the rainforest beyond",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/forest-view-suite-balcony",
+        "alt": "The balcony of a Forest View Suite over the treetops",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/forest-view-suite-lounge",
+        "alt": "The living area of a Forest View Suite",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/payangan-suite",
+        "alt": "A Payangan Suite bedroom",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/wana-suite",
+        "alt": "A Wana Suite with twin beds and forest views",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/one-bedroom-villa",
+        "alt": "A One Bedroom Forest View Pool Villa bedroom",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/one-bedroom-villa-lounge",
+        "alt": "The living room of a One Bedroom Forest View Pool Villa opening to its pool",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/two-bedroom-villa",
+        "alt": "The living room of a Two Bedroom Forest View Pool Villa",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-ubud-bali/two-bedroom-villa-twin",
+        "alt": "The twin bedroom of a Two Bedroom Forest View Pool Villa",
+        "section": "rooms"
+      }
+    ]
+  },
+  "kaaba-luum-mexico": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-deck-air",
+        "alt": "A Kaaba Luum villa and its deck in the jungle canopy from above",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/palapa-air",
+        "alt": "A thatched palapa rising from the Tulum jungle",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/jungle-path",
+        "alt": "A path through the jungle at Kaaba Luum",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/woven-tunnel",
+        "alt": "A woven tunnel walkway into the jungle",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/nest",
+        "alt": "A woven nest lounge in the trees",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/jungle-lounge",
+        "alt": "A lounge tucked into the green of the jungle",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/palapa-dining",
+        "alt": "The palapa set for a long table in shafts of morning light",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/casita",
+        "alt": "The Casita and its plunge pool",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-tierra",
+        "alt": "Villa Tierra, stone and timber closest to the jungle floor",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-agua",
+        "alt": "Villa Agua, soft light and calm textures",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-aire",
+        "alt": "Villa Aire, with the canopy at eye level",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-fuego",
+        "alt": "Villa Fuego, the warm villa where groups gather",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-lounge",
+        "alt": "A villa lounge with its glass walls open to the jungle",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-lounge-pool",
+        "alt": "A villa lounge looking out to the trees",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/kaaba-luum-mexico/villa-bedroom-view",
+        "alt": "A villa room opening to the jungle",
+        "section": "rooms"
+      }
+    ]
+  },
+  "villa-bokeh": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/villa-bokeh/estate-pond",
+        "alt": "Villa Bokéh reflected in its garden pond beneath the cypresses",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/estate-dusk",
+        "alt": "Villa Bokéh lit at dusk across the still water",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/volcano-gardens",
+        "alt": "Volcán de Agua rising over the gardens of Villa Bokéh",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/gardens",
+        "alt": "The house above its gardens of lilies and cypress",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/pond-garden",
+        "alt": "A garden pond among the palms and flowers",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/courtyard",
+        "alt": "The courtyard fountain before the house",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/picnic",
+        "alt": "A picnic under a canopy on the lawn",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/anil-deluxe",
+        "alt": "Añil, a Deluxe room",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/deluxe-room",
+        "alt": "A Deluxe room with its outdoor patio",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/junior-suite",
+        "alt": "A Junior Suite bedroom",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/terrace-firepit",
+        "alt": "A suite terrace with its firepit",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/balcony",
+        "alt": "A suite balcony over the gardens",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/suite-garden",
+        "alt": "A suite opening to the garden",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/villa-bokeh/suite-bath",
+        "alt": "A suite bathroom with a free standing tub",
+        "section": "rooms"
+      }
+    ]
+  },
+  "nomade-temple-madrid": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/nomade-temple-madrid/terrace-plunge-pool",
+        "alt": "A rooftop terrace with its plunge pool above Gran Vía",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/terrace-daybed",
+        "alt": "A rooftop terrace daybed among the rooftops of Madrid",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/balcony-gran-via",
+        "alt": "A balcony looking out to the historic façades of Gran Vía",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/room-balcony",
+        "alt": "A room with its doors open to the balcony",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/room-gold",
+        "alt": "A room in warm gold tones",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/room-lounge",
+        "alt": "A room with its sitting area under tall windows",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/suite-lounge",
+        "alt": "A suite lounge in deep blue and red",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/room-bed",
+        "alt": "A bed dressed in Nômade textiles",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/nomade-temple-madrid/suite",
+        "alt": "A suite seen from its lounge",
+        "section": "rooms"
+      }
+    ]
+  },
+  "singita-kwitonda": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/singita-kwitonda/volcanoes",
+        "alt": "The Virunga volcanoes above the green fields beside Singita Kwitonda",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/lodge-sunset",
+        "alt": "The lodge terrace at sunset beneath the volcanoes",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/volcano-fields",
+        "alt": "A volcano rising over the farmland on the park edge",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/hills",
+        "alt": "The terraced hills of Volcanoes National Park",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/forest-mist",
+        "alt": "Mist over the forest of Volcanoes National Park",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/suite-exterior",
+        "alt": "A Kwitonda suite in volcanic stone among the gardens",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/lounge-view",
+        "alt": "The main lounge looking out to the volcano and the pool",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/gorilla",
+        "alt": "A mountain gorilla feeding in the forest",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/gorilla-young",
+        "alt": "A young gorilla in the green of the forest",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/gorilla-vines",
+        "alt": "A gorilla climbing among the bamboo",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/golden-monkey",
+        "alt": "A golden monkey in the grass",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/golden-monkeys-guests",
+        "alt": "Guests watching golden monkeys at the forest edge",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/yoga",
+        "alt": "Yoga facing the volcanoes",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/tree-planting",
+        "alt": "Planting trees at the Akarabo Nursery",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/fossey-campus",
+        "alt": "The Ellen DeGeneres Campus of the Dian Fossey Gorilla Fund",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/cycling",
+        "alt": "Bicycles ready outside a suite",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/suite-view",
+        "alt": "A guest reading in a suite looking out to the volcano",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/suite-lounge-view",
+        "alt": "A suite lounge with its window to the fields and volcanoes",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/suite-bedroom",
+        "alt": "A suite bedroom with its window seat and forest view",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/suite-bath",
+        "alt": "A suite bath before the window and the forest",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/singita-kwitonda/suite-fireplace",
+        "alt": "A suite lounge with its stone fireplace",
+        "section": "rooms"
+      }
+    ]
+  },
+  "singita-elela": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/singita-elela/elephants-air",
+        "alt": "Elephants crossing the floodplain from above, Okavango Delta",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-elela/channel",
+        "alt": "A channel of the Okavango Delta under an evening sky",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-elela/drive-palms",
+        "alt": "A game drive above a channel lined with palms",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-elela/palms-stars",
+        "alt": "Palms beneath the Milky Way in the Okavango Delta",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-elela/tree-stars",
+        "alt": "A lone tree under the stars of the Delta",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/singita-elela/leopard",
+        "alt": "A male leopard in the Okavango Delta",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-elela/guide",
+        "alt": "A guide reading the bush at first light",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-elela/baobab",
+        "alt": "Looking up into a baobab in the Delta",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/singita-elela/frog",
+        "alt": "A painted reed frog on a stem",
+        "section": "experiences"
+      }
+    ]
+  },
+  "ayana-komodo": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/indonesia/ayana-komodo/hero",
+        "alt": "AYANA Komodo above the bay and its long jetty",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/indonesia/ayana-komodo/room",
+        "alt": "A sea view room looking out over the bay",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/indonesia/ayana-komodo/lako-dia",
+        "alt": "AYANA Lako Di'a, the resort's phinisi, under sail",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/indonesia/ayana-komodo/dining",
+        "alt": "Dinner set by the jetty at sunset",
+        "section": "dining"
+      }
+    ]
+  },
+  "amanoi": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/vietnam/amanoi/hero",
+        "alt": "A catamaran on Vinh Hy Bay below Amanoi",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/vietnam/amanoi/ocean-pool-villa",
+        "alt": "A villa deck above the bay",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/vietnam/amanoi/beach-club",
+        "alt": "The dining pavilion open to the bay",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/vietnam/amanoi/wellness",
+        "alt": "The yoga pavilion over the lake",
+        "section": "experiences"
+      }
+    ]
+  },
+  "anantara-hua-hin": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/anantara-hua-hin/b3-0",
+        "alt": "Anantara Hua Hin among the palms on the Gulf of Thailand at dusk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/anantara-hua-hin/b3-2",
+        "alt": "A garden terrace among the palms",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-hua-hin/b3-3",
+        "alt": "A room opening onto its garden terrace",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/anantara-hua-hin/b3-4",
+        "alt": "The lagoon pool among the gardens",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-hua-hin/b3-5",
+        "alt": "Thai pavilions above the lagoon pool",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/anantara-hua-hin/b3-6",
+        "alt": "Breakfast on a terrace facing the sea",
+        "section": "dining"
+      }
+    ]
+  },
+  "armendaris-ted-turner-reserve": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "q_auto:good/f_jpg/gatherings/armendaris-ted-turner-reserve/fra-cristobal-range-armendaris",
+        "alt": "The Fra Cristobal range and ocotillo on Armendaris",
+        "section": "exterior"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/armendaris-ted-turner-reserve/desert-sunset-armendaris",
+        "alt": "Sunset over the desert",
+        "section": "exterior"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/armendaris-ted-turner-reserve/oryx-armendaris",
+        "alt": "Oryx on the reserve",
+        "section": "experiences"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/armendaris-ted-turner-reserve/utv-tour-armendaris",
+        "alt": "A UTV on a desert track",
+        "section": "experiences"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/armendaris-ted-turner-reserve/desert-bighorn-armendaris",
+        "alt": "Desert bighorn on a ridge",
+        "section": "experiences"
+      }
+    ]
+  },
+  "como-maalifushi": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/maldives/como-maalifushi/hero",
+        "alt": "COMO Maalifushi's water villas from above",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/como-maalifushi/water-villa",
+        "alt": "Sunset from a water villa deck",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/como-maalifushi/maalifushi-water-villa",
+        "alt": "A water villa and its pool over the lagoon",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/como-maalifushi/beach-villa",
+        "alt": "A beach villa open to the sand",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/maldives/como-maalifushi/beach-suite",
+        "alt": "A beach suite",
+        "section": "rooms"
+      }
+    ]
+  },
+  "canvas-and-orchids-retreat": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "wildco/cambodia/canvas-and-orchids-retreat/floating-tent-tatai-river",
+        "alt": "Floating tents on the Tatai River in the morning mist",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/cambodia/canvas-and-orchids-retreat/tatai-river-mangroves",
+        "alt": "A boat trip up the Tatai River",
+        "section": "experiences"
+      },
+      {
+        "id": "wildco/cambodia/canvas-and-orchids-retreat/restaurant",
+        "alt": "The camp restaurant at dusk",
+        "section": "dining"
+      },
+      {
+        "id": "wildco/cambodia/canvas-and-orchids-retreat/island-family-tent",
+        "alt": "A family tent among the palms",
+        "section": "exterior"
+      },
+      {
+        "id": "wildco/cambodia/canvas-and-orchids-retreat/island-double-tent",
+        "alt": "A tent on the sand in the morning light",
+        "section": "exterior"
+      }
+    ]
+  },
+  "cape-weligama": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/sri-lanka/cape-weligama/hero",
+        "alt": "The headland of Cape Weligama above the Indian Ocean",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/sri-lanka/cape-weligama/premier-villa",
+        "alt": "A villa bedroom",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/sri-lanka/cape-weligama/pool-pavilion",
+        "alt": "A villa pool running out toward the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/sri-lanka/cape-weligama/lookout",
+        "alt": "Sunset over the surf below the cape",
+        "section": "exterior"
+      }
+    ]
+  },
+  "capella-ubud": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/capella-ubud/b3-0",
+        "alt": "Tents and their pools in the Keliki rainforest from above",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/capella-ubud/b3-1",
+        "alt": "A tent's private pool in the jungle",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/capella-ubud/b3-2",
+        "alt": "Breakfast by a tent pool above the valley",
+        "section": "dining"
+      }
+    ]
+  },
+  "cardamom-tented-camp": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/cardamom-tented-camp/b3-0",
+        "alt": "A safari tent above the river meadow, with its boardwalk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/cardamom-tented-camp/b3-1",
+        "alt": "The camp lit at night beneath the forest",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/cardamom-tented-camp/b3-3",
+        "alt": "Inside a safari tent",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/cardamom-tented-camp/b3-4",
+        "alt": "The boardwalk to the tents beneath the forest",
+        "section": "exterior"
+      }
+    ]
+  },
+  "ceylon-tea-trails": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/sri-lanka/ceylon-tea-trails/hero",
+        "alt": "Tea fields at sunrise in the hill country",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/sri-lanka/ceylon-tea-trails/estate",
+        "alt": "A bungalow pool above Castlereagh Lake",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/sri-lanka/ceylon-tea-trails/norwood-suite",
+        "alt": "Inside a planter's bungalow",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/sri-lanka/ceylon-tea-trails/dunkeld-pool",
+        "alt": "A hot tub looking over the lake and the hills",
+        "section": "pool"
+      }
+    ]
+  },
+  "cheval-blanc-randheli": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/maldives/cheval-blanc-randheli/hero-water-villa",
+        "alt": "Cheval Blanc Randheli from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/cheval-blanc-randheli/water-villa",
+        "alt": "Water villas from the island's edge",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/cheval-blanc-randheli/lagoon-villa",
+        "alt": "The island and its water villas at sunset",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/cheval-blanc-randheli/lagoon-villa-2",
+        "alt": "A water villa and its pool from above",
+        "section": "exterior"
+      }
+    ]
+  },
+  "conrad-bora-bora-nui": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/conrad-bora-bora-nui/hero",
+        "alt": "Conrad Bora Bora Nui's overwater villas from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/conrad-bora-bora-nui/g1",
+        "alt": "An overwater villa at dusk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/conrad-bora-bora-nui/g2",
+        "alt": "The bar open to the lagoon",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/conrad-bora-bora-nui/g3",
+        "alt": "The resort's white sand beach",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/conrad-bora-bora-nui/g4",
+        "alt": "A villa hot tub looking over the lagoon",
+        "section": "pool"
+      }
+    ]
+  },
+  "gili-lankanfushi": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/maldives/gili-lankanfushi/hero-private-reserve",
+        "alt": "Gili Lankanfushi's overwater villas from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/gili-lankanfushi/crusoe-residence",
+        "alt": "An overwater villa on the lagoon",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/gili-lankanfushi/crusoe-villas",
+        "alt": "Villas over the turquoise lagoon",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/gili-lankanfushi/private-reserve-aerial",
+        "alt": "Overwater villas and their decks on the lagoon",
+        "section": "exterior"
+      }
+    ]
+  },
+  "intercontinental-tahiti-resort-spa": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/intercontinental-tahiti-resort-spa/hero",
+        "alt": "The pools and gardens at the lagoon edge",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/intercontinental-tahiti-resort-spa/g1",
+        "alt": "The resort and its lagoonarium from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/intercontinental-tahiti-resort-spa/g2",
+        "alt": "Overwater bungalows from above",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/intercontinental-tahiti-resort-spa/g3",
+        "alt": "Overwater bungalows looking toward Moorea",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/intercontinental-tahiti-resort-spa/g4",
+        "alt": "The resort's lagoon and motu from above",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/intercontinental-tahiti-resort-spa/g5",
+        "alt": "A room opening to the lagoon",
+        "section": "rooms"
+      }
+    ]
+  },
+  "joali-being": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/maldives/joali-being/hero",
+        "alt": "The overwater pavilion at sunset",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/joali-being/ocean-pool-villa",
+        "alt": "An ocean villa deck and pool",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/maldives/joali-being/beach-residence",
+        "alt": "A pool on the beach under the palms",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/maldives/joali-being/sound-path",
+        "alt": "Sound therapy in the island's forest",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/maldives/joali-being/mojo",
+        "alt": "Lunch with friends at MOJO",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/maldives/joali-being/bkidult",
+        "alt": "Pavilions in the island's forest from above",
+        "section": "exterior"
+      }
+    ]
+  },
+  "ladder-ted-turner-reserve": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "q_auto:good/f_jpg/gatherings/ladder-ted-turner-reserve/ladder-vista",
+        "alt": "A lone tree on Ladder Ranch at sunset",
+        "section": "exterior"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/ladder-ted-turner-reserve/country-house-exterior-ladder",
+        "alt": "The Country House",
+        "section": "exterior"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/ladder-ted-turner-reserve/bison-ladder",
+        "alt": "Bison below the mountains",
+        "section": "experiences"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/ladder-ted-turner-reserve/slot-canyon-ladder",
+        "alt": "Looking up from a slot canyon",
+        "section": "experiences"
+      },
+      {
+        "id": "q_auto:good/f_jpg/gatherings/ladder-ted-turner-reserve/mexican-wolf-ladder",
+        "alt": "A Mexican wolf on the ranch",
+        "section": "experiences"
+      }
+    ]
+  },
+  "mt-isthmus-villa": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/new-zealand/mt-isthmus/hero",
+        "alt": "Mt Isthmus Villa in the tussock below the peaks",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/new-zealand/mt-isthmus/aurora",
+        "alt": "The villa under the aurora australis",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/new-zealand/mt-isthmus/villa",
+        "alt": "The villa in the tussock above the lake",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/new-zealand/mt-isthmus/bedroom",
+        "alt": "A bedroom looking out to the hills",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/new-zealand/mt-isthmus/lakes",
+        "alt": "Snow on the mountains above the lake",
+        "section": "exterior"
+      }
+    ]
+  },
+  "nayara-alto-atacama": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/nayara-alto-atacama/b3-0",
+        "alt": "Nayara Alto Atacama beneath the red cliffs",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/nayara-alto-atacama/b3-1",
+        "alt": "A terrace looking to the cliffs",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/nayara-alto-atacama/b3-2",
+        "alt": "A room's terrace among the desert gardens",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/nayara-alto-atacama/b3-3",
+        "alt": "A room opening onto its terrace",
+        "section": "rooms"
+      }
+    ]
+  },
+  "niyama-private-islands-maldives": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/niyama-private-islands-maldives/b3-0",
+        "alt": "Niyama's overwater villas from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/niyama/ocean-pool-pavilion",
+        "alt": "Over Water Pool Villas on the lagoon",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/maldives/niyama/ocean-pool-pavilion-living",
+        "alt": "A villa lounge opening to its pool",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/maldives/niyama/ocean-pool-pavilion-bedroom",
+        "alt": "A villa bedroom facing the lagoon",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/maldives/niyama/two-bedroom-beach-pool-pavilion",
+        "alt": "A beach pool villa among the palms",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/maldives/niyama/hero-pavilions-aerial",
+        "alt": "The over water villas beyond the beach",
+        "section": "exterior"
+      }
+    ]
+  },
+  "one-only-reethi-rah": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/maldives/one-only-reethi-rah/hero",
+        "alt": "A beach villa and its pool from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/maldives/one-only-reethi-rah/beach-villa-with-pool",
+        "alt": "A villa bedroom open to its pool",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/maldives/one-only-reethi-rah/beach-villa",
+        "alt": "A beach villa open to the sand",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/maldives/one-only-reethi-rah/two-villa-residence",
+        "alt": "A pool among the palms facing the sea",
+        "section": "pool"
+      }
+    ]
+  },
+  "paroa-bay": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/new-zealand/paroa-bay/hero",
+        "alt": "The villa's infinity pool over the Bay of Islands",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/new-zealand/paroa-bay/villa",
+        "alt": "Tarāpunga Villa above its inlet",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/new-zealand/paroa-bay/pool-view",
+        "alt": "The pool deck looking out over the bay",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/new-zealand/paroa-bay/vineyard",
+        "alt": "The estate vineyard from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/new-zealand/paroa-bay/hole-in-the-rock",
+        "alt": "Islands off the coast in the Bay of Islands",
+        "section": "experiences"
+      }
+    ]
+  },
+  "paws-up-resort": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/paws-up-resort/b3-0",
+        "alt": "A cabin among the pines",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/paws-up-resort/b3-2",
+        "alt": "A home in the snowy forest",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/paws-up-resort/b3-3",
+        "alt": "Inside a safari tent",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/paws-up-resort/b3-4",
+        "alt": "A deck in the pines",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/paws-up-resort/b3-5",
+        "alt": "The lounge of a ranch home",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/paws-up-resort/b3-6",
+        "alt": "The ranch's meadows and forest from the air",
+        "section": "exterior"
+      }
+    ]
+  },
+  "pearl-resort-le-bora-bora": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/pearl-resort-le-bora-bora/b3-0",
+        "alt": "Motu Tevairoa and its overwater bungalows facing Mount Otemanu",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/pearl-resort-le-bora-bora/b3-1",
+        "alt": "An overwater bungalow at dusk below the peaks",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/pearl-resort-le-bora-bora/b3-2",
+        "alt": "Villas among the palms beside the beach",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/pearl-resort-le-bora-bora/b3-3",
+        "alt": "An overwater suite on the lagoon",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/pearl-resort-le-bora-bora/b3-4",
+        "alt": "A villa bedroom open to its pool",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/pearl-resort-le-bora-bora/b3-5",
+        "alt": "An overwater pool facing Mount Otemanu",
+        "section": "pool"
+      }
+    ]
+  },
+  "phulay-bay-ritz-carlton-reserve": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/thailand/phulay-bay/hero",
+        "alt": "The infinity pool facing the islands offshore",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/thailand/phulay-bay/villa",
+        "alt": "A villa bedroom",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/thailand/phulay-bay/spa",
+        "alt": "A spa pavilion open to the garden",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/thailand/phulay-bay/hong-island",
+        "alt": "An island offshore from the air",
+        "section": "experiences"
+      }
+    ]
+  },
+  "pu-u-hoko-ranch": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/pu-u-hoko-ranch/b3-0",
+        "alt": "The ranch lodge and its pool from above",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/pu-u-hoko-ranch/b3-1",
+        "alt": "The ranch from the air above the sea",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/pu-u-hoko-ranch/b3-2",
+        "alt": "The lodge veranda",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/pu-u-hoko-ranch/b3-3",
+        "alt": "A cottage bedroom",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/pu-u-hoko-ranch/b3-4",
+        "alt": "A dining nook with windows to the garden",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/pu-u-hoko-ranch/b3-5",
+        "alt": "A daybed by the window",
+        "section": "rooms"
+      }
+    ]
+  },
+  "six-senses-con-dao": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/six-senses-con-dao/b3-0",
+        "alt": "A villa above the beach at dusk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/six-senses-con-dao/b3-1",
+        "alt": "The dining room open to the sea",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/six-senses-con-dao/b3-2",
+        "alt": "A villa lounge",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/six-senses-con-dao/b3-3",
+        "alt": "A villa pool deck under the palms",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/six-senses-con-dao/b3-4",
+        "alt": "A villa bedroom open to the beach",
+        "section": "rooms"
+      }
+    ]
+  },
+  "six-senses-kanuhura": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/six-senses-kanuhura/b3-0",
+        "alt": "Kanuhura from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/six-senses-kanuhura/b3-1",
+        "alt": "A villa living room facing the sea",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/six-senses-kanuhura/b3-2",
+        "alt": "A beach pavilion",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/six-senses-kanuhura/b3-4",
+        "alt": "A residence living room facing the beach",
+        "section": "rooms"
+      }
+    ]
+  },
+  "six-senses-ninh-van-bay": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/six-senses-ninh-van-bay/b3-0",
+        "alt": "Villas among the boulders on Ninh Van Bay",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/six-senses-ninh-van-bay/b3-1",
+        "alt": "A hilltop pool villa above the bay",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/six-senses-ninh-van-bay/b3-2",
+        "alt": "A villa bedroom open to the sea",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/six-senses-ninh-van-bay/b3-3",
+        "alt": "A villa lounge facing the water",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/six-senses-ninh-van-bay/b3-4",
+        "alt": "A pool villa in the forest from above",
+        "section": "exterior"
+      }
+    ]
+  },
+  "trisara": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/thailand/trisara/hero",
+        "alt": "A villa pool above the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/thailand/trisara/ocean-front-pool-villa",
+        "alt": "Trisara's secluded beach from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/thailand/trisara/residence",
+        "alt": "A pool pavilion facing the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/thailand/trisara/pool",
+        "alt": "The main pool among the palms",
+        "section": "pool"
+      }
+    ]
+  },
+  "ulum-moab": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "gatherings/ulum-moab/ulum-moab-tent-01",
+        "alt": "A suite with its window to the desert",
+        "section": "rooms"
+      },
+      {
+        "id": "gatherings/ulum-moab/ulum-moab-tent-02",
+        "alt": "A suite on its deck among the sandstone",
+        "section": "exterior"
+      },
+      {
+        "id": "gatherings/ulum-moab/ulum-moab-11",
+        "alt": "The pool and lounge at dusk",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/ulum-moab/b3-4",
+        "alt": "A suite bedside",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/ulum-moab/b3-5",
+        "alt": "Inside a suite",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/ulum-moab/b3-6",
+        "alt": "A suite at sunset over the desert",
+        "section": "exterior"
+      }
+    ]
+  },
+  "zannier-phum-baitang": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/cambodia/zannier-phum-baitang/hero",
+        "alt": "Palms reflected in the rice fields at sunrise",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/cambodia/zannier-phum-baitang/pool-villa",
+        "alt": "A Pool Villa and its pool",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/cambodia/zannier-phum-baitang/terrace-villa",
+        "alt": "Terrace Villas among the gardens",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/cambodia/zannier-phum-baitang/angkor",
+        "alt": "A horse grazing before Angkor Wat at sunrise",
+        "section": "experiences"
+      }
+    ]
+  },
+  "six-senses-krabey-island": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/six-senses-krabey-island/b3-0",
+        "alt": "A pool villa in the island forest",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/six-senses-krabey-island/b3-1",
+        "alt": "A sun deck over the sea",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/six-senses-krabey-island/b3-2",
+        "alt": "A deck on the island's rocks",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/six-senses-krabey-island/b3-3",
+        "alt": "A villa pool deck above the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/six-senses-krabey-island/b3-4",
+        "alt": "A villa open to its pool and the sea",
+        "section": "rooms"
+      }
+    ]
+  },
+  "baymanhi-exuma": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/baymanhi-exuma/brand-33",
+        "alt": "Baymahni and its pool on the peninsula from the air, Stocking Island",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/baymanhi-exuma/brand-40",
+        "alt": "White sand and clear water along the beach",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/baymanhi-exuma/brand-39",
+        "alt": "A bungalow among the palms",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/baymanhi-exuma/brand-38",
+        "alt": "A sea turtle in the clear water off Exuma",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/baymanhi-exuma/brand-37",
+        "alt": "The pool on the point from above",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/baymanhi-exuma/brand-34",
+        "alt": "A bungalow bedroom open to the sea",
+        "section": "rooms"
+      }
+    ]
+  },
+  "panorama-glass-lodge": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-17",
+        "alt": "A glass lodge beneath the northern lights",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-13",
+        "alt": "A lodge and its hot tub on the grass at sunset",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-38",
+        "alt": "A glass lodge under the Milky Way",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-15",
+        "alt": "A glass bedroom looking out over the river valley",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-22",
+        "alt": "The lodges scattered across the green valley from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-9",
+        "alt": "A hot tub in the snow at sunrise",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-44",
+        "alt": "A lodge lit beneath the aurora",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-41",
+        "alt": "The glass roof above the snowy plain",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-10",
+        "alt": "A lodge at sunset on the open land",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-25",
+        "alt": "A bed beneath the glass roof facing the river",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/panorama-glass-lodge/brand-18",
+        "alt": "A window seat facing the sunset over the water",
+        "section": "rooms"
+      }
+    ]
+  },
+  "plataran-borobudur": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-5",
+        "alt": "Dinner set on the terrace facing the volcanoes at sunrise",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-32",
+        "alt": "Mist over the forest and Borobudur at dawn",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-0",
+        "alt": "Borobudur on the skyline at first light",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-3",
+        "alt": "A villa and its private pool",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-14",
+        "alt": "A villa pool among the trees",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-8",
+        "alt": "Riding through the rice fields below the hills",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-2",
+        "alt": "A joglo pavilion looking out over the valley",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-9",
+        "alt": "The terrace lit at night with Borobudur beyond",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-17",
+        "alt": "A Javanese house in the garden",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-22",
+        "alt": "A joglo pavilion for dining",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-31",
+        "alt": "A horse cart on the lane through the palms",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-23",
+        "alt": "The main pool on the lawn",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/plataran-borobudur/brand-13",
+        "alt": "A villa bedroom under its canopy",
+        "section": "rooms"
+      }
+    ]
+  },
+  "under-canvas-grand-canyon": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-9",
+        "alt": "Sunrise over the Grand Canyon from the rim",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-0",
+        "alt": "The tents among the juniper and sage beneath a stormy sky",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-4",
+        "alt": "A tent lit beneath the Milky Way",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-5",
+        "alt": "Tents beneath a rainbow at dusk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-27",
+        "alt": "The Colorado River deep in the Grand Canyon",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-1",
+        "alt": "The lounge tents and fire pits under string lights",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-2",
+        "alt": "A safari tent in the early sun",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-16",
+        "alt": "A suite tent with its shaded deck",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-36",
+        "alt": "The lobby tents at the edge of the forest",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-30",
+        "alt": "S'mores by the campfire",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-14",
+        "alt": "Long tables in the dining tent",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/under-canvas-grand-canyon/brand-3",
+        "alt": "Inside a tent, its window to the desert",
+        "section": "rooms"
+      }
+    ]
+  },
+  "uxua-casa-hotel-spa": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-13",
+        "alt": "A fisherman's house behind bougainvillea in Trancoso",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-4",
+        "alt": "A blue casa and its garden table",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-2",
+        "alt": "The treehouse veranda in the canopy",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-11",
+        "alt": "A garden veranda among the plants",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-7",
+        "alt": "A bedroom opening onto the pool",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-14",
+        "alt": "Koi in a garden pool",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-12",
+        "alt": "A casa sitting room in bright colours",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/uxua-casa-hotel-spa/brand-9",
+        "alt": "A sitting room opening to the garden",
+        "section": "rooms"
+      }
+    ]
+  },
+  "ion-adventure-hotel": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/ion-adventure-hotel/brand-25",
+        "alt": "ION Adventure Hotel on its stilts above the lava field, Icelandic horses grazing",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/ion-adventure-hotel/brand-24",
+        "alt": "The hotel in deep snow from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/ion-adventure-hotel/brand-0",
+        "alt": "The geothermal pool beneath the hotel, snow on the hills beyond",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/ion-adventure-hotel/brand-2",
+        "alt": "Snowmobiles below a snowy peak",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/ion-adventure-hotel/brand-1",
+        "alt": "Exploring a lava cave",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/ion-adventure-hotel/brand-3",
+        "alt": "Snorkelling the clear water of Silfra",
+        "section": "experiences"
+      }
+    ]
+  },
+  "shinta-mani-wild": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-14",
+        "alt": "The river and waterfalls running through the camp from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-5",
+        "alt": "A tent above the rapids in the forest",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-17",
+        "alt": "A thatched deck beside the waterfall",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-16",
+        "alt": "The pool in the forest canopy from above",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-1",
+        "alt": "A lookout platform above the rainforest",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-2",
+        "alt": "A boat drawn up on a river beach",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-13",
+        "alt": "A daybed on a deck over the falls",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-4",
+        "alt": "A tent deck with its bath facing the forest",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-10",
+        "alt": "A massage on a deck above the river",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/shinta-mani-wild/brand-15",
+        "alt": "The bar deck in the trees",
+        "section": "dining"
+      }
+    ]
+  },
+  "alma-vista": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/alma-vista/pool-from-above",
+        "alt": "A pool deck above the vineyards and hills",
+        "section": "pool"
+      },
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/alma-vista/villa-pool-landscape",
+        "alt": "The pool looking out over the Goriška Brda hills",
+        "section": "pool"
+      },
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/alma-vista/bedroom",
+        "alt": "A room with its window to the vines",
+        "section": "rooms"
+      },
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/alma-vista/table-under-tree",
+        "alt": "A table set in the garden shade",
+        "section": "dining"
+      }
+    ]
+  },
+  "breac-house": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "c_limit,w_2560/q_auto:good/f_jpg/jwco/stays/europe/breac-house/hero",
+        "alt": "Breac.House on the headland above the sea, the hills of Donegal beyond",
+        "section": "exterior"
+      },
+      {
+        "id": "c_limit,w_2560/q_auto:good/f_jpg/jwco/stays/europe/breac-house/house",
+        "alt": "The house among the trees and grass",
+        "section": "exterior"
+      },
+      {
+        "id": "c_limit,w_2560/q_auto:good/f_jpg/jwco/stays/europe/breac-house/balcony",
+        "alt": "The house in the wildflowers above the bay",
+        "section": "exterior"
+      }
+    ]
+  },
+  "canaves-oia-epitome": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/greece/canaves-oia-epitome/hero",
+        "alt": "A suite pool facing the caldera",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/greece/canaves-oia-epitome/honeymoon-suite",
+        "alt": "A couple at the infinity edge at sunset over the Aegean",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/greece/canaves-oia-epitome/suite",
+        "alt": "Canaves Oia Epitome on the cliff above the sea",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/greece/canaves-oia-epitome/sunset-lounge",
+        "alt": "An arched terrace opening to the sea",
+        "section": "pool"
+      }
+    ]
+  },
+  "cap-rocat": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/spain/cap-rocat/hero",
+        "alt": "A terrace looking across the Bay of Palma to the mountains",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/spain/cap-rocat/sentinel-room-at-sunset",
+        "alt": "A cliff suite and its pool at sunset over the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/spain/cap-rocat/doble-fortaleza-room",
+        "alt": "A room in the old fortress",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/spain/cap-rocat/suite-el-cabo-terrace",
+        "alt": "A plunge pool in the stone",
+        "section": "pool"
+      }
+    ]
+  },
+  "euphoria-retreat": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/greece/euphoria-retreat/hero",
+        "alt": "Swimming in the pool facing the mountains",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/greece/euphoria-retreat/spa",
+        "alt": "Dinner by candlelight",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/greece/euphoria-retreat/byzantium-grand-suite",
+        "alt": "Daybeds on a terrace among the cypresses",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/greece/euphoria-retreat/location",
+        "alt": "Euphoria Retreat in the hills below Mystras",
+        "section": "exterior"
+      }
+    ]
+  },
+  "forestis": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/italy/forestis/fire-pit",
+        "alt": "A fire pit facing the Dolomites at dusk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/italy/forestis/hero",
+        "alt": "The towers among the trees above the pool",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/italy/forestis/gallery-1",
+        "alt": "The indoor pool facing the peaks",
+        "section": "pool"
+      }
+    ]
+  },
+  "hacienda-na-xamena": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/spain/hacienda-na-xamena/hero",
+        "alt": "Hacienda Na Xamena on the cliffs of north Ibiza from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/spain/hacienda-na-xamena/double-superior-room",
+        "alt": "A room with its window to the cliffs and the sea",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/spain/hacienda-na-xamena/double-deluxe-garden-room",
+        "alt": "A room with its bath facing the sea",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/spain/hacienda-na-xamena/junior-suite",
+        "alt": "A terrace and hot tub above the bay",
+        "section": "pool"
+      }
+    ]
+  },
+  "can-lluc": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/spain/can-lluc/hero",
+        "alt": "A room opening to its garden",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/spain/can-lluc/agritourism-estate",
+        "alt": "A canopy daybed in the garden",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/spain/can-lluc/deluxe-rural-room-with-terrace",
+        "alt": "A room with its fireplace",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/spain/can-lluc/superior-rural-room-with-jacuzzi",
+        "alt": "A terrace among bougainvillea above the valley",
+        "section": "exterior"
+      }
+    ]
+  },
+  "hotel-plesnik": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/hotel-plesnik/pool-view-alps",
+        "alt": "The Logar Valley peaks reflected in the natural pool",
+        "section": "exterior"
+      },
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/hotel-plesnik/logar-valley",
+        "alt": "The natural pool at dusk below the Kamnik Alps",
+        "section": "exterior"
+      },
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/hotel-plesnik/room",
+        "alt": "A room with its doors to the valley",
+        "section": "rooms"
+      },
+      {
+        "id": "f_auto,q_auto/wildco/slovenia/hotel-plesnik/logar-valley-winter",
+        "alt": "The valley under snow",
+        "section": "exterior"
+      }
+    ]
+  },
+  "hotel-santa-caterina": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/italy/hotel-santa-caterina/hero",
+        "alt": "Hotel Santa Caterina among the flowers above Amalfi",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/italy/hotel-santa-caterina/gallery-1",
+        "alt": "The villa through the gardens",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/italy/hotel-santa-caterina/gallery-2",
+        "alt": "A room opening to a balcony over the sea",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/italy/hotel-santa-caterina/dining",
+        "alt": "The dining terrace beneath the bougainvillea",
+        "section": "dining"
+      }
+    ]
+  },
+  "juvet-landscape-hotel": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/norway/juvet-landscape-hotel/hero",
+        "alt": "A glass-walled room looking into the forest",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/norway/juvet-landscape-hotel/landscape-room",
+        "alt": "A room with the forest outside its glass wall",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/norway/juvet-landscape-hotel/landscape-room-interior",
+        "alt": "A bed facing the trees through a glass wall",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/norway/juvet-landscape-hotel/valley",
+        "alt": "Cabins in the birch forest",
+        "section": "exterior"
+      }
+    ]
+  },
+  "land-vineyards": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/portugal/land-vineyards/hero",
+        "alt": "The white villas of L'AND among the olive trees, reflected in the lake",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/portugal/land-vineyards/lake-deck",
+        "alt": "A jetty on the lake at sunset",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/portugal/land-vineyards/vineyard-rows",
+        "alt": "The vineyard at harvest from above",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/portugal/land-vineyards/suites-at-night",
+        "alt": "A villa lit at night beside the lake",
+        "section": "exterior"
+      }
+    ]
+  },
+  "les-sources-de-caudalie": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/france/les-sources-de-caudalie/hero",
+        "alt": "Les Sources de Caudalie above the vines at Smith Haut Lafitte",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/france/les-sources-de-caudalie/vineyard-terraces",
+        "alt": "The village of the hotel beyond the vineyard",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/france/les-sources-de-caudalie/maison-du-lievre-garden",
+        "alt": "A timber house among the kitchen gardens",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/france/les-sources-de-caudalie/la-table-du-lavoir",
+        "alt": "The restaurant terrace behind the flowers",
+        "section": "dining"
+      }
+    ]
+  },
+  "loire-valley-lodges": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/france/loire-valley-lodges/hero",
+        "alt": "A tree house lodge in the forest canopy",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/france/loire-valley-lodges/lodge-interior",
+        "alt": "A lodge bedroom open to the trees",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/france/loire-valley-lodges/lodge-terrace",
+        "alt": "A lodge deck in the forest",
+        "section": "exterior"
+      }
+    ]
+  },
+  "montestyria": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/austria/montestyria/hero",
+        "alt": "The chalets of Montestyria on the forested hillside above their pool",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/austria/montestyria/sky-pool-chalets",
+        "alt": "Chalets around the pool in the woods",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/austria/montestyria/chalet-living-room",
+        "alt": "A chalet sitting room with its fireplace",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/austria/montestyria/pool-mountain-view",
+        "alt": "The infinity pool looking across the lake to the mountains",
+        "section": "pool"
+      }
+    ]
+  },
+  "olea-all-suite-hotel": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/greece/olea-all-suite-hotel/hero",
+        "alt": "Suites set on their own pools among the palms",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/greece/olea-all-suite-hotel/suite",
+        "alt": "Suites reflected in the water at dusk",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/greece/olea-all-suite-hotel/junior-suite",
+        "alt": "A suite opening to its terrace",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/greece/olea-all-suite-hotel/boat-trip",
+        "alt": "Sailing past the rocks off Zakynthos at sunset",
+        "section": "experiences"
+      }
+    ]
+  },
+  "reschio": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/italy/reschio/hero",
+        "alt": "The castle of Reschio above its cypresses and hills",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/italy/reschio/castle-hotel-1",
+        "alt": "A loggia looking out over the Umbrian hills",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/italy/reschio/castle-hotel-2",
+        "alt": "A room in the castle",
+        "section": "rooms"
+      },
+      {
+        "id": "jwco/stays/italy/reschio/castle-pool",
+        "alt": "The pool among the umbrella pines",
+        "section": "pool"
+      }
+    ]
+  },
+  "santa-barbara-eco-beach-resort": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/portugal/santa-barbara-eco-beach-resort/hero",
+        "alt": "The resort reflected in its pool",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/portugal/santa-barbara-eco-beach-resort/green-roof-villas",
+        "alt": "The resort beneath its grass roofs above the sea",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/portugal/santa-barbara-eco-beach-resort/north-coast",
+        "alt": "The volcanic coast of São Miguel below the resort",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/portugal/santa-barbara-eco-beach-resort/glasshouse-dining",
+        "alt": "A garden beneath the glass roof",
+        "section": "experiences"
+      }
+    ]
+  },
+  "sindabezi-island-camp": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "f_auto,q_auto/jwco/safaris/zambia/sindabezi-island-camp/hero",
+        "alt": "Sindabezi Island in the Zambezi from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "f_auto,q_auto/jwco/safaris/zambia/sindabezi-island-camp/g1",
+        "alt": "Lunch on the deck by the river",
+        "section": "dining"
+      },
+      {
+        "id": "f_auto,q_auto/jwco/safaris/zambia/sindabezi-island-camp/g2",
+        "alt": "A hanging chair beneath a shaded deck on the island",
+        "section": "exterior"
+      }
+    ]
+  },
+  "the-tawny": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/england/the-tawny/hero",
+        "alt": "The Tawny's lakes and gardens in the Staffordshire countryside from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/england/the-tawny/stay",
+        "alt": "A hideaway beneath a giant redwood",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/england/the-tawny/consall-gardens",
+        "alt": "A lake fringed with reeds in the grounds",
+        "section": "exterior"
+      }
+    ]
+  },
+  "villa-dubrovnik": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/croatia/villa-dubrovnik/hero",
+        "alt": "A terrace looking across the sea to Dubrovnik's old town",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/croatia/villa-dubrovnik/sea-view",
+        "alt": "Dinner at sunset facing the old town",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/croatia/villa-dubrovnik/hotel",
+        "alt": "The Stradun in Dubrovnik's old town",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/croatia/villa-dubrovnik/terrace",
+        "alt": "The restaurant terrace at sunset with the old town beyond",
+        "section": "dining"
+      }
+    ]
+  },
+  "white-exclusive-suites-villas": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/portugal/white-exclusive-suites-villas/hero",
+        "alt": "Loungers beside the pool and the white house",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/portugal/white-exclusive-suites-villas/cliff-exterior",
+        "alt": "White Exclusive Suites on the lava cliffs above the sea",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/portugal/white-exclusive-suites-villas/ocean-facade",
+        "alt": "The pool running to the sea at dusk",
+        "section": "pool"
+      }
+    ]
+  },
+  "whitepod": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/switzerland/whitepod/hero",
+        "alt": "A Whitepod dome in deep snow facing the Alps",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/switzerland/whitepod/pod-in-snow",
+        "alt": "Domes among the snowy firs",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/switzerland/whitepod/les-cerniers-brasserie",
+        "alt": "The restaurant in the chalet",
+        "section": "dining"
+      }
+    ]
+  },
+  "inkaterra-reserva-amazonica": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-1",
+        "alt": "The main lodge beneath its thatched roofs in the rainforest",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-2",
+        "alt": "The main lodge lit at dusk",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-4",
+        "alt": "A thatched pavilion at the end of its stone path",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-5",
+        "alt": "The dining room beneath the great thatched roof",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-8",
+        "alt": "Dinner set in the main lodge",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-26",
+        "alt": "The Canopy Walkway, 30 metres above the forest floor",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-27",
+        "alt": "A canoe on a rainforest lake beneath the palms",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-28",
+        "alt": "Watching birds from a platform in the forest",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/inkaterra-reserva-amazonica/brand-29",
+        "alt": "A boardwalk through the rainforest",
+        "section": "experiences"
       }
     ]
   }

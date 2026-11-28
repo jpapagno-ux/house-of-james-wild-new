@@ -19396,5 +19396,255 @@
         "section": "experiences"
       }
     ]
+  },
+  "areias-do-seixo": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/areias-do-seixo/brand-1",
+        "alt": "Areias do Seixo lit at dusk beneath the night sky",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/areias-do-seixo/brand-4",
+        "alt": "The fire circle among the dunes from above",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/areias-do-seixo/brand-6",
+        "alt": "Cycling beneath the trees by the meadow",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/areias-do-seixo/brand-11",
+        "alt": "The garden dome among the vegetable beds from above",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/areias-do-seixo/brand-5",
+        "alt": "Cocktails and small plates served on a tray",
+        "section": "dining"
+      }
+    ]
+  },
+  "castle-leslie": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/castle-leslie/brand-23",
+        "alt": "Castle Leslie above its lake",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-11",
+        "alt": "The castle and its gardens from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-1",
+        "alt": "The castle at the end of its avenue",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-9",
+        "alt": "The boathouse on the lake",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-12",
+        "alt": "Sunset over the estate from the terrace",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-17",
+        "alt": "A dinner table set by the fire",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-35",
+        "alt": "A carriage ride through the estate",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-41",
+        "alt": "Riding through the water on the estate",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/castle-leslie/brand-33",
+        "alt": "A barn owl at the falconry",
+        "section": "experiences"
+      }
+    ]
+  },
+  "dexamenes-seaside-hotel": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/dexamenes-seaside-hotel/brand-8",
+        "alt": "A shaded terrace facing the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/dexamenes-seaside-hotel/brand-26",
+        "alt": "Umbrellas along the beach below the hotel",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/dexamenes-seaside-hotel/brand-15",
+        "alt": "The old winery buildings and their courtyard",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/dexamenes-seaside-hotel/brand-4",
+        "alt": "The old wine tanks from above",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/dexamenes-seaside-hotel/brand-14",
+        "alt": "A plate served in the dunes by the sea",
+        "section": "dining"
+      },
+      {
+        "id": "jwco/stays/dexamenes-seaside-hotel/brand-21",
+        "alt": "Columns at ancient Olympia",
+        "section": "experiences"
+      }
+    ]
+  },
+  "eremito-hotelito-del-alma": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/eremito-hotelito-del-alma/brand-9",
+        "alt": "Eremito alone in the forested hills of Umbria",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/eremito-hotelito-del-alma/brand-14",
+        "alt": "Mist in the valleys below Eremito",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/eremito-hotelito-del-alma/brand-29",
+        "alt": "The stone gateway lit at night",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/eremito-hotelito-del-alma/brand-10",
+        "alt": "Yoga at a window over the hills",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/eremito-hotelito-del-alma/brand-11",
+        "alt": "A table of vegetarian dishes by candlelight",
+        "section": "dining"
+      }
+    ]
+  },
+  "hotel-villa-honegg": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/hotel-villa-honegg/brand-0",
+        "alt": "Villa Honegg above Lake Lucerne at sunset",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/hotel-villa-honegg/brand-7",
+        "alt": "The hotel among the firs with the Alps beyond",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/hotel-villa-honegg/brand-10",
+        "alt": "Loungers on the terrace above the lake",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/hotel-villa-honegg/brand-5",
+        "alt": "Morning light on Lake Lucerne",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/hotel-villa-honegg/brand-9",
+        "alt": "The restaurant set for lunch",
+        "section": "dining"
+      }
+    ]
+  },
+  "machaba": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/machaba/brand-2",
+        "alt": "Machaba Camp beneath its trees beside the river, from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/machaba/brand-1",
+        "alt": "The camp's deck and fire pit at dusk beneath the trees",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/machaba/brand-25",
+        "alt": "A river winding through the delta from the air",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/machaba/brand-4",
+        "alt": "A lion wading through the shallows",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/machaba/brand-14",
+        "alt": "A herd of elephants in the green",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/machaba/brand-12",
+        "alt": "A leopard in the brush",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/machaba/brand-0",
+        "alt": "Walking in the long grass near an elephant",
+        "section": "experiences"
+      },
+      {
+        "id": "jwco/stays/machaba/brand-7",
+        "alt": "Dinner by lantern facing the floodplain",
+        "section": "dining"
+      }
+    ]
+  },
+  "palazzo-avino": {
+    "describe": {},
+    "extra": [
+      {
+        "id": "jwco/stays/palazzo-avino/brand-0",
+        "alt": "The pool terrace above the Amalfi Coast",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/palazzo-avino/brand-10",
+        "alt": "The coast below Ravello",
+        "section": "exterior"
+      },
+      {
+        "id": "jwco/stays/palazzo-avino/brand-17",
+        "alt": "A hot tub on a terrace above the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/palazzo-avino/brand-56",
+        "alt": "The pool among the gardens high above the sea",
+        "section": "pool"
+      },
+      {
+        "id": "jwco/stays/palazzo-avino/brand-47",
+        "alt": "The restaurant terrace over the coast",
+        "section": "dining"
+      }
+    ]
   }
 }

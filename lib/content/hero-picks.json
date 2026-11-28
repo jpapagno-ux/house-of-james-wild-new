@@ -7268,6 +7268,112 @@
         "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/inkaterra-reserva-amazonica/brand-1",
         "alt": "The main lodge beneath its thatched roofs in the rainforest"
       }
+    ],
+    "stay:areias-do-seixo": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/areias-do-seixo/brand-1",
+        "alt": "Areias do Seixo lit at dusk beneath the night sky"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/areias-do-seixo/brand-4",
+        "alt": "The fire circle among the dunes from above"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/areias-do-seixo/brand-6",
+        "alt": "Cycling beneath the trees by the meadow"
+      }
+    ],
+    "stay:castle-leslie": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/castle-leslie/brand-23",
+        "alt": "Castle Leslie above its lake"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/castle-leslie/brand-11",
+        "alt": "The castle and its gardens from the air"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/castle-leslie/brand-1",
+        "alt": "The castle at the end of its avenue"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/castle-leslie/brand-9",
+        "alt": "The boathouse on the lake"
+      }
+    ],
+    "stay:dexamenes-seaside-hotel": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/dexamenes-seaside-hotel/brand-8",
+        "alt": "A shaded terrace facing the sea"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/dexamenes-seaside-hotel/brand-26",
+        "alt": "Umbrellas along the beach below the hotel"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/dexamenes-seaside-hotel/brand-15",
+        "alt": "The old winery buildings and their courtyard"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/dexamenes-seaside-hotel/brand-4",
+        "alt": "The old wine tanks from above"
+      }
+    ],
+    "stay:eremito-hotelito-del-alma": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/eremito-hotelito-del-alma/brand-9",
+        "alt": "Eremito alone in the forested hills of Umbria"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/eremito-hotelito-del-alma/brand-29",
+        "alt": "The stone gateway lit at night"
+      }
+    ],
+    "stay:hotel-villa-honegg": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/hotel-villa-honegg/brand-10",
+        "alt": "Loungers on the terrace above the lake"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/hotel-villa-honegg/brand-7",
+        "alt": "The hotel among the firs with the Alps beyond"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/hotel-villa-honegg/brand-5",
+        "alt": "Morning light on Lake Lucerne"
+      }
+    ],
+    "stay:machaba": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/machaba/brand-2",
+        "alt": "Machaba Camp beneath its trees beside the river, from the air"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/machaba/brand-4",
+        "alt": "A lion wading through the shallows"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/machaba/brand-14",
+        "alt": "A herd of elephants in the green"
+      }
+    ],
+    "stay:palazzo-avino": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/palazzo-avino/brand-0",
+        "alt": "The pool terrace above the Amalfi Coast"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/palazzo-avino/brand-10",
+        "alt": "The coast below Ravello"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/palazzo-avino/brand-17",
+        "alt": "A hot tub on a terrace above the sea"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/palazzo-avino/brand-56",
+        "alt": "The pool among the gardens high above the sea"
+      }
     ]
   }
 }

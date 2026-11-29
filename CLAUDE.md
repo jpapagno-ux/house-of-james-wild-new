@@ -73,6 +73,10 @@
   passes; the site rebuilds daily. Weekly and monthly syncs (to be built) also re-check terms and
   pull new dates. One rule, one helper: `lib/dates.ts`. Full rule: `docs/site-rules.md`.
 
+## Rate years (James, 27 Nov 2026)
+- The site goes live 31 Dec 2026, so no 2026 rates are filed. File 2027, and 2028 wherever the partner's own rate sheet
+  gives it, for every stay, lodge and cruise. Never estimate a year the sheet does not print.
+
 ## Where the house sells (James, 1 Nov 2026)
 - No Habitas properties anywhere (Habitas closed Tulum and Namibia; records are excluded in the library).
 - No Middle East stays, pages or maps (e.g. UAE, Oman, Jordan, Saudi Arabia, Qatar, Israel). Turkey may be added later.
@@ -82,7 +86,7 @@
 ## Stay template, locked (James, 22 Nov 2026: "fix this as the template and lock in the template")
 - Stays listed in `lib/journal-style/template-stays.json` render the locked layout, in this order: full-screen hero (film
   where filed) with the pathway colour rising behind the title and the pathway stamp in white, legible on phone and
-  desktop; Why We Added It to the Portfolio (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
+  desktop; Why I Added It (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
   as swipe cards with filed prices; a photo chapter; What You Can Expect (experiences and features, once); offers; Iggi in
   his card, above the map; map; How to Reserve (no sample quote; one line for the host call); questions; the pathway.
 - Say each thing once. One house icon and one heading style per section. No advisor line or pathway chips under the hero.
@@ -105,7 +109,18 @@
   capital stays upright (James, 27 Nov 2026: "use the better font on intro"). What You Can Expect is picture cards where a stay is filed in
   `lib/journal-style/expect-cards.json`: "Things to do" then "At the stay", each card a photograph, a name and one line
   from the stay's own filed text, in a sideways scroll like the rooms. A card with no photograph prints "Image coming
-  soon" so the gap is seen; never borrow a photograph that does not show the thing. Stays not filed there keep the folds.
+  soon" so the gap is seen; never borrow a photograph that does not show the thing. Where no photograph is filed, an AI
+  picture of the activity or the setting may stand in (James, 28 Nov 2026), filed as `ai` in that file: never the
+  property, its rooms, pool or people; it prints "Image coming soon · AI generated" on the picture in white lettering,
+  no box; a brand photograph replaces it when filed. Each card's line folds under its name. Stays not filed there keep the folds.
+- Why I Added It (James, 28 Nov 2026: "it has to come from the heart"): the opening heading is "Why I Added It", in the house italic. The
+  introduction is James's own voice, first person, signed JW: where he has stayed, say so with the year; where he has not,
+  say that James and his team have vetted it and know the people who run it. Only what James has stated or the stay has
+  filed; never an invented memory. Drafted from his filed founder notes and deployed so no stay has a gap; James reviews them all before launch (James, 28 Nov 2026: "deploy them then I'll review pre launch"). Unvisited stays keep their filed introduction and close with the vetting line; JOALI BEING is held (not marked vetted). Source: `scripts/journal-style/why-voices.mjs`.
+- Rooms (James, 28 Nov 2026: "always do this with every stay or lodge"): use the brand's own room names, from its own site
+  or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site.
+- One stay at a time (James, 28 Nov 2026): finish a stay in full, James reviews it, then one email to the partner for what
+  is still missing. No piecemeal roll-outs across regions.
 - New stays join by adding their slug to that file and an introduction to `intros.json` (`tests/journal-style.test.ts`
   fails without one). Change the template only when James asks.
 - No vertical lines (James, 23 Nov 2026: "I do not want any vertical lines on the site anywhere"): no accent bar beside

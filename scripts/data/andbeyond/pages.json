@@ -2,6 +2,53 @@
   "_note": "andBeyond's own lodge pages to read (James, 27 Nov 2026: fill room and experience photographs brand by brand, andBeyond first). Keyed by house stay slug. Facts and photographs come only from andbeyond.com; never printed as links.",
   "index": "https://www.andbeyond.com/our-lodges/",
   "stays": {
-    "benguerra-island-by-and-beyond": "https://www.andbeyond.com/lodge-editorial/benguerra-island/"
-  }
+    "benguerra-island-by-and-beyond": "https://www.andbeyond.com/lodge-editorial/benguerra-island/",
+    "beyond-sussuvlei-desert-lodge": [
+      "https://www.andbeyond.com/lodge-editorial/sossusvlei-desert-lodge/"
+    ],
+    "chobe-under-canvas-by-and-beyond": [
+      "https://www.andbeyond.com/lodge-editorial/chobe-under-canvas/"
+    ],
+    "beyond-grumeti-safari-camp": [
+      "https://www.andbeyond.com/lodge-editorial/grumeti-serengeti-river-lodge/",
+      "https://www.andbeyond.com/lodge-editorial/grumeti-serengeti-tented-camp/"
+    ],
+    "beyond-kichwa-camp": [
+      "https://www.andbeyond.com/lodge-editorial/kichwa-tembo-tented-camp/",
+      "https://www.andbeyond.com/lodge-editorial/kichwa-tembo/"
+    ],
+    "beyond-kleins-camp": "https://www.andbeyond.com/our-lodges/africa/tanzania/serengeti-national-park/andbeyond-kleins-camp/",
+    "bateleur-camp-by-and-beyond": [
+      "https://www.andbeyond.com/lodge-editorial/bateleur-camp/"
+    ],
+    "manyara-tree-lodge-by-and-beyond": "https://www.andbeyond.com/our-lodges/africa/tanzania/lake-manyara-national-park/andbeyond-lake-manyara-tree-lodge/",
+    "beyond-mnemba-by-and-beyond": [
+      "https://www.andbeyond.com/lodge-editorial/mnemba-island/"
+    ],
+    "ngala-safari-lodge-by-beyond": [
+      "https://www.andbeyond.com/lodge-editorial/ngala-safari-lodge/"
+    ],
+    "phinda-homestead-by-and-beyond": [
+      "https://www.andbeyond.com/lodge-editorial/phinda-homestead/",
+      "https://www.andbeyond.com/lodge-editorial/phinda-the-homestead/"
+    ],
+    "suyian-lodge-by-and-beyond": [
+      "https://www.andbeyond.com/lodge-editorial/suyian-lodge/"
+    ]
+  },
+  "offers": "https://www.andbeyond.com/offers/",
+  "offerPages": [
+    "https://www.andbeyond.com/offers/island-honeymoon-offer/",
+    "https://www.andbeyond.com/offers/fly-me-to-the-beach-benguerra-island/",
+    "https://www.andbeyond.com/offers/mozambique-long-stay-offer/",
+    "https://www.andbeyond.com/offers/anniversary/",
+    "https://www.andbeyond.com/offers/birthday/",
+    "https://www.andbeyond.com/offers/more-mara-less-park-fees/",
+    "https://www.andbeyond.com/offers/fly-me-around-east-africa/",
+    "https://www.andbeyond.com/offers/fly-me-to-phinda/",
+    "https://www.andbeyond.com/offers/stay-4-pay-3-at-lake-manyara/",
+    "https://www.andbeyond.com/offers/stay-4-pay-3-at-serengeti-under-canvas/",
+    "https://www.andbeyond.com/offers/fly-me-at-a-fixed-price/",
+    "https://www.andbeyond.com/offers/more-family-for-less-at-phinda-zuka-lodge/"
+  ]
 }

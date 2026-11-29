@@ -3674,6 +3674,77 @@
    "atlasName": "Namibia"
   },
   {
+   "slug": "nepal",
+   "name": "Nepal",
+   "region": "asia",
+   "regionName": "Asia",
+   "ledgerId": "DST-2026-000115",
+   "subtitle": "A former kingdom between Annapurna and Dhaulagiri",
+   "leading": "Nepal's Mustang is one of its remotest regions, a former kingdom in the Kali Gandaki Valley between the Annapurna and Dhaulagiri ranges, close to Tibet in both distance and culture. The house sends walkers, riders and travellers who want monasteries, high villages and the Himalaya outside the window.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/hero-kali-gandaki-valley",
+    "alt": "Nepal, Asia"
+   },
+   "story": [
+    {
+     "eyebrow": "A former kingdom between Annapurna and Dhaulagiri",
+     "title": "Mustang",
+     "blocks": [
+      {
+       "p": "Mustang sits in the Kali Gandaki Valley, one of the deepest gorges in the world, between the Annapurna and Dhaulagiri ranges, with the Nilgiri peaks above Jomsom. Its villages keep traditions close to Tibet's: Lubra, an 800 year old settlement, is one of the last strongholds of the Bon tradition, and Muktinath is known for its 108 fountains."
+      },
+      {
+       "p": "The days here are walks between villages and monasteries, rides on Mustang horses and trails that run toward Upper Mustang and the Tibetan border."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/hero-kali-gandaki-valley",
+      "alt": "Nepal: Mustang"
+     }
+    },
+    {
+     "eyebrow": "Where the house sends you",
+     "title": "Arriving in Mustang",
+     "blocks": [
+      {
+       "h": "Arriving",
+       "p": "Fly from Kathmandu to Pokhara, about 25 minutes, then on to Jomsom, another 25 minutes, in a day when the weather allows. A private helicopter flies Kathmandu to Jomsom in about 90 minutes, and the road from Pokhara up the Kali Gandaki takes 5 to 6 hours. Visitors to the Annapurna region need ACAP and TIMS trekking permits."
+      },
+      {
+       "h": "Where to stay",
+       "p": "Shinta Mani Mustang, designed by Bill Bensley, sits on the hillside above Jomsom beneath the Nilgiri range."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/hero-kali-gandaki-valley",
+      "alt": "Nepal: Arriving in Mustang"
+     }
+    }
+   ],
+   "facts": [],
+   "faqs": [],
+   "contentStatus": "needs_review",
+   "months": [],
+   "airports": [
+    [
+     "Jomsom Airport (JMO)",
+     "Serves 1 stay in the Ledger here"
+    ],
+    [
+     "Pokhara (PKR)",
+     "Serves 1 stay in the Ledger here"
+    ],
+    [
+     "Kathmandu (KTM)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "JMO · PKR",
+   "bestShort": "Ask James",
+   "atlasName": "Nepal"
+  },
+  {
    "slug": "new-mexico",
    "name": "New Mexico",
    "region": "usa-canada",

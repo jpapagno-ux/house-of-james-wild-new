@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-11-28",
+ "checkedOn": "2026-11-29",
  "rows": [
   {
    "stay_id": "6afcd60dd016b84dcfe94ea1",
@@ -5061,6 +5061,16 @@
    "slug": "sheldon-chalet",
    "name": "Sheldon Chalet",
    "country": "Alaska",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
+   "stay_id": "6b0b4fd46de584fb1378a41b",
+   "slug": "shinta-mani-mustang",
+   "name": "Shinta Mani Mustang",
+   "country": "Nepal",
    "missing": [
     "coordinates"
    ],

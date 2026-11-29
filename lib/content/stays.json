@@ -1,5 +1,5 @@
 {
- "exportedOn": "2026-11-28",
+ "exportedOn": "2026-11-29",
  "stays": [
   {
    "slug": "beyond-amazon-explorer",
@@ -49591,6 +49591,114 @@
     "status": "draft",
     "classifiedBy": null,
     "classifiedAt": null
+   },
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "shinta-mani-mustang",
+   "name": "Shinta Mani Mustang",
+   "ledgerId": "STY-2026-000796",
+   "country": "Nepal",
+   "countrySlug": "nepal",
+   "regionSlug": "asia",
+   "misfiled": null,
+   "category": "lodge",
+   "tagline": "A Bensley camp above Jomsom, beneath the Nilgiri range, in Nepal's Mustang",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/hero-kali-gandaki-valley",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/pool-facing-nilgiri",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/courtyard-and-mountains",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/stone-resort-exterior",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/prayer-flags-trek",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/suite-window-to-the-mountains",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/dal-bhat",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/riding",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/helicopter",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/nepal/shinta-mani-mustang/mountain-biking"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": "The resort closes every July and August for the monsoon. Spring days run about 18 to 20 C with nights below freezing; autumn brings the apple harvest and the Dashain and Tihar festivals; winter is clear and quiet, 0 to 10 C by day.",
+   "bestFor": [
+    "adventure",
+    "culture"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Jomsom Airport (JMO), via Pokhara (PKR) from Kathmandu (KTM)",
+   "airportDirections": "Fly Kathmandu to Pokhara (about 25 minutes) and on to Jomsom (about 25 minutes), weather permitting; or a private helicopter from Kathmandu to the resort's own helipad in about 90 minutes; or drive from Pokhara up the Kali Gandaki in 5 to 6 hours.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Suites with floor to ceiling windows facing the Nilgiri range, carved wood furniture, Tibet-inspired art and hand-woven blankets."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Guided wilderness trekking in the Jomsom Valley with a mountaineer's picnic. Lubra, an 800 year old Bon village, along the Panda Khola gorge. Jharkot, Jhong, Muktinath and its 108 fountains, and Kagbeni. Marpha village, Dumba Lake and Khutsab Terenga Monastery. Riding Mustang horses, from village rides to multi-day trips into Upper Mustang. Archery with local experts, mountain biking and pre-breakfast House Hikes. A private helicopter flight past Annapurna, Dhaulagiri and Nilgiri (at extra cost)."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "Designed by Bill Bensley; the stone building by Nepalese architect Prabal Thapa. All inclusive: meals and drinks on and off property, private guided activities, transfers, unlimited wellness treatments, gratuities and permits; helicopter trips extra. Five night minimum. Nilgiri restaurant, a new dinner menu each night, and the AARA bar. A spa facing the Nilgiri range, with treatments that begin with a consultation with the Amchi Tsewang Gyurme Gurung. A private helipad."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Shinta Mani Mustang is perched high above Jomsom, the gateway to Mustang, a former kingdom in the Kali Gandaki Valley between the Annapurna and Dhaulagiri ranges and close to Tibet. Its stone building sits almost camouflaged on the mountainside around a courtyard that shelters guests from the Jomsom winds."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Himalaya, All Included For walkers and riders who want Mustang's villages, monasteries and high trails with every day planned for them, from a Bensley camp that includes the guides, the permits and the spa."
+    }
+   ],
+   "facts": {
+    "best_months": "The resort closes in July and August for the monsoon. Spring (March to May) has days around 18 to 20 C and freezing nights; autumn (September to November) brings the apple harvest and the Dashain and Tihar festivals; winter (December to February) is clear and quiet.",
+    "how_to_get_there": "Fly Kathmandu to Pokhara and Pokhara to Jomsom, about 25 minutes each, weather permitting; a private helicopter from Kathmandu lands on the resort's helipad in about 90 minutes; the road from Pokhara takes 5 to 6 hours.",
+    "signature_experiences": "Treks in the Jomsom Valley, the Bon village of Lubra, Muktinath's 108 fountains, Marpha village, riding Mustang horses toward Upper Mustang, and a spa programme led by a local Amchi.",
+    "who_its_for": "Walkers, riders and culture-minded travellers who want the high Himalaya with every day planned and included."
+   },
+   "faqs": [
+    {
+     "q": "Where is Shinta Mani Mustang?",
+     "a": "On the hillside above Jomsom in Nepal's Mustang district, beneath the Nilgiri range, in the Kali Gandaki Valley between Annapurna and Dhaulagiri."
+    },
+    {
+     "q": "How do you get to Shinta Mani Mustang?",
+     "a": "Fly Kathmandu to Pokhara and on to Jomsom, about 25 minutes each, weather permitting; take a private helicopter from Kathmandu to the resort's helipad in about 90 minutes; or drive from Pokhara in 5 to 6 hours."
+    },
+    {
+     "q": "What is included at Shinta Mani Mustang?",
+     "a": "Meals and drinks on and off property, private guided activities, transfers, unlimited wellness treatments, gratuities and permits. Helicopter trips cost extra, and the minimum stay is five nights."
+    },
+    {
+     "q": "When is Shinta Mani Mustang closed?",
+     "a": "Every July and August, for the monsoon."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": {
+    "primary": "PATH-03",
+    "secondary": [
+     "PATH-08"
+    ],
+    "setting": "himalaya",
+    "intentions": [],
+    "suitability": [],
+    "status": "draft",
+    "classifiedBy": "Draft by Claude, 28 Nov 2026 (Above It All; Rooted in Place). Awaiting James.",
+    "classifiedAt": "2026-11-28"
    },
    "volumes": [
     "stays"

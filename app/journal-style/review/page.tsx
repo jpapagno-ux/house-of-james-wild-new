@@ -34,7 +34,7 @@ export default function Review() {
     <main className="journal-style mx-auto max-w-ledger px-5 py-16 md:px-10">
       <p className={`${LABEL} text-stone-text`}>Preview only · 29 Nov 2026</p>
       <h1 className="mt-3 font-display text-[40px] leading-tight text-graphite md:text-[56px]">Pick a Wild Pathway icon</h1>
-      <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-stone-text">Each option sits in the stay page's at-a-glance row exactly as it would go live, then larger so the drawing can be judged.</p>
+      <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-stone-text">{"Each option sits in the stay page's at-a-glance row exactly as it would go live, then larger so the drawing can be judged."}</p>
       <ul className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         {ICONS.map((i) => (
           <li key={i.name} className="border border-[color:var(--jw-hairline)] bg-white p-6">

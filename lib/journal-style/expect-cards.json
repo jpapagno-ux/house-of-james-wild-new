@@ -371,69 +371,49 @@
       {
         "title": "Rainbow Valley",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-rainbow-valley",
-          "alt": "Striped red, green and white mineral hills in the Atacama Desert (AI generated picture)"
-        }
+        "photo": "rainbow-valley"
       },
       {
         "title": "Horseback Riding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-horses-in-the-canyon",
-          "alt": "Saddled horses in a dry canyon of dunes and red rock, Atacama (AI generated picture)"
-        }
+        "photo": "horseback-cordillera-de-la-sal"
       },
       {
         "title": "Tatio Geysers",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-geysers-at-dawn",
-          "alt": "Steam rising from a high altitude geyser field at dawn in the Andes (AI generated picture)"
-        }
+        "photo": "tatio-geysers"
       },
       {
         "title": "Chaxa Lagoon",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-flamingo-lagoon",
-          "alt": "Flamingos wading in a salt lagoon below volcanoes at sunset, Atacama (AI generated picture)"
-        }
+        "photo": "chaxa-lagoon"
       },
       {
         "title": "Licancabur Sunrise",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-volcano-sunrise",
-          "alt": "A conical volcano at sunrise above the Atacama Desert (AI generated picture)"
-        }
+        "photo": "licancabur-sunrise"
       }
     ],
     "features": [
       {
         "title": "Private guide and 4x4 vehicle for every stay",
         "line": null,
-        "photo": null
+        "photo": "private-guide-4x4"
       },
       {
         "title": "Adobe architecture inspired by ancient desert traditions",
         "line": null,
-        "photo": null
+        "photo": "b671c440a_f7d03139a_6a1629e4fef5c3047066ee2d_atacama-081-1"
       },
       {
         "title": "Exclusive Relais & Châteaux dining",
         "line": null,
-        "photo": null
+        "photo": "relais-chateaux-dining"
       },
       {
         "title": "World-class stargazing conditions",
         "line": null,
-        "photo": null
+        "photo": "stargazing"
       }
     ],
     "also": "Also at the stay: Tailor-made private excursions; Immersive desert and volcanic landscapes; Locally inspired gastronomy; Walking distance to San Pedro de Atacama."
@@ -443,54 +423,58 @@
       {
         "title": "Private Winery Experiences",
         "line": null,
-        "photo": null
+        "photo": "private-winery"
       },
       {
         "title": "Andes Mountain Exploration",
         "line": null,
-        "photo": null
+        "photo": "andes-exploration"
       },
       {
         "title": "Horseback Riding Adventures",
         "line": null,
-        "photo": null
+        "photo": "horseback-vineyards"
       },
       {
         "title": "Argentine Culinary Journeys",
         "line": null,
-        "photo": null
+        "photo": "argentine-culinary"
       },
       {
         "title": "Vineyard Wellness Experiences",
         "line": null,
-        "photo": null
+        "photo": "vineyard-wellness"
       },
       {
         "title": "Tailor-Made Wine Country Excursions",
         "line": null,
-        "photo": null
+        "photo": "wine-country-excursions"
       }
     ],
     "features": [
       {
         "title": "Stand-alone luxury villas",
         "line": null,
-        "photo": null
+        "photo": "36f683d85_bba45da06_6a187ec4f1a3b21cf5f64429_gv-1-1-2"
       },
       {
         "title": "Private tailor-made itineraries",
         "line": null,
-        "photo": null
+        "photo": "tailor-made-slow-travel"
       },
       {
         "title": "Exclusive winery access",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-wine-cellar",
+          "alt": "Oak barrels in a stone wine cellar in the Uco Valley, Argentina (AI generated picture)"
+        }
       },
       {
         "title": "Andes Mountain views",
         "line": null,
-        "photo": null
+        "photo": "6fb043134_b83888e82_6a2a77636ea2391205f19ce2_Two-bedroom-Villa_Mendoza9577-768x512"
       }
     ],
     "also": "Also at the stay: Personalized luxury service; Outdoor fire pits and plunge pools; Immersive wine-country experiences; Refined Argentine culinary program."
@@ -500,47 +484,27 @@
       {
         "title": "Base Torres Trek",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-base-torres-trek",
-          "alt": "Granite towers above a turquoise glacial lake at sunrise in Patagonia (AI generated picture)"
-        }
+        "photo": "base-torres"
       },
       {
         "title": "Puma Spotting Safari",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-puma-tracking",
-          "alt": "A puma walking a grass ridge below snowy Patagonian peaks (AI generated picture)"
-        }
+        "photo": "puma-spotting"
       },
       {
         "title": "Grey Glacier Expedition",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
-          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
-        }
+        "photo": "grey-glacier-lookout"
       },
       {
         "title": "Horseback Riding With Gauchos",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
-          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
-        }
+        "photo": "horseback-gauchos"
       },
       {
         "title": "Sierra Baguales Fossil Adventure",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-fossil-valley",
-          "alt": "A dry valley of layered rock with a fossil shell in the foreground, southern Patagonia (AI generated picture)"
-        }
+        "photo": "sierra-baguales"
       },
       {
         "title": "French Valley Trek",
@@ -556,22 +520,26 @@
       {
         "title": "Private guide and 4x4 vehicle for every villa",
         "line": null,
-        "photo": null
+        "photo": "private-excursion-sendero-aonikenk"
       },
       {
         "title": "Only 14 stand-alone luxury villas",
         "line": null,
-        "photo": null
+        "photo": "2fd76cae0_614e0613c_6a220315a03cd874b2cf4c60_AWASI-PATAGONIA-DEZ-2025-222"
       },
       {
         "title": "Tailor-made private itineraries",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-steppe-track",
+          "alt": "An empty gravel track across the Patagonian steppe toward granite mountains (AI generated picture)"
+        }
       },
       {
         "title": "Direct Torres del Paine views",
         "line": null,
-        "photo": null
+        "photo": "e9ee199b7_807612a77_6a220313a03cd874b2cf4bd7_p_mv-1"
       }
     ],
     "also": "Also at the stay: Relais & Châteaux culinary experience; Protected wilderness reserve surroundings; Native lenga forest immersion; Exceptional wildlife encounters."
@@ -581,54 +549,54 @@
       {
         "title": "Private Boat Excursions",
         "line": null,
-        "photo": null
+        "photo": "private-boat"
       },
       {
         "title": "Atlantic Forest Exploration",
         "line": null,
-        "photo": null
+        "photo": "atlantic-forest-jordao"
       },
       {
         "title": "Wildlife Observation",
         "line": null,
-        "photo": null
+        "photo": "wildlife-bees"
       },
       {
         "title": "Coastal Hiking",
         "line": null,
-        "photo": null
+        "photo": "coastal-hiking-pico"
       },
       {
         "title": "Local Culinary Journeys",
         "line": null,
-        "photo": null
+        "photo": "local-culinary"
       },
       {
         "title": "Oceanfront Wellness Experiences",
         "line": null,
-        "photo": null
+        "photo": "stand-up-paddle"
       }
     ],
     "features": [
       {
         "title": "Private coastal accommodations",
         "line": null,
-        "photo": null
+        "photo": "484a4f2ba_11e9101c7_6a1631a0b86186e09f67024c_sc_vpdg-3-768x576"
       },
       {
         "title": "Tailor-made itineraries",
         "line": null,
-        "photo": null
+        "photo": "ilha-de-anhatomirim"
       },
       {
         "title": "Atlantic rainforest surroundings",
         "line": null,
-        "photo": null
+        "photo": "atlantic-rainforest-setting"
       },
       {
         "title": "Secluded beach access",
         "line": null,
-        "photo": null
+        "photo": "secluded-coastal-privacy"
       }
     ],
     "also": "Also at the stay: Personalized luxury service; Immersive nature experiences; Ocean-view relaxation spaces; Exclusive culinary experiences."
@@ -721,7 +689,7 @@
       {
         "title": "Inti Raymi and the other Cusco festivals",
         "line": null,
-        "photo": null
+        "photo": "g3"
       },
       {
         "title": "Dinner at El Tupay",
@@ -731,7 +699,11 @@
       {
         "title": "Peruvian cooking at Oqre",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-andean-ingredients",
+          "alt": "Andean ingredients on a wooden table: native potatoes, purple and white corn, aji peppers and quinoa (AI generated picture)"
+        }
       },
       {
         "title": "Live music in the hotel",
@@ -746,14 +718,18 @@
       {
         "title": "The train to Machu Picchu, three and a half hours away",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-sacred-valley-train",
+          "alt": "A blue train beside the Urubamba river in the Sacred Valley of Peru (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "97 rooms and 20 suites in a former monastery",
         "line": null,
-        "photo": null
+        "photo": "g4"
       },
       {
         "title": "A courtyard with a 300 year old Andean cedar",
@@ -763,7 +739,7 @@
       {
         "title": "The baroque San Antonio de Abad Chapel",
         "line": null,
-        "photo": null
+        "photo": "g2"
       },
       {
         "title": "Two restaurants, Oqre and El Tupay, and the Oqre Bar",
@@ -1162,54 +1138,54 @@
       {
         "title": "Private Iguazú Falls Exploration",
         "line": null,
-        "photo": null
+        "photo": "iguazu-falls"
       },
       {
         "title": "Atlantic Rainforest Wildlife Safaris",
         "line": null,
-        "photo": null
+        "photo": "rainforest-wildlife-safari"
       },
       {
         "title": "Birdwatching Adventures",
         "line": null,
-        "photo": null
+        "photo": "birdwatching"
       },
       {
         "title": "Cultural & Yerba Mate Experiences",
         "line": null,
-        "photo": null
+        "photo": "mbya-guarani-yerba-mate"
       },
       {
         "title": "Kayaking & River Exploration",
         "line": null,
-        "photo": null
+        "photo": "kayaking-river"
       },
       {
         "title": "Jungle Wellness Experiences",
         "line": null,
-        "photo": null
+        "photo": "jungle-wellness"
       }
     ],
     "features": [
       {
         "title": "Stand-alone luxury villas",
         "line": null,
-        "photo": null
+        "photo": "961f7f731_56f4caca4_6a1885b2afaefea6791a87f4_master-villa-001-1024x683"
       },
       {
         "title": "Private plunge pools",
         "line": null,
-        "photo": null
+        "photo": "8210e14be_d02b6990d_6a2a9679f3776cca1b6e96c0_37fXf0yQ-scaled"
       },
       {
         "title": "Tailor-made private excursions",
         "line": null,
-        "photo": null
+        "photo": "rainforest-exploration"
       },
       {
         "title": "Atlantic rainforest immersion",
         "line": null,
-        "photo": null
+        "photo": "wildlife-birdwatching"
       }
     ],
     "also": "Also at the stay: Exceptional birdwatching opportunities; Personalized guide and vehicle; Luxury jungle dining experiences; Wildlife-rich natural surroundings."

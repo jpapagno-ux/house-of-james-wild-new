@@ -112,7 +112,7 @@
   soon" so the gap is seen; never borrow a photograph that does not show the thing. Where no photograph is filed, an AI
   picture of the activity or the setting may stand in (James, 28 Nov 2026), filed as `ai` in that file: never the
   property, its rooms, pool or people; it prints "Image coming soon · AI generated" on the picture in white lettering,
-  no box; a brand photograph replaces it when filed. Each card's line folds under its name. Stays not filed there keep the folds.
+  no box; a brand photograph replaces it when filed. Order for every card (James, 28 Nov 2026: "always grab images first from cloudinary or use Ai if not available"): the house library and Cloudinary first; an AI picture only where none is filed, on setting-only cards too (road, reserve, forest, wildlife), so the stay can launch and be edited later. Each card's line folds under its name. Stays not filed there keep the folds.
 - Why I Added It (James, 28 Nov 2026: "it has to come from the heart"): the opening heading is "Why I Added It", in the house italic. The
   introduction is James's own voice, first person, signed JW: where he has stayed, say so with the year; where he has not,
   say that James and his team have vetted it and know the people who run it. Only what James has stated or the stay has

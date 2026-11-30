@@ -183,9 +183,10 @@ export function journalStay(slug: string, record?: StayData) {
   const origin = (u: string) => lastPart((ROOM_SOURCES as unknown as Record<string, string>)[u.split("/f_auto,q_auto/")[1] ?? ""] ?? u);
   const photos = [...base, ...roomShots, ...libShots, ...extras].filter((x, k, l) => l.findIndex((y) => origin(y.url) === origin(x.url)) === k);
   // What You Can Expect as picture cards, where filed (expect-cards.json): each card's photograph is looked up among the
-  // stay's own photographs; a card with none prints the "Image coming soon" panel.
+  // stay's own photographs; a card with none prints the "Image coming soon" panel. A key filed with its file extension
+  // (as photo-notes.json keeps them) matches the same photograph.
   const ex = (EXPECT as unknown as Record<string, ExpectEntry | string>)[s.slug];
-  const card = (r: ExpectRow) => { const p = r.photo ? photos.find((x) => lastPart(x.url) === r.photo) : undefined; return { title: r.title, line: r.line ?? null, photo: p ? { url: p.url, alt: p.alt, ai: false } : r.ai ? { url: `${CLOUD}/${r.ai.id}`, alt: r.ai.alt, ai: true } : null }; };
+  const card = (r: ExpectRow) => { const p = r.photo ? photos.find((x) => lastPart(x.url) === lastPart(r.photo as string)) : undefined; return { title: r.title, line: r.line ?? null, photo: p ? { url: p.url, alt: p.alt, ai: false } : r.ai ? { url: `${CLOUD}/${r.ai.id}`, alt: r.ai.alt, ai: true } : null }; };
   const expect = ex && typeof ex === "object" ? { experiences: ex.experiences.map(card), features: ex.features.map(card), also: ex.also ?? null } : null;
   const offers = offersFor(s.slug);
   const features = momentsFor(s.slug, rowsFrom(s.features.items, s.features.paras), filed.slice(1));

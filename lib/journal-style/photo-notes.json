@@ -3996,7 +3996,28 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kayumanis-jimbaran-private-estates/expect/cooking-class",
+    "alt": "A cooking class with the chef at Kayumanis Jimbaran",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kayumanis-jimbaran-private-estates/expect/sunset-cruise",
+    "alt": "Sunset on Jimbaran Bay from a traditional outrigger boat",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kayumanis-jimbaran-private-estates/expect/villa-dinner",
+    "alt": "A candlelit dinner by a villa pool at Kayumanis Jimbaran",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/kayumanis-jimbaran-private-estates/expect/spa",
+    "alt": "A treatment room at Kayumanis Spa Jimbaran",
+    "section": "experiences"
+   }
+  ]
  },
  "kayumanis-nusa-dua": {
   "describe": {
@@ -4045,7 +4066,28 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kayumanis-nusa-dua/expect/beach-picnic",
+    "alt": "A picnic on the beach at Kayumanis Nusa Dua",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kayumanis-nusa-dua/expect/cooking-class",
+    "alt": "A cooking class in the garden at Kayumanis Nusa Dua",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kayumanis-nusa-dua/expect/bicycles",
+    "alt": "Cycling between the garden walls at Kayumanis Nusa Dua",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kayumanis-nusa-dua/expect/private-car",
+    "alt": "The Kayumanis Nusa Dua car and driver",
+    "section": "experiences"
+   }
+  ]
  },
  "mutiara-laut": {
   "describe": {
@@ -4708,7 +4750,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kayumanis-ubud/expect/breakfast",
+    "alt": "Breakfast at Kayumanis Ubud, fruit, granola and tea",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/kayumanis-ubud/expect/villa-pool",
+    "alt": "A walled villa and its pool among the trees at Kayumanis Ubud, from above",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/kayumanis-ubud/expect/yoga",
+    "alt": "Yoga on a deck over the jungle of the Ayung valley at Kayumanis Ubud",
+    "section": "experiences"
+   }
+  ]
  },
  "kudadoo-private-island": {
   "describe": {
@@ -16736,6 +16794,46 @@
     "id": "jwco/stays/leeu/leeu-estates/vineyard-garden",
     "alt": "Leeu Estates among its oaks and gardens below the Franschhoek mountains",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/wine-tasting",
+    "alt": "The Wine Studio tasting lounge at Leeu Estates",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/spa",
+    "alt": "The Leeu Spa pool looking to the Franschhoek mountains",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/dining",
+    "alt": "The Dining Room conservatory at Leeu Estates",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/art",
+    "alt": "The Everard Read gallery at Leeu Estates",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/gardens",
+    "alt": "Leeu Estates from the air, vineyards below the mountains",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/manor-deck",
+    "alt": "Sundowners on the Manor House deck at Leeu Estates",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/la-petite-colombe",
+    "alt": "A dish at La Petite Colombe, Leeu Estates",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/leeu-estates/expect/wine-studio",
+    "alt": "The path to the Wine Studio at Leeu Estates",
+    "section": "exterior"
    }
   ]
  },
@@ -16776,6 +16874,41 @@
     "id": "jwco/stays/leeu/leeu-house/pool-terrace",
     "alt": "The Leeu House pool terrace below the mountains",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/wine",
+    "alt": "Mullineux wines in the Great Heart Wine Boutique",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/spa",
+    "alt": "A double treatment room at Leeu Spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/art",
+    "alt": "A bronze sculpture in the Leeu House garden",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/pool",
+    "alt": "The Leeu House pool and garden below the mountains",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/terrace",
+    "alt": "A terrace at Leeu House looking to the mountains",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/conservatory",
+    "alt": "The Conservatory at Leeu House",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/great-heart",
+    "alt": "The Great Heart Wine Boutique in Franschhoek",
+    "section": "experiences"
    }
   ]
  },
@@ -19946,6 +20079,51 @@
     "id": "jwco/stays/nepal/shinta-mani-mustang/mountain-biking",
     "alt": "Mountain biking in the high valley",
     "section": "experiences"
+   }
+  ]
+ },
+ "le-quartier-francais": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/le-quartier-francais/expect/great-heart",
+    "alt": "The Great Heart Wine Boutique at Le Quartier Français",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/le-quartier-francais/expect/spa",
+    "alt": "A treatment at Leeu Spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/le-quartier-francais/expect/dining",
+    "alt": "Oysters at Le Quartier Français",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/le-quartier-francais/expect/gallery",
+    "alt": "The Everard Read gallery in Franschhoek",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/le-quartier-francais/expect/epice",
+    "alt": "Épice, the restaurant at Le Quartier Français, opening to the garden",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/le-quartier-francais/rooms/pool-suites-1",
+    "alt": "A Pool Suite plunge pool in its walled garden, the mountains behind, at Le Quartier Français",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/le-quartier-francais/rooms/le-quartier-cottage-1",
+    "alt": "The Le Quartier Cottage pool and lawn, framed by vines",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/le-quartier-francais/rooms/petite-garden-suite-2",
+    "alt": "A Petite Garden Suite opening onto its brick garden patio",
+    "section": "exterior"
    }
   ]
  }

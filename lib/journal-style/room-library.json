@@ -5043,9 +5043,10 @@
     "name": "Manor House Suite",
     "sleeps": 2,
     "facts": [
-     "In The Manor House"
+     "115 sq m",
+     "Hot tub and fire pit"
     ],
-    "lede": null,
+    "lede": "A separate lounge and a spacious outdoor area looking to the mountains, the vineyards and the estate sculptures, with a hot tub, a fire pit, a fireplace, a telescope for the stars and a private path to the spa.",
     "features": [
      "Terrace with hot tub"
     ],
@@ -5077,9 +5078,11 @@
     "name": "The Oaks",
     "sleeps": null,
     "facts": [
-     "A cottage"
+     "98 sq m",
+     "Two rooms",
+     "Hot tub"
     ],
-    "lede": null,
+    "lede": "A private cottage among the vineyards with views over the Franschhoek Valley: two rooms, a lounge, a hot tub and a large terrace garden, for four adults travelling together.",
     "features": [],
     "photos": [
      "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-estates/the-oaks",
@@ -5091,9 +5094,10 @@
     "name": "Fynbosch Cottage",
     "sleeps": null,
     "facts": [
-     "A cottage"
+     "130 sq m",
+     "Plunge pool and hot tub"
     ],
-    "lede": null,
+    "lede": "Against the slopes of the Dassenberg Mountain among acres of vineyards, with a landscaped garden, a plunge pool, an outdoor hot tub, a pergola veranda and a butler for your stay.",
     "features": [],
     "photos": [
      "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-estates/fynbosch-cottage",
@@ -5114,7 +5118,11 @@
      "Fireplace",
      "Terrace"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/vineyard-cottage-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/vineyard-cottage-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/vineyard-cottage-3"
+    ],
     "plungePool": true
    },
    {
@@ -5129,7 +5137,11 @@
      "Private garden",
      "Fireplace"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/cellar-cottage-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/cellar-cottage-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/cellar-cottage-3"
+    ],
     "plungePool": false
    },
    {
@@ -5144,18 +5156,30 @@
      "Kitchen for a private chef",
      "Fireplace"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/max-house-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/max-house-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/max-house-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/max-house-4"
+    ],
     "plungePool": false
    },
    {
     "name": "Protea House",
     "sleeps": null,
     "facts": [
-     "A house on the estate"
+     "206 sq m",
+     "Three bedrooms",
+     "Pool"
     ],
-    "lede": null,
+    "lede": "Above one of the estate dams among fynbos and vines, looking over the Franschhoek Valley: an Executive Suite, a Deluxe and a Classic room, an open-plan lounge, a pool, a pool house and a braai area.",
     "features": [],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/protea-house-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/protea-house-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/protea-house-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-estates/rooms/protea-house-4"
+    ],
     "plungePool": false
    }
   ]
@@ -5165,45 +5189,92 @@
    {
     "name": "Classic Room",
     "sleeps": 2,
-    "facts": [],
-    "lede": null,
+    "facts": [
+     "35 sq m",
+     "Four rooms"
+    ],
+    "lede": "Comfortable, spacious rooms; two have full bathrooms and two have large walk-in showers.",
     "features": [
      "Marble bathroom",
      "Underfloor heating"
     ],
     "photos": [
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-house/classic-room"
-    ],
-    "plungePool": false
-   },
-   {
-    "name": "Classic Room with Terrace",
-    "sleeps": 2,
-    "facts": [
-     "Private terrace"
-    ],
-    "lede": null,
-    "features": [
-     "Private terrace",
-     "Marble bathroom"
-    ],
-    "photos": [
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-house/classic-terrace"
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-house/classic-room",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/classic-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/classic-room-2"
     ],
     "plungePool": false
    },
    {
     "name": "Deluxe Room",
     "sleeps": 2,
-    "facts": [],
-    "lede": null,
+    "facts": [
+     "43 sq m",
+     "Two rooms"
+    ],
+    "lede": "One on the ground floor looking onto the gardens, the other upstairs with mountain views.",
     "features": [
      "Marble bathroom",
-     "Free standing bath or generous shower"
+     "Free-standing bath"
     ],
     "photos": [
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-house/deluxe-room"
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-house/deluxe-room",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/deluxe-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/deluxe-room-2"
     ],
+    "plungePool": false
+   },
+   {
+    "name": "Classic with Terrace",
+    "sleeps": 2,
+    "facts": [
+     "53 sq m",
+     "Private terrace"
+    ],
+    "lede": "Each with its own private terrace, one with easy access to the pool.",
+    "features": [
+     "Private terrace",
+     "Marble bathroom"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/leeu/leeu-house/classic-terrace",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/classic-with-terrace-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/classic-with-terrace-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe with Terrace",
+    "sleeps": 2,
+    "facts": [
+     "65 sq m",
+     "Terrace"
+    ],
+    "lede": "One has a double walk-in dressing room and easy access to the lounge and the conservatory; the other has a patio with outside seating.",
+    "features": [
+     "Terrace",
+     "Marble bathroom"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/deluxe-with-terrace-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/deluxe-with-terrace-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/leeu-house/rooms/deluxe-with-terrace-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Leeu House Suite",
+    "sleeps": 2,
+    "facts": [
+     "70 sq m",
+     "Separate from the main house"
+    ],
+    "lede": "A private suite with a lounge, a fireplace and a walk-in closet; its seating area looks over the pool to the mountains and Dylan Lewis's Leopard on a Rock.",
+    "features": [
+     "Fireplace",
+     "Pool and mountain views"
+    ],
+    "photos": [],
     "plungePool": false
    }
   ]
@@ -9899,5 +9970,441 @@
    }
   ],
   "ratesNote": "Fully hosted rates as published by Awasi for 2027 and 2028, in US dollars per villa for two guests, at the lowest season of the year: every meal, the open bar, a private guide and 4x4 each day and airport transfers are included. Longer stays earn Awasi's long-stay saving. Read 24 Nov 2026; the house confirms the figure for your dates. Awasi adds a 3% service fee here."
+ },
+ "kayumanis-ubud": {
+  "rooms": [
+   {
+    "name": "One Bedroom Private Pool Villa",
+    "sleeps": 2,
+    "facts": [
+     "300 sq m",
+     "King bed",
+     "Private pool"
+    ],
+    "lede": "Surrounded by tropical gardens, with a private swimming pool, open-air living space, a large bathroom and a butler. Kayumanis sets it for romantic getaways and honeymoons.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Shuttle within Ubud centre"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-private-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-private-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-private-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-private-pool-villa-4"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "One Bedroom Deluxe Pool Villa",
+    "sleeps": 2,
+    "facts": [
+     "350 sq m",
+     "Queen or twin beds",
+     "Private pool"
+    ],
+    "lede": "A spacious bedroom, an open-air living area and a private swimming pool, wrapped in tropical greenery.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Shuttle within Ubud centre"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-deluxe-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-deluxe-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-deluxe-pool-villa-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "One Bedroom Honeymoon Suite Pool Villa",
+    "sleeps": 2,
+    "facts": [
+     "Queen bed",
+     "Jungle and valley views",
+     "Private pool"
+    ],
+    "lede": "The villa for honeymooners: jungle and valley views, a private pool and indoor and outdoor living spaces.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Shuttle within Ubud centre"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-honeymoon-suite-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-honeymoon-suite-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-honeymoon-suite-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/one-bedroom-honeymoon-suite-pool-villa-4"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Residence Pool Villa",
+    "sleeps": 4,
+    "facts": [
+     "600 sq m",
+     "One king and two single beds",
+     "Private pool"
+    ],
+    "lede": "Two bedrooms with their own bathrooms, a private swimming pool and a living and dining pavilion, in Balinese gardens. Kayumanis sets it for families or friends.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Shuttle within Ubud centre"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/two-bedroom-residence-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/two-bedroom-residence-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/two-bedroom-residence-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/two-bedroom-residence-pool-villa-4"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Three Bedroom Owner's Pool Villa",
+    "sleeps": 6,
+    "facts": [
+     "700 sq m",
+     "Two king and two single beds",
+     "Private pool"
+    ],
+    "lede": "Designed for families and groups of up to six: generous living areas, a private swimming pool and a butler.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Shuttle within Ubud centre"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/three-bedroom-owners-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/three-bedroom-owners-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/three-bedroom-owners-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-ubud/rooms/three-bedroom-owners-pool-villa-4"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "kayumanis-nusa-dua": {
+  "rooms": [
+   {
+    "name": "One-Bedroom Private Pool Villa",
+    "sleeps": 2,
+    "facts": [
+     "300 sq m",
+     "King bed",
+     "Private pool"
+    ],
+    "lede": "One bedroom with a separate living pavilion, set in a private garden with its own swimming pool and finished in traditional Indonesian motifs.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free return airport transfer",
+     "Free private car within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-private-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-private-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-private-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-private-pool-villa-4"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two-Bedroom Residence Pool Villa",
+    "sleeps": 4,
+    "facts": [
+     "500 sq m",
+     "King or twin beds",
+     "Private pool"
+    ],
+    "lede": "A walled Balinese garden of native palms and frangipani trees, with the villa's own swimming pool and sun deck.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free return airport transfer",
+     "Free private car within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/two-bedroom-residence-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/two-bedroom-residence-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/two-bedroom-residence-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/two-bedroom-residence-pool-villa-4"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Three-Bedroom Private Pool Villa",
+    "sleeps": 6,
+    "facts": [
+     "700 sq m",
+     "King or twin beds",
+     "Private pool"
+    ],
+    "lede": "The relaxed mood of a tropical residence, made for bringing people together, with a generous pool under thatched roofs.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free return airport transfer",
+     "Free private car within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/three-bedroom-private-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/three-bedroom-private-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/three-bedroom-private-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/three-bedroom-private-pool-villa-4"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "One-Bedroom Suite Private Pool Villa",
+    "sleeps": 2,
+    "facts": [
+     "600 sq m",
+     "Round bed",
+     "Private pool"
+    ],
+    "lede": "The Honeymoon Suite: modern Indonesian design, local artwork and statement furnishings around a round bed and the villa's own pool.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free return airport transfer",
+     "Free private car within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-suite-private-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-suite-private-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-suite-private-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-nusa-dua/rooms/one-bedroom-suite-private-pool-villa-4"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "kayumanis-jimbaran-private-estates": {
+  "rooms": [
+   {
+    "name": "One-Bedroom Private Pool Villa",
+    "sleeps": 2,
+    "facts": [
+     "500 sq m",
+     "King or twin beds",
+     "Private pool"
+    ],
+    "lede": "Built for comfort and privacy, inside an expansive Balinese garden full of tropical greenery.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free return airport transfer",
+     "Free private shuttle within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-jimbaran-private-estates/rooms/one-bedroom-private-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-jimbaran-private-estates/rooms/one-bedroom-private-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-jimbaran-private-estates/rooms/one-bedroom-private-pool-villa-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two-Bedroom Private Pool Villa",
+    "sleeps": 4,
+    "facts": [
+     "600 sq m",
+     "King and twin, or two king beds",
+     "Private pool"
+    ],
+    "lede": "A contemporary villa with ethnic touches, in the former coconut grove where the 20 villas stand.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free return airport transfer",
+     "Free private shuttle within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-jimbaran-private-estates/rooms/two-bedroom-private-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-jimbaran-private-estates/rooms/two-bedroom-private-pool-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-jimbaran-private-estates/rooms/two-bedroom-private-pool-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-jimbaran-private-estates/rooms/two-bedroom-private-pool-villa-4"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "kayumanis-sanur": {
+  "rooms": [
+   {
+    "name": "One-Bedroom Villa with Private Pool",
+    "sleeps": 2,
+    "facts": [
+     "400 sq m",
+     "One large double bed",
+     "Private pool"
+    ],
+    "lede": "A walled garden made for outdoor living, with a traditionally thatched lounge pavilion beside the pool.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free private shuttle within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-sanur/g8",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-sanur/g9"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two-Bedroom Villa with Private Pool",
+    "sleeps": 4,
+    "facts": [
+     "600 sq m",
+     "One large double and two single beds",
+     "Private pool"
+    ],
+    "lede": "Enclosed within the walls of a tropical garden and laid out on the principles of traditional Balinese architecture.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free private shuttle within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-sanur/g7"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Three-Bedroom Villa with Private Pool",
+    "sleeps": 6,
+    "facts": [
+     "800 sq m",
+     "One large double and four single beds",
+     "Private pool"
+    ],
+    "lede": "The relaxed mood of a tropical residence inside a walled garden, with a generous pool and room in the sun.",
+    "features": [
+     "24-hour butler service",
+     "Unlimited-time breakfast",
+     "Free private shuttle within the local area"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kayumanis-sanur/g6"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "le-quartier-francais": {
+  "rooms": [
+   {
+    "name": "Auberge Room",
+    "sleeps": 2,
+    "facts": [
+     "40 sq m",
+     "Seven rooms"
+    ],
+    "lede": "Individually styled, with spacious seating areas and views of the courtyard pool or the mountains; some have a sleeper couch for families with children.",
+    "features": [
+     "Bath and walk-in shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/auberge-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/auberge-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Grande Room",
+    "sleeps": 2,
+    "facts": [
+     "50 sq m",
+     "Six rooms"
+    ],
+    "lede": "On the first floor around the main auberge, looking over the pool to the Franschhoek mountains; reached by stairs.",
+    "features": [
+     "Underfloor heating"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/grande-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/grande-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Petite Garden Suite",
+    "sleeps": 2,
+    "facts": [
+     "40 to 45 sq m",
+     "Six suites"
+    ],
+    "lede": "Each looks onto its own secret corner garden.",
+    "features": [
+     "Walk-in shower",
+     "Double vanities"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/petite-garden-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/petite-garden-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/petite-garden-suite-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Pool Suites",
+    "sleeps": 2,
+    "facts": [
+     "80 sq m",
+     "Two suites",
+     "Private pool"
+    ],
+    "lede": "Private walled gardens and secluded pools, with sleeper couches for honeymooners or families.",
+    "features": [
+     "Private pool",
+     "Bath and shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/pool-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/pool-suites-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/pool-suites-3"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Four Quarters Suite",
+    "sleeps": 2,
+    "facts": [
+     "110 sq m",
+     "Four suites"
+    ],
+    "lede": "Set around a private courtyard, with a separate lounge, a walk-in dressing room, a super king bed and a double sofa bed for children.",
+    "features": [
+     "Separate lounge",
+     "Walk-in dressing room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/four-quarters-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/four-quarters-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/four-quarters-suite-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Le Quartier Cottage",
+    "sleeps": 6,
+    "facts": [
+     "273 sq m",
+     "Four bedrooms",
+     "Pool"
+    ],
+    "lede": "A standalone cottage beside the hotel with two sitting areas, a dining room, four bedrooms with their own bathrooms and a 5.9 metre pool.",
+    "features": [
+     "Private pool",
+     "Sleeps six"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/le-quartier-cottage-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/le-quartier-cottage-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-quartier-francais/rooms/le-quartier-cottage-3"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

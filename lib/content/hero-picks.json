@@ -7450,6 +7450,16 @@
         "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/nepal/shinta-mani-mustang/courtyard-and-mountains",
         "alt": "The stone courtyard with the mountains beyond"
       }
+    ],
+    "stay:le-quartier-francais": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/le-quartier-francais/rooms/pool-suites-1",
+        "alt": "A Pool Suite plunge pool in its walled garden, the mountains behind, at Le Quartier Français"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/le-quartier-francais/rooms/le-quartier-cottage-1",
+        "alt": "The Le Quartier Cottage pool and lawn, framed by vines"
+      }
     ]
   }
 }

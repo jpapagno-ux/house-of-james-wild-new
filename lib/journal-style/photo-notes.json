@@ -20126,5 +20126,522 @@
     "section": "exterior"
    }
   ]
+ },
+ "aman-nai-lert-bangkok": {
+  "describe": {
+   "hero": {
+    "alt": "Aman Nai Lert above the trees of Nai Lert Park, Bangkok",
+    "section": "exterior"
+   },
+   "suite": {
+    "alt": "A suite at Aman Nai Lert looking over Bangkok",
+    "section": "rooms"
+   },
+   "arva": {
+    "alt": "The lobby water garden at Aman Nai Lert, lit by lanterns",
+    "section": "dining"
+   },
+   "pool": {
+    "alt": "The pool terrace at Aman Nai Lert among the city towers",
+    "section": "pool"
+   }
+  },
+  "extra": []
+ },
+ "aman-tokyo": {
+  "describe": {
+   "hero": {
+    "alt": "The lobby of Aman Tokyo under its washi paper ceiling"
+   },
+   "suite": {
+    "alt": "A furo bath by the window over Tokyo at Aman Tokyo",
+    "section": "rooms"
+   },
+   "spa-pool": {
+    "alt": "The 30 metre pool at Aman Spa, Aman Tokyo",
+    "section": "pool"
+   },
+   "arva": {
+    "alt": "Arva at Aman Tokyo at dusk, the city beyond the glass",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "anantara-bophut-koh-samui-resort": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/anantara-bophut-koh-samui-resort/view/beach-from-above",
+    "alt": "Anantara Bophut from above, the lagoon pool on the sand of Bophut Beach",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/anantara-bophut-koh-samui-resort/view/entrance-night",
+    "alt": "The entrance to Anantara Bophut under old trees at night",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/anantara-bophut-koh-samui-resort/expect/beach-yoga",
+    "alt": "Yoga on the beach at sunrise",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/anantara-bophut-koh-samui-resort/expect/paddleboarding",
+    "alt": "Paddleboarding off Bophut Beach, Koh Samui",
+    "section": "experiences"
+   }
+  ]
+ },
+ "anantara-chiang-mai-resort": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/anantara-chiang-mai-resort/view/pool-lotus",
+    "alt": "The lotus pond and pool at Anantara Chiang Mai",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/anantara-chiang-mai-resort/expect/river-pool",
+    "alt": "The pool along the Mae Ping River at Anantara Chiang Mai",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/anantara-chiang-mai-resort/expect/cooking-class",
+    "alt": "A Thai cooking class at Anantara Chiang Mai",
+    "section": "experiences"
+   }
+  ]
+ },
+ "anantara-mui-ne": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/anantara-mui-ne/view/resort-from-above",
+    "alt": "Anantara Mui Ne from above, the pool among the palms",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/anantara-mui-ne/expect/infinity-pool",
+    "alt": "The infinity pool at Anantara Mui Ne at sunset",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/anantara-mui-ne/expect/spa",
+    "alt": "A treatment at Anantara Spa, Mui Ne",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/anantara-mui-ne/expect/breakfast",
+    "alt": "Breakfast by the water garden at Anantara Mui Ne",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/anantara-mui-ne/rooms/beachfront-pool-villa-1",
+    "alt": "A Beachfront Pool Villa on the lawn under the palms at Anantara Mui Ne",
+    "section": "pool"
+   }
+  ]
+ },
+ "auko": {
+  "describe": {
+   "hero": {
+    "alt": "Auko lodges on stilts in the forest of Phong Nha",
+    "section": "exterior"
+   },
+   "canopy-lodge": {
+    "alt": "A Canopy Lodge bedroom at Auko",
+    "section": "rooms"
+   },
+   "wellness": {
+    "alt": "Meditation on a deck below the cliffs at Auko",
+    "section": "experiences"
+   },
+   "origin-restaurant": {
+    "alt": "The dining room at Auko open to the forest",
+    "section": "dining"
+   },
+   "sound-healing-cave": {
+    "alt": "The gong in the sound healing cave at Auko",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "bambu-indah": {
+  "describe": {
+   "hero": {
+    "alt": "Planting rice in the paddy at Bambu Indah",
+    "section": "experiences"
+   },
+   "g1": {
+    "alt": "A bamboo nest bedroom at Bambu Indah",
+    "section": "rooms"
+   },
+   "g2": {
+    "alt": "Inside a bamboo dome at Bambu Indah"
+   },
+   "g3": {
+    "alt": "The Treehouse in the branches of two bunut trees at Bambu Indah",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "A stone path through the jungle at Bambu Indah",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "A bamboo bridge over the Ayung River at Bambu Indah",
+    "section": "exterior"
+   },
+   "g6": {
+    "alt": "The spring fed river pools at Bambu Indah from above",
+    "section": "pool"
+   },
+   "g8": {
+    "alt": "The river pools in the gardens at Bambu Indah",
+    "section": "pool"
+   },
+   "g9": {
+    "alt": "A teak house bedroom at Bambu Indah",
+    "section": "rooms"
+   },
+   "g10": {
+    "alt": "Guests at the bar on the ridge at Bambu Indah",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "banyan-tree-krabi": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/banyan-tree-krabi/view/pool-villa",
+    "alt": "A Beachfront Pool Villa and its pool at Banyan Tree Krabi",
+    "section": "pool"
+   }
+  ]
+ },
+ "como-uma-canggu": {
+  "describe": {
+   "hero": {
+    "alt": "COMO Beach Club at sunset, Canggu",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "The surf on Echo Beach, Canggu",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The infinity pool at COMO Canggu above the sea",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "The COMO Beach Club deck, Canggu",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "A Penthouse rooftop pool at COMO Canggu",
+    "section": "pool"
+   },
+   "g5": {
+    "alt": "A living room at COMO Canggu opening to the pool",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "The lagoon pool at COMO Canggu from above",
+    "section": "pool"
+   },
+   "g7": {
+    "alt": "A massage at COMO Shambhala, Canggu",
+    "section": "experiences"
+   },
+   "g8": {
+    "alt": "Dinner on the lawn at sunset, COMO Canggu",
+    "section": "dining"
+   },
+   "g9": {
+    "alt": "Lunch at COMO Canggu",
+    "section": "dining"
+   },
+   "g10": {
+    "alt": "The restaurant at COMO Canggu",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "como-uma-ubud": {
+  "describe": {
+   "hero": {
+    "alt": "The restaurant at COMO Uma Ubud under strings of lights",
+    "section": "dining"
+   },
+   "g1": {
+    "alt": "COMO Uma Ubud from above, villas in the jungle canopy",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The pool at COMO Uma Ubud in the garden",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "A suite bedroom at COMO Uma Ubud open to the garden",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "A pool villa at COMO Uma Ubud",
+    "section": "pool"
+   },
+   "g5": {
+    "alt": "A suite at COMO Uma Ubud",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "The infinity pool over the Tjampuhan Valley at COMO Uma Ubud",
+    "section": "pool"
+   },
+   "g7": {
+    "alt": "The koi pond and pavilions at COMO Uma Ubud",
+    "section": "exterior"
+   },
+   "g8": {
+    "alt": "A pavilion over the garden pond at COMO Uma Ubud",
+    "section": "exterior"
+   },
+   "g9": {
+    "alt": "Lobster at Kemiri, COMO Uma Ubud",
+    "section": "dining"
+   },
+   "g10": {
+    "alt": "The terrace at Uma Cucina, COMO Uma Ubud",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "kaia-koh-phangan": {
+  "describe": {
+   "hero": {
+    "alt": "KAIA Koh Phangan on its headland at sunset",
+    "section": "exterior"
+   },
+   "gallery-1": {
+    "alt": "KAIA Koh Phangan on the forested hillside above the beach",
+    "section": "exterior"
+   },
+   "gallery-2": {
+    "alt": "A KAIA bedroom opening to the palms and the sea",
+    "section": "rooms"
+   },
+   "gallery-3": {
+    "alt": "The bar at KAIA Koh Phangan",
+    "section": "dining"
+   },
+   "gallery-4": {
+    "alt": "A KAIA living room on the deck over the sea",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "nihi-rote": {
+  "describe": {
+   "hero": {
+    "alt": "NIHI Rote and Bo'a Beach from above",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Surfing the Bo'a wave, NIHI Rote",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "A villa bedroom at NIHI Rote looking to the sea",
+    "section": "rooms"
+   },
+   "g3": {
+    "alt": "A villa at NIHI Rote in its garden",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "A villa pool and daybed pavilion at NIHI Rote",
+    "section": "pool"
+   },
+   "g5": {
+    "alt": "A plunge pool above the beach at NIHI Rote",
+    "section": "pool"
+   },
+   "g6": {
+    "alt": "A Duplex Estate and its pool at NIHI Rote",
+    "section": "pool"
+   },
+   "g7": {
+    "alt": "The lagoon of Telaga Nirwana on Rote from above",
+    "section": "experiences"
+   },
+   "g8": {
+    "alt": "Paddleboarding in the mangroves of Rote",
+    "section": "experiences"
+   },
+   "g9": {
+    "alt": "Yoga at sunset at NIHI Rote",
+    "section": "experiences"
+   },
+   "g10": {
+    "alt": "Diving the reef off Rote",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "sangat-island-dive-resort": {
+  "describe": {
+   "hero": {
+    "alt": "A chalet at Sangat Island at night",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Divers in a reef cave in Coron Bay",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "The beach at Sangat Island",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "Sangat Island and its beach from above",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "A boardwalk over the cove at Sangat Island",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "six-senses-kyoto": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/six-senses-kyoto/view/pool",
+    "alt": "The indoor pool at Six Senses Kyoto",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/garden",
+    "alt": "The moss garden at Six Senses Kyoto",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/wellness",
+    "alt": "A movement session at Six Senses Spa Kyoto",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/temple",
+    "alt": "A Kyoto temple gate in autumn colour",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/tea",
+    "alt": "A Japanese tea ritual at Six Senses Kyoto",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/zen",
+    "alt": "Singing bowls in a meditation session at Six Senses Kyoto",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/seasonal",
+    "alt": "A canal path under cherry blossom in Kyoto",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/earth-lab",
+    "alt": "Picking tea leaves in the fields near Kyoto",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/spa",
+    "alt": "A sound treatment at Six Senses Spa Kyoto",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/landmarks",
+    "alt": "A temple gate among the cedars near Six Senses Kyoto",
+    "section": "experiences"
+   }
+  ]
+ },
+ "six-senses-laamu": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/six-senses-laamu/view/water-villa-sunset",
+    "alt": "An overwater villa at Six Senses Laamu at sunset",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/six-senses-laamu/expect/surf",
+    "alt": "Surfers on the reef break at Six Senses Laamu, from above",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-laamu/expect/dolphins",
+    "alt": "Spinner dolphins off Laamu Atoll",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-laamu/expect/spa",
+    "alt": "The spa pavilion at Six Senses Laamu",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-laamu/expect/kids-club",
+    "alt": "A young guest with a hatchling turtle on the beach at Laamu",
+    "section": "experiences"
+   }
+  ]
+ },
+ "song-saa-private-island": {
+  "describe": {
+   "hero": {
+    "alt": "Driftwood on the stones of Song Saa"
+   },
+   "overwater-villa": {
+    "alt": "The glass floor over the sea in an overwater villa at Song Saa",
+    "section": "rooms"
+   },
+   "jungle-villa": {
+    "alt": "A villa pool and deck at Song Saa looking out to sea",
+    "section": "pool"
+   },
+   "vista": {
+    "alt": "Overwater villas at Song Saa from above, the reef below",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "the-siam-bangkok": {
+  "describe": {
+   "hero": {
+    "alt": "The Siam at dusk, white walls among the gardens on the Chao Phraya",
+    "section": "exterior"
+   },
+   "spa": {
+    "alt": "The black and white hall of The Siam"
+   },
+   "atrium": {
+    "alt": "The glass atrium garden at The Siam",
+    "section": "exterior"
+   },
+   "chon": {
+    "alt": "Chon Thai Restaurant at The Siam, the river beyond",
+    "section": "dining"
+   }
+  },
+  "extra": []
  }
 }

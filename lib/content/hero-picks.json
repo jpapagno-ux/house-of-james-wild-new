@@ -7460,6 +7460,216 @@
         "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/le-quartier-francais/rooms/le-quartier-cottage-1",
         "alt": "The Le Quartier Cottage pool and lawn, framed by vines"
       }
+    ],
+    "stay:aman-nai-lert-bangkok": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/aman-nai-lert-bangkok/pool",
+        "alt": "The pool terrace at Aman Nai Lert among the city towers"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/aman-nai-lert-bangkok/hero",
+        "alt": "Aman Nai Lert above the trees of Nai Lert Park, Bangkok"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/aman-nai-lert-bangkok/suite",
+        "alt": "A suite at Aman Nai Lert looking over Bangkok"
+      }
+    ],
+    "stay:aman-tokyo": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/japan/aman-tokyo/arva",
+        "alt": "Arva at Aman Tokyo at dusk, the city beyond the glass"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/japan/aman-tokyo/spa-pool",
+        "alt": "The 30 metre pool at Aman Spa, Aman Tokyo"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/japan/aman-tokyo/suite",
+        "alt": "A furo bath by the window over Tokyo at Aman Tokyo"
+      }
+    ],
+    "stay:anantara-bophut-koh-samui-resort": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/anantara-bophut-koh-samui-resort/view/beach-from-above",
+        "alt": "Anantara Bophut from above, the lagoon pool on the sand of Bophut Beach"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/anantara-bophut-koh-samui-resort/expect/paddleboarding",
+        "alt": "Paddleboarding off Bophut Beach, Koh Samui"
+      }
+    ],
+    "stay:anantara-chiang-mai-resort": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/anantara-chiang-mai-resort/view/pool-lotus",
+        "alt": "The lotus pond and pool at Anantara Chiang Mai"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/anantara-chiang-mai-resort/expect/river-pool",
+        "alt": "The pool along the Mae Ping River at Anantara Chiang Mai"
+      }
+    ],
+    "stay:anantara-mui-ne": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/anantara-mui-ne/view/resort-from-above",
+        "alt": "Anantara Mui Ne from above, the pool among the palms"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/anantara-mui-ne/expect/infinity-pool",
+        "alt": "The infinity pool at Anantara Mui Ne at sunset"
+      }
+    ],
+    "stay:auko": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/vietnam/auko/hero",
+        "alt": "Auko lodges on stilts in the forest of Phong Nha"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/vietnam/auko/wellness",
+        "alt": "Meditation on a deck below the cliffs at Auko"
+      }
+    ],
+    "stay:bambu-indah": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/bambu-indah/g6",
+        "alt": "The spring fed river pools at Bambu Indah from above"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/bambu-indah/g5",
+        "alt": "A bamboo bridge over the Ayung River at Bambu Indah"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/bambu-indah/g3",
+        "alt": "The Treehouse in the branches of two bunut trees at Bambu Indah"
+      }
+    ],
+    "stay:banyan-tree-krabi": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/banyan-tree-krabi/view/pool-villa",
+        "alt": "A Beachfront Pool Villa and its pool at Banyan Tree Krabi"
+      }
+    ],
+    "stay:como-uma-canggu": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/como-uma-canggu/g2",
+        "alt": "The infinity pool at COMO Canggu above the sea"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/como-uma-canggu/g6",
+        "alt": "The lagoon pool at COMO Canggu from above"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/como-uma-canggu/hero",
+        "alt": "COMO Beach Club at sunset, Canggu"
+      }
+    ],
+    "stay:como-uma-ubud": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/como-uma-ubud/g6",
+        "alt": "The infinity pool over the Tjampuhan Valley at COMO Uma Ubud"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/como-uma-ubud/g1",
+        "alt": "COMO Uma Ubud from above, villas in the jungle canopy"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/como-uma-ubud/g2",
+        "alt": "The pool at COMO Uma Ubud in the garden"
+      }
+    ],
+    "stay:kaia-koh-phangan": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/kaia-koh-phangan/hero",
+        "alt": "KAIA Koh Phangan on its headland at sunset"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/kaia-koh-phangan/gallery-1",
+        "alt": "KAIA Koh Phangan on the forested hillside above the beach"
+      }
+    ],
+    "stay:nihi-rote": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/nihi-rote/hero",
+        "alt": "NIHI Rote and Bo'a Beach from above"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/nihi-rote/g5",
+        "alt": "A plunge pool above the beach at NIHI Rote"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/nihi-rote/g1",
+        "alt": "Surfing the Bo'a wave, NIHI Rote"
+      }
+    ],
+    "stay:sangat-island-dive-resort": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/sangat-island-dive-resort/g4",
+        "alt": "Sangat Island and its beach from above"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/sangat-island-dive-resort/g2",
+        "alt": "The beach at Sangat Island"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/sangat-island-dive-resort/g1",
+        "alt": "Divers in a reef cave in Coron Bay"
+      }
+    ],
+    "stay:six-senses-kyoto": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/six-senses-kyoto/rooms/deluxe-room-1",
+        "alt": "A Deluxe Room at Six Senses Kyoto looking out to cherry blossom"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/six-senses-kyoto/expect/garden",
+        "alt": "The moss garden at Six Senses Kyoto"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/six-senses-kyoto/view/pool",
+        "alt": "The indoor pool at Six Senses Kyoto"
+      }
+    ],
+    "stay:six-senses-laamu": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/six-senses-laamu/view/water-villa-sunset",
+        "alt": "An overwater villa at Six Senses Laamu at sunset"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/six-senses-laamu/expect/surf",
+        "alt": "Surfers on the reef break at Six Senses Laamu, from above"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/six-senses-laamu/expect/dolphins",
+        "alt": "Spinner dolphins off Laamu Atoll"
+      }
+    ],
+    "stay:song-saa-private-island": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/cambodia/song-saa/vista",
+        "alt": "Overwater villas at Song Saa from above, the reef below"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/cambodia/song-saa/jungle-villa",
+        "alt": "A villa pool and deck at Song Saa looking out to sea"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/cambodia/song-saa/overwater-villa",
+        "alt": "The glass floor over the sea in an overwater villa at Song Saa"
+      }
+    ],
+    "stay:the-siam-bangkok": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/the-siam-bangkok/hero",
+        "alt": "The Siam at dusk, white walls among the gardens on the Chao Phraya"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/the-siam-bangkok/atrium",
+        "alt": "The glass atrium garden at The Siam"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thailand/the-siam-bangkok/chon",
+        "alt": "Chon Thai Restaurant at The Siam, the river beyond"
+      }
     ]
   }
 }

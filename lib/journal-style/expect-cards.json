@@ -7258,22 +7258,22 @@
       {
         "title": "Cooking class",
         "line": null,
-        "photo": null
+        "photo": "cooking-class"
       },
       {
         "title": "Jimbaran sunset cruise",
         "line": null,
-        "photo": null
+        "photo": "sunset-cruise"
       },
       {
         "title": "Candlelit or BBQ dinner in the villa",
         "line": null,
-        "photo": null
+        "photo": "villa-dinner"
       },
       {
         "title": "Spa treatments at Kayumanis Spa Jimbaran",
         "line": null,
-        "photo": null
+        "photo": "spa"
       },
       {
         "title": "A walk to Jimbaran Beach and its seafood cafes",
@@ -7320,17 +7320,17 @@
       {
         "title": "Complimentary bicycles",
         "line": null,
-        "photo": null
+        "photo": "bicycles"
       },
       {
         "title": "Sambal and dessert cooking class",
         "line": null,
-        "photo": null
+        "photo": "cooking-class"
       },
       {
         "title": "Beach picnic lunch",
         "line": null,
-        "photo": null
+        "photo": "beach-picnic"
       },
       {
         "title": "Balinese dance class and making Balinese offerings",
@@ -7357,7 +7357,7 @@
       {
         "title": "Free private car transfers within the local area",
         "line": null,
-        "photo": null
+        "photo": "private-car"
       }
     ],
     "also": "Also at the stay: Private access to a private beach and beach bar; Free return airport transfer."
@@ -7382,7 +7382,7 @@
       {
         "title": "Yoga, jamu making and Balinese offerings classes",
         "line": null,
-        "photo": null
+        "photo": "yoga"
       },
       {
         "title": "Floating breakfast in your villa pool",
@@ -7394,7 +7394,7 @@
       {
         "title": "A private swimming pool in every villa",
         "line": null,
-        "photo": null
+        "photo": "villa-pool"
       },
       {
         "title": "24-hour butler service",
@@ -7409,7 +7409,7 @@
       {
         "title": "Unlimited-time breakfast",
         "line": null,
-        "photo": null
+        "photo": "breakfast"
       }
     ],
     "also": "Also at the stay: Shuttle service within Ubud centre."
@@ -8302,27 +8302,27 @@
       {
         "title": "Wine Tastings",
         "line": null,
-        "photo": null
+        "photo": "wine-tasting"
       },
       {
         "title": "Vineyard Wellness",
         "line": null,
-        "photo": null
+        "photo": "spa"
       },
       {
         "title": "Fine Dining",
         "line": null,
-        "photo": null
+        "photo": "dining"
       },
       {
         "title": "Art Discovery",
         "line": null,
-        "photo": null
+        "photo": "art"
       },
       {
         "title": "Garden Experiences",
         "line": null,
-        "photo": null
+        "photo": "gardens"
       },
       {
         "title": "Franschhoek Exploration",
@@ -8334,12 +8334,12 @@
       {
         "title": "Vineyard estate setting",
         "line": null,
-        "photo": null
+        "photo": "manor-deck"
       },
       {
         "title": "Award-winning dining experiences",
         "line": null,
-        "photo": null
+        "photo": "la-petite-colombe"
       },
       {
         "title": "Luxury spa among the vines",
@@ -8349,7 +8349,7 @@
       {
         "title": "Private wine studio tastings",
         "line": null,
-        "photo": null
+        "photo": "wine-studio"
       }
     ],
     "also": "Also at the stay: Contemporary art gallery; Boutique country house atmosphere; Mountain and vineyard views; Complimentary estate experiences."
@@ -8359,7 +8359,7 @@
       {
         "title": "Wine Tasting",
         "line": null,
-        "photo": null
+        "photo": "wine"
       },
       {
         "title": "Village Exploration",
@@ -8369,7 +8369,7 @@
       {
         "title": "Spa Wellness",
         "line": null,
-        "photo": null
+        "photo": "spa"
       },
       {
         "title": "Fine Dining",
@@ -8379,7 +8379,7 @@
       {
         "title": "Art Discovery",
         "line": null,
-        "photo": null
+        "photo": "art"
       },
       {
         "title": "Cape Winelands Touring",
@@ -8391,22 +8391,22 @@
       {
         "title": "15-metre swimming pool with mountain views",
         "line": null,
-        "photo": null
+        "photo": "pool"
       },
       {
         "title": "Private gardens and terraces in select rooms",
         "line": null,
-        "photo": null
+        "photo": "terrace"
       },
       {
         "title": "The Conservatory dining experience",
         "line": null,
-        "photo": null
+        "photo": "conservatory"
       },
       {
         "title": "Great Heart Wine Boutique access",
         "line": null,
-        "photo": null
+        "photo": "great-heart"
       }
     ],
     "also": "Also at the stay: Curated contemporary art collection; Adult-only luxury retreat; Exclusive-use property option; Complimentary wine tasting inclusion."
@@ -16390,5 +16390,52 @@
       }
     ],
     "also": "Also at the stay: Adults only for most of the year, with a few family weeks."
+  },
+  "le-quartier-francais": {
+    "experiences": [
+      {
+        "title": "Wine Discovery",
+        "line": "Tastings at The Great Heart Wine Boutique.",
+        "photo": "great-heart"
+      },
+      {
+        "title": "Spa Wellness",
+        "line": "Treatments at Leeu Spa.",
+        "photo": "spa"
+      },
+      {
+        "title": "Village Exploration",
+        "line": "Step out into Franschhoek's galleries, restaurants and cafés.",
+        "photo": null
+      },
+      {
+        "title": "Cape Winelands Touring",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Private heated swimming pools in select suites",
+        "line": "The two Pool Suites, each in a walled garden.",
+        "photo": "pool-suites-1"
+      },
+      {
+        "title": "Award-winning dining experiences",
+        "line": "Épice and Protégé, both at Le Quartier Français.",
+        "photo": "epice"
+      },
+      {
+        "title": "Contemporary art throughout the property",
+        "line": null,
+        "photo": "gallery"
+      },
+      {
+        "title": "Exclusive-use villa option",
+        "line": "Le Quartier Cottage, four bedrooms and its own pool.",
+        "photo": "le-quartier-cottage-1"
+      }
+    ],
+    "also": "Also at the stay: landscaped gardens and a concierge."
   }
 }

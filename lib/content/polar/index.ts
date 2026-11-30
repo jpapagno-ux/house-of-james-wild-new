@@ -1,7 +1,9 @@
 import { today } from "@/lib/dates";
-import { activeMonths, lowestFrom, withoutDated, type MonthDeparture } from "@/lib/content/ships/months";
+import { activeMonths, withoutDated, type MonthDeparture } from "@/lib/content/ships/months";
 import type { ShipDeparture, ShipImage } from "@/lib/content/ships/types";
 import type { PathwayId } from "@/lib/pathways";
+import type { VoyageFare } from "@/lib/commercial/rules";
+import { EMPTY_LEDGER, commercialFor, type Commercial, type Ledger } from "./commercial";
 import PolarCircle from "./voyages/polar-circle-air-cruise.json";
 import Classic from "./voyages/classic-antarctica-air-cruise.json";
 import Express from "./voyages/antarctica-express-air-cruise.json";
@@ -44,6 +46,8 @@ export type PolarVoyage = {
   pathway: { primary: PathwayId; secondary: PathwayId[] };
   status: "sold-out" | "not-open" | null;
   photoCredit: string; sources: string[]; checked: string;
+  /** Set by the commercial rules (./commercial.ts): the publishable "From", and schema.org Offers from verified fares only. */
+  fare: VoyageFare; offers: Commercial["offers"];
 };
 
 export const POLAR_PATH = "/voyages/polar";
@@ -73,26 +77,40 @@ export const sailingAsDeparture = (v: Pick<PolarVoyage, "name" | "route">, s: Po
   date: s.date, dateTo: s.dateTo ?? null, itinerary: shipName(s.ship), direction: v.route, status: s.status, prices: s.prices, priceBasis: "cruise", voyage: v.name,
 });
 
-function settle(raw: unknown, on: string): PolarVoyage {
+// Sailings and fares pass through the shared commercial rules (lib/commercial/rules.ts, the same rules as
+// polarcrossings.com): a sailing leaves the site 48 hours before it departs, and a fare shows only from the Voyage
+// Ledger when that departure is verified. The fares typed into the voyage files are never shown.
+function settle(raw: unknown, now: number, ledger: Ledger): PolarVoyage {
   const v = raw as PolarVoyage;
-  const sailings = v.sailings.filter((s) => (s.dateTo ?? s.date) >= on);
-  return { ...v, pathway: voyagePathway(v.pathway), sailings, departures: withoutDated(activeMonths(v.departures, on), sailings) };
+  const on = today(new Date(now));
+  const c = commercialFor(v, ledger, now);
+  return { ...v, pathway: voyagePathway(v.pathway), sailings: c.sailings, fromByShip: c.fromByShip, fare: c.fare, offers: c.offers, departures: withoutDated(activeMonths(c.departures, on), c.sailings) };
 }
 
-const ON = today();
+const FILES = [PolarCircle, Classic, Express, SouthGeorgiaAir, Inaugural, FSGA, FSG, Falklands, Patagonia, HxCircle];
 /** In the order the house lists them: fly both ways, fly one way, then the sea voyages; shortest first within each. */
-export const POLAR_VOYAGES: PolarVoyage[] = [PolarCircle, Classic, Express, SouthGeorgiaAir, Inaugural, FSGA, FSG, Falklands, Patagonia, HxCircle]
-  .map((x) => settle(x, ON))
-  .sort((a, b) => Object.keys(STYLES).indexOf(a.style) - Object.keys(STYLES).indexOf(b.style) || a.nights - b.nights);
+const order = (a: PolarVoyage, b: PolarVoyage) => Object.keys(STYLES).indexOf(a.style) - Object.keys(STYLES).indexOf(b.style) || a.nights - b.nights;
+
+/**
+ * Statically built pages (cards, ship pages, search, the atlas) are rebuilt once a day, so they look a day ahead:
+ * no sailing is ever listed inside its last 48 hours between rebuilds. They read no Ledger, so they show no fare;
+ * the polar pages themselves read the Ledger hourly (polarVoyagesLive).
+ */
+export const STATIC_LOOKAHEAD_MS = 24 * 3600 * 1000;
+export const POLAR_VOYAGES: PolarVoyage[] = FILES.map((x) => settle(x, Date.now() + STATIC_LOOKAHEAD_MS, EMPTY_LEDGER)).sort(order);
+
+/** The polar voyages at this moment, with verified fares from the Voyage Ledger. For pages that revalidate hourly. */
+export function polarVoyagesWith(ledger: Ledger, now: number = Date.now()): PolarVoyage[] {
+  return FILES.map((x) => settle(x, now, ledger)).sort(order);
+}
 
 export const polarVoyage = (slug: string) => POLAR_VOYAGES.find((v) => v.slug === slug);
 export const voyagesFor = (ship: string) => POLAR_VOYAGES.filter((v) => v.ships.includes(ship));
 
-/** The lowest "from" to show for a voyage: its per-ship fares, else its remaining month groups. Never a conflicting figure. */
+/** The "From" to show for a voyage: the verified Ledger fare (lib/commercial/rules.ts, rule 3), or null for "Fare on request". */
 export function voyageFrom(v: PolarVoyage): number | null {
   if (v.status === "sold-out") return null;
-  const ship = Object.values(v.fromByShip);
-  return ship.length ? Math.min(...ship) : lowestFrom(v.departures);
+  return v.fare.fareFrom;
 }
 export const usd = (n: number) => `US$${n.toLocaleString("en-US")}`;
 export const nightsWords = (v: Pick<PolarVoyage, "nights" | "nightsText">) => `${v.nightsText ?? v.nights} nights`;

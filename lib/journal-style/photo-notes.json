@@ -2746,7 +2746,23 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/awasi-atacama/adobe-round-suites",
+    "alt": "Adobe round suites with thatched roofs under tall trees and a deep blue desert sky at Awasi Atacama, Chile",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/dining-plate",
+    "alt": "A plated octopus dish with avocado salad on a wooden table at Awasi Atacama, Chile",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/pool",
+    "alt": "The pool with loungers and thatched umbrellas under trees at Awasi Atacama, Chile",
+    "section": "pool"
+   }
+  ]
  },
  "awasi-patagonia": {
   "describe": {

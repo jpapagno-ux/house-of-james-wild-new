@@ -186,7 +186,10 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
       <ul className="mt-10 flex snap-x snap-mandatory gap-4 md:gap-6 overflow-x-auto px-5 md:px-10 pb-4 [scrollbar-width:none]">
         {rooms.map((r) => (
           <li key={r.name} className="flex w-[78vw] max-w-[420px] shrink-0 snap-start flex-col bg-white">
-            {r.photo && <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={r.photo.url} alt={r.photo.alt} fill sizes="(min-width:768px) 420px, 78vw" className="object-cover" /></figure>}
+            {r.photo
+              ? <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={r.photo.url} alt={r.photo.alt} fill sizes="(min-width:768px) 420px, 78vw" className="object-cover" /></figure>
+              /* a room with no photograph filed says so, so the gap is seen (James, 28 Nov 2026: "for rooms add photo coming soon") */
+              : <div data-photo-missing={r.name} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Photo coming soon</p></div>}
             <div className="flex flex-1 flex-col p-5 md:p-6">
               <h3 className="font-display font-medium text-[24px] leading-tight text-graphite">{r.name}</h3>
               <p className={`${T.label} mt-3 text-stone-text`}>{r.facts?.length ? r.facts.join(" · ") : r.sleeps ? `Sleeps ${r.sleeps}` : ""}{r.flag ? ` · ${r.flag}` : ""}</p>

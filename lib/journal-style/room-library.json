@@ -9680,7 +9680,7 @@
   ]
  },
  "awasi-patagonia": {
-  "_source": "awasi.com/patagonia (accommodation pages) and the Awasi Patagonia Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026 at James's request. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026.",
+  "_source": "awasi.com/patagonia (accommodation pages) and the Awasi Patagonia Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026 at James's request. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026. Room photographs are Awasi's own, read from the same pages and copied to the house Cloudinary library on 30 Nov 2026 (jwco/stays/awasi-patagonia/rooms/); the Cenit Villa set is photographs, not the earlier renderings.",
   "ratesNote": "Fully hosted rates as published by Awasi for 2027 and 2028, in US dollars per villa for two guests (the Master Villa and Cenit Villa are priced for the villa), at the lowest season of the year: every meal, the open bar, a private guide and 4x4 each day and airport transfers are included. Stays are three nights or more; longer stays earn Awasi's long-stay saving. Read 24 Nov 2026; the house confirms the figure for your dates.",
   "rooms": [
    {
@@ -9697,7 +9697,12 @@
      "Bathtub and separate shower",
      "Central heating"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/villa-4"
+    ],
     "plungePool": false,
     "from": {
      "amount": 2565,
@@ -9718,7 +9723,13 @@
      "Two en-suite bathrooms",
      "Central heating"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/master-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/master-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/master-villa-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/master-villa-4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/master-villa-5"
+    ],
     "plungePool": false,
     "from": {
      "amount": 4335,
@@ -9740,7 +9751,13 @@
      "An INEOS Grenadier for each master suite",
      "In-villa massages"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/cenit-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/cenit-villa-4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/cenit-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/cenit-villa-5",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-patagonia/rooms/cenit-villa-3"
+    ],
     "plungePool": false,
     "from": {
      "amount": 4985,

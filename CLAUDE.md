@@ -118,7 +118,7 @@
   say that James and his team have vetted it and know the people who run it. Only what James has stated or the stay has
   filed; never an invented memory. Drafted from his filed founder notes and deployed so no stay has a gap; James reviews them all before launch (James, 28 Nov 2026: "deploy them then I'll review pre launch"). Unvisited stays keep their filed introduction and close with the vetting line; JOALI BEING is held (not marked vetted). Source: `scripts/journal-style/why-voices.mjs`.
 - Rooms (James, 28 Nov 2026: "always do this with every stay or lodge"): use the brand's own room names, from its own site
-  or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site.
+  or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site. A key requirement for every stay, villa and lodge site wide (James, 30 Nov 2026): each room card carries the brand's own photographs, copied to Cloudinary (`jwco/stays/<stay>/rooms/`) with the source kept in `room-photo-sources.json`; a room with none prints "Photo coming soon". Check `room-library.json` on main before filing: another chat may already have the names and prices.
 - One stay at a time (James, 28 Nov 2026): finish a stay in full, James reviews it, then one email to the partner for what
   is still missing. No piecemeal roll-outs across regions.
 - New stays join by adding their slug to that file and an introduction to `intros.json` (`tests/journal-style.test.ts`

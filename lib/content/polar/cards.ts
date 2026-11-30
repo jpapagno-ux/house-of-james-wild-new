@@ -11,7 +11,7 @@ export function voyageCard(v: PolarVoyage): ShipCardData {
     slug: v.slug, name: v.name, href: voyagePath(v.slug), eyebrow: `${STYLES[v.style].name} · ${v.operator}`, line: v.tagline,
     image: { url: v.hero.url, alt: v.hero.alt }, credit: v.photoCredit,
     facts: [["Nights", nightsWords(v).replace(" nights", "")], ["Ships", String(v.ships.length)]],
-    price: v.status === "sold-out" ? { label: "Status", amount: "Sold out" } : from ? { label: "From", amount: usd(from) } : { label: "Rates", amount: "Ask us" },
+    price: v.status === "sold-out" ? { label: "Status", amount: "Sold out" } : from ? { label: "From", amount: usd(from) } : { label: "Fare", amount: "On request" },
     low: from, pathway: pw, types: ["expedition"], waters: [], page: true, status: v.status ?? "sailing",
   };
 }

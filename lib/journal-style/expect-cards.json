@@ -418,22 +418,30 @@
       {
         "title": "Private guide and 4x4 vehicle for every stay",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-desert-track",
+          "alt": "An empty track crossing the Atacama Desert toward a snow-capped volcano (AI generated picture)"
+        }
       },
       {
         "title": "Adobe architecture inspired by ancient desert traditions",
         "line": null,
-        "photo": null
+        "photo": "adobe-round-suites"
       },
       {
         "title": "Exclusive Relais & Châteaux dining",
         "line": null,
-        "photo": null
+        "photo": "dining-plate"
       },
       {
         "title": "World-class stargazing conditions",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-milky-way-plain",
+          "alt": "The Milky Way over an empty Atacama plain with volcanoes on the horizon (AI generated picture)"
+        }
       }
     ],
     "also": "Also at the stay: Tailor-made private excursions; Immersive desert and volcanic landscapes; Locally inspired gastronomy; Walking distance to San Pedro de Atacama."

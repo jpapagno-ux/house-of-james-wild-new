@@ -9635,7 +9635,7 @@
   ]
  },
  "awasi-atacama": {
-  "_source": "awasi.com/atacama (accommodation pages) and the Awasi Atacama Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026 at James's request. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026.",
+  "_source": "awasi.com/atacama (accommodation pages) and the Awasi Atacama Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026 at James's request. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026. Room photographs are Awasi's own, read from awasi.com/atacama/accommodations on 30 Nov 2026 and copied to the house Cloudinary library (jwco/stays/awasi-atacama/rooms/).",
   "ratesNote": "Fully hosted rates as published by Awasi for 2027 and 2028, in US dollars per villa for two guests, at the lowest season of the year: every meal, the open bar, a private guide and 4x4 each day and airport transfers are included. Longer stays earn Awasi's long-stay saving. Read 24 Nov 2026; the house confirms the figure for your dates.",
   "rooms": [
    {
@@ -9651,7 +9651,12 @@
      "Reading lounge",
      "Large en-suite bathroom with shower"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/round-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/round-room-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/round-room-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/round-room-4"
+    ],
     "plungePool": false,
     "from": {
      "amount": 2200,
@@ -9670,7 +9675,12 @@
      "Bathroom with bathtub and shower",
      "Walk-in wardrobe, desk and chaise longue"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/superior-round-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/superior-round-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/superior-round-suite-4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-atacama/rooms/superior-round-suite-3"
+    ],
     "plungePool": false,
     "from": {
      "amount": 2800,

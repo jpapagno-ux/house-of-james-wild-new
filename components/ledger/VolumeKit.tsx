@@ -4,7 +4,7 @@
 //
 //   InkStamp       volume stamp, pressed from an ink pad: one per page, by James's note
 //   EmbossSeal     blind-embossed founder mark, pressed into the white title card
-//   PassportStamp  dated proof: "Founder stayed · MAY 2026 · place"
+//   PassportStamp  dated proof: "Founder vetted · MAY 2026 · place"
 //   Roundel        clean coordinate mark for map pins, favicons and social
 //   TimeMark       animated offer marks: hourglass, candle clock, ship's clock, sundial
 //   FinalCallBoard split-flap board for late-departure savings (Voyages, Overland)
@@ -139,7 +139,7 @@ export function EmbossSeal({ label, size = 112, className }: { label: string; si
   return <span className={className} style={{ display: "inline-flex", flex: "none" }} dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
-/** Dated proof from the Ledger: "FOUNDER STAYED · MAY 2026 · FRANSCHHOEK · ZA". */
+/** Dated proof from the Ledger: "FOUNDER VETTED · MAY 2026 · FRANSCHHOEK · ZA". */
 /** `ink`: print in this colour with no paper behind it, as a text overlay on a night panel or a photograph (James,
  *  10 Nov 2026: "make sure these stamps are transparent backgrounds so they can look like a text overlay"). */
 export function PassportStamp({ volume, top, date, place, ledgerId, size = 190, rotate = -4, seed = 54, ink }: { volume: VolumeKey; top: string; date: string; place?: string; ledgerId?: string; size?: number; rotate?: number; seed?: number; ink?: string }) {

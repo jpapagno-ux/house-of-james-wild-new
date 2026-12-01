@@ -174,5 +174,5 @@ export const ALIIKAI_RECORD: ShipRecord = {
   pathway: S0.pathway,
   rateBasis: "per-night",
   glance: { route: "Raja Ampat, Komodo, Banda Sea", guests: "14, or 15 on charter" },
-  proofLine: "Field verified · 2024 · James sailed Raja Ampat aboard Aliikai in November 2024",
+  proofLine: "Founder vetted · 2024 · James sailed Raja Ampat aboard Aliikai in November 2024",
 };

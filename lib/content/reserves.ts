@@ -56,13 +56,13 @@ export const campBySlug = (r: Reserve, slug: string) => r.camps.find((c) => c.sl
 //   Ivory Lodge: stayed and vetted May 2026, "a five-star favourite" (James, 25 Oct 2026)
 export const CAMP_STATUS: Record<string, { status: HouseStatus; date: string; line: string }> = {
   //   The Motse: "where it all began for me at Tswalu", May 2012; Tswalu is his number one founder favourite (James, 30 Oct 2026)
-  "tswalu-reserve/motse": { status: "founder_returned", date: "2012-05", line: "James stayed at The Motse in May 2012; Tswalu is his number one founder favourite" },
+  "tswalu-reserve/motse": { status: "founder_returned", date: "2012-05", line: "James vetted The Motse in person in May 2012; Tswalu is his number one founder favourite" },
   //   Loapi and Tarkuni: James stayed at both (James, 26 Nov 2026: "yes i stayed at both"); year not given
-  "tswalu-reserve/loapi": { status: "founder_visited", date: "", line: "James stayed at Loapi" },
-  "tswalu-reserve/tarkuni": { status: "founder_visited", date: "", line: "James stayed at Tarkuni" },
-  "lion-sands/ivory-lodge": { status: "founder_visited", date: "2026-05", line: "James stayed at Ivory Lodge in May 2026 and calls it a five-star favourite" },
+  "tswalu-reserve/loapi": { status: "founder_visited", date: "", line: "James vetted Loapi in person" },
+  "tswalu-reserve/tarkuni": { status: "founder_visited", date: "", line: "James vetted Tarkuni in person" },
+  "lion-sands/ivory-lodge": { status: "founder_visited", date: "2026-05", line: "James vetted Ivory Lodge in person in May 2026 and calls it a five-star favourite" },
   //   Varty Camp: James stayed at Londolozi Varty Camp in 2018 (James, 30 Oct 2026). Varty only; no mark on Londolozi's other camps.
-  "londolozi-reserve/varty-camp": { status: "founder_visited", date: "2018", line: "James stayed at Varty Camp in 2018" },
+  "londolozi-reserve/varty-camp": { status: "founder_visited", date: "2018", line: "James vetted Varty Camp in person in 2018" },
   //   Londolozi's other camps (James, 1 Dec 2026: "I visited all Londolozi ... each vetted and approved"). He walked every
   //   room on the property; no year is printed on these until he confirms it (he said 2012 today; the stay filed is 2018).
   "londolozi-reserve/founders-camp": { status: "founder_vetted", date: "", line: "James walked through Founders Camp, vetted and approved it" },

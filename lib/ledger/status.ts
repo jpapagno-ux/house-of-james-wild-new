@@ -6,8 +6,10 @@
 // never upgrades one, and prints nothing for "unclassified".
 //
 //   founder_returned  → "Founder favorite"      (★ founder favourite ★)       round, oxblood
-//   founder_visited   → "Field verified"         (★ toured & stayed ★)   round, oxblood
-//   founder_vetted    → "Founder inspected"      (★ & approved ★)        round, oxblood
+//   founder_visited   → prints "Founder vetted" (★ in person ★)     round, oxblood
+//   founder_vetted    → prints "Founder vetted" (★ & approved ★)    round, oxblood
+// Stayed is simply vetted (James, 1 Dec 2026: "removed the stayed mark and keep as vetted site wide"): no mark, stamp,
+// seal or status line says "stayed". The stamp kinds keep their internal names; only the printed words changed.
 //   house_approved    → no stamp; a quiet line in the Ledger strip: "House approved"
 //   partner_verified  → no stamp; a quiet line: "Partner verified"
 //   unclassified      → no stamp; the stay page prints "House vetted"
@@ -72,7 +74,7 @@ export function stampForStatus(status?: HouseStatus | null, slug?: string): Ledg
 }
 
 // The plain-words line shown beside every record (and used in alt text and
-// schema descriptions), e.g. "Founder stayed · 2026".
+// schema descriptions), e.g. "Founder vetted · 2026".
 export function statusLine(status?: HouseStatus | null, date?: string | null, slug?: string): string | null {
   const year = date ? date.slice(0, 4) : "";
   const withYear = (s: string) => (year ? `${s} · ${year}` : s);
@@ -82,9 +84,9 @@ export function statusLine(status?: HouseStatus | null, date?: string | null, sl
     case "founder_returned":
       return withYear("Founder favorite");
     case "founder_visited":
-      return withYear("Founder stayed");
+      return withYear("Founder vetted");
     case "founder_vetted":
-      return withYear("Founder inspected & approved");
+      return withYear("Founder vetted");
     case "house_approved":
       return "House approved";
     case "partner_verified":
@@ -101,11 +103,11 @@ export function founderProof(name: string, status?: HouseStatus | null, date?: s
   if (slug && VETTED_UNVISITED.has(slug) && status === "founder_vetted") return `James vetted ${name} for the Ledger${year ? ` in ${year}` : ""}. He has not stayed there yet, and says so.`;
   switch (status) {
     case "founder_returned":
-      return `James stayed at ${name}${year ? ` in ${year}` : ""}: a founder favourite.`;
+      return `${name} is a founder favourite: James vetted it in person${year ? ` in ${year}` : ""}.`;
     case "founder_visited":
-      return `James stayed at ${name}${year ? ` in ${year}` : ""} before filing it in the Ledger.`;
+      return `James vetted ${name} in person${year ? ` in ${year}` : ""} and approved it for the Ledger.`;
     case "founder_vetted":
-      return `James inspected ${name} in person${year ? ` in ${year}` : ""} and approved it for the Ledger.`;
+      return `James vetted ${name} in person${year ? ` in ${year}` : ""} and approved it for the Ledger.`;
     default:
       return null;
   }

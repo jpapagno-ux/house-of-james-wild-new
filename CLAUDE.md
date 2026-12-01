@@ -89,7 +89,7 @@
   desktop; Why I Added It (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
   as swipe cards with filed prices; a photo chapter; What You Can Expect (experiences and features, once); offers; Iggi in
   his card, above the map; map; How to Reserve (no sample quote; one line for the host call); questions; the pathway.
-- Say each thing once. One house icon and one heading style per section. No advisor line or pathway chips under the hero.
+- Say each thing once. One house icon and one heading style per section. The anchor is for Voyages and Timeless Voyages only (James, 1 Dec 2026): on stays, hotels and reserves How to Reserve and the from price carry the key (`/icons/field/key.svg`). No advisor line or pathway chips under the hero.
 - Round two (James, 23 Nov 2026): the intro is a written traveller introduction of two or three sentences from the
   stay's own filed facts, kept in `lib/journal-style/intros.json` (no Ledger ID or "filed in the Ledger" wording on the
   page; the answer paragraph stays in the structured data). Beside it sits the at-a-glance grid with icons (Best for,

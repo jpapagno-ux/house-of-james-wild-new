@@ -15,8 +15,10 @@
 //   bell          → Dates & rates                lifebuoy    → Questions · first time
 //   anchor        → Either side of the voyage    tender      → Charter weeks · going ashore
 //   dive-mask     → Diving and the water
+// On land (James, 1 Dec 2026: the anchor belongs to Voyages and Timeless Voyages; stays, hotels and reserves get their own):
+//   key           → How to reserve · the from price (stays, hotels, reserves)
 
-export type FieldIconName = "tree-ring" | "mountain-sun" | "wave" | "frond" | "coral" | "sun" | "hull" | "porthole" | "bell" | "lifebuoy" | "anchor" | "tender" | "dive-mask" | "signal-flag";
+export type FieldIconName = "tree-ring" | "mountain-sun" | "wave" | "frond" | "coral" | "sun" | "hull" | "porthole" | "bell" | "lifebuoy" | "anchor" | "tender" | "dive-mask" | "signal-flag" | "key";
 
 const RATIO: Record<FieldIconName, number> = {
   "tree-ring": 34 / 36,
@@ -33,6 +35,7 @@ const RATIO: Record<FieldIconName, number> = {
   tender: 50 / 30,
   "dive-mask": 46 / 32,
   "signal-flag": 34 / 38,
+  key: 32 / 38,
 };
 
 export function FieldIcon({ name, height = 32, className = "" }: { name: FieldIconName; height?: number; className?: string }) {

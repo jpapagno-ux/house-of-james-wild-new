@@ -1,0 +1,4 @@
+{
+  "_note": "Best for, as James has stated it for a stay (the at-a-glance grid, three at most). A stay listed here prints these types in place of the ones read from its copy. Use the house's own type names (lib/ledger/travel-types.ts).",
+  "awasi-patagonia": { "types": ["Couples & honeymooners"], "note": "James, 1 Dec 2026: \"Couples\"" }
+}

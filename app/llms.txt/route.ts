@@ -36,7 +36,7 @@ export function GET() {
     "## The Ledger standard",
     "- Every stay, camp, residence, ship and route is vetted in person before it is filed.",
     "- Each record carries a permanent Ledger ID, issued once and never reused or renumbered.",
-    "- Founder marks (\"Founder stayed · year\") appear only where James has been, with the year. The six marks: I Know a Place (stayed), I've Walked It (vetted), I Know the Host, I Keep Going Back (founder favourite), I Know Who Knows (partner verified), Pencilled (awaiting a visit).",
+    "- Founder marks (\"Founder vetted · year\") appear only where James has been in person. Every stay carries one of three labels: Founder favorite, Founder vetted or House vetted. I Know the Host is worn on a host's portrait; Pencilled means awaiting a visit.",
     "- The house is advisor-led and advisor-built: a named advisor with an ADV number carries every journey from first call to Folio. James is the house default.",
     "",
     ...(TIMELESS_VOYAGES_ON ? ["## Timeless Voyages", `- A collection of ships inside Voyages, chosen one at a time, at ${absoluteUrl(TV_PATH)}: ${TIMELESS_VOYAGES.map((t) => `${t.vesselName ?? t.vesselSlug}${t.operator ? ` (${t.operator})` : ""}`).join(", ")}. Fares are shown as each operator publishes them, per person or per suite as stated on the ship page.`, ""] : []),

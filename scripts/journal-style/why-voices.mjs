@@ -11,7 +11,9 @@ const template = Array.isArray(tpl) ? tpl : (tpl.stays ?? tpl.slugs);
 const file = J("lib/journal-style/intros.json");
 const I = file.intros;
 
-const VET = "My team and I have vetted it and we know the people who run it.";
+// Retired 1 Dec 2026 (James: "it's why we love it that is" important): no vetting or who-we-know line in any introduction.
+// New introductions are written by hand to say why the house loves the stay; this script no longer adds a closing line.
+const VET = "";
 const SINGITA = "I have worked with Singita for fourteen years and have stayed at their lodges since 2012. I have vetted {name} myself, and I know the people who run it.";
 const KWANDO = "What struck me was the warmth of the service and how intimate the camps are: fewer rooms, far fewer vehicles and more wildlife, especially predators. For the price, I think Kwando is better value than the bigger safari names.";
 const KWANDO_FIRST = `I first stayed with Kwando in 2012. ${KWANDO}`;
@@ -155,12 +157,12 @@ for (const slug of [...template, ...camps]) {
     I[slug] = [lead, fact, "JW"].filter(Boolean).join(" ");
     report.a.push(slug);
   } else {
-    I[slug] = `${old.replace(/\s+$/, "")} ${B_LINES[hash(slug) % B_LINES.length]} JW`;
+    I[slug] = `${old.replace(/\s+$/, "")} JW`;
     report.b.push(slug);
   }
 }
 const unused = Object.keys(A).filter((k) => !report.a.includes(k));
-file.note = "The introduction under Why I Added It (James, 28 Nov 2026): James's own voice, first person, signed JW. Where he has stayed, say so with the year; where he has not, say that James and his team have vetted it and know the people who run it. Only facts James has stated or the stay has filed; never an invented memory. Drafted from his filed founder notes and deployed so no stay has a gap; James reviews them all before launch (28 Nov 2026). A stay with no entry opens with its filed line.";
+file.note = "The introduction under Why I Added It (James, 28 Nov 2026): James's own voice, first person, signed JW. Where he has stayed, say so with the year; where he has not, say that James and his team have vetted it and know the people who run it. Only facts James has stated or the stay has filed; never an invented memory. Drafted from his filed founder notes and deployed so no stay has a gap; James reviews them all before launch (28 Nov 2026). A stay with no entry opens with its filed line. From 1 Dec 2026 (James: \"it's why we love it that is\" important): every introduction says why the house loves the stay, what makes it exceptional for the traveller, in James's voice. Who the house knows and the vetting line are not the reason and are left out of new and revised introductions (the heading line already prints \"Vetted by the house\"); a stay James has stayed at may still say so with the year. Older introductions are rewritten to this rule as James reviews each stay. The signed JW prints as his animated signature.";
 writeFileSync(new URL("lib/journal-style/intros.json", root), JSON.stringify(file, null, 2) + "\n");
 writeFileSync("/tmp/why-report.json", JSON.stringify({ ...report, unused }, null, 1));
 console.log("A", report.a.length, "B", report.b.length, "held", report.held, "skipped", report.skipped, "missing", report.missing, "unused", unused);

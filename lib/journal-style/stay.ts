@@ -94,6 +94,8 @@ type Note = { alt: string; section?: SectionKey };
 type Notes = { describe: Record<string, Note>; extra: { id: string; alt: string; section?: SectionKey }[] };
 const notesFor = (slug: string): Notes | null => { const n = (PHOTO_NOTES as unknown as Record<string, Notes | string>)[slug]; return n && typeof n === "object" ? n : null; };
 const lastPart = (u: string) => (u.split("?")[0].split("/").pop() ?? "").replace(/\.[a-z0-9]{3,4}$/i, "");
+// a photograph's filed description: photo-notes.json keeps some keys with the file extension (the Base44 originals)
+const describedAs = (notes: Notes | null, url: string) => { if (!notes) return undefined; const k = lastPart(url); return notes.describe[k] ?? Object.entries(notes.describe).find(([key]) => lastPart(key) === k)?.[1]; };
 /** The section a described photograph belongs to, read from its description: what is happening in it first (a meal,
  *  an activity), then water, then a room's interior, then the grounds. */
 export function sectionOf(alt: string): SectionKey | null {
@@ -168,7 +170,7 @@ export function journalStay(slug: string, record?: StayData) {
   // library holds for this stay. No photograph twice.
   const notes = notesFor(s.slug);
   const base: ViewerPhoto[] = [...slides, ...filed].filter((x, k, l) => l.findIndex((y) => y.url === x.url) === k).map((x) => {
-    const n = notes?.describe[lastPart(x.url)];
+    const n = describedAs(notes, x.url);
     if (n) return { url: x.url, alt: n.alt, section: n.section ?? sectionOf(n.alt) };
     return { url: x.url, alt: x.alt, section: x.described ? sectionOf(x.alt) : null };
   });
@@ -183,15 +185,16 @@ export function journalStay(slug: string, record?: StayData) {
   const origin = (u: string) => lastPart((ROOM_SOURCES as unknown as Record<string, string>)[u.split("/f_auto,q_auto/")[1] ?? ""] ?? u);
   const photos = [...base, ...roomShots, ...libShots, ...extras].filter((x, k, l) => l.findIndex((y) => origin(y.url) === origin(x.url)) === k);
   // What You Can Expect as picture cards, where filed (expect-cards.json): each card's photograph is looked up among the
-  // stay's own photographs; a card with none prints the "Image coming soon" panel.
+  // stay's own photographs; a card with none prints the "Image coming soon" panel. A key filed with its file extension
+  // (as photo-notes.json keeps them) matches the same photograph.
   const ex = (EXPECT as unknown as Record<string, ExpectEntry | string>)[s.slug];
-  const card = (r: ExpectRow) => { const p = r.photo ? photos.find((x) => lastPart(x.url) === r.photo) : undefined; return { title: r.title, line: r.line ?? null, photo: p ? { url: p.url, alt: p.alt, ai: false } : r.ai ? { url: `${CLOUD}/${r.ai.id}`, alt: r.ai.alt, ai: true } : null }; };
+  const card = (r: ExpectRow) => { const p = r.photo ? photos.find((x) => lastPart(x.url) === lastPart(r.photo as string)) : undefined; return { title: r.title, line: r.line ?? null, photo: p ? { url: p.url, alt: p.alt, ai: false } : r.ai ? { url: `${CLOUD}/${r.ai.id}`, alt: r.ai.alt, ai: true } : null }; };
   const expect = ex && typeof ex === "object" ? { experiences: ex.experiences.map(card), features: ex.features.map(card), also: ex.also ?? null } : null;
   const offers = offersFor(s.slug);
   const features = momentsFor(s.slug, rowsFrom(s.features.items, s.features.paras), filed.slice(1));
   const experiences = momentsFor(s.slug, rowsFrom(s.experiences.items, s.experiences.paras), filed.slice(1), 3, features);
   const host = hostFor(`stay:${s.slug}`);
-  const suited = suitedTo([s.tagline, s.quote, ...s.why.map((w) => `${w.title ?? ""} ${w.body}`), ...s.onlyHere, ...s.rooms.paras, ...s.experiences.paras, ...s.features.paras].filter(Boolean).join(" "), s.bestFor, 4, s.name);
+  const suited = suitedTo([s.tagline, s.quote, ...s.why.map((w) => `${w.title ?? ""} ${w.body}`), ...s.onlyHere, ...s.rooms.paras, ...s.experiences.paras, ...s.features.paras].filter(Boolean).join(" "), s.bestFor, 4, s.name, s.regionSlug);
   const bestFor = s.bestFor.map((b) => BEST_FOR[b] ?? b).slice(0, 4);
   const kind = (s.category && KIND[s.category]) || "stay";
   // the same answer-first paragraph the stay page has always opened with, for search and answer engines

@@ -14,3 +14,10 @@ test("a place's own name never earns a type (Galapagos Safari Camp is not a Big 
   assert.ok(!t.includes("Big Five safari"));
   assert.ok(t.includes("Families & generations"));
 });
+
+test("outside Africa a safari is an outing, not the Big Five (Awasi Patagonia's puma safaris)", () => {
+  const text = "Glacier expeditions and puma safaris, with a Puma Spotting Safari from the lodge.";
+  assert.ok(!suitedTo(text, [], 4, "Awasi Patagonia", "south-america").includes("Big Five safari"));
+  assert.ok(suitedTo(text, [], 4, "Awasi Patagonia", "africa").includes("Big Five safari"));
+  assert.ok(suitedTo("Game drives for the Big Five", [], 4, undefined, "asia").includes("Big Five safari"));
+});

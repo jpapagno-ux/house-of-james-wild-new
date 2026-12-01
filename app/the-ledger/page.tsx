@@ -73,7 +73,7 @@ export default function LedgerPage() {
                   </div>
                   <div>
                     <p className="ledger-hand text-[1.7rem] leading-none ledger-crimson">&ldquo;{m.says}&rdquo;</p>
-                    <h3 className="ledger-display text-[1.1rem] mt-2">{m.stamp ?? "Partner verified"}</h3>
+                    <h3 className="ledger-display text-[1.1rem] mt-2">{("label" in m ? String(m.label) : m.stamp) ?? "Partner verified"}</h3>
                     <p className="mt-1 text-[15px] leading-snug">{m.plain}</p>
                     <p className="mt-1.5 text-[13px] ledger-muted">{m.rule}</p>
                   </div>
@@ -147,7 +147,7 @@ export default function LedgerPage() {
           <PlanClose title="Plan from places someone's actually been." />
         </div>
       </main>
-      <JsonLd data={graph({ "@type": "WebPage", "@id": absoluteUrl(`${PATH}#page`), url: absoluteUrl(PATH), name: "The Ledger", description: l.answer, publisher: { "@id": ids.house }, author: { "@id": ids.founder } }, { "@type": "DefinedTermSet", "@id": absoluteUrl(`${PATH}#marks`), name: "James Wild & Co Ledger marks", hasDefinedTerm: l.marks.map((m) => ({ "@type": "DefinedTerm", name: m.stamp ?? "Partner verified", alternateName: m.says.replace(/\.$/, ""), description: `${m.plain} ${m.rule}` })) })} />
+      <JsonLd data={graph({ "@type": "WebPage", "@id": absoluteUrl(`${PATH}#page`), url: absoluteUrl(PATH), name: "The Ledger", description: l.answer, publisher: { "@id": ids.house }, author: { "@id": ids.founder } }, { "@type": "DefinedTermSet", "@id": absoluteUrl(`${PATH}#marks`), name: "James Wild & Co Ledger marks", hasDefinedTerm: l.marks.map((m) => ({ "@type": "DefinedTerm", name: ("label" in m ? String(m.label) : m.stamp) ?? "Partner verified", alternateName: m.says.replace(/\.$/, ""), description: `${m.plain} ${m.rule}` })) })} />
     </>
   );
 }

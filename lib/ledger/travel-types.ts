@@ -20,11 +20,14 @@ const TAG: Record<string, string> = { family: "Families & generations", honeymoo
 
 /** `name`: the place's own name, taken out of the text first, so a name never earns a type on its own
  *  ("Galapagos Safari Camp" is not a Big Five safari). */
-export function suitedTo(text: string, tags: string[] = [], max = 4, name?: string): string[] {
+export function suitedTo(text: string, tags: string[] = [], max = 4, name?: string, region?: string | null): string[] {
   if (name) text = text.split(name).join(" ");
+  // The Big Five live in Africa. Outside it, "safari" is only a word for an outing (a puma safari in Patagonia), so the
+  // type is earned there only when the record says "Big Five" itself (James, 30 Nov 2026).
+  const noBigFive = Boolean(region) && region !== "africa" && !/big[- ]?(five|5)/i.test(text);
   const out: string[] = [];
   for (const t of tags) { const m = TAG[t.toLowerCase()]; if (m && !out.includes(m)) out.push(m); }
-  const scored = RULES.map(([name, re]) => [name, (text.match(new RegExp(re.source, "gi")) ?? []).length] as const).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
+  const scored = RULES.map(([name, re]) => [name, (text.match(new RegExp(re.source, "gi")) ?? []).length] as const).filter(([name, n]) => n > 0 && !(noBigFive && name === "Big Five safari")).sort((a, b) => b[1] - a[1]);
   for (const [name] of scored) if (!out.includes(name)) out.push(name);
   return out.slice(0, max);
 }

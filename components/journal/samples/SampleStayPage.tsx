@@ -11,6 +11,7 @@ import { journalStay, type SectionKey, type ViewerPhoto } from "@/lib/journal-st
 import { collectionNo, exceptionalFewFor, SIGNAL_LABEL, type ExceptionalFew } from "@/lib/content/exceptional-few";
 import { EFStamp } from "@/components/exceptional-few/EFBadge";
 import Signature from "@/components/record/Signature";
+import { vettingLabel } from "@/lib/ledger/status";
 
 type View = NonNullable<ReturnType<typeof journalStay>>;
 
@@ -151,7 +152,12 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   ];
   const cut = (ef?.whyItMadeTheCut ?? []).map((x) => { const m = /^([^.]{2,24})\.\s+(.*)$/.exec(x); return m ? { title: m[1], body: m[2] } : { title: "", body: x }; });
   // split only where a sentence ends before a space, so a decimal ("6.5 miles") never breaks the opening line
-  const introParts = v.intro.split(/(?<=[.!?])\s+/);
+  // An introduction signed "JW" closes with James's own signature, written in as it scrolls into view, in place of the
+  // typed initials (James, 1 Dec 2026: "use an animated JW at the end"). The words keep the house italic.
+  const signed = /\sJW$/.test(v.intro.trim());
+  // Founder favorite, Founder vetted or House vetted (James, 1 Dec 2026), from the record's status only.
+  const vetting = vettingLabel(s.status, s.slug);
+  const introParts = v.intro.trim().replace(/\s+JW$/, "").split(/(?<=[.!?])\s+/);
   const introFirst = introParts[0].trim(), introRest = introParts.slice(1).join(" ").trim();
   const used = new Set<string>([v.frames[0].url]);
   const pool: ViewerPhoto[] = v.photos;
@@ -186,7 +192,10 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
       <ul className="mt-10 flex snap-x snap-mandatory gap-4 md:gap-6 overflow-x-auto px-5 md:px-10 pb-4 [scrollbar-width:none]">
         {rooms.map((r) => (
           <li key={r.name} className="flex w-[78vw] max-w-[420px] shrink-0 snap-start flex-col bg-white">
-            {r.photo && <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={r.photo.url} alt={r.photo.alt} fill sizes="(min-width:768px) 420px, 78vw" className="object-cover" /></figure>}
+            {r.photo
+              ? <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={r.photo.url} alt={r.photo.alt} fill sizes="(min-width:768px) 420px, 78vw" className="object-cover" /></figure>
+              /* a room with no photograph filed says so, so the gap is seen (James, 28 Nov 2026: "for rooms add photo coming soon") */
+              : <div data-photo-missing={r.name} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Photo coming soon</p></div>}
             <div className="flex flex-1 flex-col p-5 md:p-6">
               <h3 className="font-display font-medium text-[24px] leading-tight text-graphite">{r.name}</h3>
               <p className={`${T.label} mt-3 text-stone-text`}>{r.facts?.length ? r.facts.join(" · ") : r.sleeps ? `Sleeps ${r.sleeps}` : ""}{r.flag ? ` · ${r.flag}` : ""}</p>
@@ -212,7 +221,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
       <section id="why" aria-label="Why it is here" className={`${WRAP} pt-8 md:pt-10 pb-[72px] md:pb-[120px] scroll-mt-32`}>
         {ef
           ? <Head icon="sun" label={<><span className="text-house">The Exceptional Few · {collectionNo(ef.collectionNumber)}</span> · Hand-numbered, signed J.W.</>} title="Why It Made the Cut" />
-          : <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"} · Vetted by the house</>} title="Why I Added It" italic />}
+          : <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"}{vetting ? ` · ${vetting}` : ""}</>} title="Why I Added It" italic />}
         {/* At a glance (James, 23 Nov 2026): the quick facts beside the words, from the record only; nothing shows that is not filed. */}
         <div className="mt-5 grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
           {/* The introduction, set as an opening (James, 24 Nov 2026): the first sentence large with a drop capital, the rest in the house italic.
@@ -220,6 +229,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
           <div className="max-w-3xl">
             <p className="font-display italic font-medium text-[27px] leading-[1.18] md:text-[38px] md:leading-[1.14] text-graphite first-letter:not-italic first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:text-[72px] first-letter:leading-[0.78] md:first-letter:text-[104px]">{introFirst}</p>
             {introRest && <p className={`${T.lead} mt-5 clear-left text-graphite`}>{introRest}</p>}
+            {signed && <Signature className="mt-5 clear-left w-24 md:w-28" label="Signed, J.W." />}
           </div>
           {glance.length > 0 && (
             <dl aria-label={`${s.name} at a glance`} className="grid grid-cols-2 gap-x-6 border-t-2 border-[color:var(--jw-stone)] lg:grid-cols-1">

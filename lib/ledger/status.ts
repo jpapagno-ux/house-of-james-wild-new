@@ -6,11 +6,13 @@
 // never upgrades one, and prints nothing for "unclassified".
 //
 //   founder_returned  → "Founder favorite"      (★ founder favourite ★)       round, oxblood
-//   founder_visited   → "Field verified"         (★ toured & stayed ★)   round, oxblood
-//   founder_vetted    → "Founder inspected"      (★ & approved ★)        round, oxblood
+//   founder_visited   → prints "Founder vetted" (★ in person ★)     round, oxblood
+//   founder_vetted    → prints "Founder vetted" (★ & approved ★)    round, oxblood
+// Stayed is simply vetted (James, 1 Dec 2026: "removed the stayed mark and keep as vetted site wide"): no mark, stamp,
+// seal or status line says "stayed". The stamp kinds keep their internal names; only the printed words changed.
 //   house_approved    → no stamp; a quiet line in the Ledger strip: "House approved"
 //   partner_verified  → no stamp; a quiet line: "Partner verified"
-//   unclassified      → nothing
+//   unclassified      → no stamp; the stay page prints "House vetted"
 //
 // Separate, independent marks (each from its own Ledger fact, never from status):
 //   host met in person          → HostMark on the host's portrait
@@ -72,7 +74,7 @@ export function stampForStatus(status?: HouseStatus | null, slug?: string): Ledg
 }
 
 // The plain-words line shown beside every record (and used in alt text and
-// schema descriptions), e.g. "Founder stayed · 2026".
+// schema descriptions), e.g. "Founder vetted · 2026".
 export function statusLine(status?: HouseStatus | null, date?: string | null, slug?: string): string | null {
   const year = date ? date.slice(0, 4) : "";
   const withYear = (s: string) => (year ? `${s} · ${year}` : s);
@@ -82,9 +84,9 @@ export function statusLine(status?: HouseStatus | null, date?: string | null, sl
     case "founder_returned":
       return withYear("Founder favorite");
     case "founder_visited":
-      return withYear("Founder stayed");
+      return withYear("Founder vetted");
     case "founder_vetted":
-      return withYear("Founder inspected & approved");
+      return withYear("Founder vetted");
     case "house_approved":
       return "House approved";
     case "partner_verified":
@@ -101,12 +103,37 @@ export function founderProof(name: string, status?: HouseStatus | null, date?: s
   if (slug && VETTED_UNVISITED.has(slug) && status === "founder_vetted") return `James vetted ${name} for the Ledger${year ? ` in ${year}` : ""}. He has not stayed there yet, and says so.`;
   switch (status) {
     case "founder_returned":
-      return `James stayed at ${name}${year ? ` in ${year}` : ""}: a founder favourite.`;
+      return `${name} is a founder favourite: James vetted it in person${year ? ` in ${year}` : ""}.`;
     case "founder_visited":
-      return `James stayed at ${name}${year ? ` in ${year}` : ""} before filing it in the Ledger.`;
+      return `James vetted ${name} in person${year ? ` in ${year}` : ""} and approved it for the Ledger.`;
     case "founder_vetted":
-      return `James inspected ${name} in person${year ? ` in ${year}` : ""} and approved it for the Ledger.`;
+      return `James vetted ${name} in person${year ? ` in ${year}` : ""} and approved it for the Ledger.`;
     default:
       return null;
   }
+}
+
+// The vetting line every stay page prints (James, 1 Dec 2026: "update to founder vetted and update these so travelers
+// are in the know"; "use house vetted if I do not classify as founder vetted and founder favorite"). Three plain
+// labels: Founder favorite, Founder vetted, House vetted. A founder label still comes only from a status James has
+// set or stated; every other filed stay is House vetted, with no need to mark each one.
+// Held from any vetting label until James marks it (28 Nov 2026): JOALI BEING.
+export const VETTING_HELD = new Set<string>(["joali-being"]);
+// A founder status James has stated that the library record does not hold yet (the label only; set the record's
+// house_status in the Ledger and take the slug off this list). Londolozi (James, 1 Dec 2026): "I visited all
+// Londolozi ... each vetted and approved".
+export const STATED_STATUS: Record<string, HouseStatus> = { "londolozi-reserve": "founder_vetted" };
+export type VettingLabel = "Founder favorite" | "Founder vetted" | "House vetted";
+export function vettingLabel(status?: HouseStatus | string | null, slug?: string): VettingLabel | null {
+  if (slug && VETTING_HELD.has(slug)) return null;
+  const st = (slug && STATED_STATUS[slug]) || status;
+  if (st === "founder_returned" || (slug && FAVOURITE_VETTED.has(slug) && st === "founder_vetted")) return "Founder favorite";
+  if (st === "founder_visited" || st === "founder_vetted") return "Founder vetted";
+  return "House vetted";
+}
+
+/** The words a stamp kind prints as plain text (James, 1 Dec 2026: stayed is simply vetted). The kinds keep their internal names. */
+export function stampLabel(kind?: LedgerStampKind | null): string | null {
+  if (!kind) return null;
+  return kind === "Field verified" || kind === "Founder inspected" ? "Founder vetted" : kind;
 }

@@ -189,5 +189,5 @@ export function roundelText(name: string, pin: { lat: number; lng: number }, rom
 }
 /** Founder seal label: only the two marks James has earned in person. */
 export function sealFor(stamp?: string | null): string | null {
-  return stamp === "Founder favorite" ? "Founder favorite" : stamp === "Field verified" ? "Founder stayed" : null;
+  return stamp === "Founder favorite" ? "Founder favorite" : stamp === "Field verified" ? "Founder vetted" : null;
 }

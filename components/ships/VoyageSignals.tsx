@@ -18,7 +18,7 @@ const ACTIVITY_LINE: Record<Activity, string> = {
 export function voyageSignals(s: ShipRecord, activities: Activity[] = [], charter = false): Signal[] {
   const out: Signal[] = [];
   const proof = s.proofLine?.split(" · ") ?? [];
-  if (/^(Founder sailed|Field verified)$/i.test(proof[0] ?? "")) out.push({ k: "founder", label: proof[0], line: proof.slice(-1)[0] ?? "" });
+  if (/^(Founder sailed|Founder vetted|Field verified)$/i.test(proof[0] ?? "")) out.push({ k: "founder", label: proof[0], line: proof.slice(-1)[0] ?? "" });
   const guests = s.facts.find(([k]) => /^guests$/i.test(k))?.[1];
   if (guests) out.push({ k: "guests", label: `${guests} guests`, line: `Guests aboard, as ${s.operator} publishes` });
   if (s.cabins.length > 1 && s.cabins.every((c) => /suite/i.test(c.type))) out.push({ k: "suites", label: "All suites", line: "Every cabin is a suite" });

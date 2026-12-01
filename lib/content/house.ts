@@ -32,9 +32,8 @@ export const LEDGER = {
     { n: "04", title: "Kept honest", line: "Rates are re-checked at every enquiry. Marks are never upgraded on anyone's say-so, and an ID is never reused when a place changes hands." },
   ],
   marks: [
-    { stamp: "Founder favorite", says: "One of mine.", plain: "James has stayed here and named it one of his favourites.", rule: "Only with a recorded stay that James names a favourite." },
-    { stamp: "Field verified", says: "I know a place.", plain: "James stayed here. He slept in the bed.", rule: "Only with a dated founder stay." },
-    { stamp: "Founder inspected", says: "I've walked it.", plain: "James toured it in person and approved it.", rule: "Only with a dated inspection." },
+    { stamp: "Founder favorite", says: "One of mine.", plain: "James has vetted it in person and named it one of his favourites.", rule: "Only with a recorded founder visit that James names a favourite." },
+    { stamp: "Founder inspected", label: "Founder vetted", says: "I know a place.", plain: "James has been in person, vetted it and approved it.", rule: "Only with a recorded founder visit." },
     { stamp: "Host met", says: "I know the host.", plain: "James has met the people who run it. The house can patch you in.", rule: "Worn on the host's portrait, never on the stay." },
     { stamp: null, says: "I know who knows.", plain: "Vetted through a named partner on the ground, labelled Partner verified.", rule: "A quiet line, no stamp." },
     { stamp: "Under observation", says: "I'll know soon.", plain: "On James's list and worth the trip. Not yet in the Ledger.", rule: "Never shown on a Ledger record." },
@@ -51,7 +50,7 @@ export const LEDGER = {
     id: "ITN-VSL-2026-302558",
     name: "Aliikai · 10 Day Raja Ampat North",
     volume: "The Voyage Ledger",
-    status: "Field verified · 2024",
+    status: "Founder vetted · 2024",
     lines: [
       ["Route", "Sorong → Wayag → Sorong, 9 nights"],
       ["Best months", "October to April"],
@@ -70,7 +69,7 @@ export const LEDGER = {
   jamesNote: "If I haven't slept in it, sailed it or walked it, or sent someone I'd trust with my own family, it isn't in the Ledger. That's not a policy. It's just how I've always done it.",
   faqs: [
     { q: "What is the James Wild & Co Ledger?", a: "The house's record of every stay, reserve, residence, vessel and route it recommends. Each entry has a permanent Ledger ID and a dated mark showing how the house knows it: stayed, inspected, named a founder favourite, or vetted through a named partner." },
-    { q: "Has James personally stayed everywhere in the Ledger?", a: "No, and the Ledger says so. Where James stayed, the entry carries the Field verified stamp and the year; where he inspected, Founder inspected; where a trusted partner vetted it, a Partner verified line. Nothing is marked as a founder stay without a dated record." },
+    { q: "Has James personally been everywhere in the Ledger?", a: "No, and the Ledger says so. Where James has been in person, the entry is marked Founder vetted, with the year where it is recorded; his favourites are marked Founder favorite; every other entry is House vetted. Nothing carries a founder mark without a recorded visit." },
     { q: "What does a Ledger ID mean?", a: "A permanent reference for one place, ship or route, such as STY-2026-000006 for a stay or ITN-VSL-2026-302558 for a voyage. Advisors quote it; it's never reused, even if the property changes hands." },
     { q: "Are rates in the Ledger live?", a: "Rates shown are re-checked at every enquiry before a quote goes out. Live rates on selected stays are being added as booking connections open." },
     { q: "Can a hotel pay to be in the Ledger?", a: "No. A place earns its entry by being vetted. Partnerships and offers are labelled separately and never buy a mark." },

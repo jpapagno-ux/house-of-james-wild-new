@@ -10,7 +10,7 @@ import Stamp from "./Stamp";
 
 // JWC-STYLE-01, Stage 1. The hero: one lead (the stay's film when one is filed, else a photograph), a strip beneath
 // it (Film first, then six frames from the stay's own set: choose one and it becomes the lead), one primary button,
-// the save link, and one line beneath the button: "Vetted by the house · {Ledger ID} · Why".
+// the save link, and one line beneath the button: "Founder favorite, Founder vetted or House vetted · {Ledger ID} · Why".
 // The film is the house's own WideFilmLayer, unchanged: muted, looping, the still shown first, and the still kept
 // where a film should not play (reduced motion, Save-Data). Choosing any photograph stops the film.
 // The photographs turn on their own, one every few seconds, and the strip follows; a Pause button stops them, as
@@ -31,6 +31,8 @@ type Props = {
   /** The live offer, worded from the offer record; nothing when no offer is live. */
   offer?: { headline: string; until: string; untilShort: string } | null;
   ledgerId?: string | null;
+  /** Founder favorite, Founder vetted or House vetted (lib/ledger/status.ts vettingLabel); null prints no vetting line. */
+  vetting?: string | null;
   /** The stamp's entry number, from the Ledger ID. */
   entry?: string | null;
   credit?: string | null;
@@ -45,7 +47,7 @@ type Props = {
 const FILM = -1;
 const EVERY_MS = 6000;
 
-export default function JournalHero({ eyebrow, name, place, tagline, frames, film, watch, offer, ledgerId, entry, credit, cta, save, whyHref, photoCount = 0 }: Props) {
+export default function JournalHero({ eyebrow, name, place, tagline, frames, film, watch, offer, ledgerId, vetting = "House vetted", entry, credit, cta, save, whyHref, photoCount = 0 }: Props) {
   const [at, setAt] = useState(film ? FILM : 0);
   const reduce = useReducedMotionSafe();
   const [paused, setPaused] = useState(false);
@@ -108,9 +110,9 @@ export default function JournalHero({ eyebrow, name, place, tagline, frames, fil
             </div>
             <p className="mt-4 md:mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[9.5px] md:text-[10.5px] tracking-[0.14em] md:tracking-[0.22em] uppercase text-white/90">
               <svg aria-hidden viewBox="0 0 16 16" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1"><circle cx="8" cy="8" r="7" /><path d="m5 8.2 2 2 4-4.4" /></svg>
-              <span>Vetted by the house</span>
-              {ledgerId && <><span aria-hidden>·</span><span>{ledgerId}</span></>}
-              <span aria-hidden>·</span>
+              {vetting && <span>{vetting}</span>}
+              {ledgerId && <>{vetting && <span aria-hidden>·</span>}<span>{ledgerId}</span></>}
+              {(vetting || ledgerId) && <span aria-hidden>·</span>}
               <a href={whyHref} className="underline underline-offset-4 decoration-white/60 hover:decoration-white">Why</a>
             </p>
           </div>

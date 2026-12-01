@@ -131,3 +131,9 @@ export function vettingLabel(status?: HouseStatus | string | null, slug?: string
   if (st === "founder_visited" || st === "founder_vetted") return "Founder vetted";
   return "House vetted";
 }
+
+/** The words a stamp kind prints as plain text (James, 1 Dec 2026: stayed is simply vetted). The kinds keep their internal names. */
+export function stampLabel(kind?: LedgerStampKind | null): string | null {
+  if (!kind) return null;
+  return kind === "Field verified" || kind === "Founder inspected" ? "Founder vetted" : kind;
+}

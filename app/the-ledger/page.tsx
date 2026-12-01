@@ -147,7 +147,7 @@ export default function LedgerPage() {
           <PlanClose title="Plan from places someone's actually been." />
         </div>
       </main>
-      <JsonLd data={graph({ "@type": "WebPage", "@id": absoluteUrl(`${PATH}#page`), url: absoluteUrl(PATH), name: "The Ledger", description: l.answer, publisher: { "@id": ids.house }, author: { "@id": ids.founder } }, { "@type": "DefinedTermSet", "@id": absoluteUrl(`${PATH}#marks`), name: "James Wild & Co Ledger marks", hasDefinedTerm: l.marks.map((m) => ({ "@type": "DefinedTerm", name: m.stamp ?? "Partner verified", alternateName: m.says.replace(/\.$/, ""), description: `${m.plain} ${m.rule}` })) })} />
+      <JsonLd data={graph({ "@type": "WebPage", "@id": absoluteUrl(`${PATH}#page`), url: absoluteUrl(PATH), name: "The Ledger", description: l.answer, publisher: { "@id": ids.house }, author: { "@id": ids.founder } }, { "@type": "DefinedTermSet", "@id": absoluteUrl(`${PATH}#marks`), name: "James Wild & Co Ledger marks", hasDefinedTerm: l.marks.map((m) => ({ "@type": "DefinedTerm", name: ("label" in m ? String(m.label) : m.stamp) ?? "Partner verified", alternateName: m.says.replace(/\.$/, ""), description: `${m.plain} ${m.rule}` })) })} />
     </>
   );
 }

@@ -31,7 +31,7 @@ import { markOn, yearOf } from "@/lib/content/hero-marks";
 import { houseNote } from "@/lib/ledger/house-notes";
 import { CHART_SOUTH_AFRICA } from "@/lib/charts/south-africa";
 import { KIND_LABEL, RESERVES, campHref, campReady, campStatus, reserveBySlug, reserveFrom, usd, type Reserve } from "@/lib/content/reserves";
-import { stampForStatus, statusLine } from "@/lib/ledger/status";
+import { stampForStatus, stampLabel, statusLine } from "@/lib/ledger/status";
 import { regionBySlug } from "@/lib/content/regions";
 import { absoluteUrl, buildMetadata, fitTitle } from "@/lib/seo";
 import { graph, ids, imageObject } from "@/lib/schema";
@@ -132,7 +132,7 @@ export default async function ReservePage({ params }: { params: Promise<{ reserv
                     const caps = c.rooms.map((m) => m.capacity).filter(Boolean) as number[];
                     return (
                       <tr key={c.slug} className="border-b ledger-rule align-top">
-                        <th scope="row" className="py-3 pr-4 text-left font-normal">{campHref(r, c) ? <Link href={campHref(r, c)!} className="ledger-display text-[1.1rem] hover:ledger-crimson">{c.name}</Link> : <span className="ledger-display text-[1.1rem]">{c.name}</span>}{campStatus(r, c) && <span className="block ledger-eyebrow ledger-crimson mt-0.5">{stampForStatus(campStatus(r, c)!.status)}</span>}</th>
+                        <th scope="row" className="py-3 pr-4 text-left font-normal">{campHref(r, c) ? <Link href={campHref(r, c)!} className="ledger-display text-[1.1rem] hover:ledger-crimson">{c.name}</Link> : <span className="ledger-display text-[1.1rem]">{c.name}</span>}{campStatus(r, c) && <span className="block ledger-eyebrow ledger-crimson mt-0.5">{stampLabel(stampForStatus(campStatus(r, c)!.status))}</span>}</th>
                         <td className="py-3 pr-4">{KIND_LABEL[c.kind]}</td>
                         <td className="py-3 pr-4">{c.units.find((u) => /\d/.test(u)) ?? c.units[0] ?? "Ask"}</td>
                         <td className="py-3 pr-4">{caps.length ? (Math.min(...caps) === Math.max(...caps) ? caps[0] : `${Math.min(...caps)}–${Math.max(...caps)}`) : "Ask"}</td>

@@ -129,10 +129,10 @@
   vetted if I do not classify as founder vetted and founder favorite"): every stay page prints one of three labels beside
   its Ledger ID, from `vettingLabel` in `lib/ledger/status.ts`: Founder favorite, Founder vetted, or House vetted. A founder
   label comes only from a status James has set or stated; every other filed stay is House vetted, with no need to mark
-  each one. "Vetted by the house" is retired on stay pages. JOALI BEING stays held (no label). Lodges on a reserve carry
+  each one. "Vetted by the house" is retired on stay pages. JOALI BEING is House vetted (released 1 Dec 2026). Lodges on a reserve carry
   their own status (`CAMP_STATUS` in `lib/content/reserves.ts`), never the reserve's: all Lion Sands lodges are founder
-  vetted May 2026 (Ivory Lodge stayed), all Londolozi camps founder vetted (Varty Camp stayed 2018; no year printed on the
-  others until James confirms it).
+  vetted May 2026 (Ivory Lodge stayed), all Londolozi camps founder vetted 2018 (Varty Camp stayed; James, 1 Dec 2026:
+  "2018 is correct"). Singita lodges the library holds as unclassified print Founder vetted (`STATED_STATUS`), Elela excepted.
 - Stayed is simply vetted (James, 1 Dec 2026: "removed the stayed mark and keep as vetted site wide"): no mark, stamp,
   seal, card flag or status line says "stayed" or "Field verified". A founder stay and a founder inspection both print
   Founder vetted, with the year where one is filed; favourites print Founder favorite. James's own words in an

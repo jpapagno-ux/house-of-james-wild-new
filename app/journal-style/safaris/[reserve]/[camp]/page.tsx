@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import JournalStayPage from "@/components/journal/JournalStayPage";
-import { reserveBySlug } from "@/lib/content/reserves";
+import { campStatus, reserveBySlug } from "@/lib/content/reserves";
 import { JOURNAL_STYLE_ON } from "@/lib/journal-style/flag";
 import { JOURNAL_CAMPS, campCopy, campRecord } from "@/lib/journal-style/stay";
 import { buildMetadata, fitTitle } from "@/lib/seo";
@@ -18,7 +18,10 @@ function find(reserveSlug: string, campSlug: string) {
   const filed = reserve?.camps.find((c) => c.slug === campSlug);
   const camp = filed && reserve ? campCopy(reserve.slug, filed) : undefined;
   if (!reserve || !camp || !(JOURNAL_CAMPS[reserveSlug] ?? []).includes(campSlug)) return null;
-  const record = campRecord(reserveSlug, camp);
+  // A lodge carries its own founder status (CAMP_STATUS), never the reserve's: River Lodge is founder vetted, not a stay.
+  const made = campRecord(reserveSlug, camp);
+  const st = campStatus(reserve, camp);
+  const record = made ? { ...made, status: st?.status ?? "unclassified", statusDate: st?.date || null } : undefined;
   return record?.hero ? { reserve, camp, record } : null;
 }
 

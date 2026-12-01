@@ -11,7 +11,9 @@ const template = Array.isArray(tpl) ? tpl : (tpl.stays ?? tpl.slugs);
 const file = J("lib/journal-style/intros.json");
 const I = file.intros;
 
-const VET = "My team and I have vetted it and we know the people who run it.";
+// Retired 1 Dec 2026 (James: "it's why we love it that is" important): no vetting or who-we-know line in any introduction.
+// New introductions are written by hand to say why the house loves the stay; this script no longer adds a closing line.
+const VET = "";
 const SINGITA = "I have worked with Singita for fourteen years and have stayed at their lodges since 2012. I have vetted {name} myself, and I know the people who run it.";
 const KWANDO = "What struck me was the warmth of the service and how intimate the camps are: fewer rooms, far fewer vehicles and more wildlife, especially predators. For the price, I think Kwando is better value than the bigger safari names.";
 const KWANDO_FIRST = `I first stayed with Kwando in 2012. ${KWANDO}`;
@@ -155,7 +157,7 @@ for (const slug of [...template, ...camps]) {
     I[slug] = [lead, fact, "JW"].filter(Boolean).join(" ");
     report.a.push(slug);
   } else {
-    I[slug] = `${old.replace(/\s+$/, "")} ${B_LINES[hash(slug) % B_LINES.length]} JW`;
+    I[slug] = `${old.replace(/\s+$/, "")} JW`;
     report.b.push(slug);
   }
 }

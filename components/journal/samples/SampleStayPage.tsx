@@ -11,6 +11,7 @@ import { journalStay, type SectionKey, type ViewerPhoto } from "@/lib/journal-st
 import { collectionNo, exceptionalFewFor, SIGNAL_LABEL, type ExceptionalFew } from "@/lib/content/exceptional-few";
 import { EFStamp } from "@/components/exceptional-few/EFBadge";
 import Signature from "@/components/record/Signature";
+import { vettingLabel } from "@/lib/ledger/status";
 
 type View = NonNullable<ReturnType<typeof journalStay>>;
 
@@ -154,6 +155,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   // An introduction signed "JW" closes with James's own signature, written in as it scrolls into view, in place of the
   // typed initials (James, 1 Dec 2026: "use an animated JW at the end"). The words keep the house italic.
   const signed = /\sJW$/.test(v.intro.trim());
+  // Founder favorite, Founder vetted or House vetted (James, 1 Dec 2026), from the record's status only.
+  const vetting = vettingLabel(s.status, s.slug);
   const introParts = v.intro.trim().replace(/\s+JW$/, "").split(/(?<=[.!?])\s+/);
   const introFirst = introParts[0].trim(), introRest = introParts.slice(1).join(" ").trim();
   const used = new Set<string>([v.frames[0].url]);
@@ -218,7 +221,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
       <section id="why" aria-label="Why it is here" className={`${WRAP} pt-8 md:pt-10 pb-[72px] md:pb-[120px] scroll-mt-32`}>
         {ef
           ? <Head icon="sun" label={<><span className="text-house">The Exceptional Few · {collectionNo(ef.collectionNumber)}</span> · Hand-numbered, signed J.W.</>} title="Why It Made the Cut" />
-          : <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"} · Vetted by the house</>} title="Why I Added It" italic />}
+          : <Head icon="sun" label={<>{s.ledgerId ? <span className="text-house">{s.ledgerId}</span> : "Being filed"}{vetting ? ` · ${vetting}` : ""}</>} title="Why I Added It" italic />}
         {/* At a glance (James, 23 Nov 2026): the quick facts beside the words, from the record only; nothing shows that is not filed. */}
         <div className="mt-5 grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
           {/* The introduction, set as an opening (James, 24 Nov 2026): the first sentence large with a drop capital, the rest in the house italic.

@@ -14,6 +14,7 @@ import INTROS from "./intros.json";
 import { roomsFor } from "@/lib/content/stay-rooms";
 import { routesThrough } from "@/lib/content/trips";
 import { suitedTo } from "@/lib/ledger/travel-types";
+import BEST_FOR_STATED from "./best-for.json";
 import { BEST_FOR } from "@/lib/content/stays";
 import PAGES from "./pages.json";
 import RESERVE_PAGES from "./reserves.json";
@@ -194,7 +195,9 @@ export function journalStay(slug: string, record?: StayData) {
   const features = momentsFor(s.slug, rowsFrom(s.features.items, s.features.paras), filed.slice(1));
   const experiences = momentsFor(s.slug, rowsFrom(s.experiences.items, s.experiences.paras), filed.slice(1), 3, features);
   const host = hostFor(`stay:${s.slug}`);
-  const suited = suitedTo([s.tagline, s.quote, ...s.why.map((w) => `${w.title ?? ""} ${w.body}`), ...s.onlyHere, ...s.rooms.paras, ...s.experiences.paras, ...s.features.paras].filter(Boolean).join(" "), s.bestFor, 4, s.name, s.regionSlug);
+  const read = suitedTo([s.tagline, s.quote, ...s.why.map((w) => `${w.title ?? ""} ${w.body}`), ...s.onlyHere, ...s.rooms.paras, ...s.experiences.paras, ...s.features.paras].filter(Boolean).join(" "), s.bestFor, 4, s.name, s.regionSlug);
+  // James's own word for a stay comes first (best-for.json); the types read from the copy fill in otherwise
+  const suited = (BEST_FOR_STATED as Record<string, { types?: string[] }>)[slug]?.types ?? read;
   const bestFor = s.bestFor.map((b) => BEST_FOR[b] ?? b).slice(0, 4);
   const kind = (s.category && KIND[s.category]) || "stay";
   // the same answer-first paragraph the stay page has always opened with, for search and answer engines

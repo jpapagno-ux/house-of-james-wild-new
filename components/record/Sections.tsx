@@ -107,7 +107,7 @@ export function RecordHero({ image, slides, eyebrow, title, tagline, stamp, glan
 
 // Founder marks print as a dated passport stamp in the volume's ink (volume kit,
 // Oct 2026); the other Ledger marks keep the round stamp.
-const PASSPORT: Partial<Record<LedgerStampKind, string>> = { "Founder favorite": "Founder favorite", "Field verified": "Founder stayed", "Founder inspected": "Founder inspected" };
+const PASSPORT: Partial<Record<LedgerStampKind, string>> = { "Founder favorite": "Founder favorite", "Field verified": "Founder vetted", "Founder inspected": "Founder vetted" };
 export function FounderStamp({ kind, year, date, place, ledgerId, volume = "stays", size = 132, ink }: { kind: LedgerStampKind; year?: number; date?: string | null; place?: string; ledgerId?: string; volume?: Volume; size?: number; ink?: string }) {
   const top = PASSPORT[kind];
   const when = stampDate(date ?? year);

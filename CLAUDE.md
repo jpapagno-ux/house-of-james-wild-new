@@ -133,6 +133,10 @@
   their own status (`CAMP_STATUS` in `lib/content/reserves.ts`), never the reserve's: all Lion Sands lodges are founder
   vetted May 2026 (Ivory Lodge stayed), all Londolozi camps founder vetted (Varty Camp stayed 2018; no year printed on the
   others until James confirms it).
+- Stayed is simply vetted (James, 1 Dec 2026: "removed the stayed mark and keep as vetted site wide"): no mark, stamp,
+  seal, card flag or status line says "stayed" or "Field verified". A founder stay and a founder inspection both print
+  Founder vetted, with the year where one is filed; favourites print Founder favorite. James's own words in an
+  introduction or field note may still say he stayed.
 - Rooms (James, 28 Nov 2026: "always do this with every stay or lodge"): use the brand's own room names, from its own site
   or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site. A key requirement for every stay, villa and lodge site wide (James, 30 Nov 2026): each room card carries the brand's own photographs, copied to Cloudinary (`jwco/stays/<stay>/rooms/`) with the source kept in `room-photo-sources.json`; a room with none prints "Photo coming soon". Check `room-library.json` on main before filing: another chat may already have the names and prices.
 - One stay at a time (James, 28 Nov 2026): finish a stay in full, James reviews it, then one email to the partner for what

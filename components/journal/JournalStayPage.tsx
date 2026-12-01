@@ -129,7 +129,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
     return {
       name: c.name, sleeps: null, list: from ? usd(from) : null, now: null, basis: c.kind === "residence" ? "per night, the whole residence" : "per person, per night",
       facts: [KIND_LABEL[c.kind], ...(c.kind === "residence" ? ["Exclusive use"] : suites ? [`${suites} suites`] : c.units[0] ? [c.units[0]] : [])],
-      lede, features: campFeatures(c.features).slice(0, 3), flag: mark ? `${mark.status === "founder_vetted" ? "Founder vetted" : "James stayed"}${mark.date ? ` ${mark.date.slice(0, 4)}` : ""}` : undefined, photo: shot,
+      lede, features: campFeatures(c.features).slice(0, 3), flag: mark ? `${mark.status === "founder_returned" ? "Founder favorite" : "Founder vetted"}${mark.date ? ` ${mark.date.slice(0, 4)}` : ""}` : undefined, photo: shot,
       action: href ? <Link href={href} className="ledger-btn-ghost">Enter {c.name}</Link> : <a href="#reserve" className="ledger-btn-ghost">Ask about {c.name}</a>,
     };
   }) : [];

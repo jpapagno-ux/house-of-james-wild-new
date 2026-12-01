@@ -104,11 +104,11 @@ function stampText(kind: LedgerStampKind, volume: Volume): StampText {
   const ledger = LEDGER_NAME[volume];
   switch (kind) {
     case "Founder favorite":
-      return { top: "JAMES WILD & CO.", bottom: "★ STAYED & LOVED ★", small: "THE", big: "FOUNDER FAVORITE", sub: "J. W.", icon: "star" };
+      return { top: "JAMES WILD & CO.", bottom: "★ VETTED & LOVED ★", small: "THE", big: "FOUNDER FAVORITE", sub: "J. W.", icon: "star" };
     case "Field verified":
-      return { top: ledger, bottom: "★ TOURED & STAYED ★", small: "PERSONALLY", big: "FIELD VERIFIED", sub: "J. W.", icon: "binoculars" };
+      return { top: ledger, bottom: "★ IN PERSON ★", small: "FOUNDER", big: "VETTED", sub: "J. W.", icon: "binoculars" };
     case "Founder inspected":
-      return { top: ledger, bottom: "★ & APPROVED ★", small: "FOUNDER", big: "INSPECTED", sub: "J. W.", icon: "binoculars" };
+      return { top: ledger, bottom: "★ & APPROVED ★", small: "FOUNDER", big: "VETTED", sub: "J. W.", icon: "binoculars" };
     case "Host met":
       return { top: ledger, bottom: "★ IN PERSON ★", small: "THE", big: "HOST MET", sub: "J. W.", icon: "key" };
     case "Under observation":
@@ -153,7 +153,7 @@ export function Stamp({
   const sub = year ? `${s.sub} · ${year}` : s.sub;
   const c = tone === "light" ? LIGHT : OX;
   return (
-    <svg ref={ref} className={`ledger-stamp${seen ? " in" : ""}`} width={size} height={size} viewBox="0 0 200 200" role="img" aria-label={`Ledger stamp: ${kind}${year ? `, ${year}` : ""}, signed J.W.`} style={{ flex: "none" }}>
+    <svg ref={ref} className={`ledger-stamp${seen ? " in" : ""}`} width={size} height={size} viewBox="0 0 200 200" role="img" aria-label={`Ledger stamp: ${kind === "Founder favorite" ? kind : kind === "Field verified" || kind === "Founder inspected" ? "Founder vetted" : kind}${year ? `, ${year}` : ""}, signed J.W.`} style={{ flex: "none" }}>
       <defs>
         <path id={`t${id}`} d="M 24,100 A 76,76 0 0 1 176,100" />
         <path id={`b${id}`} d="M 13,100 A 87,87 0 0 0 187,100" />

@@ -63,6 +63,20 @@ export const CAMP_STATUS: Record<string, { status: HouseStatus; date: string; li
   "lion-sands/ivory-lodge": { status: "founder_visited", date: "2026-05", line: "James stayed at Ivory Lodge in May 2026 and calls it a five-star favourite" },
   //   Varty Camp: James stayed at Londolozi Varty Camp in 2018 (James, 30 Oct 2026). Varty only; no mark on Londolozi's other camps.
   "londolozi-reserve/varty-camp": { status: "founder_visited", date: "2018", line: "James stayed at Varty Camp in 2018" },
+  //   Londolozi's other camps (James, 1 Dec 2026: "I visited all Londolozi ... each vetted and approved"). He walked every
+  //   room on the property; no year is printed on these until he confirms it (he said 2012 today; the stay filed is 2018).
+  "londolozi-reserve/founders-camp": { status: "founder_vetted", date: "", line: "James walked through Founders Camp, vetted and approved it" },
+  "londolozi-reserve/tree-camp": { status: "founder_vetted", date: "", line: "James walked through Tree Camp, vetted and approved it" },
+  "londolozi-reserve/pioneer-camp": { status: "founder_vetted", date: "", line: "James walked through Pioneer Camp, vetted and approved it" },
+  "londolozi-reserve/private-granite-suites": { status: "founder_vetted", date: "", line: "James walked through the Private Granite Suites, vetted and approved them" },
+  "londolozi-reserve/private-villas": { status: "founder_vetted", date: "", line: "James walked through the Private Villas, vetted and approved them" },
+  //   Lion Sands (James, 1 Dec 2026: "all Lion Sands 2026 each vetted and approved"). He stayed at Ivory Lodge and visited
+  //   the others on the same trip, May 2026: founder vetted, never "stayed".
+  "lion-sands/river-lodge": { status: "founder_vetted", date: "2026-05", line: "James visited River Lodge in May 2026, vetted and approved it" },
+  "lion-sands/narina-lodge": { status: "founder_vetted", date: "2026-05", line: "James visited Narina Lodge in May 2026, vetted and approved it" },
+  "lion-sands/tinga-lodge": { status: "founder_vetted", date: "2026-05", line: "James visited Tinga Lodge in May 2026, vetted and approved it" },
+  "lion-sands/fish-eagle-residence": { status: "founder_vetted", date: "2026-05", line: "James visited Fish Eagle Residence in May 2026, vetted and approved it" },
+  "lion-sands/hinkwenu-residence": { status: "founder_vetted", date: "2026-05", line: "James visited Hinkwenu Residence in May 2026, vetted and approved it" },
 };
 export const campStatus = (r: Reserve, c: ReserveCamp) => CAMP_STATUS[`${r.slug}/${c.slug}`];
 

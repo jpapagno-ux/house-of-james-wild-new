@@ -10,7 +10,7 @@
 //   founder_vetted    → "Founder inspected"      (★ & approved ★)        round, oxblood
 //   house_approved    → no stamp; a quiet line in the Ledger strip: "House approved"
 //   partner_verified  → no stamp; a quiet line: "Partner verified"
-//   unclassified      → nothing
+//   unclassified      → no stamp; the stay page prints "House vetted"
 //
 // Separate, independent marks (each from its own Ledger fact, never from status):
 //   host met in person          → HostMark on the host's portrait
@@ -109,4 +109,23 @@ export function founderProof(name: string, status?: HouseStatus | null, date?: s
     default:
       return null;
   }
+}
+
+// The vetting line every stay page prints (James, 1 Dec 2026: "update to founder vetted and update these so travelers
+// are in the know"; "use house vetted if I do not classify as founder vetted and founder favorite"). Three plain
+// labels: Founder favorite, Founder vetted, House vetted. A founder label still comes only from a status James has
+// set or stated; every other filed stay is House vetted, with no need to mark each one.
+// Held from any vetting label until James marks it (28 Nov 2026): JOALI BEING.
+export const VETTING_HELD = new Set<string>(["joali-being"]);
+// A founder status James has stated that the library record does not hold yet (the label only; set the record's
+// house_status in the Ledger and take the slug off this list). Londolozi (James, 1 Dec 2026): "I visited all
+// Londolozi ... each vetted and approved".
+export const STATED_STATUS: Record<string, HouseStatus> = { "londolozi-reserve": "founder_vetted" };
+export type VettingLabel = "Founder favorite" | "Founder vetted" | "House vetted";
+export function vettingLabel(status?: HouseStatus | string | null, slug?: string): VettingLabel | null {
+  if (slug && VETTING_HELD.has(slug)) return null;
+  const st = (slug && STATED_STATUS[slug]) || status;
+  if (st === "founder_returned" || (slug && FAVOURITE_VETTED.has(slug) && st === "founder_vetted")) return "Founder favorite";
+  if (st === "founder_visited" || st === "founder_vetted") return "Founder vetted";
+  return "House vetted";
 }

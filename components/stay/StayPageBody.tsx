@@ -63,7 +63,7 @@ import { BEST_FOR, STAYS, STAY_PAGES, VESSEL_PAGES, VESSEL_RECORDS, staysIn, sta
 import { VESSEL_WATERS, vessel as vesselOf, vesselHref, watersOf } from "@/lib/content/vessels";
 import { regionBySlug } from "@/lib/content/regions";
 import { ContinueBySea, StayBeforeYouSail } from "@/components/stays/IndonesiaPairings";
-import { founderProof, stampForStatus, statusLine, VETTED_UNVISITED, type HouseStatus } from "@/lib/ledger/status";
+import { founderProof, stampForStatus, statusLine, vettingLabel, VETTED_UNVISITED, type HouseStatus } from "@/lib/ledger/status";
 import FounderProof, { FOUNDER_EYEBROW } from "@/components/record/FounderProof";
 import { InkStamp, Roundel } from "@/components/ledger/VolumeKit";
 import { EFStamp } from "@/components/exceptional-few/EFBadge";
@@ -365,7 +365,7 @@ export default async function StayPageBody({ slug, house = false }: { slug: stri
           )}
           {ef && efAerial && s.coords && <div id="place" className=""><PanFrame src={mediaUrl(efAerial, { width: 2560 })} alt={efAerial.alt} name={s.name} coords={s.coords} line={s.airportDirections ?? undefined} credit={efAerial.credit} /></div>}
           <DayBand>
-          {tight && <WhyWhoVerdict name={s.name} why={s.why} vetted={`${status ?? `Vetted by the house${s.ledgerId ? ` · ${s.ledgerId}` : ""}`}${(stamp === "Field verified" || stamp === "Founder favorite") && CHOSEN["in-01"] ? ` · “${CHOSEN["in-01"]}” JW` : ""}`} whoFor={s.facts.who_its_for ?? null} suited={suited.length ? suited : bestFor} thinkTwice={twice} verdict={verdict ? { line: verdict.text[0], by: `James Wild · ${verdict.where}, ${verdict.when}` } : founderLine(`stay:${s.slug}`) ? { line: founderLine(`stay:${s.slug}`)!.line, by: `James Wild · ${founderLine(`stay:${s.slug}`)!.where}, ${founderLine(`stay:${s.slug}`)!.when}`, short: true } : null} planHref={planHref} />}
+          {tight && <WhyWhoVerdict name={s.name} why={s.why} vetted={`${status ?? `${vettingLabel(s.status, s.slug) ?? "Being reviewed"}${s.ledgerId ? ` · ${s.ledgerId}` : ""}`}${(stamp === "Field verified" || stamp === "Founder favorite") && CHOSEN["in-01"] ? ` · “${CHOSEN["in-01"]}” JW` : ""}`} whoFor={s.facts.who_its_for ?? null} suited={suited.length ? suited : bestFor} thinkTwice={twice} verdict={verdict ? { line: verdict.text[0], by: `James Wild · ${verdict.where}, ${verdict.when}` } : founderLine(`stay:${s.slug}`) ? { line: founderLine(`stay:${s.slug}`)!.line, by: `James Wild · ${founderLine(`stay:${s.slug}`)!.where}, ${founderLine(`stay:${s.slug}`)!.when}`, short: true } : null} planHref={planHref} />}
           <Overview quote={tight ? undefined : s.quote ?? undefined} answer={answer} facts={tight && !card ? facts.filter(([k]) => !inOpening.has(k)) : facts} paragraphs={overviewParas} card={card} lead={s.tagline} name={s.name} ledgerId={s.ledgerId} volume={safariVol ? "safaris" : "stays"} />
           {s.regionSlug === "europe" && EUROPE_PLATES[s.slug] && <EuropePlate plate={EUROPE_PLATES[s.slug]} name={s.name} place={s.country} coords={s.coords} />}
           {sketchForStay(s.slug) && <SketchPlate s={sketchForStay(s.slug)!} />}

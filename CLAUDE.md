@@ -121,9 +121,18 @@
   "use this rule for all suggestions"): every new or revised introduction says why the house loves the stay, what makes it
   exceptional for the traveller, in James's voice. Leave out who the house knows and the vetting line: the heading line
   already prints "Vetted by the house". This replaces the 28 Nov vetting line for unvisited stays; a stay James has stayed
-  at may still say so with the year. Older introductions are rewritten to this rule as James reviews each stay. An
+  at may still say so with the year. All 391 older introductions that carried the vetting line were rewritten to this
+  rule on 1 Dec 2026 (James: "correct all 391 stays and going forward apply this rule"), from each stay's own filed facts. An
   introduction signed JW closes with his animated signature (`components/record/Signature.tsx`) in place of the typed
   initials; the words keep the house italic. First stay written this way: Awasi Patagonia.
+- Vetting label (James, 1 Dec 2026: "update to founder vetted and update these so travelers are in the know"; "use house
+  vetted if I do not classify as founder vetted and founder favorite"): every stay page prints one of three labels beside
+  its Ledger ID, from `vettingLabel` in `lib/ledger/status.ts`: Founder favorite, Founder vetted, or House vetted. A founder
+  label comes only from a status James has set or stated; every other filed stay is House vetted, with no need to mark
+  each one. "Vetted by the house" is retired on stay pages. JOALI BEING stays held (no label). Lodges on a reserve carry
+  their own status (`CAMP_STATUS` in `lib/content/reserves.ts`), never the reserve's: all Lion Sands lodges are founder
+  vetted May 2026 (Ivory Lodge stayed), all Londolozi camps founder vetted (Varty Camp stayed 2018; no year printed on the
+  others until James confirms it).
 - Rooms (James, 28 Nov 2026: "always do this with every stay or lodge"): use the brand's own room names, from its own site
   or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site. A key requirement for every stay, villa and lodge site wide (James, 30 Nov 2026): each room card carries the brand's own photographs, copied to Cloudinary (`jwco/stays/<stay>/rooms/`) with the source kept in `room-photo-sources.json`; a room with none prints "Photo coming soon". Check `room-library.json` on main before filing: another chat may already have the names and prices.
 - One stay at a time (James, 28 Nov 2026): finish a stay in full, James reviews it, then one email to the partner for what

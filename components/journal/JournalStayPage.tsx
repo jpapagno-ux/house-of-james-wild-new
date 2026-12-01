@@ -1,3 +1,4 @@
+import { vettingLabel } from "@/lib/ledger/status";
 import Link from "next/link";
 import { undash } from "@/lib/content/ships/types";
 import RATE_CARD_STAYS from "@/lib/booking-live/rate-card-stays.json";
@@ -128,7 +129,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
     return {
       name: c.name, sleeps: null, list: from ? usd(from) : null, now: null, basis: c.kind === "residence" ? "per night, the whole residence" : "per person, per night",
       facts: [KIND_LABEL[c.kind], ...(c.kind === "residence" ? ["Exclusive use"] : suites ? [`${suites} suites`] : c.units[0] ? [c.units[0]] : [])],
-      lede, features: campFeatures(c.features).slice(0, 3), flag: mark ? `James stayed${mark.date ? ` ${mark.date.slice(0, 4)}` : ""}` : undefined, photo: shot,
+      lede, features: campFeatures(c.features).slice(0, 3), flag: mark ? `${mark.status === "founder_vetted" ? "Founder vetted" : "James stayed"}${mark.date ? ` ${mark.date.slice(0, 4)}` : ""}` : undefined, photo: shot,
       action: href ? <Link href={href} className="ledger-btn-ghost">Enter {c.name}</Link> : <a href="#reserve" className="ledger-btn-ghost">Ask about {c.name}</a>,
     };
   }) : [];
@@ -257,7 +258,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
         {sample && <SampleHero v={v} variant={sample} eyebrow={reserve ? `Wild & Co Safaris · Reserve · ${reserve.area}` : camp ? `Wild & Co Safaris · ${reserveName} · ${KIND_LABEL[camp.camp.kind]}` : undefined} />}
         {!sample && <div className="relative">
           <JournalHero eyebrow={`Volume I · Stays${s.country ? ` · ${s.country}` : ""}`} name={s.name} place={s.country} tagline={s.tagline} frames={v.frames.map((f) => ({ url: f.url, alt: f.alt }))}
-          film={v.heroFilm} watch={v.video ? { label: "Watch the film", href: "#film" } : null} offer={heroOffer} ledgerId={s.ledgerId} entry={entryNo(s.ledgerId) ?? null} credit={v.credit} cta={{ label: "Check your dates", href: "#reserve" }} save={<SaveToFolio slug={s.slug} name={s.name} inline />} whyHref="#why" photoCount={v.photos.length} />
+          film={v.heroFilm} watch={v.video ? { label: "Watch the film", href: "#film" } : null} offer={heroOffer} ledgerId={s.ledgerId} vetting={vettingLabel(s.status, s.slug)} entry={entryNo(s.ledgerId) ?? null} credit={v.credit} cta={{ label: "Check your dates", href: "#reserve" }} save={<SaveToFolio slug={s.slug} name={s.name} inline />} whyHref="#why" photoCount={v.photos.length} />
           {pw && wow && <div aria-hidden className="pointer-events-none absolute inset-0 z-20"><div className="relative mx-auto h-full max-w-ledger"><div className="jw-hero-stamp absolute right-4 md:right-10 top-[calc(var(--jw-header-h)+3.5rem)] md:top-auto md:bottom-48"><PathwayStamp id={pw.primary.id} size={128} rotate={6} ink="#ffffff" /></div></div></div>}
         </div>}
         {pw && wow && <div aria-hidden className="h-1.5" style={{ background: "linear-gradient(90deg, var(--jw-path), color-mix(in srgb, var(--jw-path) 45%, #fff))" }} />}

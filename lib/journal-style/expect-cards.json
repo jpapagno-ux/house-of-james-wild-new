@@ -16471,5 +16471,290 @@
       }
     ],
     "also": "Also at the stay: landscaped gardens and a concierge."
+  },
+  "anantara-bophut-koh-samui-resort": {
+    "experiences": [
+      {
+        "title": "Stand-Up Paddleboarding",
+        "line": null,
+        "photo": "paddleboarding"
+      },
+      {
+        "title": "Yoga on the Beach",
+        "line": null,
+        "photo": "beach-yoga"
+      },
+      {
+        "title": "Kayaking",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Thai Cooking Classes",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Island Hopping Cruises",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Spa Journeys",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Lagoon-style beachfront pool",
+        "line": null,
+        "photo": "beach-from-above"
+      },
+      {
+        "title": "Direct beach access",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Holistic spa",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Kids' activities",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": null
+  },
+  "anantara-chiang-mai-resort": {
+    "experiences": [
+      {
+        "title": "Thai Cooking Class",
+        "line": null,
+        "photo": "cooking-class"
+      },
+      {
+        "title": "River Cruise Dining",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Traditional Spa Rituals",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Temple Tours",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cycling",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Night Bazaar",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Pool with river views",
+        "line": null,
+        "photo": "river-pool"
+      },
+      {
+        "title": "Award-winning spa",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Historic colonial house restaurant",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Riverside yoga",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": null
+  },
+  "anantara-mui-ne": {
+    "experiences": [
+      {
+        "title": "Kitesurfing",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Sand Dune Excursions",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Spa Treatments",
+        "line": null,
+        "photo": "spa"
+      },
+      {
+        "title": "Cooking Classes",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Boat Cruises",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Cycling Tours",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Infinity pool",
+        "line": null,
+        "photo": "infinity-pool"
+      },
+      {
+        "title": "Private villas with pools",
+        "line": null,
+        "photo": "beachfront-pool-villa-1"
+      },
+      {
+        "title": "Vietnamese cuisine",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Water sports center",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": null
+  },
+  "six-senses-kyoto": {
+    "experiences": [
+      {
+        "title": "Wellness Programs",
+        "line": null,
+        "photo": "wellness"
+      },
+      {
+        "title": "Temple Discovery",
+        "line": null,
+        "photo": "temple"
+      },
+      {
+        "title": "Japanese Tea Rituals",
+        "line": null,
+        "photo": "tea"
+      },
+      {
+        "title": "Zen Meditation",
+        "line": null,
+        "photo": "zen"
+      },
+      {
+        "title": "Seasonal Kyoto Experiences",
+        "line": null,
+        "photo": "seasonal"
+      },
+      {
+        "title": "Sustainability Workshops",
+        "line": null,
+        "photo": "earth-lab"
+      }
+    ],
+    "features": [
+      {
+        "title": "Six Senses Spa",
+        "line": null,
+        "photo": "spa"
+      },
+      {
+        "title": "Traditional Japanese garden design",
+        "line": null,
+        "photo": "garden"
+      },
+      {
+        "title": "Walking access to historic Kyoto landmarks",
+        "line": null,
+        "photo": "landmarks"
+      },
+      {
+        "title": "Earth Lab sustainability center",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": null
+  },
+  "six-senses-laamu": {
+    "experiences": [
+      {
+        "title": "Surfing",
+        "line": null,
+        "photo": "surf"
+      },
+      {
+        "title": "Dolphin Cruises",
+        "line": null,
+        "photo": "dolphins"
+      },
+      {
+        "title": "Wellness Spa",
+        "line": null,
+        "photo": "spa"
+      },
+      {
+        "title": "Kids' Club",
+        "line": null,
+        "photo": "kids-club"
+      },
+      {
+        "title": "Snorkeling",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Diving",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Overwater and beach villas with private pools",
+        "line": null,
+        "photo": "water-villa-sunset"
+      },
+      {
+        "title": "In-house marine biologists",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Organic gardens",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Five restaurants and bars",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "also": null
   }
 }

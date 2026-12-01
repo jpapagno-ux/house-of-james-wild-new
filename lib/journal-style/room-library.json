@@ -10433,5 +10433,429 @@
     "plungePool": false
    }
   ]
+ },
+ "anantara-bophut-koh-samui-resort": {
+  "rooms": [
+   {
+    "name": "Premier Garden View Room",
+    "sleeps": null,
+    "facts": [
+     "26 rooms",
+     "Garden view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-bophut-koh-samui-resort/rooms/premier-garden-view-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-bophut-koh-samui-resort/rooms/premier-garden-view-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Garden View Room",
+    "sleeps": null,
+    "facts": [
+     "28 rooms",
+     "Garden view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Sea View Room",
+    "sleeps": null,
+    "facts": [
+     "6 rooms",
+     "Sea view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-bophut-koh-samui-resort/rooms/deluxe-sea-view-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-bophut-koh-samui-resort/rooms/deluxe-sea-view-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Junior Garden Suite",
+    "sleeps": null,
+    "facts": [
+     "22 suites"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Garden View Suite",
+    "sleeps": null,
+    "facts": [
+     "8 suites"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Garden Pool Suite",
+    "sleeps": null,
+    "facts": [
+     "6 suites",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Sea View Suite",
+    "sleeps": null,
+    "facts": [
+     "4 suites",
+     "Sea view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury Beach Front View Suite",
+    "sleeps": null,
+    "facts": [
+     "4 suites",
+     "On the beach"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury Beach Front Pool Suite",
+    "sleeps": null,
+    "facts": [
+     "2 suites",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Pool Suite",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "anantara-chiang-mai-resort": {
+  "rooms": [
+   {
+    "name": "Deluxe Garden View Room",
+    "sleeps": null,
+    "facts": [
+     "40 rooms",
+     "Garden view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe River View Room",
+    "sleeps": null,
+    "facts": [
+     "12 rooms",
+     "River view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-chiang-mai-resort/rooms/deluxe-river-view-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Lanna Garden View Suite",
+    "sleeps": null,
+    "facts": [
+     "21 suites"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Lanna River View Suite",
+    "sleeps": null,
+    "facts": [
+     "8 suites",
+     "River view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Lanna Riverfront Suite",
+    "sleeps": null,
+    "facts": [
+     "3 suites",
+     "On the river"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Lanna Garden Terrace Suite",
+    "sleeps": null,
+    "facts": [
+     "1 suite",
+     "Terrace"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Lanna Pool Suite",
+    "sleeps": null,
+    "facts": [
+     "1 suite",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "anantara-mui-ne": {
+  "rooms": [
+   {
+    "name": "Premier Room",
+    "sleeps": null,
+    "facts": [
+     "Balcony"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-mui-ne/rooms/premier-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-mui-ne/rooms/premier-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Ocean Room",
+    "sleeps": null,
+    "facts": [
+     "Ocean view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-mui-ne/rooms/deluxe-ocean-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Pool Villa",
+    "sleeps": null,
+    "facts": [
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Beachfront Pool Villa",
+    "sleeps": null,
+    "facts": [
+     "Private pool",
+     "On the beach"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-mui-ne/rooms/beachfront-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/anantara-mui-ne/rooms/beachfront-pool-villa-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Family Villa",
+    "sleeps": null,
+    "facts": [
+     "For families"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Pool Villa",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "six-senses-kyoto": {
+  "rooms": [
+   {
+    "name": "Superior Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Kyoto's traditional design language with contemporary comforts.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Spacious, with Japanese design and wellness at its heart.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/six-senses-kyoto/rooms/deluxe-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/six-senses-kyoto/rooms/deluxe-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Premier Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "More space and wider views.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Garden Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A suite looking over the gardens.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Courtyard Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A suite set around its own courtyard.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Specialty Suites",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The largest suites in the hotel.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/six-senses-kyoto/rooms/specialty-suites-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "six-senses-laamu": {
+  "rooms": [
+   {
+    "name": "Overwater Villa",
+    "sleeps": null,
+    "facts": [
+     "Over the lagoon",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Laamu Water Villa",
+    "sleeps": null,
+    "facts": [
+     "Over the water",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/six-senses-laamu/rooms/laamu-water-villa-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beach Villa",
+    "sleeps": null,
+    "facts": [
+     "On the beach",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Villa",
+    "sleeps": null,
+    "facts": [
+     "For families"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Two-Bedroom Villa",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

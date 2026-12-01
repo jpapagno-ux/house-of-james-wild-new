@@ -118,11 +118,16 @@ export function founderProof(name: string, status?: HouseStatus | null, date?: s
 // labels: Founder favorite, Founder vetted, House vetted. A founder label still comes only from a status James has
 // set or stated; every other filed stay is House vetted, with no need to mark each one.
 // Held from any vetting label until James marks it (28 Nov 2026): JOALI BEING.
-export const VETTING_HELD = new Set<string>(["joali-being"]);
+export const VETTING_HELD = new Set<string>([]); // JOALI BEING released to House vetted (James, 1 Dec 2026: "Yes house vetted")
 // A founder status James has stated that the library record does not hold yet (the label only; set the record's
 // house_status in the Ledger and take the slug off this list). Londolozi (James, 1 Dec 2026): "I visited all
 // Londolozi ... each vetted and approved".
-export const STATED_STATUS: Record<string, HouseStatus> = { "londolozi-reserve": "founder_vetted" };
+// Singita (James: "Singita properties are founder-vetted"; fourteen years with them, lodges stayed at since 2012): the
+// lodges the library still holds as unclassified. Singita Elela is not on the list: it has not opened.
+export const STATED_STATUS: Record<string, HouseStatus> = {
+  "londolozi-reserve": "founder_vetted",
+  ...Object.fromEntries(["singita-castleton", "singita-ebony", "singita-ebony-villa", "singita-explore", "singita-katanza-house", "singita-kilima", "singita-kwitonda", "singita-lebombo", "singita-lebombo-villa", "singita-malilangwe-house", "singita-mara-river", "singita-milele", "singita-pamushana", "singita-serengeti-house", "singita-sweni"].map((s) => [s, "founder_vetted" as HouseStatus])),
+};
 export type VettingLabel = "Founder favorite" | "Founder vetted" | "House vetted";
 export function vettingLabel(status?: HouseStatus | string | null, slug?: string): VettingLabel | null {
   if (slug && VETTING_HELD.has(slug)) return null;

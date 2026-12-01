@@ -117,6 +117,13 @@
   introduction is James's own voice, first person, signed JW: where he has stayed, say so with the year; where he has not,
   say that James and his team have vetted it and know the people who run it. Only what James has stated or the stay has
   filed; never an invented memory. Drafted from his filed founder notes and deployed so no stay has a gap; James reviews them all before launch (James, 28 Nov 2026: "deploy them then I'll review pre launch"). Unvisited stays keep their filed introduction and close with the vetting line; JOALI BEING is held (not marked vetted). Source: `scripts/journal-style/why-voices.mjs`.
+  Why we love it (James, 1 Dec 2026: "what you state that I know the people is not important it's why we love it that is";
+  "use this rule for all suggestions"): every new or revised introduction says why the house loves the stay, what makes it
+  exceptional for the traveller, in James's voice. Leave out who the house knows and the vetting line: the heading line
+  already prints "Vetted by the house". This replaces the 28 Nov vetting line for unvisited stays; a stay James has stayed
+  at may still say so with the year. Older introductions are rewritten to this rule as James reviews each stay. An
+  introduction signed JW closes with his animated signature (`components/record/Signature.tsx`) in place of the typed
+  initials; the words keep the house italic. First stay written this way: Awasi Patagonia.
 - Rooms (James, 28 Nov 2026: "always do this with every stay or lodge"): use the brand's own room names, from its own site
   or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site. A key requirement for every stay, villa and lodge site wide (James, 30 Nov 2026): each room card carries the brand's own photographs, copied to Cloudinary (`jwco/stays/<stay>/rooms/`) with the source kept in `room-photo-sources.json`; a room with none prints "Photo coming soon". Check `room-library.json` on main before filing: another chat may already have the names and prices.
 - One stay at a time (James, 28 Nov 2026): finish a stay in full, James reviews it, then one email to the partner for what

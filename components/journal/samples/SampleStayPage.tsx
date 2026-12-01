@@ -151,7 +151,10 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   ];
   const cut = (ef?.whyItMadeTheCut ?? []).map((x) => { const m = /^([^.]{2,24})\.\s+(.*)$/.exec(x); return m ? { title: m[1], body: m[2] } : { title: "", body: x }; });
   // split only where a sentence ends before a space, so a decimal ("6.5 miles") never breaks the opening line
-  const introParts = v.intro.split(/(?<=[.!?])\s+/);
+  // An introduction signed "JW" closes with James's own signature, written in as it scrolls into view, in place of the
+  // typed initials (James, 1 Dec 2026: "use an animated JW at the end"). The words keep the house italic.
+  const signed = /\sJW$/.test(v.intro.trim());
+  const introParts = v.intro.trim().replace(/\s+JW$/, "").split(/(?<=[.!?])\s+/);
   const introFirst = introParts[0].trim(), introRest = introParts.slice(1).join(" ").trim();
   const used = new Set<string>([v.frames[0].url]);
   const pool: ViewerPhoto[] = v.photos;
@@ -223,6 +226,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
           <div className="max-w-3xl">
             <p className="font-display italic font-medium text-[27px] leading-[1.18] md:text-[38px] md:leading-[1.14] text-graphite first-letter:not-italic first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:text-[72px] first-letter:leading-[0.78] md:first-letter:text-[104px]">{introFirst}</p>
             {introRest && <p className={`${T.lead} mt-5 clear-left text-graphite`}>{introRest}</p>}
+            {signed && <Signature className="mt-5 clear-left w-24 md:w-28" label="Signed, J.W." />}
           </div>
           {glance.length > 0 && (
             <dl aria-label={`${s.name} at a glance`} className="grid grid-cols-2 gap-x-6 border-t-2 border-[color:var(--jw-stone)] lg:grid-cols-1">

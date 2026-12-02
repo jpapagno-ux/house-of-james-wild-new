@@ -886,8 +886,14 @@
    "category": "camp",
    "tagline": "A mobile tented camp that follows the Great Migration through the Serengeti",
    "quote": null,
-   "hero": null,
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/serengeti-under-canvas/g1",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/serengeti-under-canvas/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/serengeti-under-canvas/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/serengeti-under-canvas/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/serengeti-under-canvas/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/serengeti-under-canvas/rooms/tent-patio"
+   ],
    "bestMonths": "",
    "bestMonthsNote": null,
    "bestFor": [
@@ -905,13 +911,13 @@
    "founderNote": null,
    "rooms": {
     "paras": [
-     "Spacious safari tents, each with a double bed, an indoor sitting area, an ensuite bathroom with a separate w.c. and al fresco bucket showers. Private butler service comes with each tent."
+     "Two camps of nine tents each. Every tent has an ensuite bathroom, an outdoor bucket shower and a private veranda that opens onto the plains. Private butler service comes with each tent."
     ],
     "items": []
    },
    "experiences": {
     "paras": [
-     "Game drives in Serengeti National Park, placed to follow the Great Migration."
+     "Twice-daily game drives in Serengeti National Park, placed to follow the Great Migration."
     ],
     "items": []
    },
@@ -7881,10 +7887,16 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "lodge",
-   "tagline": "Clifftop coastal luxury suspended above South Africa’s whale-filled waters.",
+   "tagline": "A cliff-top hotel above the whale-watching waters of Walker Bay",
    "quote": "A place where sea spray, whale songs, and slow luxury become part of your daily rhythm.",
-   "hero": null,
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/birkenhead-house/g1",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/birkenhead-house/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/birkenhead-house/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/birkenhead-house/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/birkenhead-house/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/birkenhead-house/rooms/room-11"
+   ],
    "bestMonths": "June – November",
    "bestMonthsNote": "These months coincide with South Africa’s celebrated whale season when Southern Right whales migrate into Walker Bay. Cooler temperatures, dramatic ocean conditions, and exceptional marine wildlife encounters make this the most extraordinary time to experience Hermanus.",
    "bestFor": [
@@ -7900,28 +7912,38 @@
     "lng": 19.2524
    },
    "airport": "Cape Town International Airport (CPT)",
-   "airportDirections": "Cape Town International Airport (CPT) is approximately 120 km away with an average driving time of 1 hour 45 minutes via scenic coastal routes.",
+   "airportDirections": "A scenic 90 minute drive from Cape Town.",
    "founderNote": null,
    "rooms": {
     "paras": [
-     "Sea-Facing Suites.Deluxe Ocean Rooms.Mountain View Rooms.Superior Suites.Private Terrace Rooms."
+     "11 individually designed rooms in three houses: Deluxe Superior Rooms (sea facing, about 43 sq m), Superior Rooms (mountain and sea views, 39 to 48 sq m), Luxury Rooms (about 44 sq m; Room Five has a patio with a private heated pool) and Standard Rooms (mountain facing, about 40 sq m)."
     ],
     "items": []
    },
    "experiences": {
-    "paras": [
-     "Whale watching.Coastal cliff walks.Wine tasting.Ocean kayaking.Beach dining.Marine adventures.Zeitz MOCAA immersion.Rooftop infinity pool views.Harbor & Table Mountain vistas.Curated African art collection.Fine dining & rooftop bar moments."
-    ],
-    "items": []
+    "paras": [],
+    "items": [
+     "Whale Watching",
+     "Walk the Hermanus Cliff Path",
+     "Mussel Picking and Cooking Class",
+     "Sunbathing and Surfing",
+     "Fatbike tours, horseback rides, hikes and golf",
+     "Wine tasting in the Hemel-en-Aarde valley",
+     "Sea kayaking"
+    ]
    },
    "features": {
-    "paras": [
-     "Clifftop ocean setting.Walker Bay whale views.Boutique luxury suites.Dual-level swimming pools.Fine coastal cuisine.Art-filled interiors.Private terraces.Steps from beaches."
-    ],
-    "items": []
+    "paras": [],
+    "items": [
+     "On a cliff top overlooking Walker Bay",
+     "Two beaches below the hotel, Voëlklip and Kamma Bay",
+     "Birkenhead House Spa",
+     "Coastal cuisine with fresh seafood",
+     "A 90 minute drive from Cape Town"
+    ]
    },
    "onlyHere": [
-    "There are very few places in the world where luxury and wilderness coexist this intimately. At Birkenhead House, travelers wake to crashing waves below their suite, spot Southern Right whales from breakfast, and end the day with oceanfront dinners beneath golden African sunsets. This is coastal South Africa at its most cinematic and deeply restorative."
+    "Birkenhead House sits on a cliff top above Walker Bay in Hermanus, known for land-based whale watching, with two beaches below."
    ],
    "why": [],
    "facts": {
@@ -14465,91 +14487,6 @@
     "6ae6974c7d4c694c47df3348",
     "6ae69749d7b534de044e2605",
     "6ae6974a642635a90d18a9fe"
-   ],
-   "placeSlug": null
-  },
-  {
-   "slug": "the-original-camp-by-serian",
-   "name": "The Original Camp \n By Serian",
-   "ledgerId": "STY-2026-000300",
-   "country": "Kenya",
-   "countrySlug": "kenya",
-   "regionSlug": "africa",
-   "misfiled": null,
-   "category": "hotel",
-   "tagline": "“Where the Mara River whispers and your soul finds its pace.”",
-   "quote": "Disconnect to reconnect - let the river be your lullaby, the bush your sanctuary.",
-   "hero": "/img/b44/7beef5bd9_564db7771_6936ea1c20e7dc10ad057a20_Serian_TCunniffe_HR_101.avif",
-   "gallery": [
-    "https://media.base44.com/images/public/6a7932161e9318dca1f24474/26152ebb9_3ef04dd3a_6936e7c2c4933396d30cf32b_DSC_8351.webp",
-    "/img/b44/f22af6272_08ce42f36_6936ea1c20e7dc10ad057a20_Serian_TCunniffe_HR_101.avif"
-   ],
-   "bestMonths": "June, July, August, September, October",
-   "bestMonthsNote": "These months typically offer the best combination of pleasant weather, good wildlife sightings (especially migratory movement), and lush river scenery & perfect for riverside lounging and game drives.",
-   "bestFor": [],
-   "status": "founder_vetted",
-   "statusDate": "2017-01-01",
-   "coords": {
-    "lat": -1.177139,
-    "lng": 35.074333
-   },
-   "airport": "Preferred airstrip: Mara North Airstrip (Mara North)",
-   "airportDirections": "losest arrival by light aircraft to Mara North Airstrip; from there, short game-drive (or boat/foot, depending on location) to camp. Ideal for seamless safari-arrival access.",
-   "founderNote": "James has worked with Alex Walker since 2017; Serian's camps are vetted and Founder Favorites. Serian is our preferred fly-camping partner.",
-   "rooms": {
-    "paras": [
-     "4-tent riverside camp.Optional elevated tree-house “The Nest.”"
-    ],
-    "items": []
-   },
-   "experiences": {
-    "paras": [
-     "Walking safaris & bush walks.Exclusive 4WD game drives. Fly-camp “explorer-style” adventure.Night drives under starlight.River-side lounging & hippo watching.Tree-house sleep-out & wilderness dining."
-    ],
-    "items": []
-   },
-   "features": {
-    "paras": [],
-    "items": [
-     "Hardwood decked tents on the riverbank",
-     "Veranda bathtubs with river views",
-     "Private 1,500 acre conservancy access",
-     "Exclusive vehicle and guide",
-     "Intimate, small camp atmosphere",
-     "No WiFi, a full digital detox"
-    ]
-   },
-   "onlyHere": [
-    "Ngare Serian is more than a camp. It's a quiet haven perched over the Mara River, where you trade safari bustle for the gentle lapping of water, moonlit hippos, and a sky full of stars. Here you’ll find solitude, deep nature connection, and the kind of slow travel that transforms."
-   ],
-   "why": [
-    {
-     "title": null,
-     "body": "Need Text Here"
-    }
-   ],
-   "facts": {},
-   "faqs": [],
-   "reviewed": false,
-   "reserveChild": false,
-   "parentSlug": null,
-   "engine": null,
-   "pathway": {
-    "primary": "PATH-04",
-    "secondary": [],
-    "setting": "maasai_mara",
-    "intentions": [],
-    "suitability": [],
-    "status": "approved",
-    "classifiedBy": "James Papagno (batch 3, drafted by Iggi)",
-    "classifiedAt": "2026-10-31"
-   },
-   "volumes": [
-    "stays",
-    "safaris"
-   ],
-   "arrivalHubIds": [
-    "6ae6974ba3052349b192dd30"
    ],
    "placeSlug": null
   },
@@ -22192,10 +22129,15 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "lodge",
-   "tagline": "Exclusive coastal villas designed for oceanfront living on South Africa’s Whale Coast.",
+   "tagline": "The Royal Portfolio's staffed private homes on Walker Bay",
    "quote": "Where expansive ocean views, private luxury, and coastal freedom become your daily routine.",
-   "hero": null,
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hermanus-private-residences/g1",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hermanus-private-residences/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hermanus-private-residences/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hermanus-private-residences/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hermanus-private-residences/g4"
+   ],
    "bestMonths": "June – November",
    "bestMonthsNote": "These months offer the best whale watching conditions along Walker Bay, cooler coastal temperatures, dramatic ocean scenery, and ideal conditions for wine touring, hiking, and marine adventures throughout the Whale Coast region.",
    "bestFor": [
@@ -22217,24 +22159,27 @@
    "founderNote": null,
    "rooms": {
     "paras": [
-     "Private Ocean Villas.Beachfront Residences.Multi-Bedroom Coastal Homes.Luxury Family Retreats.Clifftop Private Estates."
+     "Kliphuis: four en-suite bedrooms and a dormitory for four children, with a stone courtyard, a swimming pool and direct access to the cliff walk. Poseidon House: sleeps eight in four en-suite rooms, with private gardens, firepits and a tidal pool nearby. Light House: floor-to-ceiling windows, sea views and direct cliff path access. Voëlklip House: three floors and a rooftop terrace overlooking Voëlklip Beach. Beach House."
     ],
     "items": []
    },
    "experiences": {
     "paras": [
-     "Whale watching.Private chef dining.Coastal exploration.Wine country tours.Beach escapes.Ocean adventures."
+     "Watch whales, dolphins and seals in Walker Bay. Walk the Hermanus cliff path. The spa and dining at Birkenhead House are open to residence guests by prior reservation."
     ],
     "items": []
    },
    "features": {
-    "paras": [
-     "Fully private residences.Ocean-view terraces.Luxury kitchens.Private pools.Personalized concierge services.Large entertaining spaces.Direct coastal access.Boutique luxury interior"
-    ],
-    "items": []
+    "paras": [],
+    "items": [
+     "A dedicated team of Royal Portfolio staff",
+     "Sea views over Walker Bay",
+     "Suited to families, groups of friends and longer stays",
+     "Use of the spa and dining at Birkenhead House by prior reservation"
+    ]
    },
    "onlyHere": [
-    "Hermanus Private Residences redefine coastal luxury by blending the privacy of a world-class villa with the natural drama of South Africa’s Whale Coast. Here, mornings begin with ocean air drifting through expansive terraces, afternoons are shaped by marine adventures and wine country discoveries, and evenings end with intimate gatherings beside the sea."
+    "The freedom of a private home in Hermanus with the services of a Royal Portfolio hotel."
    ],
    "why": [],
    "facts": {
@@ -25674,10 +25619,16 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "hotel",
-   "tagline": null,
+   "tagline": "A soulful safari in the Kapama Private Game Reserve",
    "quote": null,
-   "hero": null,
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jabulani/elephant-herd-sundowners",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jabulani/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jabulani/wildlife",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jabulani/rooms/superior-suite",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jabulani/dining",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jabulani/sundowners"
+   ],
    "bestMonths": "May to October",
    "bestMonthsNote": "The dry winter in the Greater Kruger: thinner bush and animals gathering at water.",
    "bestFor": [],
@@ -25688,21 +25639,37 @@
     "lng": 31.0136
    },
    "airport": "Hoedspruit Eastgate Airport (HDS)",
-   "airportDirections": "Fly into Hoedspruit Eastgate; the road transfer to the lodge is included.",
+   "airportDirections": "Hoedspruit Airport is a 30 minute game drive from the lodge, with a complimentary meet and greet and transfers.",
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "The Jabulani Superior Suites each have a king-size bed, a private plunge pool on a large wooden deck over the riverbed, a separate lounge with a traditional fireplace, a freestanding stone bath and a semi-outdoor shower. Zindoga Villa and Villa Somopane are also on the reserve. Children over six are welcome in the suites."
+    ],
     "items": []
    },
    "experiences": {
     "paras": [],
-    "items": []
+    "items": [
+     "Morning Game Drives",
+     "Evening Game Drives",
+     "Walking Safaris",
+     "Elephant Experiences",
+     "Bush Spa"
+    ]
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "A Big Five private reserve of 16,000 hectares",
+     "Built on rescuing and reintroducing orphaned elephants",
+     "Dinners in the wine cellar",
+     "Open-air gym and sauna",
+     "Complimentary airport meet and greet and transfers"
+    ]
    },
-   "onlyHere": [],
+   "onlyHere": [
+    "Jabulani was built on rescuing and reintroducing orphaned elephants, and the herd is part of every stay."
+   ],
    "why": [],
    "facts": {},
    "faqs": [],
@@ -29180,10 +29147,16 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "hotel",
-   "tagline": null,
+   "tagline": "The Train on the Bridge, above the Sabie River in Kruger National Park",
    "quote": null,
-   "hero": null,
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kruger-shalati/g3",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kruger-shalati/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kruger-shalati/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kruger-shalati/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kruger-shalati/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kruger-shalati/g5"
+   ],
    "bestMonths": "May to October",
    "bestMonthsNote": "The southern Kruger dry winter: thinner bush and animals drawn to the Sabie River.",
    "bestFor": [],
@@ -29197,18 +29170,30 @@
    "airportDirections": "Fly into Skukuza from Johannesburg or Cape Town, then a 10 minute road transfer, included in the rate. Kruger Mpumalanga International is about 2 hours away by road.",
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "31 rooms: 24 Carriage Suites on the train on the Selati Bridge, glass walled with views along the Sabie River, and 7 Bridge House Suites beside the bridge in a garden setting."
+    ],
     "items": []
    },
    "experiences": {
-    "paras": [],
+    "paras": [
+     "Watch crocodile, hippo, buffalo and elephant in the Sabie River from the pool and deck on the bridge."
+    ],
     "items": []
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "Permanently stationed on the historic Selati Bridge above the Sabie River",
+     "A pool and deck on the bridge, level with the train",
+     "Three swimming pools",
+     "Where the park's first visitors slept in their carriages in the 1920s",
+     "Two MICHELIN Keys, retained for 2026"
+    ]
    },
-   "onlyHere": [],
+   "onlyHere": [
+    "Kruger Shalati is a train permanently stationed on the Selati Bridge, where the first visits to the Kruger National Park stopped overnight in the 1920s."
+   ],
    "why": [],
    "facts": {},
    "faqs": [],
@@ -33315,10 +33300,16 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "hotel",
-   "tagline": null,
+   "tagline": "Noka Camp and Melote House in the malaria-free Lapalala Wilderness Reserve",
    "quote": null,
-   "hero": null,
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g1",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g6"
+   ],
    "bestMonths": "May to October",
    "bestMonthsNote": "The Waterberg's dry, cooler season: thinner bush and animals at water.",
    "bestFor": [],
@@ -33329,21 +33320,38 @@
     "lng": 28.3414
    },
    "airport": "Lapalala Wilderness airstrip (private charter from Johannesburg)",
-   "airportDirections": "A private charter flies to the Lapalala airstrip, about an hour from Johannesburg, then about 20 minutes to the lodge. By road it is about 3 hours from Johannesburg; transfers can be arranged.",
+   "airportDirections": "A private charter lands on Lapalala's airstrip, a 20 minute drive from both lodges. By road it is about 3 hours from Johannesburg OR Tambo.",
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "Noka Camp: four Villa Suites (one bedroom, sleeps 2, 150 sq m) and one Family Villa (two bedrooms, sleeps 5, 325 sq m), each with a private heated plunge pool, above the Palala River. All five villas can be booked together. Melote House is for exclusive use and sleeps up to 16."
+    ],
     "items": []
    },
    "experiences": {
     "paras": [],
-    "items": []
+    "items": [
+     "Game Drives",
+     "Bush Walks",
+     "Bushman Paintings",
+     "Astronomy",
+     "Fishing",
+     "Conservation Vet Experiences"
+    ]
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "100% non-profit",
+     "50,000 hectares of malaria-free wilderness",
+     "South Africa's first solar walkway",
+     "Heated plunge pools and underfloor heating in every bathroom",
+     "A carbon offset for every international guest's journey"
+    ]
    },
-   "onlyHere": [],
+   "onlyHere": [
+    "Lepogo Lodges is 100% non-profit, in the Lapalala Wilderness Reserve, with Noka Camp on a rock face above the Palala River."
+   ],
    "why": [],
    "facts": {},
    "faqs": [],
@@ -48308,10 +48316,17 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "hotel",
-   "tagline": null,
+   "tagline": "Eight tented suites on the Monwana River in Thornybush Nature Reserve",
    "quote": null,
    "hero": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/639f68bc3_f2c72ca8e_68d598fb8c62cd764b79f24a_1869335c.webp",
-   "gallery": [],
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/saseka-tented-camp/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/saseka-tented-camp/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/saseka-tented-camp/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/saseka-tented-camp/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/saseka-tented-camp/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/saseka-tented-camp/g5"
+   ],
    "bestMonths": "May to September",
    "bestMonthsNote": "Thornybush's dry winter: thinner bush and animals at permanent water.",
    "bestFor": [],
@@ -48325,18 +48340,33 @@
    "airportDirections": "Fly into Hoedspruit from Johannesburg or Cape Town, then about 45 minutes by road.",
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "Eight luxury tented suites along the Monwana River, each with a private deck and plunge pool. Little Saseka Private Villa, for up to six guests, has its own pool over the riverbed."
+    ],
     "items": []
    },
    "experiences": {
     "paras": [],
-    "items": []
+    "items": [
+     "Game Drives",
+     "Bush Walks",
+     "Bush breakfasts and lantern-lit boma dinners",
+     "Thornybush Wellness at Thornybush Game Lodge",
+     "Community and conservation experiences"
+    ]
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "Eight tented suites with private decks and plunge pools",
+     "On the Monwana River in Thornybush Nature Reserve",
+     "A private villa option, Little Saseka",
+     "Expert guides"
+    ]
    },
-   "onlyHere": [],
+   "onlyHere": [
+    "Saseka is a tented camp of eight suites along the Monwana River in Thornybush Nature Reserve, in the Greater Kruger."
+   ],
    "why": [],
    "facts": {},
    "faqs": [],
@@ -60488,10 +60518,16 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "hotel",
-   "tagline": "Where the industrial soul rises into sky-high art, design, and Atlantic light.",
+   "tagline": "Pillowed-glass suites on six floors above Zeitz MOCAA at the V&A Waterfront",
    "quote": "A sanctuary above the harbor where architecture, art, and horizon dissolve into one experience.",
-   "hero": null,
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-silo-hotel/g4",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-silo-hotel/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-silo-hotel/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-silo-hotel/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-silo-hotel/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-silo-hotel/rooms/silo-room"
+   ],
    "bestMonths": "October, November, December, January, February, March",
    "bestMonthsNote": "These months deliver Cape Town’s summer season, clear skies, warm coastal breezes, and golden sunsets that illuminate Table Mountain and the Atlantic horizon, making The Silo’s rooftop and window views at their absolute peak.",
    "bestFor": [
@@ -60509,24 +60545,32 @@
    "founderNote": null,
    "rooms": {
     "paras": [
-     "Silo Room.Superior Suite.Deluxe Superior Suite.Family Suite.Royal Suite.The Penthouse."
+     "28 individually designed suites: Silo Rooms (about 44 sq m), Duplex Suites (76 to 88 sq m), Deluxe Superior Suites (60 to 67 sq m), two-bedroom Family Duplex Suites (111 to 128 sq m), two-bedroom Royal Suites (132 sq m) and The Penthouse (about 211 sq m)."
     ],
     "items": []
    },
    "experiences": {
-    "paras": [
-     "Zeitz MOCAA immersion.Rooftop infinity pool views.Harbor & Table Mountain vistas.Curated African art collection.Fine dining & rooftop bar moments."
-    ],
-    "items": []
+    "paras": [],
+    "items": [
+     "Zeitz MOCAA, directly beneath the hotel",
+     "Table Mountain, by hike or cable car",
+     "Lion's Head",
+     "Kirstenbosch Botanical Gardens",
+     "Robben Island",
+     "The V&A Waterfront"
+    ]
    },
    "features": {
-    "paras": [
-     "Six floors above Zeitz MOCAA museumIconic geometric glass windowsRooftop pool with panoramic viewsAll-suite design with private balconiesContemporary African art throughoutPrime V&A Waterfront location"
-    ],
-    "items": []
+    "paras": [],
+    "items": [
+     "Pillowed-glass windows with views from Table Mountain to the harbour",
+     "Six floors above the Zeitz Museum of Contemporary Art Africa",
+     "Contemporary African art collected by founder Liz Biden",
+     "28 individually designed suites"
+    ]
    },
    "onlyHere": [
-    "There are hotels in Cape Town, and then there is The Silo, a building that doesn’t just overlook the city but becomes part of its artistic identity. Every corridor, window, and suite feels curated, expressive, and deeply connected to African creativity and coastal light."
+    "The Silo Hotel occupies six floors above Zeitz MOCAA, which houses Africa's largest collection of contemporary African art."
    ],
    "why": [],
    "facts": {
@@ -60906,17 +60950,22 @@
   },
   {
    "slug": "thornybush-reserve",
-   "name": "Thornybush\nReserve",
+   "name": "Thornybush Reserve",
    "ledgerId": "STY-2026-179135",
    "country": "South Africa",
    "countrySlug": "south-africa",
    "regionSlug": "africa",
    "misfiled": null,
    "category": "lodge",
-   "tagline": null,
+   "tagline": "Owner-run lodges and private villas in the Greater Kruger",
    "quote": null,
    "hero": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/7222ae51e_d0b6c2b97_682dce9137e43a8c270e294e_Copy_20of_20Thornybush_20Game_20Lodge_20-_20Main_20Area.",
-   "gallery": [],
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/thornybush-reserve/elephants",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/thornybush-reserve/leopards",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/thornybush-reserve/lions",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/thornybush-reserve/wild-dogs"
+   ],
    "bestMonths": "May to September",
    "bestMonthsNote": "The dry winter: thinner bush and animals at permanent water.",
    "bestFor": [],
@@ -60930,18 +60979,35 @@
    "airportDirections": "Fly into Hoedspruit from Johannesburg or Cape Town; the lodges are about 45 minutes away by road.",
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "Thornybush Game Lodge: 16 luxury suites and a private villa over a dry riverbed. Saseka Tented Camp: 8 tented suites on the Monwana River. Little Saseka Private Villa: up to six guests, with a private pool. Kamara House: a private three-bedroom villa with a pool. Nkelenga Private Villa: four tented suites for up to eight guests, overlooking a waterhole."
+    ],
     "items": []
    },
    "experiences": {
     "paras": [],
-    "items": []
+    "items": [
+     "Game Drives",
+     "Bush Walks",
+     "Birding",
+     "Thornybush Wellness",
+     "Kids' Activities",
+     "Community Tour",
+     "K9 Unit"
+    ]
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "Big Five sightings",
+     "An owner-run collection of lodges and private villas",
+     "Expert guides",
+     "Community engagement"
+    ]
    },
-   "onlyHere": [],
+   "onlyHere": [
+    "Thornybush is an owner-run collection of lodges and private villas in Thornybush Nature Reserve, in the Greater Kruger."
+   ],
    "why": [],
    "facts": {},
    "faqs": [],

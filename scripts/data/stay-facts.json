@@ -1,0 +1,310 @@
+{
+  "_readme": "Facts filed from a brand's own website where the library record is empty or wrong (James, 2 Dec 2026). scripts/export-stays.py applies each entry's fields on every export; the source is kept here and never printed as a link.",
+  "stays": {
+    "jabulani": {
+      "source": "https://jabulanisafari.com",
+      "filed": "2026-12-02",
+      "fields": {
+        "tagline": "A soulful safari in the Kapama Private Game Reserve",
+        "rooms": {
+          "paras": [
+            "The Jabulani Superior Suites each have a king-size bed, a private plunge pool on a large wooden deck over the riverbed, a separate lounge with a traditional fireplace, a freestanding stone bath and a semi-outdoor shower. Zindoga Villa and Villa Somopane are also on the reserve. Children over six are welcome in the suites."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [],
+          "items": [
+            "Morning Game Drives",
+            "Evening Game Drives",
+            "Walking Safaris",
+            "Elephant Experiences",
+            "Bush Spa"
+          ]
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "A Big Five private reserve of 16,000 hectares",
+            "Built on rescuing and reintroducing orphaned elephants",
+            "Dinners in the wine cellar",
+            "Open-air gym and sauna",
+            "Complimentary airport meet and greet and transfers"
+          ]
+        },
+        "onlyHere": [
+          "Jabulani was built on rescuing and reintroducing orphaned elephants, and the herd is part of every stay."
+        ],
+        "airportDirections": "Hoedspruit Airport is a 30 minute game drive from the lodge, with a complimentary meet and greet and transfers."
+      }
+    },
+    "kruger-shalati": {
+      "source": "https://www.krugershalati.com",
+      "filed": "2026-12-02",
+      "fields": {
+        "tagline": "The Train on the Bridge, above the Sabie River in Kruger National Park",
+        "rooms": {
+          "paras": [
+            "31 rooms: 24 Carriage Suites on the train on the Selati Bridge, glass walled with views along the Sabie River, and 7 Bridge House Suites beside the bridge in a garden setting."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [
+            "Watch crocodile, hippo, buffalo and elephant in the Sabie River from the pool and deck on the bridge."
+          ],
+          "items": []
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "Permanently stationed on the historic Selati Bridge above the Sabie River",
+            "A pool and deck on the bridge, level with the train",
+            "Three swimming pools",
+            "Where the park's first visitors slept in their carriages in the 1920s",
+            "Two MICHELIN Keys, retained for 2026"
+          ]
+        },
+        "onlyHere": [
+          "Kruger Shalati is a train permanently stationed on the Selati Bridge, where the first visits to the Kruger National Park stopped overnight in the 1920s."
+        ]
+      }
+    },
+    "lepogo-lodges": {
+      "source": "https://lepogolodges.com",
+      "filed": "2026-12-02",
+      "fields": {
+        "tagline": "Noka Camp and Melote House in the malaria-free Lapalala Wilderness Reserve",
+        "rooms": {
+          "paras": [
+            "Noka Camp: four Villa Suites (one bedroom, sleeps 2, 150 sq m) and one Family Villa (two bedrooms, sleeps 5, 325 sq m), each with a private heated plunge pool, above the Palala River. All five villas can be booked together. Melote House is for exclusive use and sleeps up to 16."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [],
+          "items": [
+            "Game Drives",
+            "Bush Walks",
+            "Bushman Paintings",
+            "Astronomy",
+            "Fishing",
+            "Conservation Vet Experiences"
+          ]
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "100% non-profit",
+            "50,000 hectares of malaria-free wilderness",
+            "South Africa's first solar walkway",
+            "Heated plunge pools and underfloor heating in every bathroom",
+            "A carbon offset for every international guest's journey"
+          ]
+        },
+        "onlyHere": [
+          "Lepogo Lodges is 100% non-profit, in the Lapalala Wilderness Reserve, with Noka Camp on a rock face above the Palala River."
+        ],
+        "airport": "Lapalala Wilderness airstrip (private charter from Johannesburg)",
+        "airportDirections": "A private charter lands on Lapalala's airstrip, a 20 minute drive from both lodges. By road it is about 3 hours from Johannesburg OR Tambo."
+      }
+    },
+    "birkenhead-house": {
+      "source": "https://www.theroyalportfolio.com/birkenhead-house/",
+      "filed": "2026-12-02",
+      "fields": {
+        "tagline": "A cliff-top hotel above the whale-watching waters of Walker Bay",
+        "rooms": {
+          "paras": [
+            "11 individually designed rooms in three houses: Deluxe Superior Rooms (sea facing, about 43 sq m), Superior Rooms (mountain and sea views, 39 to 48 sq m), Luxury Rooms (about 44 sq m; Room Five has a patio with a private heated pool) and Standard Rooms (mountain facing, about 40 sq m)."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [],
+          "items": [
+            "Whale Watching",
+            "Walk the Hermanus Cliff Path",
+            "Mussel Picking and Cooking Class",
+            "Sunbathing and Surfing",
+            "Fatbike tours, horseback rides, hikes and golf",
+            "Wine tasting in the Hemel-en-Aarde valley",
+            "Sea kayaking"
+          ]
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "On a cliff top overlooking Walker Bay",
+            "Two beaches below the hotel, Voëlklip and Kamma Bay",
+            "Birkenhead House Spa",
+            "Coastal cuisine with fresh seafood",
+            "A 90 minute drive from Cape Town"
+          ]
+        },
+        "onlyHere": [
+          "Birkenhead House sits on a cliff top above Walker Bay in Hermanus, known for land-based whale watching, with two beaches below."
+        ],
+        "airportDirections": "A scenic 90 minute drive from Cape Town."
+      }
+    },
+    "the-silo-hotel": {
+      "source": "https://www.theroyalportfolio.com/the-silo-hotel/",
+      "filed": "2026-12-02",
+      "fields": {
+        "tagline": "Pillowed-glass suites on six floors above Zeitz MOCAA at the V&A Waterfront",
+        "rooms": {
+          "paras": [
+            "28 individually designed suites: Silo Rooms (about 44 sq m), Duplex Suites (76 to 88 sq m), Deluxe Superior Suites (60 to 67 sq m), two-bedroom Family Duplex Suites (111 to 128 sq m), two-bedroom Royal Suites (132 sq m) and The Penthouse (about 211 sq m)."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [],
+          "items": [
+            "Zeitz MOCAA, directly beneath the hotel",
+            "Table Mountain, by hike or cable car",
+            "Lion's Head",
+            "Kirstenbosch Botanical Gardens",
+            "Robben Island",
+            "The V&A Waterfront"
+          ]
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "Pillowed-glass windows with views from Table Mountain to the harbour",
+            "Six floors above the Zeitz Museum of Contemporary Art Africa",
+            "Contemporary African art collected by founder Liz Biden",
+            "28 individually designed suites"
+          ]
+        },
+        "onlyHere": [
+          "The Silo Hotel occupies six floors above Zeitz MOCAA, which houses Africa's largest collection of contemporary African art."
+        ]
+      }
+    },
+    "hermanus-private-residences": {
+      "source": "https://www.theroyalportfolio.com/private-residences/",
+      "filed": "2026-12-02",
+      "fields": {
+        "tagline": "The Royal Portfolio's staffed private homes on Walker Bay",
+        "rooms": {
+          "paras": [
+            "Kliphuis: four en-suite bedrooms and a dormitory for four children, with a stone courtyard, a swimming pool and direct access to the cliff walk. Poseidon House: sleeps eight in four en-suite rooms, with private gardens, firepits and a tidal pool nearby. Light House: floor-to-ceiling windows, sea views and direct cliff path access. Voëlklip House: three floors and a rooftop terrace overlooking Voëlklip Beach. Beach House."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [
+            "Watch whales, dolphins and seals in Walker Bay. Walk the Hermanus cliff path. The spa and dining at Birkenhead House are open to residence guests by prior reservation."
+          ],
+          "items": []
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "A dedicated team of Royal Portfolio staff",
+            "Sea views over Walker Bay",
+            "Suited to families, groups of friends and longer stays",
+            "Use of the spa and dining at Birkenhead House by prior reservation"
+          ]
+        },
+        "onlyHere": [
+          "The freedom of a private home in Hermanus with the services of a Royal Portfolio hotel."
+        ]
+      }
+    },
+    "beyond-lake-serengeti-under-canvas": {
+      "source": "https://www.andbeyond.com/lodge-editorial/serengeti-under-canvas/",
+      "filed": "2026-12-02",
+      "fields": {
+        "rooms": {
+          "paras": [
+            "Two camps of nine tents each. Every tent has an ensuite bathroom, an outdoor bucket shower and a private veranda that opens onto the plains. Private butler service comes with each tent."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [
+            "Twice-daily game drives in Serengeti National Park, placed to follow the Great Migration."
+          ],
+          "items": []
+        }
+      }
+    },
+    "seseka-thornybush": {
+      "source": "https://thornybush.com/lodge/saseka-tented-camp/",
+      "filed": "2026-12-02",
+      "fields": {
+        "tagline": "Eight tented suites on the Monwana River in Thornybush Nature Reserve",
+        "rooms": {
+          "paras": [
+            "Eight luxury tented suites along the Monwana River, each with a private deck and plunge pool. Little Saseka Private Villa, for up to six guests, has its own pool over the riverbed."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [],
+          "items": [
+            "Game Drives",
+            "Bush Walks",
+            "Bush breakfasts and lantern-lit boma dinners",
+            "Thornybush Wellness at Thornybush Game Lodge",
+            "Community and conservation experiences"
+          ]
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "Eight tented suites with private decks and plunge pools",
+            "On the Monwana River in Thornybush Nature Reserve",
+            "A private villa option, Little Saseka",
+            "Expert guides"
+          ]
+        },
+        "onlyHere": [
+          "Saseka is a tented camp of eight suites along the Monwana River in Thornybush Nature Reserve, in the Greater Kruger."
+        ]
+      }
+    },
+    "thornybush-reserve": {
+      "source": "https://thornybush.com/reserves/thornybush-nature-reserve/",
+      "filed": "2026-12-02",
+      "fields": {
+        "name": "Thornybush Reserve",
+        "tagline": "Owner-run lodges and private villas in the Greater Kruger",
+        "rooms": {
+          "paras": [
+            "Thornybush Game Lodge: 16 luxury suites and a private villa over a dry riverbed. Saseka Tented Camp: 8 tented suites on the Monwana River. Little Saseka Private Villa: up to six guests, with a private pool. Kamara House: a private three-bedroom villa with a pool. Nkelenga Private Villa: four tented suites for up to eight guests, overlooking a waterhole."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [],
+          "items": [
+            "Game Drives",
+            "Bush Walks",
+            "Birding",
+            "Thornybush Wellness",
+            "Kids' Activities",
+            "Community Tour",
+            "K9 Unit"
+          ]
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "Big Five sightings",
+            "An owner-run collection of lodges and private villas",
+            "Expert guides",
+            "Community engagement"
+          ]
+        },
+        "onlyHere": [
+          "Thornybush is an owner-run collection of lodges and private villas in Thornybush Nature Reserve, in the Greater Kruger."
+        ]
+      }
+    }
+  }
+}

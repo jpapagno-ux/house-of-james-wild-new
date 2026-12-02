@@ -19736,5 +19736,350 @@
     ],
     "features": [],
     "also": "Electric fat bike trails, breakfast on the dunes, an open-air infinity pool, a spa, gym and daily yoga, an open-air cinema and a Cocktail and Cigar Lounge."
+  },
+  "jabulani": {
+    "experiences": [
+      {
+        "title": "Elephant Experiences",
+        "line": null,
+        "photo": "elephant-herd-sundowners"
+      },
+      {
+        "title": "Morning Game Drives",
+        "line": "In open vehicles on a Big Five reserve.",
+        "photo": "wildlife"
+      },
+      {
+        "title": "Evening Game Drives",
+        "line": "By spotlight, for the nocturnal animals.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": "With an armed ranger.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Sundowners at the Dam",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "Dining",
+        "line": null,
+        "photo": "dining"
+      }
+    ],
+    "also": "A Bush Spa, an open-air gym and sauna, a wine cellar, a boutique and complimentary airport transfers."
+  },
+  "kruger-shalati": {
+    "experiences": [
+      {
+        "title": "River Wildlife from the Bridge",
+        "line": "Crocodile, hippo, buffalo and elephant in the Sabie River below.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/elephants-at-waterhole",
+          "alt": "A herd of elephants drinking at a waterhole in dry woodland (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "The Pool on the Bridge",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "The Selati Bridge",
+        "line": null,
+        "photo": "g3"
+      },
+      {
+        "title": "Dining",
+        "line": null,
+        "photo": "g4"
+      }
+    ],
+    "also": "Three swimming pools, two of them beside the bridge with the arrival lounge and dining areas. Two MICHELIN Keys, retained for 2026."
+  },
+  "lepogo-lodges": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": "g5"
+      },
+      {
+        "title": "Fishing",
+        "line": "With your guide, on the river bank.",
+        "photo": "g6"
+      },
+      {
+        "title": "Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bushman Paintings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-rock-paintings",
+          "alt": "Ochre rock paintings of antelope on a sandstone face (AI generated picture)"
+        }
+      },
+      {
+        "title": "Astronomy",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Noka Camp, above the Palala River",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "Dining",
+        "line": null,
+        "photo": "g4"
+      }
+    ],
+    "also": "Conservation vet experiences, South Africa's first solar walkway, underfloor heating in every bathroom, and a carbon offset for every international guest's journey."
+  },
+  "birkenhead-house": {
+    "experiences": [
+      {
+        "title": "Whale Watching",
+        "line": "From land, at sea or in the air.",
+        "photo": "g2"
+      },
+      {
+        "title": "The Hermanus Cliff Path",
+        "line": "12 kilometres along the coast.",
+        "photo": "g5"
+      },
+      {
+        "title": "Beach Days",
+        "line": "Voëlklip and Kamma Bay are below the hotel.",
+        "photo": "g4"
+      },
+      {
+        "title": "Wine Tasting",
+        "line": "In the Hemel-en-Aarde valley.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-winelands-vines",
+          "alt": "Rows of vines below the mountains of the Cape Winelands (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "On a Promontory between Two Beaches",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "Dining with a Sea View",
+        "line": null,
+        "photo": "g3"
+      }
+    ],
+    "also": "A mussel picking and cooking class, surfing, sea kayaking, fatbike tours, horseback rides, golf and the Birkenhead House Spa."
+  },
+  "the-silo-hotel": {
+    "experiences": [
+      {
+        "title": "Zeitz MOCAA",
+        "line": "Africa's largest collection of contemporary African art, directly beneath the hotel.",
+        "photo": null
+      },
+      {
+        "title": "Table Mountain",
+        "line": "By hike or cable car.",
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Pillowed-Glass Windows",
+        "line": "From Table Mountain to the harbour.",
+        "photo": "g4"
+      },
+      {
+        "title": "Contemporary African Art",
+        "line": "Collected by founder Liz Biden.",
+        "photo": "g2"
+      }
+    ],
+    "also": "Lion's Head, Kirstenbosch Botanical Gardens, Robben Island and the V&A Waterfront."
+  },
+  "hermanus-private-residences": {
+    "experiences": [
+      {
+        "title": "Whales, Dolphins and Seals in Walker Bay",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-whale-tail",
+          "alt": "The tail of a southern right whale off a rocky coast (AI generated picture)"
+        }
+      },
+      {
+        "title": "The Hermanus Cliff Path",
+        "line": null,
+        "photo": "g1"
+      }
+    ],
+    "features": [
+      {
+        "title": "A Private Home with a Dedicated Team",
+        "line": null,
+        "photo": "g5"
+      }
+    ],
+    "also": "The spa and dining at Birkenhead House, by prior reservation."
+  },
+  "beyond-lake-serengeti-under-canvas": {
+    "experiences": [
+      {
+        "title": "Twice-Daily Game Drives",
+        "line": null,
+        "photo": "g4"
+      },
+      {
+        "title": "The Great Migration",
+        "line": "The camps move to stay close to the herds.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/serengeti-migration-crossing",
+          "alt": "Wildebeest crossing a river in the Serengeti (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Two Camps of Nine Tents",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "Evenings around the Fire",
+        "line": null,
+        "photo": "g5"
+      },
+      {
+        "title": "Serengeti National Park",
+        "line": null,
+        "photo": "g3"
+      }
+    ],
+    "also": "Long lunches overlooking the plains."
+  },
+  "seseka-thornybush": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Boma Dinners",
+        "line": "Lantern lit.",
+        "photo": "g4"
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Monwana River",
+        "line": null,
+        "photo": "g2"
+      },
+      {
+        "title": "The Lap Pool",
+        "line": null,
+        "photo": "g3"
+      }
+    ],
+    "also": "Bush breakfasts, the spa at Thornybush Game Lodge, and optional community and conservation experiences."
+  },
+  "thornybush-reserve": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": "lions"
+      },
+      {
+        "title": "Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Big Five Sightings",
+        "line": null,
+        "photo": "leopards"
+      },
+      {
+        "title": "Elephant Herds",
+        "line": null,
+        "photo": "elephants"
+      },
+      {
+        "title": "Wild Dogs",
+        "line": null,
+        "photo": "wild-dogs"
+      }
+    ],
+    "also": "Thornybush Wellness, kids' activities, a community tour and the K9 unit."
   }
 }

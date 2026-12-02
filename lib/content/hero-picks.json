@@ -7772,6 +7772,124 @@
         "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/the-retreat-rwanda/g6",
         "alt": "A tray on a lounger beside the saltwater pool, Hemingways Retreat Kigali"
       }
+    ],
+    "stay:jabulani": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/jabulani/elephant-herd-sundowners",
+        "alt": "A guide and a child at the dam as the elephant herd lines the far bank at sunset, Jabulani"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/jabulani/g1",
+        "alt": "A couple at the dam as the elephant herd drinks, Jabulani"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/jabulani/wildlife",
+        "alt": "A rhino and her calf seen from the game drive vehicle, Jabulani"
+      }
+    ],
+    "stay:kruger-shalati": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/kruger-shalati/g3",
+        "alt": "The Selati Bridge and the train over the Sabie River from the air, Kruger Shalati"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/kruger-shalati/g1",
+        "alt": "The train and its pool on the bridge from above, Kruger Shalati"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/kruger-shalati/g6",
+        "alt": "The pool deck above the Sabie River, Kruger Shalati"
+      }
+    ],
+    "stay:lepogo-lodges": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/lepogo-lodges/g1",
+        "alt": "A Noka Camp villa on the rock face above the valley, Lepogo Lodges"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/lepogo-lodges/g5",
+        "alt": "An elephant bull in the green season at Lapalala"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/lepogo-lodges/g3",
+        "alt": "The pool terrace at Melote House, Lepogo Lodges"
+      }
+    ],
+    "stay:birkenhead-house": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/birkenhead-house/g1",
+        "alt": "Birkenhead House on its promontory above the sea, from the air"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/birkenhead-house/g2",
+        "alt": "Two southern right whales from above in Walker Bay"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/birkenhead-house/g4",
+        "alt": "A couple walking in the shallows on the beach below Birkenhead House"
+      }
+    ],
+    "stay:the-silo-hotel": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/the-silo-hotel/g4",
+        "alt": "A suite lounge behind the pillowed-glass windows, looking over the harbour, The Silo Hotel"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/the-silo-hotel/g5",
+        "alt": "A bedroom with pillowed-glass windows over the water, The Silo Hotel"
+      }
+    ],
+    "stay:hermanus-private-residences": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/hermanus-private-residences/g1",
+        "alt": "The cliff path and the sea at sunset, Hermanus"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/hermanus-private-residences/g5",
+        "alt": "A stone house and its courtyard, Hermanus Private Residences"
+      }
+    ],
+    "stay:beyond-lake-serengeti-under-canvas": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/serengeti-under-canvas/g1",
+        "alt": "The camp at dusk under an acacia, a lantern walkway in front, Serengeti Under Canvas"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/serengeti-under-canvas/g3",
+        "alt": "A hot air balloon over the Serengeti woodland"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/serengeti-under-canvas/g4",
+        "alt": "A coffee stop beside the vehicle at sunrise, Serengeti Under Canvas"
+      }
+    ],
+    "stay:seseka-thornybush": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/saseka-tented-camp/g2",
+        "alt": "The lounge deck above the Monwana riverbed, Saseka Tented Camp"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/saseka-tented-camp/g3",
+        "alt": "The lap pool at Saseka Tented Camp"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/saseka-tented-camp/g4",
+        "alt": "The boma lit by lanterns at dusk, Saseka Tented Camp"
+      }
+    ],
+    "stay:thornybush-reserve": [
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thornybush-reserve/elephants",
+        "alt": "An elephant herd at the water with a game drive vehicle beyond, Thornybush"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thornybush-reserve/leopards",
+        "alt": "Two leopards grooming, Thornybush"
+      },
+      {
+        "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_fill,ar_3:2,g_auto,w_3000/jwco/stays/thornybush-reserve/lions",
+        "alt": "A lioness in the grass, Thornybush"
+      }
     ]
   }
 }

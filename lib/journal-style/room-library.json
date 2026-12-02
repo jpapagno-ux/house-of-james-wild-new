@@ -12517,5 +12517,453 @@
     "plungePool": false
    }
   ]
+ },
+ "jabulani": {
+  "rooms": [
+   {
+    "name": "Superior Suite",
+    "sleeps": 2,
+    "facts": [
+     "King-size bed",
+     "Private plunge pool",
+     "Traditional fireplace",
+     "Freestanding stone bath"
+    ],
+    "lede": "A large wooden deck over the riverbed, a separate lounge and a semi-outdoor shower.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jabulani/rooms/superior-suite"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Zindoga Villa",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Somopane",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "kruger-shalati": {
+  "rooms": [
+   {
+    "name": "Carriage Suite",
+    "sleeps": 2,
+    "facts": [
+     "24 on the train",
+     "Glass walled",
+     "Double or twin"
+    ],
+    "lede": "Views along the length of the Sabie River.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kruger-shalati/g2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Bridge House Suite",
+    "sleeps": null,
+    "facts": [
+     "7 beside the bridge",
+     "Garden setting"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "lepogo-lodges": {
+  "rooms": [
+   {
+    "name": "Villa Suite, Noka Camp",
+    "sleeps": 2,
+    "facts": [
+     "One bedroom",
+     "Sleeps 2",
+     "150 sq m",
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g2"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Family Villa, Noka Camp",
+    "sleeps": 5,
+    "facts": [
+     "Two bedrooms",
+     "Sleeps 5",
+     "325 sq m",
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Melote House",
+    "sleeps": 16,
+    "facts": [
+     "Exclusive use",
+     "Sleeps up to 16"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lepogo-lodges/g3"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "birkenhead-house": {
+  "rooms": [
+   {
+    "name": "Deluxe Superior Room",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "About 43 sq m",
+     "Sea facing",
+     "Balcony"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Superior Room",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "39 to 48 sq m",
+     "Mountain and sea views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury Room",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "About 44 sq m",
+     "King-size bed"
+    ],
+    "lede": "Room Five has a patio with a private heated pool.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Standard Room",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "About 40 sq m",
+     "Mountain facing"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-silo-hotel": {
+  "rooms": [
+   {
+    "name": "Silo Room",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "About 44 sq m",
+     "Private balcony"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-silo-hotel/rooms/silo-room"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Duplex Suite",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "76 to 88 sq m",
+     "Double storey",
+     "Balcony"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Superior Suite",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "60 to 67 sq m",
+     "Balcony and sitting area"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Duplex Suite",
+    "sleeps": 4,
+    "facts": [
+     "Sleeps 4",
+     "Two bedrooms",
+     "111 to 128 sq m"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Royal Suite",
+    "sleeps": 4,
+    "facts": [
+     "Sleeps 4",
+     "Two bedrooms",
+     "132 sq m"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "The Penthouse",
+    "sleeps": null,
+    "facts": [
+     "About 211 sq m",
+     "Cinema room",
+     "Two private balconies"
+    ],
+    "lede": "One bedroom, convertible to two on request.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "hermanus-private-residences": {
+  "rooms": [
+   {
+    "name": "Kliphuis",
+    "sleeps": 12,
+    "facts": [
+     "Four en-suite bedrooms",
+     "Dormitory for four children",
+     "Swimming pool",
+     "Stone courtyard"
+    ],
+    "lede": "Direct access to the Hermanus cliff walk.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hermanus-private-residences/g2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Poseidon House",
+    "sleeps": 8,
+    "facts": [
+     "Sleeps 8",
+     "Four en-suite rooms",
+     "Private gardens",
+     "Firepits"
+    ],
+    "lede": "A tidal pool is nearby.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hermanus-private-residences/g3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Light House",
+    "sleeps": null,
+    "facts": [
+     "Sea views",
+     "Floor-to-ceiling windows",
+     "Direct cliff path access"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Voëlklip House",
+    "sleeps": null,
+    "facts": [
+     "Three floors",
+     "Rooftop terrace"
+    ],
+    "lede": "Overlooks Voëlklip Beach and Walker Bay.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Beach House",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "beyond-lake-serengeti-under-canvas": {
+  "rooms": [
+   {
+    "name": "Safari Tent",
+    "sleeps": 2,
+    "facts": [
+     "Nine tents in each camp",
+     "Ensuite bathroom",
+     "Outdoor bucket shower",
+     "Private veranda"
+    ],
+    "lede": "Private butler service comes with each tent.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/serengeti-under-canvas/rooms/tent-patio"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "seseka-thornybush": {
+  "rooms": [
+   {
+    "name": "Luxury Tented Suite",
+    "sleeps": 2,
+    "facts": [
+     "Eight suites",
+     "Private deck",
+     "Plunge pool"
+    ],
+    "lede": "Along the Monwana River.",
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/639f68bc3_f2c72ca8e_68d598fb8c62cd764b79f24a_1869335c.webp"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Little Saseka Private Villa",
+    "sleeps": 6,
+    "facts": [
+     "Up to six guests",
+     "Private pool",
+     "Exclusive use"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "thornybush-reserve": {
+  "rooms": [
+   {
+    "name": "Thornybush Game Lodge",
+    "sleeps": null,
+    "facts": [
+     "16 luxury suites",
+     "A private villa"
+    ],
+    "lede": "Over a dry riverbed.",
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/7222ae51e_d0b6c2b97_682dce9137e43a8c270e294e_Copy_20of_20Thornybush_20Game_20Lodge_20-_20Main_20Area."
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Saseka Tented Camp",
+    "sleeps": null,
+    "facts": [
+     "8 tented suites",
+     "Private decks and plunge pools"
+    ],
+    "lede": "On the Monwana River.",
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Little Saseka Private Villa",
+    "sleeps": 6,
+    "facts": [
+     "Up to six guests",
+     "Private pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Kamara House",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms",
+     "Pool",
+     "Fully hosted"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Nkelenga Private Villa",
+    "sleeps": 8,
+    "facts": [
+     "Four tented suites",
+     "Up to eight guests"
+    ],
+    "lede": "Overlooks a waterhole.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

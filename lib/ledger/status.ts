@@ -126,7 +126,9 @@ export const VETTING_HELD = new Set<string>([]); // JOALI BEING released to Hous
 // lodges the library still holds as unclassified. Singita Elela is not on the list: it has not opened.
 export const STATED_STATUS: Record<string, HouseStatus> = {
   "londolozi-reserve": "founder_vetted",
-  ...Object.fromEntries(["singita-castleton", "singita-ebony", "singita-ebony-villa", "singita-explore", "singita-katanza-house", "singita-kilima", "singita-kwitonda", "singita-lebombo", "singita-lebombo-villa", "singita-malilangwe-house", "singita-mara-river", "singita-milele", "singita-pamushana", "singita-serengeti-house", "singita-sweni"].map((s) => [s, "founder_vetted" as HouseStatus])),
+  // Singita Ebony Lodge is a founder favourite, with Sasakwa and Faru Faru (James, 2 Dec 2026).
+  "singita-ebony": "founder_returned",
+  ...Object.fromEntries(["singita-castleton", "singita-ebony-villa", "singita-explore", "singita-katanza-house", "singita-kilima", "singita-kwitonda", "singita-lebombo", "singita-lebombo-villa", "singita-malilangwe-house", "singita-mara-river", "singita-milele", "singita-pamushana", "singita-serengeti-house", "singita-sweni"].map((s) => [s, "founder_vetted" as HouseStatus])),
 };
 export type VettingLabel = "Founder favorite" | "Founder vetted" | "House vetted";
 export function vettingLabel(status?: HouseStatus | string | null, slug?: string): VettingLabel | null {

@@ -20671,5 +20671,775 @@
    }
   },
   "extra": []
+ },
+ "belmond-savute-elephant-lodge": {
+  "describe": {
+   "belmond-savute-elephant-lodge-exterior-savute-channel": {
+    "alt": "An elephant herd below a tented room on the Savute Channel",
+    "section": "exterior"
+   },
+   "belmond-savute-elephant-lodge-view-over-the-plains": {
+    "alt": "A guest on a room deck looking over the plains at Savute Elephant Lodge",
+    "section": "rooms"
+   },
+   "belmond-savute-elephant-lodge-deck-elephants-waterhole": {
+    "alt": "A guest on the deck above elephants at the waterhole, Savute Elephant Lodge",
+    "section": "experiences"
+   },
+   "belmond-savute-elephant-lodge-pool-view": {
+    "alt": "Looking out to elephants on the Savute Channel",
+    "section": "exterior"
+   },
+   "belmond-savute-elephant-lodge-tented-room": {
+    "alt": "A tented room opening to its deck in evening light, Savute Elephant Lodge",
+    "section": "rooms"
+   },
+   "belmond-savute-elephant-lodge-bathroom": {
+    "alt": "The bathroom vanity in a tented room at Savute Elephant Lodge",
+    "section": "rooms"
+   },
+   "belmond-savute-elephant-lodge-restaurant": {
+    "alt": "Elephants on the channel seen from the lodge deck",
+    "section": "dining"
+   },
+   "belmond-savute-elephant-lodge-elephants": {
+    "alt": "Elephants drinking at the waterhole below the lodge",
+    "section": "experiences"
+   },
+   "belmond-savute-elephant-lodge-spa-tent": {
+    "alt": "The spa tent open to the bush at Savute Elephant Lodge",
+    "section": "experiences"
+   },
+   "belmond-savute-elephant-lodge-baobab": {
+    "alt": "A baobab tree near Savute Elephant Lodge",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "belmond-eagle-island-lodge": {
+  "describe": {
+   "belmond-eagle-island-lodge-hero-delta": {
+    "alt": "An elephant's trunk reaching over a guide, in black and white",
+    "section": "experiences"
+   },
+   "belmond-eagle-island-lodge-delta-from-the-air": {
+    "alt": "A helicopter over the palms of the Okavango Delta at dusk",
+    "section": "experiences"
+   },
+   "belmond-eagle-island-lodge-exterior": {
+    "alt": "A palm island across the floodplain at dusk, Okavango Delta",
+    "section": "exterior"
+   },
+   "belmond-eagle-island-lodge-thatched-rooms": {
+    "alt": "Eagle Island Lodge from the air, thatched roofs among palms and channels",
+    "section": "exterior"
+   },
+   "belmond-eagle-island-lodge-veranda-sunset": {
+    "alt": "A table on the veranda looking over the lagoon at sunset, Eagle Island Lodge",
+    "section": "dining"
+   },
+   "belmond-eagle-island-lodge-tented-room": {
+    "alt": "A tented room with a draped king bed at Eagle Island Lodge",
+    "section": "rooms"
+   },
+   "belmond-eagle-island-lodge-bathroom": {
+    "alt": "The bathtub in a tented room at Eagle Island Lodge",
+    "section": "rooms"
+   },
+   "belmond-eagle-island-lodge-fish-eagle-bar-sunset": {
+    "alt": "The open-air Fish Eagle Bar at sunset over the water",
+    "section": "dining"
+   },
+   "belmond-eagle-island-lodge-mokoro": {
+    "alt": "A mokoro poled across still water in the Okavango Delta",
+    "section": "experiences"
+   },
+   "belmond-eagle-island-lodge-leopard": {
+    "alt": "A leopard in the Okavango Delta",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "belmond-mount-nelson": {
+  "describe": {
+   "belmond-mount-nelson-hero": {
+    "alt": "The pink facade and a column at the entrance of Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-exterior-table-mountain": {
+    "alt": "Table Mountain through the trees from Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-exterior-facade": {
+    "alt": "The pink facade of Mount Nelson across its gardens and fountain",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-exterior-grounds": {
+    "alt": "A mountain view past the palms from the grounds of Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-gardens": {
+    "alt": "Palms and old trees in the gardens of Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-deluxe-suite-living-room": {
+    "alt": "The living room of a Deluxe Suite at Mount Nelson",
+    "section": "rooms"
+   },
+   "belmond-mount-nelson-deluxe-room": {
+    "alt": "A Deluxe Room at Mount Nelson",
+    "section": "rooms"
+   },
+   "belmond-mount-nelson-afternoon-tea": {
+    "alt": "Afternoon tea laid out in the Lounge at Mount Nelson",
+    "section": "dining"
+   },
+   "belmond-mount-nelson-pool": {
+    "alt": "The pool among the palms at Mount Nelson",
+    "section": "pool"
+   },
+   "belmond-mount-nelson-librisa-spa": {
+    "alt": "A guest in robe and slippers at Librisa Spa, Mount Nelson",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "somalisa": {
+  "describe": {
+   "hero": {
+    "alt": "The deck and pool of Somalisa at dusk, under canvas roofs",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The pool and loungers at Somalisa, looking to the Elephant Pool",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "A guest photographing elephants drinking at the Elephant Pool, Somalisa",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "The lounge under canvas at Somalisa",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The dining area open to the plain at Somalisa",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "A tented suite opening to its deck at Somalisa",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "A copper bath on a suite deck looking out to the bush, Somalisa",
+    "section": "rooms"
+   },
+   "g7": {
+    "alt": "The copper slipper bath in a tented suite at Somalisa",
+    "section": "rooms"
+   },
+   "g8": {
+    "alt": "A suite's private viewing deck with elephants at the water beyond, Somalisa",
+    "section": "rooms"
+   },
+   "g9": {
+    "alt": "A game drive vehicle in the bush of Hwange National Park",
+    "section": "experiences"
+   },
+   "g10": {
+    "alt": "An elephant calf among the herd at the water, Hwange",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "the-retreat-rwanda": {
+  "describe": {
+   "hero": {
+    "alt": "The pool in the gardens of Hemingways Retreat Kigali",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "A suite opening to its garden and outdoor bath, Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g2": {
+    "alt": "The garden path between the villas at Hemingways Retreat Kigali",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "A room with a daybed opening to its patio, Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "A private patio and garden wall at Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g5": {
+    "alt": "A canopy bed in a room opening to the garden, Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "A tray on a lounger beside the saltwater pool, Hemingways Retreat Kigali",
+    "section": "pool"
+   },
+   "g7": {
+    "alt": "Villas with balconies above the gardens at Hemingways Retreat Kigali",
+    "section": "exterior"
+   },
+   "g8": {
+    "alt": "A cocktail beside the pool at Hemingways Retreat Kigali",
+    "section": "dining"
+   },
+   "g9": {
+    "alt": "A plated dish served at Hemingways Retreat Kigali",
+    "section": "dining"
+   },
+   "g10": {
+    "alt": "Two chefs cooking with fresh vegetables at Hemingways Retreat Kigali",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "stanley-livingstone-lodge": {
+  "describe": {
+   "e781fb966_bcd6c50d8_68d5976908779496ef9e30a0_c3d18b16": {
+    "alt": "The thatched main lodge and its terrace under tall trees at dusk, Stanley & Livingstone",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "babylonstoren": {
+  "describe": {
+   "7e335a13e_75608d470_6926f793cda01c98fa9d40c4_32_babylonstoren_yatzer-1-1400x931": {
+    "alt": "The Cape Dutch farmhouse at Babylonstoren, ducks on the lawn and the Simonsberg behind",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "bumi-hills-safari-lodge": {
+  "describe": {
+   "484363da9_7d567fc91_69294df0a1ea31790e22bf3e_sunset-over-the-iconic": {
+    "alt": "The pool and its pavilion above Lake Kariba at sunset, Bumi Hills Safari Lodge",
+    "section": "pool"
+   }
+  },
+  "extra": []
+ },
+ "camp-hwange-muddy-teak": {
+  "describe": {
+   "0aee714bf_36a6b6428_6a05027fc59ae19ecfdebb6f_Camp-Hwange-Muddy-Teak-Banner-scaled": {
+    "alt": "A safari vehicle on a track through golden grassland from the air, Hwange",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "chamilandu-lodge": {
+  "describe": {
+   "fe14999b7_0549cebb3_682e71f13b0889bbaaac4037_Chamilandu-Bushcamp_2019_Chanalandu-2016-06-35": {
+    "alt": "An open treehouse chalet looking over the Luangwa River to the hills, Chamilandu",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "chem-chem": {
+  "describe": {
+   "eedcf54c4_579a8fb13_6929540fd6d489cb045d9661_chem-chem": {
+    "alt": "Guests by the fire pit in front of the thatched main lodge at Chem Chem",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "chiawa-safaris": {
+  "describe": {
+   "e66c7d13e_e7df047f3_6a05f3fe575754de7089959f_Chiawa-Safaris-Banner-scaled": {
+    "alt": "Elephants bathing in the Zambezi in front of Chiawa Camp",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "chindeni-lodge": {
+  "describe": {
+   "277e18259_54d721732_682e712c8934cf77e29a3752_Chindeni-Bushcamp_2019_Chindeni045": {
+    "alt": "The deck under canvas beside the lagoon at sunset, Chindeni",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "chisa-busanga-camp": {
+  "describe": {
+   "hero": {
+    "alt": "A Nest among the trees under a rainbow on the Busanga Plains, Chisa Busanga Camp",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "dulini-daunara-lodge": {
+  "describe": {
+   "c5e1d835d_f4ba7791b_6a2ad77b73d7c53e1825a0b3_b18f51d2091c312f0ce980dc0799e0860d349308": {
+    "alt": "Dulini Daunara from the air, tented suites beside the lagoon",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "dulini-moya-lodge": {
+  "describe": {
+   "5e8ac8715_b256f5637_693dd205ed64c5b7e2fa1192_67d1c5_4045b7bae9a0422eba3a0a0762944cb7_mv2": {
+    "alt": "The lounge and its stone fireplace, open to the garden",
+    "section": "exterior"
+   },
+   "16464bf20_7603e808c_693dd205ed64c5b7e2fa1192_67d1c5_4045b7bae9a0422eba3a0a0762944cb7_mv2": {
+    "alt": "The lounge and its stone fireplace, open to the garden, second view",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "dulini-river-lodge": {
+  "describe": {
+   "07dbc9135_1a396a21e_693dd205ed64c5b7e2fa1192_67d1c5_4045b7bae9a0422eba3a0a0762944cb7_mv2": {
+    "alt": "A lodge lounge with a stone fireplace, open to the garden",
+    "section": "exterior"
+   },
+   "d03797f70_046ed0114_693dd205ed64c5b7e2fa1192_67d1c5_4045b7bae9a0422eba3a0a0762944cb7_mv2": {
+    "alt": "A lodge lounge with a stone fireplace, open to the garden, second view",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "elephann-pan-khwai": {
+  "describe": {
+   "ba24d89d1_05ae38db4_6929aadbcbf5b27e617cd87f_Gallery-1100x733_0015_2Hyena-Pan-Tent-ellies-outside.we": {
+    "alt": "An elephant beside a tent on its raised deck at Elephant Pan",
+    "section": "exterior"
+   },
+   "0833fcfae_21b25779a_69b7f1e364b9a78b8f50468c_Gallery-1100x733_0002_Bots_Elephant-Pan_Martin-Harvey_L.": {
+    "alt": "The lounge under thatch, open to the pan, Elephant Pan",
+    "section": "exterior"
+   },
+   "d861d107e_18faed861_69b7f24362fdc3eb676ce965_Gallery-1100x733-room": {
+    "alt": "A tent bedroom looking out to the pan, Elephant Pan",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "elsas-kopje": {
+  "describe": {
+   "9a7958b3f_9d3a88bbb_69401d33b77cc92ca01e3393_Elsas-Kopje-Kenya-accommodation-exterior-main-building.": {
+    "alt": "Thatched cottages on the lawn at Elsa's Kopje",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "entamanu-lodge": {
+  "describe": {
+   "68b644858_aed786b67_68c5a5e3bce64aae0b4b1389_Dining_20room_20verandah_20overlooking_20the_20Crater-M.": {
+    "alt": "Guests on the veranda looking into the Ngorongoro Crater, Entamanu",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "entamanu-private-lodge": {
+  "describe": {
+   "ded282a97_afd247076_68c5a449117bb751fde15622_Afternoon_20tea_20with_20stormy_20skies_20beyond-Large.": {
+    "alt": "Afternoon tea on the veranda under stormy skies above the Crater, Entamanu Private",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "entara-esirai-camp": {
+  "describe": {
+   "1750479de_0c8245d0c_69303ccbb70e87336ea0485c_Esirai-north-": {
+    "alt": "Esirai camp from the air in the Serengeti grassland",
+    "section": "exterior"
+   },
+   "b006ebf45_463f672a5_69303d6f4f6c869130346da3_ElizaPowell_40Esirai_2710": {
+    "alt": "Tents under a spreading acacia at Esirai",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "etosha-mountain-lodge": {
+  "describe": {
+   "f879c21b1_c15c6dc69_692d3f1320f0cb4175475b33_etosha-mountain-lodge": {
+    "alt": "Etosha Mountain Lodge from the air, its thatched lapa and pool on the hillside",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "gibbs-farm": {
+  "describe": {
+   "ed8d6dc62_121d2ca9c_692d7530c4f27a13914b6b29_gibbs_farm_-_swimming_pool_1_-_natalie_roos-1600x1080.j": {
+    "alt": "The pool in the gardens below the farmhouse at Gibb's Farm",
+    "section": "pool"
+   }
+  },
+  "extra": []
+ },
+ "giraffe-manor": {
+  "describe": {
+   "7c7563108_3287dca47_692d8d31db63e5f2feb70301_Giraffe-Manor-Nairobi-Kenya-Aerial-View": {
+    "alt": "Giraffe Manor from the air, giraffes on the lawn beside the house",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "gomoti-plains-camp": {
+  "describe": {
+   "8d28ae18f_e9b537396_69a59103936d1a5c0dce8902_machaba-botswana-okavango-delta-gomoti-plains-gallery-c.": {
+    "alt": "The main tent of Gomoti Plains across the channel, palms behind",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "gorongosa-safaris": {
+  "describe": {
+   "6b0496dd2_eed28bddb_6a04c4c62efd1011cc8a04ef_Gorongosa-Banner-scaled": {
+    "alt": "Guests walking through fever trees beside the water in Gorongosa",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "gwe-gwe-beach-lodge": {
+  "describe": {
+   "b83fb0b4e_735804a3a_692d9980c8d476bdbf775601_Gallery-1100x733_0011_Aerial-1": {
+    "alt": "Gwe Gwe Beach Lodge from the air on the green hills of the Wild Coast",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "ila-safari-lodge": {
+  "describe": {
+   "hero": {
+    "alt": "A Riverside Tent and its deck lit at dusk on the Kafue River, Ila Safari Lodge",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "jacks-camp": {
+  "describe": {
+   "7551ed1fc_6a9ebb96b_692da2e1dbab25c2f15a3dd2_Gallery-1100x733_0013_02-Jacks-Camp": {
+    "alt": "Jack's Camp from the air, tents among palms on the edge of the pans",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "jacks-private-camp": {
+  "describe": {
+   "f344e4f90_904a837d6_692e9e1632f1205a28b5b26a_Gallery-1100x733_0010_BOTS_Jacks_private_02": {
+    "alt": "The pool under a tented pavilion at dusk, Jack's Private Camp",
+    "section": "pool"
+   }
+  },
+  "extra": []
+ },
+ "khwai-leadwood-camp": {
+  "describe": {
+   "76fc950d7_c93116807_692eac06fd122d4ebfd39ab9_Leadwood_010m-1024x575": {
+    "alt": "The Khwai River and its channels from the air at Khwai Leadwood",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "khwai-lediba": {
+  "describe": {
+   "043299163_fbb4d3aad_692eb6c0117733776b332b99_Kwai_Lediba_013-1024x682": {
+    "alt": "Khwai Lediba from the air at sunrise",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "kichakani-camp": {
+  "describe": {
+   "1e8dc299e_a06590a83_692ec00720e7d258c3d20e14_kichakani-camp": {
+    "alt": "A tent bedroom with netted beds looking out to the plains, Kichakani Camp",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "lekkerwater-dehoop": {
+  "describe": {
+   "fc4662064_2e1b2b64f_692eda4582bc10b883e4b4a3_Gallery-1100x733_0010_03-Lekkerwater": {
+    "alt": "The De Hoop coast at sunset with Lekkerwater Beach Lodge above the sand",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "linyanti-ebony-camp": {
+  "describe": {
+   "hero": {
+    "alt": "The plunge pool and deck at dusk, Linyanti Ebony",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "A tented suite lit under the stars, Linyanti Ebony",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "lolebezi-lodge": {
+  "describe": {
+   "003426b5a_b94ac8845_692fe84768bd395023def3fd_lolebezi-lodge": {
+    "alt": "A thatched sala with a daybed in the riverside forest, Lolebezi",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "matetsi-victoria-falls": {
+  "describe": {
+   "e7f7cfcc2_1fd0072ca_682e72b25dfd97109eca9a55_Matetsi-Victoria-Falls__2018_Matetsi-Edit": {
+    "alt": "The lap pool beside the lodge at Matetsi Victoria Falls",
+    "section": "pool"
+   }
+  },
+  "extra": []
+ },
+ "meno-a-kwena-camp": {
+  "describe": {
+   "e09d34ad4_2b95d35aa_693029bb134f8b54a1e90f95_meno-a-kwena-tented-camp": {
+    "alt": "The rock pool above the Boteti River at sunset, Meno A Kwena",
+    "section": "pool"
+   }
+  },
+  "extra": []
+ },
+ "mfuwe-lodge": {
+  "describe": {
+   "51c11dd81_735ec2582_682e70d0e4ec6fa1912ccc42_mfuwe-lodge-cr": {
+    "alt": "Loungers on a veranda over the lagoon, Mfuwe Lodge",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "north-island-okavango": {
+  "describe": {
+   "bc4fc92cb_7a3eb8fca_693136b90fd4ddde7e700722_north-island-okavango-exterior": {
+    "alt": "A tented suite in the long grass under a pink sky, North Island Okavango",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "nyungwe-tea-forest-resort": {
+  "describe": {
+   "37390984a_3bd57d882_686c06f40c3b4cf68cdeb150_OO_NyungweHouse_Drone_Clubhouse_0563_MASTER_Small-1024x.": {
+    "alt": "The resort among the tea fields from the air, forested hills behind",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "asilia-olivers-camp": {
+  "describe": {
+   "f1ebc596d_ded28dfe7_694a57bb91523644ab9935c8_Asilia_Camp-Lodges_Olivers_Camp-Carousel13": {
+    "alt": "Campfire chairs in front of the thatched main lodge at Oliver's Camp",
+    "section": "exterior"
+   },
+   "2b9f4b8bd_e406f3b9a_694a57fac9b8fcb9baa84fca_Asilia_Camp-Lodges_Olivers_Camp-Carousel5": {
+    "alt": "A tent bedroom with a netted bed at Oliver's Camp",
+    "section": "rooms"
+   },
+   "3e71cc5eb_b501b94cc_694a588aacb51a0205be498e_Asilia_Camp-Lodges_Olivers_Camp-Carousel3": {
+    "alt": "A tent bedroom opening to its deck and the bush, Oliver's Camp",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "one-only-gorillas-nest": {
+  "describe": {
+   "34e0bc491_9d2a33296_686c0769972f273ca2734419_OO_GorillasNest_Exterior_Nest_141_MASTER_HR": {
+    "alt": "A treehouse among the eucalyptus and forest, One&Only Gorilla's Nest",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "pods-camp-bay": {
+  "describe": {
+   "96403f687_3a5c20339_6931720e061d8cbaa4a5d0ee_POD-Hotel": {
+    "alt": "The hotel in Camps Bay with Lion's Head behind",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "potato-bush-camp": {
+  "describe": {
+   "hero": {
+    "alt": "A guest watching an elephant in camp at Potato Bush Camp",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "The fire pit deck over the Zambezi with a boat on the river, Potato Bush Camp",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "sable-alley-khwai": {
+  "describe": {
+   "fbfd3fdd6_6ac4969e5_69318418f3f3f8615a19c1f4_Gallery-1100x733_0013_10-Sable-Alley-Main-area-from-ext.": {
+    "alt": "The main area and its deck under a big tree at dusk, Sable Alley",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "salas-camp": {
+  "describe": {
+   "561dd4ece_231995ae4_6979cc67c0cc109b6910d1fc_Hero-Image": {
+    "alt": "A tent with its deck and plunge pool at Sala's Camp",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "saruni-leopard-hill": {
+  "describe": {
+   "a74cb7f16_d17197fdb_69bbb6c591ca0e2832439f99_216259304": {
+    "alt": "A star tent bedroom with its roof open to the sky, Saruni Leopard Hill",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "saruni-samburu-lodge": {
+  "describe": {
+   "b58f1ee6c_28c642226_69bbaf909df21806550408fa_sitting_area_saruni_samburu_camp_kenya_timbuktu": {
+    "alt": "The open lounge with rugs and lanterns looking over Samburu, Saruni Samburu",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "sausage-tree-camp": {
+  "describe": {
+   "hero": {
+    "alt": "Sausage Tree Camp on the bank of the Zambezi from the water",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "sayari-camp-asilia": {
+  "describe": {
+   "e98aa9718_d55bc9ec1_694a962d27974cbe6aa62c99_Asilia_Camp-Lodges_Sayari_Camp-Carousel5": {
+    "alt": "The main deck of Sayari Camp under a stormy sky",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "serengeti-lamai-camp-by-serian": {
+  "describe": {
+   "6315bedee_cd3d1e7a6_6936e9e4fabd85bd10fc731c_Serian-Serengeti-Lamai-Interior": {
+    "alt": "A tent bedroom and lounge at Serian's Serengeti Lamai",
+    "section": "rooms"
+   },
+   "910769ecd_68adfe0bf_6936e7c2c4933396d30cf32b_DSC_8351": {
+    "alt": "A thatched bathroom at Serian's Serengeti Lamai",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "shawa-luangwa-camp": {
+  "describe": {
+   "hero": {
+    "alt": "Shawa Luangwa Camp under a great tree, parasols on the lawn",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "time-tide-chongwe-2": {
+  "describe": {
+   "7bb7878e3_2824dab09_682e77203e39de6f6c645b39_At_Camp_Chongwe_Time_2BTide__C2_A9_Oliver_Fly_Photograp.": {
+    "alt": "An elephant walking past the campfire chairs on the river bank, Time + Tide Chongwe",
+    "section": "experiences"
+   },
+   "cd12772e5_5796036d0_682e77203e39de6f6c645b39_At_Camp_Chongwe_Time_2BTide__C2_A9_Oliver_Fly_Photograp.": {
+    "alt": "An elephant beside the chairs under the winterthorn trees, Time + Tide Chongwe",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "wilderness-mara": {
+  "describe": {
+   "80f385976_01dd1ac23_6925ba6ffcfa32e18bfd2ba0_wilderness-mara-tented-suite-river-viewjpg": {
+    "alt": "A family of elephants in the grass at Wilderness Mara",
+    "section": "experiences"
+   },
+   "728458823_0f286b96e_69bceefa40d034dad53d3ce5_Bar_20Lounge_201": {
+    "alt": "The bar and lounge under canvas at Wilderness Mara",
+    "section": "dining"
+   },
+   "c247fd644_5a9ce27f3_69bcec58d1ca73ee2b38573d_Pool_20Room": {
+    "alt": "The lounge open to the plains at Wilderness Mara",
+    "section": "exterior"
+   },
+   "e727bc7d2_e50b8b66e_69bceec52988c6d9309cc976_Main_20Tent_20Guest_20exterior_20Wilderness_20Mara_20Ke.": {
+    "alt": "The main tent across the grass at Wilderness Mara",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "wilderness-qorokwe": {
+  "describe": {
+   "qorokwe-sundowner-elephants": {
+    "alt": "Guests at a sundowner table watching elephants at the water, Qorokwe",
+    "section": "experiences"
+   },
+   "qorokwe-lions-game-drive": {
+    "alt": "Lions resting beside a game drive vehicle at Qorokwe",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "zannier-sonop": {
+  "describe": {
+   "d1a83a027_d0a294c57_67e2fc609f2d17dfef44f76e_zannier-sonop": {
+    "alt": "A tented suite with a writing desk and telescope looking out to the desert, Zannier Sonop",
+    "section": "rooms"
+   }
+  },
+  "extra": []
  }
 }

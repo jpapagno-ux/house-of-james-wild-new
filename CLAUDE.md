@@ -89,6 +89,7 @@
   desktop; Why I Added It (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
   as swipe cards with filed prices; a photo chapter; What You Can Expect (experiences and features, once); offers; Iggi in
   his card, above the map; map; How to Reserve (no sample quote; one line for the host call); questions; the pathway.
+- Film first on the hero (James, 2 Dec 2026: "if we see any videos on the websites for the properties, let's use those for our heroes"): when completing a stay, look on the brand's own site for a film; where one exists, copy it to Cloudinary (`jwco/stays/<stay>/film`), file it in `lib/content/stay-films.ts` with `hero: true` and the credit "Film courtesy of <brand>". The photograph stays as the poster and where film cannot play. Never a film from a booking site or a third party.
 - Say each thing once. One house icon and one heading style per section. The anchor is for Voyages and Timeless Voyages only (James, 1 Dec 2026): on stays, hotels and reserves How to Reserve and the from price carry the key (`/icons/field/key.svg`). The whole cruise set stays on the voyage pages (James, 2 Dec 2026): stay, hotel and reserve pages use the land set only, drawn in the same hand: tree ring (rooms), signpost (map, nearest airport), compass (Wild Pathway), lantern (questions), tag (offers), key (reserve, from price). No advisor line or pathway chips under the hero.
 - Round two (James, 23 Nov 2026): the intro is a written traveller introduction of two or three sentences from the
   stay's own filed facts, kept in `lib/journal-style/intros.json` (no Ledger ID or "filed in the Ledger" wording on the
@@ -133,6 +134,7 @@
   their own status (`CAMP_STATUS` in `lib/content/reserves.ts`), never the reserve's: all Lion Sands lodges are founder
   vetted May 2026 (Ivory Lodge stayed), all Londolozi camps founder vetted 2018 (Varty Camp stayed; James, 1 Dec 2026:
   "2018 is correct"). Singita lodges the library holds as unclassified print Founder vetted (`STATED_STATUS`), Elela excepted.
+  Singita Ebony Lodge prints Founder favorite (James, 2 Dec 2026).
 - Stayed is simply vetted (James, 1 Dec 2026: "removed the stayed mark and keep as vetted site wide"): no mark, stamp,
   seal, card flag or status line says "stayed" or "Field verified". A founder stay and a founder inspection both print
   Founder vetted, with the year where one is filed; favourites print Founder favorite. James's own words in an

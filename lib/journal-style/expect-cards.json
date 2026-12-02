@@ -16844,5 +16844,2897 @@
       }
     ],
     "also": null
+  },
+  "belmond-savute-elephant-lodge": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "In the Savute Channel, Chobe National Park.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "San Bushmen Paintings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-rock-paintings",
+          "alt": "Ochre rock paintings of antelope on a sandstone face (AI generated picture)"
+        }
+      },
+      {
+        "title": "The Baobab Trees",
+        "line": null,
+        "photo": "belmond-savute-elephant-lodge-baobab"
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Lookout Hide over a Permanent Waterhole",
+        "line": "The waterhole holds water all year.",
+        "photo": "belmond-savute-elephant-lodge-elephants"
+      },
+      {
+        "title": "Spa Tent",
+        "line": "Treatments with elephants heard in the distance.",
+        "photo": "belmond-savute-elephant-lodge-spa-tent"
+      },
+      {
+        "title": "Twelve Tented Rooms on Raised Bamboo Platforms",
+        "line": null,
+        "photo": "belmond-savute-elephant-lodge-view-over-the-plains"
+      }
+    ],
+    "also": "A pool with views over the plains, an airstrip and helipad, and all meals and drinks included."
+  },
+  "belmond-eagle-island-lodge": {
+    "experiences": [
+      {
+        "title": "Mokoro Trips",
+        "line": "Included.",
+        "photo": "belmond-eagle-island-lodge-mokoro"
+      },
+      {
+        "title": "Powerboat Trips",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Game Drives",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Nature Walks",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Helicopter Safaris",
+        "line": "At extra cost.",
+        "photo": "belmond-eagle-island-lodge-delta-from-the-air"
+      }
+    ],
+    "features": [
+      {
+        "title": "The Open-Air Fish Eagle Bar",
+        "line": null,
+        "photo": "belmond-eagle-island-lodge-fish-eagle-bar-sunset"
+      },
+      {
+        "title": "Xaxaba Island, Okavango Delta",
+        "line": "A UNESCO World Heritage Site, reached only by air.",
+        "photo": "belmond-eagle-island-lodge-thatched-rooms"
+      },
+      {
+        "title": "Dining on the Veranda",
+        "line": "All meals and drinks included.",
+        "photo": "belmond-eagle-island-lodge-veranda-sunset"
+      }
+    ],
+    "also": "Fishing is included, horseback safaris are at extra cost, and the lodge has its own airstrip and helipad."
+  },
+  "belmond-mount-nelson": {
+    "experiences": [
+      {
+        "title": "Afternoon Tea in the Lounge",
+        "line": null,
+        "photo": "belmond-mount-nelson-afternoon-tea"
+      },
+      {
+        "title": "Librisa Spa",
+        "line": "Set in three restored Victorian heritage homes.",
+        "photo": "belmond-mount-nelson-librisa-spa"
+      },
+      {
+        "title": "Two Outdoor Pools",
+        "line": null,
+        "photo": "belmond-mount-nelson-pool"
+      }
+    ],
+    "features": [
+      {
+        "title": "Nine Acres of Gardens",
+        "line": null,
+        "photo": "belmond-mount-nelson-gardens"
+      },
+      {
+        "title": "Near Table Mountain",
+        "line": "In the Gardens district of Cape Town.",
+        "photo": "belmond-mount-nelson-exterior-table-mountain"
+      },
+      {
+        "title": "A Hotel since 1899, Pink since 1918",
+        "line": "Still known as The Nellie.",
+        "photo": "belmond-mount-nelson-exterior-facade"
+      }
+    ],
+    "also": "Tennis courts, a Kids' Club, dining at The Verandah, Oasis and Planet Bar, and a complimentary shuttle to the V&A Waterfront."
+  },
+  "somalisa": {
+    "experiences": [
+      {
+        "title": "Elephants at the Elephant Pool",
+        "line": "Right beside camp.",
+        "photo": "g2"
+      },
+      {
+        "title": "Game Drives",
+        "line": "In Hwange National Park.",
+        "photo": "g9"
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "A Pool that Looks onto the Elephant Pool",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "Kudhinda Fabric and Contemporary Design",
+        "line": "Kudhinda is a local Zimbabwean fabric.",
+        "photo": "g3"
+      },
+      {
+        "title": "Dining under Canvas",
+        "line": null,
+        "photo": "g4"
+      }
+    ],
+    "also": "Cultural visits, a treehouse retreat over a waterhole 25 minutes away, solar power throughout and the first GOLD Green Tourism Certification awarded in Zimbabwe."
+  },
+  "the-retreat-rwanda": {
+    "experiences": [
+      {
+        "title": "Cooking Class",
+        "line": null,
+        "photo": "g10"
+      },
+      {
+        "title": "Cocktail Making",
+        "line": null,
+        "photo": "g8"
+      },
+      {
+        "title": "Kimironko Market",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Solar-Heated Saltwater Pool with Jacuzzi",
+        "line": null,
+        "photo": "g6"
+      },
+      {
+        "title": "Fusion and Heaven Restaurants",
+        "line": "With a Wine Lounge and bar.",
+        "photo": "g9"
+      },
+      {
+        "title": "In Kigali's Kiyovu Neighbourhood",
+        "line": "Solar-powered, with locally crafted teak furniture.",
+        "photo": "g2"
+      }
+    ],
+    "also": "Nyamirambo Women's Center, banana beer making, a culinary tour, Kigali city and walking tours, art and culture outings, a wellness spa, an open-air gym, a yoga deck and a Made in Rwanda boutique."
+  },
+  "stanley-livingstone-lodge": {
+    "experiences": [
+      {
+        "title": "Big Five Game Drives",
+        "line": "In the private reserve.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Nature Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Victoria Falls",
+        "line": "About 15 minutes away.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/victoria-falls-rainbow",
+          "alt": "Victoria Falls in full flow with a rainbow in the spray (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Sixteen Suites in a Private Game Reserve",
+        "line": null,
+        "photo": "e781fb966_bcd6c50d8_68d5976908779496ef9e30a0_c3d18b16"
+      }
+    ],
+    "also": "1871 Restaurant with gin tastings, a Chef's Table, wine pairing and afternoon tea, an outdoor pool, a spa, kids' activities, and the Black Rhino Experience, Livingstone Island and the Woodland Community nearby."
+  },
+  "babylonstoren": {
+    "experiences": [
+      {
+        "title": "Wine Tastings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-winelands-vines",
+          "alt": "Rows of vines below the mountains of the Cape Winelands (AI generated picture)"
+        }
+      },
+      {
+        "title": "Farm Tours and Harvesting",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Guided Garden Walks",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Historic Cape Dutch Farmstead",
+        "line": "With working fruit and vegetable gardens.",
+        "photo": "7e335a13e_75608d470_6926f793cda01c98fa9d40c4_32_babylonstoren_yatzer-1-1400x931"
+      }
+    ],
+    "also": "Cycling, canoeing, birdwatching, picnics in the orchards, yoga, a spa with hammam, an outdoor pool, the farm shop and the bakery."
+  },
+  "bumi-hills-safari-lodge": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "In the morning and late afternoon.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sunset Cruises on Lake Kariba",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fishing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Infinity Pool over Lake Kariba",
+        "line": null,
+        "photo": "484363da9_7d567fc91_69294df0a1ea31790e22bf3e_sunset-over-the-iconic"
+      }
+    ],
+    "also": "A wellness spa and gym, and a canvas-covered bar."
+  },
+  "camp-hwange-muddy-teak": {
+    "experiences": [
+      {
+        "title": "Game Drives in Open Vehicles",
+        "line": null,
+        "photo": "0aee714bf_36a6b6428_6a05027fc59ae19ecfdebb6f_Camp-Hwange-Muddy-Teak-Banner-scaled"
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Waterhole Wildlife Viewing",
+        "line": "From every room.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/elephants-at-waterhole",
+          "alt": "A herd of elephants drinking at a waterhole in dry woodland (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Logpile hides at the waterhole, reservoir-style pools and campfires at both camps."
+  },
+  "chamilandu-lodge": {
+    "experiences": [
+      {
+        "title": "Guided Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Day and Night Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners on the Riverbank",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Treehouse Chalets on Stilts",
+        "line": "Three chalets, six guests at most.",
+        "photo": "fe14999b7_0549cebb3_682e71f13b0889bbaaac4037_Chamilandu-Bushcamp_2019_Chanalandu-2016-06-35"
+      }
+    ],
+    "also": "Wildlife viewing from the verandas and the lagoon hideout, a thatched bar and dining deck over the river, and solar power."
+  },
+  "chem-chem": {
+    "experiences": [
+      {
+        "title": "Private Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Breakfasts and Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Wild Dining",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Maasai Celebrations",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "The Main Lodge",
+        "line": "Pool, gym, spa and open-air dining.",
+        "photo": "eedcf54c4_579a8fb13_6929540fd6d489cb045d9661_chem-chem"
+      }
+    ],
+    "also": "Silent walks and runs with the Maasai, wellness treatments and family activities. Chem Chem is now part of Auberge Safari."
+  },
+  "chiawa-safaris": {
+    "experiences": [
+      {
+        "title": "Canoe Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/zambezi-canoe",
+          "alt": "A canoe on the sandy bank of a calm river channel (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Day and Night Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "River Safaris",
+        "line": null,
+        "photo": "e66c7d13e_e7df047f3_6a05f3fe575754de7089959f_Chiawa-Safaris-Banner-scaled"
+      },
+      {
+        "title": "Catch-and-Release Angling",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Wildlife hides, and a swimming pool and exercise area overlooking the river."
+  },
+  "chindeni-lodge": {
+    "experiences": [
+      {
+        "title": "Guided Walking Safaris",
+        "line": "Including walks between camps to Chamilandu and Bilimungwe.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Day and Night Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Decks around the Ebony Trees",
+        "line": "Dining area, lounge and bar on several levels.",
+        "photo": "277e18259_54d721732_682e712c8934cf77e29a3752_Chindeni-Bushcamp_2019_Chindeni045"
+      }
+    ],
+    "also": "Lagoon wildlife viewing from camp, solar power and wifi."
+  },
+  "chisa-busanga-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives across the Dambos",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Boma Dinners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Four Weaver-Nest Rooms",
+        "line": "Chisa is the Nyanja word for bird's nest.",
+        "photo": "hero"
+      }
+    ],
+    "also": "E-bike outings, in northern Kafue National Park."
+  },
+  "dulini-daunara-lodge": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro Excursions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Helicopter Flights",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-from-the-air",
+          "alt": "Channels, floodplains and palm islands of the Okavango Delta from the air (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fishing",
+        "line": "From the floating deck or a secluded channel.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "A Private Lagoon in the Okavango Delta",
+        "line": "A UNESCO World Heritage Site.",
+        "photo": "c5e1d835d_f4ba7791b_6a2ad77b73d7c53e1825a0b3_b18f51d2091c312f0ce980dc0799e0860d349308"
+      }
+    ],
+    "also": "Up to 12 guests, with exclusive use of the whole camp available."
+  },
+  "dulini-moya-lodge": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "With expert trackers.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Dining",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Wildlife tracking and photography safaris."
+  },
+  "dulini-river-lodge": {
+    "experiences": [
+      {
+        "title": "Twice-Daily Game Drives",
+        "line": "With expert trackers.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Romantic Bush Dining",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Wildlife tracking and photography safaris."
+  },
+  "elephann-pan-khwai": {
+    "experiences": [
+      {
+        "title": "Game Drives in Khwai",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro Excursions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Star-Gazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Pan",
+        "line": null,
+        "photo": "ba24d89d1_05ae38db4_6929aadbcbf5b27e617cd87f_Gallery-1100x733_0015_2Hyena-Pan-Tent-ellies-outside.we"
+      },
+      {
+        "title": "Lounge, Pool and Fire Pit",
+        "line": null,
+        "photo": "0833fcfae_21b25779a_69b7f1e364b9a78b8f50468c_Gallery-1100x733_0002_Bots_Elephant-Pan_Martin-Harvey_L."
+      }
+    ],
+    "also": "Seasonal boat cruises, birdwatching and cultural village visits."
+  },
+  "entamanu-lodge": {
+    "experiences": [
+      {
+        "title": "Crater Game Drives",
+        "line": "Aiming to enter soon after dawn.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Highland Walks",
+        "line": "With a Maasai scout and ranger.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Maasai Boma Visit",
+        "line": "In the next valley.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Crater Rim",
+        "line": null,
+        "photo": "68b644858_aed786b67_68c5a5e3bce64aae0b4b1389_Dining_20room_20verandah_20overlooking_20the_20Crater-M."
+      }
+    ],
+    "also": "Crater-view picnic lunches, a walk out to the Serengeti Safari Camp, and a central lounge with an evening fire. Open all year."
+  },
+  "entamanu-private-lodge": {
+    "experiences": [
+      {
+        "title": "Early-Morning Crater Drives",
+        "line": "Soon after dawn, ahead of the minibuses.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Highland Walks",
+        "line": "With a Maasai scout.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "A Private Maasai Community Visit",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Your Own Lounge, Dining Room and Lookout Veranda",
+        "line": null,
+        "photo": "ded282a97_afd247076_68c5a449117bb751fde15622_Afternoon_20tea_20with_20stormy_20skies_20beyond-Large."
+      }
+    ],
+    "also": "Raised on wooden platforms to leave no footprint on the site."
+  },
+  "entara-esirai-camp": {
+    "experiences": [
+      {
+        "title": "Migration Viewing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/serengeti-migration-crossing",
+          "alt": "Wildebeest crossing a river in the Serengeti (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Meals",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Experiences",
+        "line": "At the north camp.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Seasonally Mobile",
+        "line": null,
+        "photo": "1750479de_0c8245d0c_69303ccbb70e87336ea0485c_Esirai-north-"
+      },
+      {
+        "title": "Under the Acacias",
+        "line": null,
+        "photo": "b006ebf45_463f672a5_69303d6f4f6c869130346da3_ElizaPowell_40Esirai_2710"
+      }
+    ],
+    "also": "A private guide and vehicle option, and a solar-powered camp."
+  },
+  "etosha-mountain-lodge": {
+    "experiences": [
+      {
+        "title": "Morning and Afternoon Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Black and White Rhino Sightings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/namibia-rhino",
+          "alt": "A black rhino in pale dry scrub (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Walks",
+        "line": "With armed guides, ages 12 and up.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Nine Chalets around a Thatched Lapa",
+        "line": "Restaurant, bar, wine cellar and swimming pool.",
+        "photo": "f879c21b1_c15c6dc69_692d3f1320f0cb4175475b33_etosha-mountain-lodge"
+      }
+    ],
+    "also": "A double-storey photography hide at the waterhole, spa treatments in your room at extra cost, and solar power."
+  },
+  "gibbs-farm": {
+    "experiences": [
+      {
+        "title": "Elephant Cave and Falls Walk",
+        "line": "In the Ngorongoro forest.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Coffee Processing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/coffee-cherries",
+          "alt": "Ripe red coffee cherries on the branch (AI generated picture)"
+        }
+      },
+      {
+        "title": "Tloma Village Walking Tour",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      },
+      {
+        "title": "Organic Farm Tours and Vegetable Harvests",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "Gardens of a Historic Coffee Farm",
+        "line": null,
+        "photo": "ed8d6dc62_121d2ca9c_692d7530c4f27a13914b6b29_gibbs_farm_-_swimming_pool_1_-_natalie_roos-1600x1080.j"
+      }
+    ],
+    "also": "Cycling the farm, Tembo Fire Tales of elephants and Maasai legends, and farm-to-table dining."
+  },
+  "giraffe-manor": {
+    "experiences": [
+      {
+        "title": "Breakfast with Giraffes",
+        "line": "Every day.",
+        "photo": "7c7563108_3287dca47_692d8d31db63e5f2feb70301_Giraffe-Manor-Nairobi-Kenya-Aerial-View"
+      },
+      {
+        "title": "Guided Walks in the Forest Sanctuary",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/forest-giraffe",
+          "alt": "A giraffe among forest trees in morning light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Afternoon tea with giraffes, a spa, a library, personal butler service, and excursions to the Sheldrick Wildlife Trust, the Karen Blixen Museum and Nairobi National Park."
+  },
+  "gomoti-plains-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro Canoe Safaris",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Gomoti River",
+        "line": "Lounge, pool, dining and fire deck.",
+        "photo": "8d28ae18f_e9b537396_69a59103936d1a5c0dce8902_machaba-botswana-okavango-delta-gomoti-plains-gallery-c."
+      }
+    ],
+    "also": "Photographic safaris and community visits."
+  },
+  "gorongosa-safaris": {
+    "experiences": [
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": "6b0496dd2_eed28bddb_6a04c4c62efd1011cc8a04ef_Gorongosa-Banner-scaled"
+      },
+      {
+        "title": "Big Game Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "River and Wetland Exploration",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/zambezi-canoe",
+          "alt": "A canoe on the sandy bank of a calm river channel (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Mount Gorongosa expeditions and conservation experiences."
+  },
+  "gwe-gwe-beach-lodge": {
+    "experiences": [
+      {
+        "title": "Beach Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-fynbos-coast-path",
+          "alt": "A sandy path through fynbos above a wild beach (AI generated picture)"
+        }
+      },
+      {
+        "title": "Marine Wildlife Viewing",
+        "line": "Whales, dolphins and turtles in season.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-whale-tail",
+          "alt": "The tail of a southern right whale off a rocky coast (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Hikes in Mkambati Reserve",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Kayaking the Estuary",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Wild Coast",
+        "line": null,
+        "photo": "b83fb0b4e_735804a3a_692d9980c8d476bdbf775601_Gallery-1100x733_0011_Aerial-1"
+      }
+    ],
+    "also": "Swimming, snorkelling and tidal pools, birdwatching, sundowners on the dune, an ocean-view pool, a beach bar and a dining deck above the sand."
+  },
+  "ila-safari-lodge": {
+    "experiences": [
+      {
+        "title": "Electric Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Electric Boat Cruises",
+        "line": "On the Kafue River.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Community and conservation projects. Solar powered, with locally sourced materials."
+  },
+  "jacks-camp": {
+    "experiences": [
+      {
+        "title": "Meerkat Encounters",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/kalahari-meerkats",
+          "alt": "Three meerkats standing on pale sand at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Game Drives across the Pans",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/makgadikgadi-salt-pan",
+          "alt": "The cracked surface of a salt pan under a wide sky at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Bushman Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback Safaris",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/namib-horses",
+          "alt": "Two saddled horses on a red desert plain below granite hills (AI generated picture)"
+        }
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Edge of the Makgadikgadi",
+        "line": null,
+        "photo": "7551ed1fc_6a9ebb96b_692da2e1dbab25c2f15a3dd2_Gallery-1100x733_0013_02-Jacks-Camp"
+      }
+    ],
+    "also": "Seasonal quad biking, archaeology and fossil tours, seasonal flamingo and zebra migrations, a tea tent, a natural history museum and a pool."
+  },
+  "jacks-private-camp": {
+    "experiences": [
+      {
+        "title": "Meerkat Encounters",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/kalahari-meerkats",
+          "alt": "Three meerkats standing on pale sand at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Private Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/makgadikgadi-salt-pan",
+          "alt": "The cracked surface of a salt pan under a wide sky at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bushman Walks",
+        "line": "With San guides.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback Safaris",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/namib-horses",
+          "alt": "Two saddled horses on a red desert plain below granite hills (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Fully Exclusive Use",
+        "line": "Private staff, guides and chef.",
+        "photo": "f344e4f90_904a837d6_692e9e1632f1205a28b5b26a_Gallery-1100x733_0010_BOTS_Jacks_private_02"
+      }
+    ],
+    "also": "Seasonal quad biking, birdwatching, and fossil and archaeology tours."
+  },
+  "khwai-leadwood-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives by Day and Night",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro Excursions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cultural Visits to Khwai Village",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Dining and Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Khwai River",
+        "line": null,
+        "photo": "76fc950d7_c93116807_692eac06fd122d4ebfd39ab9_Leadwood_010m-1024x575"
+      }
+    ],
+    "also": "Wildlife viewing from camp, a swimming pool, a fire pit and dining under the stars."
+  },
+  "khwai-lediba": {
+    "experiences": [
+      {
+        "title": "Day and Night Game Drives",
+        "line": "In the Khwai Concession.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro Excursions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cultural Village Visits",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Lagoon-Front Setting",
+        "line": null,
+        "photo": "043299163_fbb4d3aad_692eb6c0117733776b332b99_Kwai_Lediba_013-1024x682"
+      }
+    ],
+    "also": "Family activities, photographic safaris, a pool, viewing decks and a fire pit."
+  },
+  "kichakani-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives Tracking the Great Migration",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/serengeti-migration-crossing",
+          "alt": "Wildebeest crossing a river in the Serengeti (AI generated picture)"
+        }
+      },
+      {
+        "title": "Full-Day Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowner Drinks on the Plains",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Breakfasts and Picnics",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "A weekly traditional boma night, and a mess tent for dining with a lounge and fire pit."
+  },
+  "lekkerwater-dehoop": {
+    "experiences": [
+      {
+        "title": "Whale Watching",
+        "line": "June to November.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-whale-tail",
+          "alt": "The tail of a southern right whale off a rocky coast (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Coastal Walks and Hikes",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-fynbos-coast-path",
+          "alt": "A sandy path through fynbos above a wild beach (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fynbos Botany Tours",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Rockpool Swimming",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Beach in De Hoop",
+        "line": null,
+        "photo": "fc4662064_2e1b2b64f_692eda4582bc10b883e4b4a3_Gallery-1100x733_0010_03-Lekkerwater"
+      }
+    ],
+    "also": "Beach picnics, birdwatching and photographic safaris."
+  },
+  "linyanti-ebony-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives, Night Drives and Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro Trips",
+        "line": "Through the wetlands with local polers.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Doors-Off Helicopter Flights",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-from-the-air",
+          "alt": "Channels, floodplains and palm islands of the Okavango Delta from the air (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Plunge Pool and Decks over the Wetlands",
+        "line": null,
+        "photo": "hero"
+      },
+      {
+        "title": "A Firepit under the Stars",
+        "line": null,
+        "photo": "g1"
+      }
+    ],
+    "also": "The whole camp can be reserved exclusively for groups of eight or more."
+  },
+  "lolebezi-lodge": {
+    "experiences": [
+      {
+        "title": "Morning and Afternoon Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": "Ages 16 and older.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Canoeing",
+        "line": "Ages 16 and older.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/zambezi-canoe",
+          "alt": "A canoe on the sandy bank of a calm river channel (AI generated picture)"
+        }
+      },
+      {
+        "title": "Boat Cruises",
+        "line": "At sunrise, midday and sunset.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Catch-and-Release Fishing",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "In the Riverside Forest",
+        "line": null,
+        "photo": "003426b5a_b94ac8845_692fe84768bd395023def3fd_lolebezi-lodge"
+      }
+    ],
+    "also": "Seasonal birding, spa treatments, a gym, a main pool overlooking the Zambezi and Ngwana Club activities for children."
+  },
+  "matetsi-victoria-falls": {
+    "experiences": [
+      {
+        "title": "Game Drives and Walking Safaris",
+        "line": "In Matetsi Private Game Reserve.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Boat Cruises on the Zambezi",
+        "line": "At sunrise and sunset.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Victoria Falls Tours",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/victoria-falls-rainbow",
+          "alt": "Victoria Falls in full flow with a rainbow in the spray (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fishing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      },
+      {
+        "title": "Boma Dining",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "A 20 Metre Lap Pool",
+        "line": null,
+        "photo": "e7f7cfcc2_1fd0072ca_682e72b25dfd97109eca9a55_Matetsi-Victoria-Falls__2018_Matetsi-Edit"
+      }
+    ],
+    "also": "Birdwatching, Africology spa treatments, a fitness studio, a library and a private wine cellar."
+  },
+  "meno-a-kwena-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "Into Makgadikgadi Pans National Park.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/makgadikgadi-salt-pan",
+          "alt": "The cracked surface of a salt pan under a wide sky at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Boat Cruises on the Boteti River",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "A Pool above the River",
+        "line": null,
+        "photo": "e09d34ad4_2b95d35aa_693029bb134f8b54a1e90f95_meno-a-kwena-tented-camp"
+      }
+    ],
+    "also": "Floating hides for wildlife photography, cultural visits to San Bushman villages, and migration viewing from May to November."
+  },
+  "mfuwe-lodge": {
+    "experiences": [
+      {
+        "title": "Game Drives and Night Drives",
+        "line": "Daily, in South Luangwa.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Village and Community Visits",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Chalets around Two Lagoons",
+        "line": null,
+        "photo": "51c11dd81_735ec2582_682e70d0e4ec6fa1912ccc42_mfuwe-lodge-cr"
+      }
+    ],
+    "also": "Seasonal elephant encounters, a swimming pool, the Bush-Spa, an outdoor gym, a library and The Family House."
+  },
+  "north-island-okavango": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro and Motorboat Excursions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Island Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Catch-and-Release Fishing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners on the Water",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Eight Tented Suites",
+        "line": null,
+        "photo": "bc4fc92cb_7a3eb8fca_693136b90fd4ddde7e700722_north-island-okavango-exterior"
+      }
+    ],
+    "also": "Photographic safaris, a floating plunge pool, and solar power."
+  },
+  "nyungwe-tea-forest-resort": {
+    "experiences": [
+      {
+        "title": "Chimpanzee Treks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/rainforest-chimpanzee",
+          "alt": "A chimpanzee on a branch in montane rainforest (AI generated picture)"
+        }
+      },
+      {
+        "title": "Tea Estate Walks and a Rwandan Tea Ceremony",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/rwanda-tea-fields",
+          "alt": "Tea fields meeting the edge of a rainforest in morning mist (AI generated picture)"
+        }
+      },
+      {
+        "title": "Canopy Walks",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Twilight Forest Hikes",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "In the Gisakura Tea Estate",
+        "line": "On the edge of Nyungwe National Park.",
+        "photo": "37390984a_3bd57d882_686c06f40c3b4cf68cdeb150_OO_NyungweHouse_Drone_Clubhouse_0563_MASTER_Small-1024x."
+      }
+    ],
+    "also": "Birdwatching, sunrise yoga, archery above the tea fields, a forest-view spa, the Tea Lounge and Tea Bar. Formerly One&Only Nyungwe House."
+  },
+  "asilia-olivers-camp": {
+    "experiences": [
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/elephants-at-waterhole",
+          "alt": "A herd of elephants drinking at a waterhole in dry woodland (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Hot Air Ballooning",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-hot-air-balloon",
+          "alt": "A hot air balloon over the savanna at sunrise (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Evening Campfire",
+        "line": null,
+        "photo": "f1ebc596d_ded28dfe7_694a57bb91523644ab9935c8_Asilia_Camp-Lodges_Olivers_Camp-Carousel13"
+      }
+    ],
+    "also": "Photographic safaris, a cocktail bar and a pool deck."
+  },
+  "one-only-gorillas-nest": {
+    "experiences": [
+      {
+        "title": "Gorilla Treks",
+        "line": "In Volcanoes National Park.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/virunga-gorilla",
+          "alt": "A silverback mountain gorilla in misty bamboo forest (AI generated picture)"
+        }
+      },
+      {
+        "title": "The Secrets of Rwandan Coffee",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/coffee-cherries",
+          "alt": "Ripe red coffee cherries on the branch (AI generated picture)"
+        }
+      },
+      {
+        "title": "Iby'iwacu Cultural Village",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Treehouses in the Eucalyptus",
+        "line": null,
+        "photo": "34e0bc491_9d2a33296_686c0769972f273ca2734419_OO_GorillasNest_Exterior_Nest_141_MASTER_HR"
+      }
+    ],
+    "also": "Stories of Your Ancestors, a fireside briefing on the 12 gorilla families, Rhythms of Rwanda drumming and dance, Handspun Hope, archery, The Nest restaurant, One&Only Spa and a heated infinity pool."
+  },
+  "pods-camp-bay": {
+    "experiences": [
+      {
+        "title": "Cape Town Food and Wine Tours",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/cape-winelands-vines",
+          "alt": "Rows of vines below the mountains of the Cape Winelands (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mountain Hikes and the Table Mountain Cable Car",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Beach Lounging and Swimming",
+        "line": null,
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "In Camps Bay",
+        "line": null,
+        "photo": "96403f687_3a5c20339_6931720e061d8cbaa4a5d0ee_POD-Hotel"
+      }
+    ],
+    "also": "Wellness treatments, surfing and water sports, an infinity pool, a bar, a gym and complimentary sunset canapés."
+  },
+  "potato-bush-camp": {
+    "experiences": [
+      {
+        "title": "Private Game Drives and Boat Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Canoeing among Elephants",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/zambezi-canoe",
+          "alt": "A canoe on the sandy bank of a calm river channel (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sunset Cruises",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fireside Dinners under the Stars",
+        "line": null,
+        "photo": "g2"
+      }
+    ],
+    "features": [
+      {
+        "title": "Wildlife in Camp",
+        "line": null,
+        "photo": "hero"
+      }
+    ],
+    "also": "Sister camp to Sausage Tree, with free transfer flights for stays of four nights or more."
+  },
+  "sable-alley-khwai": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "In Khwai Private Reserve and Moremi.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mokoro and Boat Excursions",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowner Cruises",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Pool, Firepit, Lounge and Bar",
+        "line": null,
+        "photo": "fbfd3fdd6_6ac4969e5_69318418f3f3f8615a19c1f4_Gallery-1100x733_0013_10-Sable-Alley-Main-area-from-ext."
+      }
+    ],
+    "also": "Cultural experiences with local communities and photographic safaris."
+  },
+  "salas-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "A private vehicle for every booking.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Dining",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Maasai Village Visits",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      },
+      {
+        "title": "Star Gazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "A Kids' Safari Club, river picnics, a campfire lounge and a star deck. The camp is solar powered."
+  },
+  "saruni-leopard-hill": {
+    "experiences": [
+      {
+        "title": "Guided Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Maasai Cultural Encounters",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Breakfasts and Dinners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Yoga sessions, birdwatching, a fire pit and a library. The camp is solar powered."
+  },
+  "saruni-samburu-lodge": {
+    "experiences": [
+      {
+        "title": "Private Game Drives",
+        "line": "In Samburu and Kalama Conservancies.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cultural Experiences",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Cliff-Top Views",
+        "line": null,
+        "photo": "b58f1ee6c_28c642226_69bbaf909df21806550408fa_sitting_area_saruni_samburu_camp_kenya_timbuktu"
+      }
+    ],
+    "also": "Visits to Reteti Elephant Sanctuary, the Samburu Wellbeing Space spa, infinity pools, and outdoor dining and sundowners."
+  },
+  "sausage-tree-camp": {
+    "experiences": [
+      {
+        "title": "Private Game Drives Day and Night",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
+          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Boat Safaris and Canoeing",
+        "line": "Through the Zambezi channels.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/zambezi-canoe",
+          "alt": "A canoe on the sandy bank of a calm river channel (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fishing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush Dinners and River Lunches",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Zambezi",
+        "line": "In Lower Zambezi National Park.",
+        "photo": "hero"
+      }
+    ],
+    "also": "The whole camp can be booked privately."
+  },
+  "sayari-camp-asilia": {
+    "experiences": [
+      {
+        "title": "Migration and River Crossing Viewing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/serengeti-migration-crossing",
+          "alt": "Wildebeest crossing a river in the Serengeti (AI generated picture)"
+        }
+      },
+      {
+        "title": "Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Balloon Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-hot-air-balloon",
+          "alt": "A hot air balloon over the savanna at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "In the Northern Serengeti",
+        "line": null,
+        "photo": "e98aa9718_d55bc9ec1_694a962d27974cbe6aa62c99_Asilia_Camp-Lodges_Sayari_Camp-Carousel5"
+      }
+    ],
+    "also": "Photographic safaris, picnic breakfasts, an infinity pool, a spa, and three-course dinners with paired wines."
+  },
+  "serengeti-lamai-camp-by-serian": {
+    "experiences": [
+      {
+        "title": "The Great Migration River Crossings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/serengeti-migration-crossing",
+          "alt": "Wildebeest crossing a river in the Serengeti (AI generated picture)"
+        }
+      },
+      {
+        "title": "Open-Top Game Drives",
+        "line": "A dedicated vehicle for each group, with a private guide and spotter.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fly-Camping",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Two mess tents. The camp is open all year except April and May."
+  },
+  "shawa-luangwa-camp": {
+    "experiences": [
+      {
+        "title": "Game Drives in Silent Electric Vehicles",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "In the Nsefu Sector",
+        "line": null,
+        "photo": "hero"
+      }
+    ],
+    "also": "Conservation and community projects in the Luangwa. The camp can be booked exclusively."
+  },
+  "time-tide-chongwe-2": {
+    "experiences": [
+      {
+        "title": "Morning and Afternoon Game Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Canoeing and Boating Safaris",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/zambezi-canoe",
+          "alt": "A canoe on the sandy bank of a calm river channel (AI generated picture)"
+        }
+      },
+      {
+        "title": "Tiger Fishing",
+        "line": "Seasonal.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sleepout under the Stars",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "At the Confluence of the Chongwe and Zambezi",
+        "line": null,
+        "photo": "7bb7878e3_2824dab09_682e77203e39de6f6c645b39_At_Camp_Chongwe_Time_2BTide__C2_A9_Oliver_Fly_Photograp."
+      },
+      {
+        "title": "On the River Bank",
+        "line": null,
+        "photo": "cd12772e5_5796036d0_682e77203e39de6f6c645b39_At_Camp_Chongwe_Time_2BTide__C2_A9_Oliver_Fly_Photograp."
+      }
+    ],
+    "also": "A wildlife hide for photography, children's activities and cultural experiences."
+  },
+  "wilderness-mara": {
+    "experiences": [
+      {
+        "title": "Day and Night Game Drives",
+        "line": null,
+        "photo": "80f385976_01dd1ac23_6925ba6ffcfa32e18bfd2ba0_wilderness-mara-tented-suite-river-viewjpg"
+      },
+      {
+        "title": "Guided Bush Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Maasai Village Visits",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      },
+      {
+        "title": "Hot Air Balloon Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-hot-air-balloon",
+          "alt": "A hot air balloon over the savanna at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sundowners over the Plains",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding and Photography",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "The Main Tent",
+        "line": null,
+        "photo": "e727bc7d2_e50b8b66e_69bceec52988c6d9309cc976_Main_20Tent_20Guest_20exterior_20Wilderness_20Mara_20Ke."
+      },
+      {
+        "title": "The Lounge",
+        "line": null,
+        "photo": "c247fd644_5a9ce27f3_69bcec58d1ca73ee2b38573d_Pool_20Room"
+      },
+      {
+        "title": "The Bar",
+        "line": null,
+        "photo": "728458823_0f286b96e_69bceefa40d034dad53d3ce5_Bar_20Lounge_201"
+      }
+    ],
+    "also": "Solar powered and eco-designed."
+  },
+  "wilderness-qorokwe": {
+    "experiences": [
+      {
+        "title": "Day and Night Game Drives",
+        "line": null,
+        "photo": "qorokwe-lions-game-drive"
+      },
+      {
+        "title": "Sundowners",
+        "line": null,
+        "photo": "qorokwe-sundowner-elephants"
+      },
+      {
+        "title": "Mokoro and Boating",
+        "line": "Water levels permitting.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Guided Walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Helicopter Flights",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-from-the-air",
+          "alt": "Channels, floodplains and palm islands of the Okavango Delta from the air (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "An infinity pool over a hippo lagoon, a raised walkway of almost 1 km, a library, bar, lounge and dining on a raised deck, and a Gomoti Plains day excursion on stays of two nights or more."
+  },
+  "zannier-sonop": {
+    "experiences": [
+      {
+        "title": "Guided Horse Riding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/namib-horses",
+          "alt": "Two saddled horses on a red desert plain below granite hills (AI generated picture)"
+        }
+      },
+      {
+        "title": "Hot Air Balloon Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-hot-air-balloon",
+          "alt": "A hot air balloon over the savanna at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Trails",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sunrise and Sunset Drives",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Electric fat bike trails, breakfast on the dunes, an open-air infinity pool, a spa, gym and daily yoga, an open-air cinema and a Cocktail and Cigar Lounge."
   }
 }

@@ -1007,79 +1007,161 @@
     "also": "Also at the stay: Natural eucalyptus design elements; Walking access to transport and excursions."
   },
   "explora-el-chalten": {
-    "experiences": [],
+    "experiences": [
+      {
+        "title": "Fitz Roy hiking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-fitz-roy-trail",
+          "alt": "A forest trail toward the granite spire of Fitz Roy at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Glacier trekking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
+          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback riding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
+          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
+        }
+      }
+    ],
     "features": [
       {
         "title": "Located inside Los Huemules Conservation Reserve",
         "line": null,
-        "photo": null
+        "photo": "794fd6942_08ce82e83_6a21a18eb3ffe320b1ad2288_SacredValleyHotel90"
       },
       {
         "title": "Direct access to Patagonia trekking routes",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-forest-valley-trek",
+          "alt": "A forested Patagonian valley below a hanging glacier and granite walls (AI generated picture)"
+        }
       },
       {
         "title": "Views of Mount Fitz Roy and surrounding peaks",
         "line": null,
-        "photo": null
+        "photo": "afaa0cac3_8a36f10a4_6a21a192f0c50f6af06fa61f_SacredValleyHotel92"
       },
       {
         "title": "Minimal-impact architecture immersed in nature",
         "line": null,
-        "photo": null
+        "photo": "e42769cc7_b397559a4_6a10e7cfa6216cf86848d794_arq"
       }
     ],
     "also": "Also at the stay: All-inclusive guided explorations; Spa and wellness recovery spaces; Remote mountain immersion experience; Expert local exploration teams."
   },
   "explora-rapa-nui": {
-    "experiences": [],
+    "experiences": [
+      {
+        "title": "Volcanic hiking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/rapa-nui-volcanic-crater",
+          "alt": "A grassy volcanic crater and its lake above the Pacific (AI generated picture)"
+        }
+      },
+      {
+        "title": "Coastal expeditions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/rapa-nui-volcanic-coast",
+          "alt": "Black volcanic coast and Pacific swell below green headlands (AI generated picture)"
+        }
+      }
+    ],
     "features": [
       {
         "title": "Located on remote Easter Island",
         "line": null,
-        "photo": null
+        "photo": "26247d5b6_2a3683c29_6a149699863c30159166699f_ArchitectureHotel-RapaNui_2-1.jpg"
       },
       {
         "title": "Immersive Moai and archaeological explorations",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/rapa-nui-moai",
+          "alt": "A row of moai on their stone platform above the Pacific (AI generated picture)"
+        }
       },
       {
         "title": "Pacific Ocean panoramic views",
         "line": null,
-        "photo": null
+        "photo": "2d7ec287b_8beff1a4f_6a21ba4e78417991442d742e_Easter-Island-Lodge-Explora-31.jpg"
       },
       {
         "title": "Polynesian-inspired architecture",
         "line": null,
-        "photo": null
+        "photo": "72c034bfe_5094d577e_6a21ba4ee3403dc043eacfce_Easter-Island-Lodge-Explora-15.jpg"
       }
     ],
     "also": "Also at the stay: All-inclusive guided adventures; Remote island immersion; Spa and wellness facilities; Cultural and ecological exploration programs."
   },
   "explora-sacred-valley": {
-    "experiences": [],
+    "experiences": [
+      {
+        "title": "Andean hiking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-andean-trail",
+          "alt": "A high Andean footpath above the Sacred Valley (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sacred Valley cultural journeys",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-maras-salt-ponds",
+          "alt": "Terraced salt ponds on a hillside in the Sacred Valley (AI generated picture)"
+        }
+      }
+    ],
     "features": [
       {
         "title": "Located in the Sacred Valley of the Incas",
         "line": null,
-        "photo": null
+        "photo": "73deb5b90_7a3bc3432_6a1485c541bf402f7182e300_SacredValleyLodge3-100.jpg"
       },
       {
         "title": "Curated Machu Picchu exploration experiences",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-machu-picchu-sunrise",
+          "alt": "Machu Picchu at sunrise with mist among the terraces (AI generated picture)"
+        }
       },
       {
         "title": "Immersive archaeological expeditions",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-inca-terraces",
+          "alt": "Circular Inca terraces in the Sacred Valley (AI generated picture)"
+        }
       },
       {
         "title": "Andean-inspired architecture and interiors",
         "line": null,
-        "photo": null
+        "photo": "8cb497625_cd59cf770_6a21b5c3d165b3e3b6003907_SacredValleyLodge27-copy-19-100.jpg"
       }
     ],
     "also": "Also at the stay: All-inclusive guided adventures; Remote mountain and valley immersion; Traditional Peruvian cultural experiences; Spa and wellness recovery spaces."

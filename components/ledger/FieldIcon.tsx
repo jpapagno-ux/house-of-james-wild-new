@@ -17,8 +17,11 @@
 //   dive-mask     → Diving and the water
 // On land (James, 1 Dec 2026: the anchor belongs to Voyages and Timeless Voyages; stays, hotels and reserves get their own):
 //   key           → How to reserve · the from price (stays, hotels, reserves)
+//   signpost      → Where it sits · nearest airport   compass → Wild Pathway
+//   lantern       → Questions                         tag     → Offers
+// The cruise set (wave, signal flag, lifebuoy, bell, porthole, anchor) stays on the voyage pages only.
 
-export type FieldIconName = "tree-ring" | "mountain-sun" | "wave" | "frond" | "coral" | "sun" | "hull" | "porthole" | "bell" | "lifebuoy" | "anchor" | "tender" | "dive-mask" | "signal-flag" | "key";
+export type FieldIconName = "tree-ring" | "mountain-sun" | "wave" | "frond" | "coral" | "sun" | "hull" | "porthole" | "bell" | "lifebuoy" | "anchor" | "tender" | "dive-mask" | "signal-flag" | "key" | "signpost" | "compass" | "lantern" | "tag";
 
 const RATIO: Record<FieldIconName, number> = {
   "tree-ring": 34 / 36,
@@ -36,6 +39,10 @@ const RATIO: Record<FieldIconName, number> = {
   "dive-mask": 46 / 32,
   "signal-flag": 34 / 38,
   key: 32 / 38,
+  signpost: 32 / 38,
+  compass: 1,
+  lantern: 30 / 38,
+  tag: 34 / 38,
 };
 
 export function FieldIcon({ name, height = 32, className = "" }: { name: FieldIconName; height?: number; className?: string }) {

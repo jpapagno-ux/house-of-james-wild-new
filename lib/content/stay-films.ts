@@ -5,7 +5,7 @@
 const CLD = "https://res.cloudinary.com/jhlnq5h5/video/upload";
 
 export type WideFilm =
-  | { kind: "mp4"; src: string; srcMobile: string; poster: string; title: string; credit: string; hero?: boolean }
+  | { kind: "mp4"; src: string; srcMobile: string; poster: string; title: string; credit: string; hero?: boolean; /** below 720p: the film plays on phones only and the photograph holds the hero on larger screens (James, 2 Dec 2026) */ phoneOnly?: boolean }
   | { kind: "vimeo"; id: string; title: string; credit: string; hero?: boolean };
 
 export const STAY_FILMS: Record<string, WideFilm> = {
@@ -79,6 +79,7 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     title: "Awasi Patagonia, Chile",
     credit: "Film courtesy of Awasi",
     hero: true,
+    phoneOnly: true,
   },
   // Awasi Atacama (87 s, 540p)
   "awasi-atacama": {
@@ -89,6 +90,7 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     title: "Awasi Atacama, Chile",
     credit: "Film courtesy of Awasi",
     hero: true,
+    phoneOnly: true,
   },
   // Awasi Mendoza (80 s, 720p)
   "awasi-mendoza": {

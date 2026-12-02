@@ -20081,5 +20081,68 @@
       }
     ],
     "also": "Thornybush Wellness, kids' activities, a community tour and the K9 unit."
+  },
+  "sirai-house": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "In custom Land Cruisers with KPSGA-accredited guides.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback Riding Safaris",
+        "line": "For experienced riders.",
+        "photo": "g3"
+      },
+      {
+        "title": "Rhino Tracking",
+        "line": "With Borana Conservancy's scouts.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/namibia-rhino",
+          "alt": "A black rhino in pale dry scrub (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fly Camping",
+        "line": "Dinner beneath the night sky.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "The Pool and Lawn",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "Views over Borana",
+        "line": null,
+        "photo": "g2"
+      },
+      {
+        "title": "Dining",
+        "line": null,
+        "photo": "g4"
+      }
+    ],
+    "also": "Helicopter safaris with Tropic Air, the Blue Pools in the Ngare Ndare forest, e-bike safaris and over 300 recorded bird species."
   }
 }

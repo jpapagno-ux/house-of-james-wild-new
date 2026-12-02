@@ -305,6 +305,46 @@
           "Thornybush is an owner-run collection of lodges and private villas in Thornybush Nature Reserve, in the Greater Kruger."
         ]
       }
+    },
+    "sirai-house": {
+      "source": "https://www.siraihouse.com/sirai-house/",
+      "filed": "2026-12-02",
+      "fields": {
+        "name": "Sirai House",
+        "tagline": "Six private suites on a ridge in the Borana Conservancy, below Mount Kenya",
+        "rooms": {
+          "paras": [
+            "Six private suites, each standing apart with a log fire. The Master Suite has a dressing room, a marble tub and a private terrace with an infinity pool. Suite 2 has a private terrace and an outdoor rain shower. Suites 3 and 4 share a drawing room, as do Suites 5 and 6, which sit among the treetops with a wooden walkway to a viewing platform."
+          ],
+          "items": []
+        },
+        "experiences": {
+          "paras": [],
+          "items": [
+            "Game drives in custom Land Cruisers with KPSGA-accredited guides",
+            "Walking safaris",
+            "Horseback riding safaris, for experienced riders",
+            "Rhino tracking with Borana Conservancy's scouts",
+            "The Blue Pools in the Ngare Ndare forest",
+            "Fly camping",
+            "Helicopter safaris with Tropic Air",
+            "E-bike safaris"
+          ]
+        },
+        "features": {
+          "paras": [],
+          "items": [
+            "A secluded 250 acres within the Borana Conservancy",
+            "On a ridge at the foot of Mount Kenya",
+            "Home to the Big Five, with black and white rhino",
+            "Six private suites",
+            "Over 300 bird species recorded"
+          ]
+        },
+        "onlyHere": [
+          "Sirai House is six private suites on its own 250 acres within the Borana Conservancy, on a ridge at the foot of Mount Kenya."
+        ]
+      }
     }
   }
 }

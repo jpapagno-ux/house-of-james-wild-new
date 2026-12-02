@@ -725,6 +725,7 @@ export const STAY_SLUGS: string[] = [
   "singita-sasakwa",
   "singita-serengeti-house",
   "singita-sweni",
+  "sirai-house",
   "sirikoi-lodge",
   "sirius-yacht-galapagos",
   "siwa-tulum",

@@ -1085,27 +1085,68 @@
     "also": "Also at the stay: All-inclusive guided adventures; Remote mountain and valley immersion; Traditional Peruvian cultural experiences; Spa and wellness recovery spaces."
   },
   "explora-torres-del-paine": {
-    "experiences": [],
+    "experiences": [
+      {
+        "title": "Torres del Paine trekking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-base-torres-trek",
+          "alt": "Granite towers above a turquoise glacial lake at sunrise in Patagonia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Grey Glacier expeditions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
+          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback riding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
+          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
+        }
+      },
+      {
+        "title": "Wildlife outings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-puma-tracking",
+          "alt": "A puma walking a grass ridge below snowy Patagonian peaks (AI generated picture)"
+        }
+      }
+    ],
     "features": [
       {
         "title": "Located inside Torres del Paine National Park",
         "line": null,
-        "photo": null
+        "photo": "19798a3d9_71f4d41da_6a21a7f8b0010c21909f2261_WEB-GalleryPATLodge_Exploraciones1-01.webp"
       },
       {
         "title": "Views of the Paine Massif and Lake Pehoé",
         "line": null,
-        "photo": null
+        "photo": "a168b3bf3_cab0217d8_6a21a7f6840409783576fa49_WEB-GalleryPATLodge_Exploraciones1-copy-2.webp"
       },
       {
         "title": "More than 40 guided explorations",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-forest-valley-trek",
+          "alt": "A forested Patagonian valley below a hanging glacier and granite walls (AI generated picture)"
+        }
       },
       {
         "title": "Award-winning minimalist architecture",
         "line": null,
-        "photo": null
+        "photo": "ca57714da_d4e36d869_6a10e9328d9fceee045ab426_OverviewLodge_explorationsglacier-2-copia-3.jpg"
       }
     ],
     "also": "Also at the stay: Spa and wellness facilities; Private horse stables and riding programs; All-inclusive exploration philosophy; Remote Patagonia immersion."

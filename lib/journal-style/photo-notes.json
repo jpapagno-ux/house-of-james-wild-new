@@ -20671,5 +20671,238 @@
    }
   },
   "extra": []
+ },
+ "belmond-savute-elephant-lodge": {
+  "describe": {
+   "belmond-savute-elephant-lodge-exterior-savute-channel": {
+    "alt": "An elephant herd below a tented room on the Savute Channel",
+    "section": "exterior"
+   },
+   "belmond-savute-elephant-lodge-view-over-the-plains": {
+    "alt": "A guest on a room deck looking over the plains at Savute Elephant Lodge",
+    "section": "rooms"
+   },
+   "belmond-savute-elephant-lodge-deck-elephants-waterhole": {
+    "alt": "A guest on the deck above elephants at the waterhole, Savute Elephant Lodge",
+    "section": "experiences"
+   },
+   "belmond-savute-elephant-lodge-pool-view": {
+    "alt": "Looking out to elephants on the Savute Channel",
+    "section": "exterior"
+   },
+   "belmond-savute-elephant-lodge-tented-room": {
+    "alt": "A tented room opening to its deck in evening light, Savute Elephant Lodge",
+    "section": "rooms"
+   },
+   "belmond-savute-elephant-lodge-bathroom": {
+    "alt": "The bathroom vanity in a tented room at Savute Elephant Lodge",
+    "section": "rooms"
+   },
+   "belmond-savute-elephant-lodge-restaurant": {
+    "alt": "Elephants on the channel seen from the lodge deck",
+    "section": "dining"
+   },
+   "belmond-savute-elephant-lodge-elephants": {
+    "alt": "Elephants drinking at the waterhole below the lodge",
+    "section": "experiences"
+   },
+   "belmond-savute-elephant-lodge-spa-tent": {
+    "alt": "The spa tent open to the bush at Savute Elephant Lodge",
+    "section": "experiences"
+   },
+   "belmond-savute-elephant-lodge-baobab": {
+    "alt": "A baobab tree near Savute Elephant Lodge",
+    "section": "exterior"
+   }
+  },
+  "extra": []
+ },
+ "belmond-eagle-island-lodge": {
+  "describe": {
+   "belmond-eagle-island-lodge-hero-delta": {
+    "alt": "An elephant's trunk reaching over a guide, in black and white",
+    "section": "experiences"
+   },
+   "belmond-eagle-island-lodge-delta-from-the-air": {
+    "alt": "A helicopter over the palms of the Okavango Delta at dusk",
+    "section": "experiences"
+   },
+   "belmond-eagle-island-lodge-exterior": {
+    "alt": "A palm island across the floodplain at dusk, Okavango Delta",
+    "section": "exterior"
+   },
+   "belmond-eagle-island-lodge-thatched-rooms": {
+    "alt": "Eagle Island Lodge from the air, thatched roofs among palms and channels",
+    "section": "exterior"
+   },
+   "belmond-eagle-island-lodge-veranda-sunset": {
+    "alt": "A table on the veranda looking over the lagoon at sunset, Eagle Island Lodge",
+    "section": "dining"
+   },
+   "belmond-eagle-island-lodge-tented-room": {
+    "alt": "A tented room with a draped king bed at Eagle Island Lodge",
+    "section": "rooms"
+   },
+   "belmond-eagle-island-lodge-bathroom": {
+    "alt": "The bathtub in a tented room at Eagle Island Lodge",
+    "section": "rooms"
+   },
+   "belmond-eagle-island-lodge-fish-eagle-bar-sunset": {
+    "alt": "The open-air Fish Eagle Bar at sunset over the water",
+    "section": "dining"
+   },
+   "belmond-eagle-island-lodge-mokoro": {
+    "alt": "A mokoro poled across still water in the Okavango Delta",
+    "section": "experiences"
+   },
+   "belmond-eagle-island-lodge-leopard": {
+    "alt": "A leopard in the Okavango Delta",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "belmond-mount-nelson": {
+  "describe": {
+   "belmond-mount-nelson-hero": {
+    "alt": "The pink facade and a column at the entrance of Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-exterior-table-mountain": {
+    "alt": "Table Mountain through the trees from Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-exterior-facade": {
+    "alt": "The pink facade of Mount Nelson across its gardens and fountain",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-exterior-grounds": {
+    "alt": "A mountain view past the palms from the grounds of Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-gardens": {
+    "alt": "Palms and old trees in the gardens of Mount Nelson",
+    "section": "exterior"
+   },
+   "belmond-mount-nelson-deluxe-suite-living-room": {
+    "alt": "The living room of a Deluxe Suite at Mount Nelson",
+    "section": "rooms"
+   },
+   "belmond-mount-nelson-deluxe-room": {
+    "alt": "A Deluxe Room at Mount Nelson",
+    "section": "rooms"
+   },
+   "belmond-mount-nelson-afternoon-tea": {
+    "alt": "Afternoon tea laid out in the Lounge at Mount Nelson",
+    "section": "dining"
+   },
+   "belmond-mount-nelson-pool": {
+    "alt": "The pool among the palms at Mount Nelson",
+    "section": "pool"
+   },
+   "belmond-mount-nelson-librisa-spa": {
+    "alt": "A guest in robe and slippers at Librisa Spa, Mount Nelson",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "somalisa": {
+  "describe": {
+   "hero": {
+    "alt": "The deck and pool of Somalisa at dusk, under canvas roofs",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The pool and loungers at Somalisa, looking to the Elephant Pool",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "A guest photographing elephants drinking at the Elephant Pool, Somalisa",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "The lounge under canvas at Somalisa",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The dining area open to the plain at Somalisa",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "A tented suite opening to its deck at Somalisa",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "A copper bath on a suite deck looking out to the bush, Somalisa",
+    "section": "rooms"
+   },
+   "g7": {
+    "alt": "The copper slipper bath in a tented suite at Somalisa",
+    "section": "rooms"
+   },
+   "g8": {
+    "alt": "A suite's private viewing deck with elephants at the water beyond, Somalisa",
+    "section": "rooms"
+   },
+   "g9": {
+    "alt": "A game drive vehicle in the bush of Hwange National Park",
+    "section": "experiences"
+   },
+   "g10": {
+    "alt": "An elephant calf among the herd at the water, Hwange",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "the-retreat-rwanda": {
+  "describe": {
+   "hero": {
+    "alt": "The pool in the gardens of Hemingways Retreat Kigali",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "A suite opening to its garden and outdoor bath, Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g2": {
+    "alt": "The garden path between the villas at Hemingways Retreat Kigali",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "A room with a daybed opening to its patio, Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "A private patio and garden wall at Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g5": {
+    "alt": "A canopy bed in a room opening to the garden, Hemingways Retreat Kigali",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "A tray on a lounger beside the saltwater pool, Hemingways Retreat Kigali",
+    "section": "pool"
+   },
+   "g7": {
+    "alt": "Villas with balconies above the gardens at Hemingways Retreat Kigali",
+    "section": "exterior"
+   },
+   "g8": {
+    "alt": "A cocktail beside the pool at Hemingways Retreat Kigali",
+    "section": "dining"
+   },
+   "g9": {
+    "alt": "A plated dish served at Hemingways Retreat Kigali",
+    "section": "dining"
+   },
+   "g10": {
+    "alt": "Two chefs cooking with fresh vegetables at Hemingways Retreat Kigali",
+    "section": "experiences"
+   }
+  },
+  "extra": []
  }
 }

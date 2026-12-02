@@ -133,6 +133,7 @@
   their own status (`CAMP_STATUS` in `lib/content/reserves.ts`), never the reserve's: all Lion Sands lodges are founder
   vetted May 2026 (Ivory Lodge stayed), all Londolozi camps founder vetted 2018 (Varty Camp stayed; James, 1 Dec 2026:
   "2018 is correct"). Singita lodges the library holds as unclassified print Founder vetted (`STATED_STATUS`), Elela excepted.
+  Singita Ebony Lodge prints Founder favorite (James, 2 Dec 2026).
 - Stayed is simply vetted (James, 1 Dec 2026: "removed the stayed mark and keep as vetted site wide"): no mark, stamp,
   seal, card flag or status line says "stayed" or "Field verified". A founder stay and a founder inspection both print
   Founder vetted, with the year where one is filed; favourites print Founder favorite. James's own words in an

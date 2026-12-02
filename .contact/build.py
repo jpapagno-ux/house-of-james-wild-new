@@ -9,15 +9,14 @@ font=ImageFont.load_default(size=26)
 for slug,items in by.items():
     thumbs=[]; idx=[]
     for i,(key,url) in enumerate(items):
-        idx.append(f"{i}\t{key}")
         try:
             if url.startswith('/'): data=open('public'+url,'rb').read()
             else:
                 if 'res.cloudinary.com' in url:
                     import re; url=re.sub(r'/image/upload/((?:[a-z]_[^/]*,?)+/)*','/image/upload/w_480,c_limit,f_jpg/',url)
                 data=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=60).read()
-            im=Image.open(io.BytesIO(data)).convert('RGB'); im.thumbnail((360,240)); thumbs.append((i,im))
-        except Exception as e: print(slug,key,e)
+            im=Image.open(io.BytesIO(data)).convert('RGB'); idx.append(f"{i}\t{key}\t{im.size[0]}x{im.size[1]}"); im.thumbnail((360,240)); thumbs.append((i,im))
+        except Exception as e: print(slug,key,e); idx.append(f"{i}\t{key}\tFAIL")
     open(f'.contact/sheets/{slug}.idx','w').write('\n'.join(idx)+'\n')
     if not thumbs: continue
     cols=4; rws=(len(thumbs)+cols-1)//cols

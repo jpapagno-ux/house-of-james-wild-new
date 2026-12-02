@@ -233,5 +233,10 @@
     "source": "/stays/the-original-camp-by-serian",
     "destination": "/stays/ngare-camp-by-serian",
     "permanent": true
+  },
+  {
+    "source": "/stays/gwe-gwe-beach",
+    "destination": "/stays/gwe-gwe-beach-lodge",
+    "permanent": true
   }
 ]

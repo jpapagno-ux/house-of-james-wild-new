@@ -21698,5 +21698,30 @@
    }
   },
   "extra": []
+ },
+ "sirai-house": {
+  "describe": {
+   "g1": {
+    "alt": "The pool and lawn at dusk under the thatch, Sirai House",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "The view from the veranda over the hills of Borana, Sirai House",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Two black horses with the mountains behind, Sirai",
+    "section": "experiences"
+   },
+   "g4": {
+    "alt": "The dining room under its chandelier, Sirai House",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "The great room laid for dinner by the fire, Sirai House",
+    "section": "dining"
+   }
+  },
+  "extra": []
  }
 }

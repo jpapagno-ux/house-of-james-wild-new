@@ -12965,5 +12965,62 @@
     "plungePool": false
    }
   ]
+ },
+ "sirai-house": {
+  "rooms": [
+   {
+    "name": "Master Suite",
+    "sleeps": 2,
+    "facts": [
+     "Dressing room",
+     "Marble tub",
+     "Private terrace",
+     "Infinity pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Suite 2",
+    "sleeps": 2,
+    "facts": [
+     "Private terrace",
+     "Outdoor rain shower"
+    ],
+    "lede": "A short distance from the terrace of the main house.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suites 3 and 4",
+    "sleeps": null,
+    "facts": [
+     "Shared drawing room",
+     "Fires",
+     "Verandas",
+     "Outdoor showers"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suites 5 and 6",
+    "sleeps": null,
+    "facts": [
+     "Shared drawing room",
+     "Among the treetops",
+     "Granite or solid wooden bath tubs"
+    ],
+    "lede": "A private wooden walkway leads to a viewing platform.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

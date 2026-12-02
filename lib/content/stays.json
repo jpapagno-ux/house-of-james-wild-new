@@ -21430,72 +21430,6 @@
    "placeSlug": "cyclades"
   },
   {
-   "slug": "gwe-gwe-beach",
-   "name": "Gwe Gwe Beach",
-   "ledgerId": "STY-2026-000105",
-   "country": "South Africa",
-   "countrySlug": "south-africa",
-   "regionSlug": "africa",
-   "misfiled": null,
-   "category": "hotel",
-   "tagline": null,
-   "quote": null,
-   "hero": null,
-   "gallery": [],
-   "bestMonths": "Mid-June to mid-July",
-   "bestMonthsNote": "Time it for the Sardine Run along the Wild Coast.",
-   "bestFor": [],
-   "status": "unclassified",
-   "statusDate": null,
-   "coords": {
-    "lat": -31.2882,
-    "lng": 30.0108
-   },
-   "airport": "King Shaka International Airport, Durban (DUR)",
-   "airportDirections": "About 5 and a half to 6 hours by road from King Shaka via Port Edward. The lodge can also arrange helicopter or light-aircraft arrivals.",
-   "founderNote": null,
-   "rooms": {
-    "paras": [],
-    "items": []
-   },
-   "experiences": {
-    "paras": [],
-    "items": []
-   },
-   "features": {
-    "paras": [],
-    "items": []
-   },
-   "onlyHere": [],
-   "why": [],
-   "facts": {},
-   "faqs": [],
-   "reviewed": false,
-   "reserveChild": false,
-   "parentSlug": null,
-   "engine": null,
-   "pathway": {
-    "primary": "PATH-02",
-    "secondary": [
-     "PATH-06"
-    ],
-    "setting": "south_africa",
-    "intentions": [],
-    "suitability": [],
-    "status": "approved",
-    "classifiedBy": "James Papagno (batch 3, drafted by Iggi)",
-    "classifiedAt": "2026-10-31"
-   },
-   "volumes": [
-    "stays"
-   ],
-   "arrivalHubIds": [
-    "6ae6975194b52f96ec01d443",
-    "6ae69751fd469736b2d7029e"
-   ],
-   "placeSlug": null
-  },
-  {
    "slug": "gwe-gwe-beach-lodge",
    "name": "Gwe Gwe Beach Lodge",
    "ledgerId": "STY-2026-046864",
@@ -53035,17 +52969,22 @@
   },
   {
    "slug": "sirai-house",
-   "name": "Sirai House \n Laikipia Kenya",
+   "name": "Sirai House",
    "ledgerId": "STY-2026-764021",
    "country": "Kenya",
    "countrySlug": "kenya",
    "regionSlug": "africa",
    "misfiled": null,
    "category": "lodge",
-   "tagline": null,
+   "tagline": "Six private suites on a ridge in the Borana Conservancy, below Mount Kenya",
    "quote": null,
-   "hero": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/c7ee447cc_b3f65d860_6904bc581279a75df149d0fa_LibraryMainHouse.jpg",
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g1",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g5"
+   ],
    "bestMonths": null,
    "bestMonthsNote": null,
    "bestFor": [],
@@ -53056,18 +52995,37 @@
    "airportDirections": null,
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "Six private suites, each standing apart with a log fire. The Master Suite has a dressing room, a marble tub and a private terrace with an infinity pool. Suite 2 has a private terrace and an outdoor rain shower. Suites 3 and 4 share a drawing room, as do Suites 5 and 6, which sit among the treetops with a wooden walkway to a viewing platform."
+    ],
     "items": []
    },
    "experiences": {
     "paras": [],
-    "items": []
+    "items": [
+     "Game drives in custom Land Cruisers with KPSGA-accredited guides",
+     "Walking safaris",
+     "Horseback riding safaris, for experienced riders",
+     "Rhino tracking with Borana Conservancy's scouts",
+     "The Blue Pools in the Ngare Ndare forest",
+     "Fly camping",
+     "Helicopter safaris with Tropic Air",
+     "E-bike safaris"
+    ]
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "A secluded 250 acres within the Borana Conservancy",
+     "On a ridge at the foot of Mount Kenya",
+     "Home to the Big Five, with black and white rhino",
+     "Six private suites",
+     "Over 300 bird species recorded"
+    ]
    },
-   "onlyHere": [],
+   "onlyHere": [
+    "Sirai House is six private suites on its own 250 acres within the Borana Conservancy, on a ridge at the foot of Mount Kenya."
+   ],
    "why": [],
    "facts": {},
    "faqs": [],

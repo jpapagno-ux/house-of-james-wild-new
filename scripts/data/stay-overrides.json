@@ -173,6 +173,20 @@
   "the-original-camp-by-serian": {
    "hide": true,
    "note": "James, 2026-12-02: \"delete the duplicate Serian\". Duplicate of Ngare Serian (STY-2026-000185); page retired, /stays/the-original-camp-by-serian redirects to /stays/ngare-camp-by-serian."
+  },
+  "sirai-house": {
+   "note": "James, 2026-12-02: photographs from the brand's own site (https://www.siraihouse.com/sirai-house/), copied to the house library and credited to Sirai House.",
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g1",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/g5"
+   ]
+  },
+  "gwe-gwe-beach": {
+   "hide": true,
+   "note": "James, 2026-12-02: \"Yes please remove\". Empty duplicate of Gwe Gwe Beach Lodge (STY-2026-046864); /stays/gwe-gwe-beach redirects to /stays/gwe-gwe-beach-lodge."
   }
  }
 }

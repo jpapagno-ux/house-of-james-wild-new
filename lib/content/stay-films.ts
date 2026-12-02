@@ -67,6 +67,49 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     credit: "Film courtesy of Awasi",
     hero: true,
   },
+  // Awasi's own lodge films from awasi.com, as the hero on each Awasi page (James, 2 Dec 2026: "use their videos for each
+  // lodge as the hero versus the photo... with credit to them"). Awasi publishes Patagonia and Atacama at 540p only and
+  // Mendoza and Santa Catarina at 720p; higher quality files are on the Awasi ask list.
+  // Awasi Patagonia (94 s, 540p)
+  "awasi-patagonia": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-patagonia/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-patagonia/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-patagonia/film.jpg`,
+    title: "Awasi Patagonia, Chile",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+  },
+  // Awasi Atacama (87 s, 540p)
+  "awasi-atacama": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-atacama/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-atacama/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-atacama/film.jpg`,
+    title: "Awasi Atacama, Chile",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+  },
+  // Awasi Mendoza (80 s, 720p)
+  "awasi-mendoza": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-mendoza/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-mendoza/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-mendoza/film.jpg`,
+    title: "Awasi Mendoza, Argentina",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+  },
+  // Awasi Santa Catarina (87 s, 720p)
+  "awasi-santa-catarina": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-santa-catarina/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-santa-catarina/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-santa-catarina/film.jpg`,
+    title: "Awasi Santa Catarina, Brazil",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+  },
   // Salterra's own resort film (20 s, 4K) from salterra.com (13 Nov 2026).
   salterra: {
     kind: "mp4",

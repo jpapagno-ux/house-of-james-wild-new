@@ -11163,7 +11163,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-twice-daily-game-drives",
+    "alt": "A Singita game vehicle on a track at golden hour",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-wine-tastings",
+    "alt": "A glass of red wine held up in the Singita wine cellar",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-spa-and-wellness",
+    "alt": "A spa foot ritual on the sand by the river at Singita Boulders",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-private-bush-dinners",
+    "alt": "A bush picnic of fruit, cheese and tarts on striped cushions",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-bold-stone-and-glass-architecture",
+    "alt": "A Singita Boulders suite of stone and thatch among the trees",
+    "section": "exterior"
+   }
+  ]
  },
  "singita-castleton": {
   "describe": {
@@ -11200,7 +11226,38 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "A white rhino grazing beside a Singita game vehicle at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-bush-walks",
+    "alt": "A young guest learning to track with a Singita guide in the grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-family-safaris",
+    "alt": "A family watching elephants at the river below Singita Castleton",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-tennis-and-fitness",
+    "alt": "The grass tennis court at Singita Castleton under old trees",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-wellness-and-spa-treatments",
+    "alt": "A treatment bed in the spa room at Singita Castleton, the bush through the windows",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-kids-activities",
+    "alt": "Children making pizzas with a Singita chef in the farmhouse kitchen",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-ebony": {
   "describe": {
@@ -11323,7 +11380,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-guided-bush-walks",
+    "alt": "A young guest and a Singita guide reading tracks in the long grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-birding",
+    "alt": "A collared sunbird on an aloe flower",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-wellness-and-spa-treatments",
+    "alt": "Morning stretch on a fallen tree in the Kruger bush at sunrise",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-award-winning-glass-and-wood-design",
+    "alt": "A Lebombo suite of glass and wood, its deck open to the N'wanetsi River",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-private-plunge-pools",
+    "alt": "A private deck and plunge pool above the Lebombo bush",
+    "section": "pool"
+   }
+  ]
  },
  "singita-lebombo-villa": {
   "describe": {
@@ -11352,7 +11435,38 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "A Singita guide at the wheel of a game vehicle at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-bush-walks",
+    "alt": "Guests on a guided bush walk through golden dust",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-wine-tastings",
+    "alt": "The Singita sommelier with a glass of red wine in the cellar",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-wellness-and-spa-treatments",
+    "alt": "Yoga on a deck above the bush at Singita Lebombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-dedicated-chef-butler-and-team",
+    "alt": "A Singita chef at the open kitchen of Lebombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-contemporary-glass-and-wood-design",
+    "alt": "The glass and timber suites of Singita Lebombo in the tree canopy",
+    "section": "exterior"
+   }
+  ]
  },
  "singita-sweni": {
   "describe": {
@@ -11397,7 +11511,48 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-morning-and-evening-game-drives",
+    "alt": "A Singita game vehicle under a leadwood tree at sunrise in the Kruger",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-guided-bush-walks",
+    "alt": "Guests on a guided bush walk through golden dust",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-birding",
+    "alt": "A sunbird on aloe flowers",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-wine-tastings",
+    "alt": "The Singita sommelier with a glass of red wine in the cellar",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-spa-and-wellness",
+    "alt": "A massage on a deck in the riverine trees at Singita Sweni",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-cutting-edge-contemporary-design",
+    "alt": "The lounge at Singita Sweni, glass walls and soft furnishings among the trees",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-all-suites-on-the-sweni-river",
+    "alt": "A Sweni suite of glass and steel above the Sweni River",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-gourmet-dining-and-private-wine-studio",
+    "alt": "A plated lunch and white wine at Singita Sweni",
+    "section": "dining"
+   }
+  ]
  },
  "skybeds-khwai": {
   "describe": {
@@ -11504,7 +11659,38 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-game-drives",
+    "alt": "Guests watching elephants from the game vehicle in the Timbavati",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-walking-safaris",
+    "alt": "A walking safari along a river in the Timbavati",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-wellness-treatments",
+    "alt": "A massage in the Tanda Tula spa, open to the riverbed",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-riverside-tents-with-private-decks-and-b",
+    "alt": "A Tanda Tula tent among the trees above the river",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-open-air-dining-and-boma-fires",
+    "alt": "The candlelit boma at Tanda Tula at night",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-guided-walks-and-conservation-safaris",
+    "alt": "Guides showing guests tracks on a conservation walk",
+    "section": "experiences"
+   }
+  ]
  },
  "tuludi-khwai": {
   "describe": {
@@ -11648,7 +11834,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/expect/card-morning-game-drives-across-the-linyanti",
+    "alt": "An elephant feeding in the Linyanti floodplain",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/expect/card-catch-and-release-fishing-in-the-channel",
+    "alt": "A Wilderness guide unhooking a fish for a guest on the barge",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/expect/card-guided-walks-and-night-drives-in-the-pri",
+    "alt": "Two guides and a guest walking the Linyanti grass at sunset",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-little-mombo": {
   "describe": {
@@ -11726,7 +11928,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Sable antelope and a buffalo herd on the misty Mababe grasslands",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-photographic-safaris",
+    "alt": "Guests photographing from beside the Wilderness game vehicle at sunrise",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-prime-location-in-the-new-mababe-concess",
+    "alt": "Wilderness Mokete from the air among the islands of the Mababe",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-small-and-exclusive-with-personal-servic",
+    "alt": "Coffee round the fire with a Wilderness guide at Mokete",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-mombo-luxury-camp": {
   "describe": {
@@ -11763,7 +11986,38 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-morning-and-afternoon-game-drives",
+    "alt": "A male lion walking the floodplain in front of Mombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-photographic-safaris",
+    "alt": "A leopard resting on a fallen log at night",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-private-vehicles",
+    "alt": "A Wilderness game vehicle with a giraffe among the palms",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-wellness-spa-and-gym",
+    "alt": "A hot stone massage in the Mombo spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-unrivaled-big-game-viewing",
+    "alt": "A floodplain picnic with an elephant crossing the water beyond",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-private-plunge-pools-and-fine-dining",
+    "alt": "A plunge pool on a Mombo suite deck above the floodplain",
+    "section": "pool"
+   }
+  ]
  },
  "wilderness-savuti": {
   "describe": {
@@ -11800,7 +12054,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Guests on a Wilderness game vehicle in the Linyanti woodland",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-birding-safaris",
+    "alt": "A guide showing a bird guide book from the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-boat-excursions-seasonal",
+    "alt": "A guide and guest on a boat on the Savuti Channel",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-guided-walks",
+    "alt": "A guide pointing out the bush to guests on a walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-sundowners-by-the-channel",
+    "alt": "Sundowners set on the deck above the Savuti Channel",
+    "section": "dining"
+   }
+  ]
  },
  "wilderness-vumbura-plains": {
   "describe": {
@@ -11829,7 +12109,38 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-morning-and-afternoon-game-drives",
+    "alt": "A guide and guest watching elephants from the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-mokoro-and-boat-safaris",
+    "alt": "Guests poled through the reeds in mokoros",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-hot-air-ballooning-seasonal",
+    "alt": "A balloon shadow over the Okavango floodplain and an elephant below",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-open-contemporary-design",
+    "alt": "Vumbura Plains main area on its deck among old trees",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-private-plunge-pools-and-deep-soaking-tu",
+    "alt": "A Vumbura Plains suite with its plunge pool and deck",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-award-winning-guiding",
+    "alt": "A Wilderness game vehicle crossing water in the Okavango",
+    "section": "experiences"
+   }
+  ]
  },
  "beyond-grumeti-safari-camp": {
   "describe": {
@@ -13431,7 +13742,43 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-guided-bush-walks",
+    "alt": "A Singita guide showing a guest a plant on a bush walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-migration-viewing",
+    "alt": "Wildebeest scrambling up a dusty riverbank in the Great Migration",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-birding-safaris",
+    "alt": "A guide scanning the Grumeti plains with binoculars beside the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-poolside-wildlife-watching",
+    "alt": "A guest at the edge of the infinity pool above a waterhole at Faru Faru",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-kids-activities",
+    "alt": "A young guest grinning from a Singita game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-community-visits",
+    "alt": "Dancers in beadwork and feathers on a community visit",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-kilima": {
   "describe": {
@@ -13480,7 +13827,33 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-game-drives",
+    "alt": "A lioness resting beside a Singita game vehicle on the Serengeti grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over the green hills of the Grumeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-private-dining",
+    "alt": "A plated dish of roasted beetroot on whipped cheese at Singita Kilima",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-infinity-pool-overlooking-the-serengeti",
+    "alt": "Day bed cushions beside the infinity pool, the Serengeti plains beyond",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-contemporary-architecture-and-d-cor",
+    "alt": "The stone and wood lounge at Singita Kilima",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-mara-river": {
   "describe": {
@@ -13529,7 +13902,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-witness-the-great-migration-crossings",
+    "alt": "Wildebeest crossing a river in the Great Migration",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over the Serengeti woodland",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-riverfront-tents-with-private-decks",
+    "alt": "A tent deck with a plunge pool over the Mara River",
+    "section": "pool"
+   }
+  ]
  },
  "singita-milele": {
   "describe": {
@@ -13570,7 +13964,33 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-milele/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "A Singita game vehicle on the Serengeti grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-migration-viewing",
+    "alt": "Wildebeest of the Great Migration passing a Singita game vehicle under an acacia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-wine-tastings",
+    "alt": "Two guests with wine on the Milele deck above the plains",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-spa-and-wellness",
+    "alt": "A sound bath with a singing bowl on the deck at Milele",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-poolside-relaxation",
+    "alt": "The plunge pool and sun loungers on the Milele terrace above the plains",
+    "section": "pool"
+   }
+  ]
  },
  "singita-sabora": {
   "describe": {
@@ -13603,7 +14023,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-guided-bush-walks",
+    "alt": "A Singita guide with guests on a walk on the Grumeti plains",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-migration-viewing",
+    "alt": "The Great Migration seen from the air, a river of wildebeest across the grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-spa-and-wellness",
+    "alt": "A massage with warm wooden tools in the Singita spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over the Serengeti woodland",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-sasakwa": {
   "describe": {
@@ -13644,7 +14090,38 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-private-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-bush-walks",
+    "alt": "A Singita guide showing guests a seed head on a bush walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-tennis-and-fitness",
+    "alt": "The clay tennis court at Sasakwa under old trees, the plains beyond",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-wine-tastings",
+    "alt": "Wine poured at a table set for lunch at Singita Sasakwa",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-spa-and-wellness",
+    "alt": "A therapist preparing a treatment in the Sasakwa spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over a wooded Grumeti hill",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-serengeti-house": {
   "describe": {
@@ -14680,7 +15157,23 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-pamushana/expect/card-twice-daily-game-drives",
+    "alt": "A Singita game vehicle beside a baobab at sunrise in the Malilangwe",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/expect/card-sundowner-cruises-on-malilangwe-dam",
+    "alt": "A pontoon boat on Malilangwe Dam below the sandstone cliffs",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/expect/card-birding",
+    "alt": "A woodland kingfisher in the fig trees at Malilangwe",
+    "section": "experiences"
+   }
+  ]
  },
  "six-senses-zil-pasyon": {
   "describe": {
@@ -14906,7 +15399,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/time-tide-mchenja/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Guests walking out to the game vehicle by the Luangwa River",
+    "section": "experiences"
+   }
+  ]
  },
  "time-tide-tsara-komba": {
   "describe": {
@@ -15025,7 +15524,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-golden-monkey-trekking",
+    "alt": "A golden monkey in the Volcanoes forest, trackers behind",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-mount-bisoke-hike",
+    "alt": "A hiker in the grass below a Virunga volcano",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-village-walks-and-community-visits",
+    "alt": "Children from the village beside Bisate with a guest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-nature-and-bird-walks",
+    "alt": "Guests in the forest with a guide on a nature walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-guided-nursery-visit-and-tree-planting",
+    "alt": "A guide carrying seedlings on a forest path at Bisate",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-bisate-reserve": {
   "describe": {
@@ -15050,7 +15575,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-gorilla-trekking",
+    "alt": "A mountain gorilla in the forest of Volcanoes National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-golden-monkey-trekking",
+    "alt": "A golden monkey in the forest of Volcanoes National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-mount-bisoke-hike",
+    "alt": "A guide and two guests walking toward the Virunga volcanoes",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-tree-planting",
+    "alt": "Hands planting a seedling at Bisate",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-community-visits",
+    "alt": "A guest with children from the village near Bisate",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-busanga": {
   "describe": {
@@ -15079,7 +15630,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-busanga/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Lions on the Busanga Plains seen from the game vehicle",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-desert-rhino-camp": {
   "describe": {
@@ -15112,7 +15669,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/expect/card-rhino-tracking-on-foot-with-rhino-monito",
+    "alt": "A rhino monitor on foot with a desert black rhino at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/expect/card-nature-trails-for-smaller-fauna-and-flor",
+    "alt": "Guests and a guide watching quietly from the rocky hills of Damaraland",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-damaraland": {
   "describe": {
@@ -15302,7 +15870,23 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-game-drives-on-the-floodplain",
+    "alt": "A smiling Wilderness guide at the wheel of the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-canoeing-and-boat-safaris-on-the-zambezi",
+    "alt": "A guide canoeing on the Zambezi past two elephants",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-star-bed-sleep-outs",
+    "alt": "The Star Bed under its net above the Zambezi floodplain",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-sabyinyo": {
   "describe": {
@@ -15335,7 +15919,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-gorilla-trekking",
+    "alt": "A mountain gorilla in the forest of Volcanoes National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-golden-monkey-tracking",
+    "alt": "A golden monkey feeding in the Volcanoes forest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-volcano-hikes",
+    "alt": "The Virunga volcanoes above the green hills near Sabyinyo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-birding-in-the-gardens",
+    "alt": "A bird on a fern frond in the forest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-massage-and-wellness",
+    "alt": "A massage by the garden windows at Sabyinyo",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-serra-cafema": {
   "describe": {
@@ -15405,7 +16015,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-shumba/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Lions on the Busanga Plains beside the Wilderness game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/expect/card-night-game-drives",
+    "alt": "A guide with a red spotlight on a night drive under the moon",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-toka-leya": {
   "describe": {
@@ -15442,7 +16063,28 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-game-drives-and-walks-in-mosi-oa-tunya-n",
+    "alt": "A Wilderness game vehicle beside the Zambezi in Mosi-oa-Tunya National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-sunrise-and-sunset-zambezi-river-cruises",
+    "alt": "A boat on the Zambezi above Victoria Falls at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-victoria-falls-tours",
+    "alt": "Two guests looking out at the spray of Victoria Falls",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-birding-and-catch-and-release-tiger-fish",
+    "alt": "An African skimmer on a Zambezi sandbank",
+    "section": "experiences"
+   }
+  ]
  },
  "wolwedans-dune-camp": {
   "describe": {

@@ -11659,7 +11659,38 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-game-drives",
+    "alt": "Guests watching elephants from the game vehicle in the Timbavati",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-walking-safaris",
+    "alt": "A walking safari along a river in the Timbavati",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-wellness-treatments",
+    "alt": "A massage in the Tanda Tula spa, open to the riverbed",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-riverside-tents-with-private-decks-and-b",
+    "alt": "A Tanda Tula tent among the trees above the river",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-open-air-dining-and-boma-fires",
+    "alt": "The candlelit boma at Tanda Tula at night",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-guided-walks-and-conservation-safaris",
+    "alt": "Guides showing guests tracks on a conservation walk",
+    "section": "experiences"
+   }
+  ]
  },
  "tuludi-khwai": {
   "describe": {
@@ -11803,7 +11834,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/expect/card-morning-game-drives-across-the-linyanti",
+    "alt": "An elephant feeding in the Linyanti floodplain",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/expect/card-catch-and-release-fishing-in-the-channel",
+    "alt": "A Wilderness guide unhooking a fish for a guest on the barge",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/expect/card-guided-walks-and-night-drives-in-the-pri",
+    "alt": "Two guides and a guest walking the Linyanti grass at sunset",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-little-mombo": {
   "describe": {
@@ -11881,7 +11928,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Sable antelope and a buffalo herd on the misty Mababe grasslands",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-photographic-safaris",
+    "alt": "Guests photographing from beside the Wilderness game vehicle at sunrise",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-prime-location-in-the-new-mababe-concess",
+    "alt": "Wilderness Mokete from the air among the islands of the Mababe",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-small-and-exclusive-with-personal-servic",
+    "alt": "Coffee round the fire with a Wilderness guide at Mokete",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-mombo-luxury-camp": {
   "describe": {
@@ -11918,7 +11986,38 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-morning-and-afternoon-game-drives",
+    "alt": "A male lion walking the floodplain in front of Mombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-photographic-safaris",
+    "alt": "A leopard resting on a fallen log at night",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-private-vehicles",
+    "alt": "A Wilderness game vehicle with a giraffe among the palms",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-wellness-spa-and-gym",
+    "alt": "A hot stone massage in the Mombo spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-unrivaled-big-game-viewing",
+    "alt": "A floodplain picnic with an elephant crossing the water beyond",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-private-plunge-pools-and-fine-dining",
+    "alt": "A plunge pool on a Mombo suite deck above the floodplain",
+    "section": "pool"
+   }
+  ]
  },
  "wilderness-savuti": {
   "describe": {
@@ -11955,7 +12054,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Guests on a Wilderness game vehicle in the Linyanti woodland",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-birding-safaris",
+    "alt": "A guide showing a bird guide book from the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-boat-excursions-seasonal",
+    "alt": "A guide and guest on a boat on the Savuti Channel",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-guided-walks",
+    "alt": "A guide pointing out the bush to guests on a walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/expect/card-sundowners-by-the-channel",
+    "alt": "Sundowners set on the deck above the Savuti Channel",
+    "section": "dining"
+   }
+  ]
  },
  "wilderness-vumbura-plains": {
   "describe": {
@@ -11984,7 +12109,38 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-morning-and-afternoon-game-drives",
+    "alt": "A guide and guest watching elephants from the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-mokoro-and-boat-safaris",
+    "alt": "Guests poled through the reeds in mokoros",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-hot-air-ballooning-seasonal",
+    "alt": "A balloon shadow over the Okavango floodplain and an elephant below",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-open-contemporary-design",
+    "alt": "Vumbura Plains main area on its deck among old trees",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-private-plunge-pools-and-deep-soaking-tu",
+    "alt": "A Vumbura Plains suite with its plunge pool and deck",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-award-winning-guiding",
+    "alt": "A Wilderness game vehicle crossing water in the Okavango",
+    "section": "experiences"
+   }
+  ]
  },
  "beyond-grumeti-safari-camp": {
   "describe": {
@@ -15243,7 +15399,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/time-tide-mchenja/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Guests walking out to the game vehicle by the Luangwa River",
+    "section": "experiences"
+   }
+  ]
  },
  "time-tide-tsara-komba": {
   "describe": {
@@ -15362,7 +15524,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-golden-monkey-trekking",
+    "alt": "A golden monkey in the Volcanoes forest, trackers behind",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-mount-bisoke-hike",
+    "alt": "A hiker in the grass below a Virunga volcano",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-village-walks-and-community-visits",
+    "alt": "Children from the village beside Bisate with a guest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-nature-and-bird-walks",
+    "alt": "Guests in the forest with a guide on a nature walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/expect/card-guided-nursery-visit-and-tree-planting",
+    "alt": "A guide carrying seedlings on a forest path at Bisate",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-bisate-reserve": {
   "describe": {
@@ -15387,7 +15575,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-gorilla-trekking",
+    "alt": "A mountain gorilla in the forest of Volcanoes National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-golden-monkey-trekking",
+    "alt": "A golden monkey in the forest of Volcanoes National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-mount-bisoke-hike",
+    "alt": "A guide and two guests walking toward the Virunga volcanoes",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-tree-planting",
+    "alt": "Hands planting a seedling at Bisate",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-community-visits",
+    "alt": "A guest with children from the village near Bisate",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-busanga": {
   "describe": {
@@ -15416,7 +15630,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-busanga/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Lions on the Busanga Plains seen from the game vehicle",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-desert-rhino-camp": {
   "describe": {
@@ -15449,7 +15669,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/expect/card-rhino-tracking-on-foot-with-rhino-monito",
+    "alt": "A rhino monitor on foot with a desert black rhino at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/expect/card-nature-trails-for-smaller-fauna-and-flor",
+    "alt": "Guests and a guide watching quietly from the rocky hills of Damaraland",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-damaraland": {
   "describe": {
@@ -15639,7 +15870,23 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-game-drives-on-the-floodplain",
+    "alt": "A smiling Wilderness guide at the wheel of the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-canoeing-and-boat-safaris-on-the-zambezi",
+    "alt": "A guide canoeing on the Zambezi past two elephants",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-star-bed-sleep-outs",
+    "alt": "The Star Bed under its net above the Zambezi floodplain",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-sabyinyo": {
   "describe": {
@@ -15672,7 +15919,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-gorilla-trekking",
+    "alt": "A mountain gorilla in the forest of Volcanoes National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-golden-monkey-tracking",
+    "alt": "A golden monkey feeding in the Volcanoes forest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-volcano-hikes",
+    "alt": "The Virunga volcanoes above the green hills near Sabyinyo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-birding-in-the-gardens",
+    "alt": "A bird on a fern frond in the forest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-massage-and-wellness",
+    "alt": "A massage by the garden windows at Sabyinyo",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-serra-cafema": {
   "describe": {
@@ -15742,7 +16015,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-shumba/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Lions on the Busanga Plains beside the Wilderness game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/expect/card-night-game-drives",
+    "alt": "A guide with a red spotlight on a night drive under the moon",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-toka-leya": {
   "describe": {
@@ -15779,7 +16063,28 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-game-drives-and-walks-in-mosi-oa-tunya-n",
+    "alt": "A Wilderness game vehicle beside the Zambezi in Mosi-oa-Tunya National Park",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-sunrise-and-sunset-zambezi-river-cruises",
+    "alt": "A boat on the Zambezi above Victoria Falls at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-victoria-falls-tours",
+    "alt": "Two guests looking out at the spray of Victoria Falls",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/expect/card-birding-and-catch-and-release-tiger-fish",
+    "alt": "An African skimmer on a Zambezi sandbank",
+    "section": "experiences"
+   }
+  ]
  },
  "wolwedans-dune-camp": {
   "describe": {

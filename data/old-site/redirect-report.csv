@@ -220,7 +220,7 @@ old path,new path,why,old title
 /book/selinda-main-camp-by-great-plains,/stays/great-plains-selinda-main-camp,booking page -> stay page,Book your stay at Selinda Main Camp by Great Plains | Wild Earth Stays
 /book/senda-monteverde-lodge,/stays/senda-monteverde-lodge,booking page -> stay page,Book your stay at Senda Monteverde Lodge | Wild Earth Stays
 /book/serengeti-lamai-camp-by-serian,/stays/serengeti-lamai-camp-by-serian,booking page -> stay page,Book your stay at Serengeti Lamai Camp by Serian | Wild Earth Stays
-/book/seseka-thornybush,/destinations/africa/south-africa,booking page -> not on the new site yet; country page,Book your stay at Seseka Thornybush  | Wild Earth Stays
+/book/seseka-thornybush,/stays/seseka-thornybush,booking page -> stay page,Book your stay at Seseka Thornybush  | Wild Earth Stays
 /book/shinta-mani-wild,/stays/shinta-mani-wild,booking page -> stay page,Book your stay at Shinta Mani Wild | Wild Earth Stays
 /book/shipwreck-lodge-namibia,/stays/shipwreck-lodge-namibia,booking page -> stay page,Book your stay at Shipwreck Lodge Namibia | Wild Earth Stays
 /book/silolona-sojourns,/voyages/ships/silolona,booking page -> Silolona vessel profile,Book your stay at Silolona Sojourns  | Wild Earth Stays
@@ -282,9 +282,9 @@ old path,new path,why,old title
 /book/the-brando,/stays/the-brando-tetiaroa,booking page -> stay page,Book your stay at The Brando Tetiaroa | Wild Earth Stays
 /book/the-highlands-by-asilia,/stays/the-highlands-by-asilia-highlands,booking page -> stay page,Book your stay at The Highlands by Asilia | Wild Earth Stays
 /book/the-nami-project,/stays/nami-project,booking page -> stay page,Book your stay at The Nami Project | Wild Earth Stays
-/book/the-original-camp-by-serian,/stays/the-original-camp-by-serian,booking page -> stay page,Book your stay at The Original Camp by Serian  | Wild Earth Stays
+/book/the-original-camp-by-serian,/destinations/africa/kenya,booking page -> not on the new site yet; country page,Book your stay at The Original Camp by Serian  | Wild Earth Stays
 /book/the-retreat-at-blue-lagoon,/stays/the-retreat-at-blue-lagoon,booking page -> stay page,Book your stay at The Retreat At Blue Lagoon | Wild Earth Stays
-/book/thornybush-reserve,/destinations/africa/south-africa,booking page -> not on the new site yet; country page,Book your stay at Thornybush Reserve | Wild Earth Stays
+/book/thornybush-reserve,/stays/thornybush-reserve,booking page -> stay page,Book your stay at Thornybush Reserve | Wild Earth Stays
 /book/time-tide-chinzombo,/stays/time-tide-chinzombo-2,booking page -> stay page,Book your stay at Time + Tide Chinzombo | Wild Earth Stays
 /book/time-tide-chongwe,/stays/time-tide-chongwe-2,booking page -> stay page,Book your stay at Time + Tide Chongwe | Wild Earth Stays
 /book/time-tide-mchenja,/stays/time-tide-mchenja,booking page -> stay page,Book your stay at Time + Tide Mchenja | Wild Earth Stays
@@ -705,7 +705,7 @@ old path,new path,why,old title
 /property/segera-retreat,/stays/segera-retreat,stay page,Segera Retreat | Luxury Stays in Kenya | Wild Earth Stays
 /property/senda-monteverde-lodge,/stays/senda-monteverde-lodge,stay page,Senda Monteverde Lodge | Luxury Stays in Costa Rica | Wild Earth Stays
 /property/serengeti-lamai-camp-by-serian,/stays/serengeti-lamai-camp-by-serian,stay page,Serengeti Lamai Camp by Serian | Luxury Stays in Tanzania | Wild Earth Stays
-/property/seseka-thornybush,/destinations/africa/south-africa,not on the new site yet; country page,Seseka Thornybush  | Luxury Stays in South Africa | Wild Earth Stays
+/property/seseka-thornybush,/stays/seseka-thornybush,stay page,Seseka Thornybush  | Luxury Stays in South Africa | Wild Earth Stays
 /property/shinta-mani-wild,/stays/shinta-mani-wild,stay page,Shinta Mani Wild | Luxury Stays in Cambodia | Wild Earth Stays
 /property/shipwreck-lodge-namibia,/stays/shipwreck-lodge-namibia,stay page,Shipwreck Lodge Namibia | Luxury Stays in Namibia | Wild Earth Stays
 /property/silolona-sojourns,/voyages/ships/silolona,Silolona vessel profile,Silolona Sojourns  | Luxury Stays in Indonesia | Wild Earth Stays
@@ -773,10 +773,10 @@ old path,new path,why,old title
 /property/the-brando-tetiaroa,/stays/the-brando-tetiaroa,stay page,The Brando Tetiaroa | Luxury Stays in Tahiti | Wild Earth Stays
 /property/the-highlands-by-asilia-highlands,/stays/the-highlands-by-asilia-highlands,stay page,The Highlands by Asilia | Luxury Stays in Tanzania | Wild Earth Stays
 /property/the-merrion,/destinations/europe/ireland,not on the new site yet; country page,The Merrion | Luxury Stays in Ireland | Wild Earth Stays
-/property/the-original-camp-by-serian,/stays/the-original-camp-by-serian,stay page,The Original Camp by Serian  | Luxury Stays in Kenya | Wild Earth Stays
+/property/the-original-camp-by-serian,/destinations/africa/kenya,not on the new site yet; country page,The Original Camp by Serian  | Luxury Stays in Kenya | Wild Earth Stays
 /property/the-retreat-at-blue-lagoon,/stays/the-retreat-at-blue-lagoon,stay page,The Retreat At Blue Lagoon | Luxury Stays in Iceland | Wild Earth Stays
 /property/the-wilder,/destinations/europe/ireland,not on the new site yet; country page,The Wilder | Luxury Stays in Ireland | Wild Earth Stays
-/property/thornybush-reserve,/destinations/africa/south-africa,not on the new site yet; country page,Thornybush Reserve | Luxury Stays in South Africa | Wild Earth Stays
+/property/thornybush-reserve,/stays/thornybush-reserve,stay page,Thornybush Reserve | Luxury Stays in South Africa | Wild Earth Stays
 /property/tierra-patagonia,/stays/tierra-patagonia,stay page,Tierra Patagonia | Luxury Stays in Chile &amp; Easter Island | Wild Earth Stays
 /property/time-tide-chinzombo-2,/stays/time-tide-chinzombo-2,stay page,Time + Tide Chinzombo | Luxury Stays in Zambia | Wild Earth Stays
 /property/time-tide-chongwe-2,/stays/time-tide-chongwe-2,stay page,Time + Tide Chongwe | Luxury Stays in Zambia | Wild Earth Stays

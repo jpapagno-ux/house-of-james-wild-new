@@ -451,54 +451,82 @@
       {
         "title": "Private Winery Experiences",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-wine-barrels",
+          "alt": "Oak barrels in a stone wine cellar (AI generated picture)"
+        }
       },
       {
         "title": "Andes Mountain Exploration",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-andes-valley",
+          "alt": "A gravel road in a high Andean valley below a snow-covered peak (AI generated picture)"
+        }
       },
       {
         "title": "Horseback Riding Adventures",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-horses-vineyard",
+          "alt": "Two saddled horses beside vineyard rows below the Andes (AI generated picture)"
+        }
       },
       {
         "title": "Argentine Culinary Journeys",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-asado-table",
+          "alt": "An Argentine asado with empanadas and red wine on a wooden table (AI generated picture)"
+        }
       },
       {
         "title": "Vineyard Wellness Experiences",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-vineyard-sunrise",
+          "alt": "Vineyard rows at sunrise below the snow-capped Andes (AI generated picture)"
+        }
       },
       {
         "title": "Tailor-Made Wine Country Excursions",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-poplar-road",
+          "alt": "A country road lined with golden poplars in Argentine wine country (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "Stand-alone luxury villas",
         "line": null,
-        "photo": null
+        "photo": "36f683d85_bba45da06_6a187ec4f1a3b21cf5f64429_gv-1-1-2"
       },
       {
         "title": "Private tailor-made itineraries",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mendoza-vineyard-track",
+          "alt": "A gravel track between vines toward the snow-capped Andes (AI generated picture)"
+        }
       },
       {
         "title": "Exclusive winery access",
         "line": null,
-        "photo": null
+        "photo": "wine-tour"
       },
       {
         "title": "Andes Mountain views",
         "line": null,
-        "photo": null
+        "photo": "86393f7ac_e877de73a_6a14ad0961f74c25a617d99b_mendoza-full"
       }
     ],
     "also": "Also at the stay: Personalized luxury service; Outdoor fire pits and plunge pools; Immersive wine-country experiences; Refined Argentine culinary program."
@@ -615,54 +643,82 @@
       {
         "title": "Private Boat Excursions",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/santa-catarina-boat-bay",
+          "alt": "A small wooden boat anchored in a calm emerald bay (AI generated picture)"
+        }
       },
       {
         "title": "Atlantic Forest Exploration",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/santa-catarina-forest-trail",
+          "alt": "A trail through Atlantic forest with bromeliads on the trunks (AI generated picture)"
+        }
       },
       {
         "title": "Wildlife Observation",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/santa-catarina-seabirds",
+          "alt": "Seabirds wheeling above a forested headland (AI generated picture)"
+        }
       },
       {
         "title": "Coastal Hiking",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/santa-catarina-headland-trail",
+          "alt": "A footpath along a forested headland above emerald coves (AI generated picture)"
+        }
       },
       {
         "title": "Local Culinary Journeys",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/santa-catarina-seafood-table",
+          "alt": "Fresh oysters and grilled fish on a table beside the sea (AI generated picture)"
+        }
       },
       {
         "title": "Oceanfront Wellness Experiences",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/santa-catarina-ocean-sunrise",
+          "alt": "Sunrise over a calm ocean through palm leaves (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "Private coastal accommodations",
         "line": null,
-        "photo": null
+        "photo": "484a4f2ba_11e9101c7_6a1631a0b86186e09f67024c_sc_vpdg-3-768x576"
       },
       {
         "title": "Tailor-made itineraries",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/santa-catarina-coast-road",
+          "alt": "A coastal road winding above emerald bays (AI generated picture)"
+        }
       },
       {
         "title": "Atlantic rainforest surroundings",
         "line": null,
-        "photo": null
+        "photo": "85d8971f0_9b9fcdfcd_6a14abf1ee563031f0c4563a_AWASI-SANTA-CATARINA-73-scaled-1"
       },
       {
         "title": "Secluded beach access",
         "line": null,
-        "photo": null
+        "photo": "secluded-beach"
       }
     ],
     "also": "Also at the stay: Personalized luxury service; Immersive nature experiences; Ocean-view relaxation spaces; Exclusive culinary experiences."
@@ -1196,54 +1252,86 @@
       {
         "title": "Private Iguazú Falls Exploration",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-waterfalls",
+          "alt": "A wide curtain of waterfalls in subtropical rainforest (AI generated picture)"
+        }
       },
       {
         "title": "Atlantic Rainforest Wildlife Safaris",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-coati",
+          "alt": "A coati on a mossy branch in the Atlantic rainforest (AI generated picture)"
+        }
       },
       {
         "title": "Birdwatching Adventures",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-toucan",
+          "alt": "A toco toucan on a rainforest branch (AI generated picture)"
+        }
       },
       {
         "title": "Cultural & Yerba Mate Experiences",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-yerba-mate",
+          "alt": "A yerba mate gourd on a wooden table beside rows of yerba bushes (AI generated picture)"
+        }
       },
       {
         "title": "Kayaking & River Exploration",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-river-kayak",
+          "alt": "An empty kayak at the bank of a calm jungle river (AI generated picture)"
+        }
       },
       {
         "title": "Jungle Wellness Experiences",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-forest-stream",
+          "alt": "A sunlit stream over stones in the rainforest (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "Stand-alone luxury villas",
         "line": null,
-        "photo": null
+        "photo": "961f7f731_56f4caca4_6a1885b2afaefea6791a87f4_master-villa-001-1024x683.webp"
       },
       {
         "title": "Private plunge pools",
         "line": null,
-        "photo": null
+        "photo": "8210e14be_d02b6990d_6a2a9679f3776cca1b6e96c0_37fXf0yQ-scaled.webp"
       },
       {
         "title": "Tailor-made private excursions",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-forest-trail",
+          "alt": "A red earth trail leading into subtropical rainforest (AI generated picture)"
+        }
       },
       {
         "title": "Atlantic rainforest immersion",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/iguazu-rainforest-canopy",
+          "alt": "Atlantic rainforest canopy in morning mist from the air (AI generated picture)"
+        }
       }
     ],
     "also": "Also at the stay: Exceptional birdwatching opportunities; Personalized guide and vehicle; Luxury jungle dining experiences; Wildlife-rich natural surroundings."

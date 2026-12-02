@@ -2972,7 +2972,7 @@
   ]
  },
  "iguazu": {
-  "_source": "awasi.com/iguazu (accommodations and villas pages), read 22 Nov 2026 at James's request. From prices from the Awasi Iguazú Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026. Checked against Booking Live's 2027-2028 card on 29 Nov 2026.",
+  "_source": "awasi.com/iguazu (accommodations and villas pages), read 22 Nov 2026 at James's request. From prices from the Awasi Iguazú Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026. Checked against Booking Live's 2027-2028 card on 29 Nov 2026. Room photographs are Awasi's own, read from awasi.com on 1 Dec 2026 and copied to the house Cloudinary library (jwco/stays/iguazu/rooms/).",
   "rooms": [
    {
     "name": "Standard Villas",
@@ -2989,7 +2989,11 @@
      "Living room",
      "Bathtub and separate shower"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/iguazu/rooms/villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/iguazu/rooms/villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/iguazu/rooms/villa-3"
+    ],
     "plungePool": true,
     "from": {
      "amount": 2885,
@@ -3009,7 +3013,11 @@
      "Terrace with sun loungers",
      "Living room"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/iguazu/rooms/master-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/iguazu/rooms/master-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/iguazu/rooms/master-villa-3"
+    ],
     "plungePool": true,
     "from": {
      "amount": 4895,
@@ -9777,7 +9785,7 @@
   ]
  },
  "awasi-mendoza": {
-  "_source": "awasi.com/mendoza (accommodation pages) and the Awasi Mendoza Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026 at James's request. Awasi's site describes Lujo and Front Row on one page; the sheet prices them apart. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026.",
+  "_source": "awasi.com/mendoza (accommodation pages) and the Awasi Mendoza Fully Hosted Rates 2027-2028 sheet on awasi.com/info, read 24 Nov 2026 at James's request. Awasi's site describes Lujo and Front Row on one page; the sheet prices them apart. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026. Room photographs are Awasi's own, read from awasi.com on 1 Dec 2026 and copied to the house Cloudinary library (jwco/stays/awasi-mendoza/rooms/). Awasi shows the Lujo and Front Row rooms together on one page, so both cards carry the same three photographs until Awasi sends one set for each.",
   "ratesNote": "Fully hosted rates as published by Awasi for 2027 and 2028, in US dollars per villa for two guests (the Two Bedroom Villa is priced for the villa), at the lowest season of the year: every meal, the open bar, a private guide and 4x4 each day and airport transfers are included. Longer stays earn Awasi's long-stay saving. Read 24 Nov 2026; the house confirms the figure for your dates.",
   "rooms": [
    {
@@ -9794,7 +9802,11 @@
      "Fireplace",
      "Master bath with dual vanities"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/lujo-front-row-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/lujo-front-row-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/lujo-front-row-3"
+    ],
     "plungePool": true,
     "from": {
      "amount": 2450,
@@ -9815,7 +9827,11 @@
      "Fireplace",
      "Master bath with dual vanities"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/lujo-front-row-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/lujo-front-row-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/lujo-front-row-2"
+    ],
     "plungePool": true,
     "from": {
      "amount": 2825,
@@ -9836,7 +9852,11 @@
      "Two WCs and two showers",
      "Outdoor living area and shower garden"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/vineyard-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/vineyard-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/vineyard-villa-3"
+    ],
     "plungePool": true,
     "from": {
      "amount": 3385,
@@ -9857,7 +9877,11 @@
      "Roomy dining area",
      "Outdoor living area and shower garden"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/two-bedroom-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/two-bedroom-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-mendoza/rooms/two-bedroom-villa-3"
+    ],
     "plungePool": true,
     "from": {
      "amount": 6200,
@@ -9867,7 +9891,7 @@
   ]
  },
  "awasi-santa-catarina": {
-  "_source": "awasi.com/santa-catarina (accommodation pages), read 24 Nov 2026 at James's request. From prices from Awasi's 2027-2028 Fully Hosted rates as filed in Booking Live (2027-2028, published 26 Nov 2026), lowest season, for two. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026.",
+  "_source": "awasi.com/santa-catarina (accommodation pages), read 24 Nov 2026 at James's request. From prices from Awasi's 2027-2028 Fully Hosted rates as filed in Booking Live (2027-2028, published 26 Nov 2026), lowest season, for two. From prices checked against Booking Live's 2027-2028 cards on 29 Nov 2026. Room photographs are Awasi's own, read from awasi.com on 1 Dec 2026 and copied to the house Cloudinary library (jwco/stays/awasi-santa-catarina/rooms/).",
   "rooms": [
    {
     "name": "Villa Anhatomirim",
@@ -9883,7 +9907,10 @@
      "Nespresso machine",
      "Egyptian cotton linens"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-anhatomirim-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-anhatomirim-2"
+    ],
     "plungePool": false,
     "from": {
      "amount": 1792,
@@ -9904,7 +9931,10 @@
      "Dry sauna",
      "Wine cellar"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-sissial-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-sissial-2"
+    ],
     "plungePool": true,
     "from": {
      "amount": 2107,
@@ -9925,7 +9955,10 @@
      "Wine cellar",
      "Egyptian cotton linens"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-arvoredo-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-arvoredo-2"
+    ],
     "plungePool": true,
     "from": {
      "amount": 2107,
@@ -9946,7 +9979,10 @@
      "Double bathroom",
      "Wine cellar"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-tingua-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-tingua-2"
+    ],
     "plungePool": true,
     "from": {
      "amount": 2661,
@@ -9967,7 +10003,10 @@
      "Fireplace",
      "600 thread Egyptian cotton sheets"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-costa-esmeralda-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-costa-esmeralda-2"
+    ],
     "plungePool": false,
     "from": {
      "amount": 2961,
@@ -9988,7 +10027,10 @@
      "Spa bathroom with massage tatamis",
      "Private fitness room"
     ],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-ponta-dos-ganchos-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/awasi-santa-catarina/rooms/villa-ponta-dos-ganchos-2"
+    ],
     "plungePool": true,
     "from": {
      "amount": 3723,

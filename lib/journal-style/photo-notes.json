@@ -3366,7 +3366,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/awasi-mendoza/wine-tour",
+    "alt": "A wine tour at Awasi Mendoza, Argentina",
+    "section": "experiences"
+   }
+  ]
  },
  "awasi-santa-catarina": {
   "describe": {
@@ -3391,7 +3397,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/awasi-santa-catarina/secluded-beach",
+    "alt": "A secluded beach with turquoise water, a rocky shore and forest at Awasi Santa Catarina, Brazil",
+    "section": "exterior"
+   }
+  ]
  },
  "belmond-monasterio": {
   "describe": {

@@ -18,7 +18,7 @@
 // On land (James, 1 Dec 2026: the anchor belongs to Voyages and Timeless Voyages; stays, hotels and reserves get their own):
 //   key           → How to reserve · the from price (stays, hotels, reserves)
 
-export type FieldIconName = "tree-ring" | "mountain-sun" | "wave" | "frond" | "coral" | "sun" | "hull" | "porthole" | "bell" | "lifebuoy" | "anchor" | "tender" | "dive-mask" | "signal-flag" | "key";
+export type FieldIconName = "tree-ring" | "mountain-sun" | "wave" | "frond" | "coral" | "sun" | "hull" | "porthole" | "bell" | "lifebuoy" | "anchor" | "tender" | "dive-mask" | "signal-flag" | "key" | "trail" | "cairn" | "compass" | "signpost";
 
 const RATIO: Record<FieldIconName, number> = {
   "tree-ring": 34 / 36,
@@ -36,6 +36,11 @@ const RATIO: Record<FieldIconName, number> = {
   "dive-mask": 46 / 32,
   "signal-flag": 34 / 38,
   key: 32 / 38,
+  // Wild Pathway candidates (James, 29 Nov 2026: the wave reads as water; he picks one of these on a preview)
+  trail: 1,
+  cairn: 32 / 34,
+  compass: 1,
+  signpost: 1,
 };
 
 export function FieldIcon({ name, height = 32, className = "" }: { name: FieldIconName; height?: number; className?: string }) {

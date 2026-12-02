@@ -371,58 +371,34 @@
       {
         "title": "Rainbow Valley",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-rainbow-valley",
-          "alt": "Striped red, green and white mineral hills in the Atacama Desert (AI generated picture)"
-        }
+        "photo": "rainbow-valley"
       },
       {
         "title": "Horseback Riding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-horses-in-the-canyon",
-          "alt": "Saddled horses in a dry canyon of dunes and red rock, Atacama (AI generated picture)"
-        }
+        "photo": "horseback-cordillera-de-la-sal"
       },
       {
         "title": "Tatio Geysers",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-geysers-at-dawn",
-          "alt": "Steam rising from a high altitude geyser field at dawn in the Andes (AI generated picture)"
-        }
+        "photo": "tatio-geysers"
       },
       {
         "title": "Chaxa Lagoon",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-flamingo-lagoon",
-          "alt": "Flamingos wading in a salt lagoon below volcanoes at sunset, Atacama (AI generated picture)"
-        }
+        "photo": "chaxa-lagoon"
       },
       {
         "title": "Licancabur Sunrise",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-volcano-sunrise",
-          "alt": "A conical volcano at sunrise above the Atacama Desert (AI generated picture)"
-        }
+        "photo": "licancabur-sunrise"
       }
     ],
     "features": [
       {
         "title": "Private guide and 4x4 vehicle for every stay",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-desert-track",
-          "alt": "An empty track crossing the Atacama Desert toward a snow-capped volcano (AI generated picture)"
-        }
+        "photo": "private-guide-4x4"
       },
       {
         "title": "Adobe architecture inspired by ancient desert traditions",
@@ -437,11 +413,7 @@
       {
         "title": "World-class stargazing conditions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-milky-way-plain",
-          "alt": "The Milky Way over an empty Atacama plain with volcanoes on the horizon (AI generated picture)"
-        }
+        "photo": "stargazing"
       }
     ],
     "also": "Also at the stay: Tailor-made private excursions; Immersive desert and volcanic landscapes; Locally inspired gastronomy; Walking distance to San Pedro de Atacama."
@@ -451,56 +423,32 @@
       {
         "title": "Private Winery Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-wine-barrels",
-          "alt": "Oak barrels in a stone wine cellar (AI generated picture)"
-        }
+        "photo": "private-winery"
       },
       {
         "title": "Andes Mountain Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-andes-valley",
-          "alt": "A gravel road in a high Andean valley below a snow-covered peak (AI generated picture)"
-        }
+        "photo": "andes-exploration"
       },
       {
         "title": "Horseback Riding Adventures",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-horses-vineyard",
-          "alt": "Two saddled horses beside vineyard rows below the Andes (AI generated picture)"
-        }
+        "photo": "horseback-vineyards"
       },
       {
         "title": "Argentine Culinary Journeys",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-asado-table",
-          "alt": "An Argentine asado with empanadas and red wine on a wooden table (AI generated picture)"
-        }
+        "photo": "argentine-culinary"
       },
       {
         "title": "Vineyard Wellness Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-vineyard-sunrise",
-          "alt": "Vineyard rows at sunrise below the snow-capped Andes (AI generated picture)"
-        }
+        "photo": "vineyard-wellness"
       },
       {
         "title": "Tailor-Made Wine Country Excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-poplar-road",
-          "alt": "A country road lined with golden poplars in Argentine wine country (AI generated picture)"
-        }
+        "photo": "wine-country-excursions"
       }
     ],
     "features": [
@@ -512,11 +460,7 @@
       {
         "title": "Private tailor-made itineraries",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-vineyard-track",
-          "alt": "A gravel track between vines toward the snow-capped Andes (AI generated picture)"
-        }
+        "photo": "tailor-made-slow-travel"
       },
       {
         "title": "Exclusive winery access",
@@ -536,47 +480,27 @@
       {
         "title": "Base Torres Trek",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-base-torres-trek",
-          "alt": "Granite towers above a turquoise glacial lake at sunrise in Patagonia (AI generated picture)"
-        }
+        "photo": "base-torres"
       },
       {
         "title": "Puma Spotting Safari",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-puma-tracking",
-          "alt": "A puma walking a grass ridge below snowy Patagonian peaks (AI generated picture)"
-        }
+        "photo": "puma-spotting"
       },
       {
         "title": "Grey Glacier Expedition",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
-          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
-        }
+        "photo": "grey-glacier-lookout"
       },
       {
         "title": "Horseback Riding With Gauchos",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
-          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
-        }
+        "photo": "horseback-gauchos"
       },
       {
         "title": "Sierra Baguales Fossil Adventure",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-fossil-valley",
-          "alt": "A dry valley of layered rock with a fossil shell in the foreground, southern Patagonia (AI generated picture)"
-        }
+        "photo": "sierra-baguales"
       },
       {
         "title": "French Valley Trek",
@@ -592,11 +516,7 @@
       {
         "title": "Private guide and 4x4 vehicle for every villa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-steppe-track",
-          "alt": "An empty gravel track crossing the Patagonian steppe toward snowy mountains (AI generated picture)"
-        }
+        "photo": "private-excursion-sendero-aonikenk"
       },
       {
         "title": "Direct Torres del Paine views",
@@ -643,56 +563,32 @@
       {
         "title": "Private Boat Excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-boat-bay",
-          "alt": "A small wooden boat anchored in a calm emerald bay (AI generated picture)"
-        }
+        "photo": "private-boat"
       },
       {
         "title": "Atlantic Forest Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-forest-trail",
-          "alt": "A trail through Atlantic forest with bromeliads on the trunks (AI generated picture)"
-        }
+        "photo": "atlantic-forest-jordao"
       },
       {
         "title": "Wildlife Observation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-seabirds",
-          "alt": "Seabirds wheeling above a forested headland (AI generated picture)"
-        }
+        "photo": "wildlife-bees"
       },
       {
         "title": "Coastal Hiking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-headland-trail",
-          "alt": "A footpath along a forested headland above emerald coves (AI generated picture)"
-        }
+        "photo": "coastal-hiking-pico"
       },
       {
         "title": "Local Culinary Journeys",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-seafood-table",
-          "alt": "Fresh oysters and grilled fish on a table beside the sea (AI generated picture)"
-        }
+        "photo": "local-culinary"
       },
       {
         "title": "Oceanfront Wellness Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-ocean-sunrise",
-          "alt": "Sunrise over a calm ocean through palm leaves (AI generated picture)"
-        }
+        "photo": "stand-up-paddle"
       }
     ],
     "features": [
@@ -704,11 +600,7 @@
       {
         "title": "Tailor-made itineraries",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-coast-road",
-          "alt": "A coastal road winding above emerald bays (AI generated picture)"
-        }
+        "photo": "ilha-de-anhatomirim"
       },
       {
         "title": "Atlantic rainforest surroundings",
@@ -811,7 +703,7 @@
       {
         "title": "Inti Raymi and the other Cusco festivals",
         "line": null,
-        "photo": null
+        "photo": "g3"
       },
       {
         "title": "Dinner at El Tupay",
@@ -821,7 +713,11 @@
       {
         "title": "Peruvian cooking at Oqre",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-andean-ingredients",
+          "alt": "Andean ingredients on a wooden table: native potatoes, purple and white corn, aji peppers and quinoa (AI generated picture)"
+        }
       },
       {
         "title": "Live music in the hotel",
@@ -836,14 +732,18 @@
       {
         "title": "The train to Machu Picchu, three and a half hours away",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-sacred-valley-train",
+          "alt": "A blue train beside the Urubamba river in the Sacred Valley of Peru (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "97 rooms and 20 suites in a former monastery",
         "line": null,
-        "photo": null
+        "photo": "g4"
       },
       {
         "title": "A courtyard with a 300 year old Andean cedar",
@@ -853,7 +753,7 @@
       {
         "title": "The baroque San Antonio de Abad Chapel",
         "line": null,
-        "photo": null
+        "photo": "g2"
       },
       {
         "title": "Two restaurants, Oqre and El Tupay, and the Oqre Bar",
@@ -1252,56 +1152,32 @@
       {
         "title": "Private Iguazú Falls Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-waterfalls",
-          "alt": "A wide curtain of waterfalls in subtropical rainforest (AI generated picture)"
-        }
+        "photo": "iguazu-falls"
       },
       {
         "title": "Atlantic Rainforest Wildlife Safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-coati",
-          "alt": "A coati on a mossy branch in the Atlantic rainforest (AI generated picture)"
-        }
+        "photo": "rainforest-wildlife-safari"
       },
       {
         "title": "Birdwatching Adventures",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-toucan",
-          "alt": "A toco toucan on a rainforest branch (AI generated picture)"
-        }
+        "photo": "birdwatching"
       },
       {
         "title": "Cultural & Yerba Mate Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-yerba-mate",
-          "alt": "A yerba mate gourd on a wooden table beside rows of yerba bushes (AI generated picture)"
-        }
+        "photo": "mbya-guarani-yerba-mate"
       },
       {
         "title": "Kayaking & River Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-river-kayak",
-          "alt": "An empty kayak at the bank of a calm jungle river (AI generated picture)"
-        }
+        "photo": "kayaking-river"
       },
       {
         "title": "Jungle Wellness Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-forest-stream",
-          "alt": "A sunlit stream over stones in the rainforest (AI generated picture)"
-        }
+        "photo": "jungle-wellness"
       }
     ],
     "features": [
@@ -1318,20 +1194,12 @@
       {
         "title": "Tailor-made private excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-forest-trail",
-          "alt": "A red earth trail leading into subtropical rainforest (AI generated picture)"
-        }
+        "photo": "rainforest-exploration"
       },
       {
         "title": "Atlantic rainforest immersion",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-rainforest-canopy",
-          "alt": "Atlantic rainforest canopy in morning mist from the air (AI generated picture)"
-        }
+        "photo": "wildlife-birdwatching"
       }
     ],
     "also": "Also at the stay: Exceptional birdwatching opportunities; Personalized guide and vehicle; Luxury jungle dining experiences; Wildlife-rich natural surroundings."

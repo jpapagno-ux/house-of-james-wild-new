@@ -2761,6 +2761,41 @@
     "id": "jwco/stays/awasi-atacama/pool",
     "alt": "The pool with loungers and thatched umbrellas under trees at Awasi Atacama, Chile",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/cards/private-guide-4x4",
+    "alt": "A private guide and 4x4 on an excursion from Awasi Atacama, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/cards/stargazing",
+    "alt": "Stargazing in the Atacama Desert with Awasi Atacama, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/cards/rainbow-valley",
+    "alt": "Rainbow Valley in the Atacama Desert, an excursion from Awasi Atacama, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/cards/horseback-cordillera-de-la-sal",
+    "alt": "Horseback riding in the Cordillera de la Sal near Awasi Atacama, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/cards/tatio-geysers",
+    "alt": "The Tatio geyser field, an excursion from Awasi Atacama, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/cards/chaxa-lagoon",
+    "alt": "Chaxa Lagoon on the Atacama salt flat, an excursion from Awasi Atacama, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/cards/licancabur-sunrise",
+    "alt": "Licancabur volcano at sunrise, an excursion from Awasi Atacama, Chile",
+    "section": "experiences"
    }
   ]
  },
@@ -2811,7 +2846,38 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/awasi-patagonia/cards/private-excursion-sendero-aonikenk",
+    "alt": "The Aonikenk trail on a private excursion from Awasi Patagonia, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/cards/base-torres",
+    "alt": "The towers of Torres del Paine above their lake, the Base Torres trek from Awasi Patagonia, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/cards/puma-spotting",
+    "alt": "A puma in the Torres del Paine region, tracked from Awasi Patagonia, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/cards/grey-glacier-lookout",
+    "alt": "Grey Glacier from the lookout, an expedition from Awasi Patagonia, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/cards/horseback-gauchos",
+    "alt": "Riding with gauchos on the Patagonian steppe at Awasi Patagonia, Chile",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/cards/sierra-baguales",
+    "alt": "The Sierra Baguales, a fossil excursion from Awasi Patagonia, Chile",
+    "section": "experiences"
+   }
+  ]
  },
  "iguazu": {
   "describe": {
@@ -2844,7 +2910,48 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/iguazu/cards/rainforest-exploration",
+    "alt": "A private excursion in the rainforest from Awasi Iguazú, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/cards/wildlife-birdwatching",
+    "alt": "The Atlantic rainforest around Awasi Iguazú, Argentina",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/iguazu/cards/iguazu-falls",
+    "alt": "The Iguazú Falls, visited privately from Awasi Iguazú, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/cards/rainforest-wildlife-safari",
+    "alt": "A rainforest wildlife outing from Awasi Iguazú, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/cards/birdwatching",
+    "alt": "Birdwatching in the rainforest at Awasi Iguazú, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/cards/mbya-guarani-yerba-mate",
+    "alt": "A visit to a Mbyá Guaraní community with Awasi Iguazú, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/cards/kayaking-river",
+    "alt": "Kayaking on the river at Awasi Iguazú, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/cards/jungle-wellness",
+    "alt": "Wellness in the jungle at Awasi Iguazú, Argentina",
+    "section": "experiences"
+   }
+  ]
  },
  "ecocamp-patagonia": {
   "describe": {
@@ -3371,6 +3478,41 @@
     "id": "jwco/stays/awasi-mendoza/wine-tour",
     "alt": "A wine tour at Awasi Mendoza, Argentina",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/cards/tailor-made-slow-travel",
+    "alt": "A private day in the Uco Valley with Awasi Mendoza, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/cards/private-winery",
+    "alt": "A private winery visit with Awasi Mendoza, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/cards/andes-exploration",
+    "alt": "The Andes above the Uco Valley, explored from Awasi Mendoza, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/cards/horseback-vineyards",
+    "alt": "Riding through the vineyards at Awasi Mendoza, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/cards/argentine-culinary",
+    "alt": "Argentine cooking at Awasi Mendoza, Argentina",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/cards/vineyard-wellness",
+    "alt": "Wellness among the vines at Awasi Mendoza, Argentina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/cards/wine-country-excursions",
+    "alt": "A wine country excursion from Awasi Mendoza, Argentina",
+    "section": "experiences"
    }
   ]
  },
@@ -3402,6 +3544,41 @@
     "id": "jwco/stays/awasi-santa-catarina/secluded-beach",
     "alt": "A secluded beach with turquoise water, a rocky shore and forest at Awasi Santa Catarina, Brazil",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/cards/ilha-de-anhatomirim",
+    "alt": "Anhatomirim Island, a private excursion from Awasi Santa Catarina, Brazil",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/cards/private-boat",
+    "alt": "A private boat excursion from Awasi Santa Catarina, Brazil",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/cards/atlantic-forest-jordao",
+    "alt": "The Atlantic forest, explored from Awasi Santa Catarina, Brazil",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/cards/wildlife-bees",
+    "alt": "Native bees in the Atlantic forest, observed with Awasi Santa Catarina, Brazil",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/cards/coastal-hiking-pico",
+    "alt": "A coastal hike from Awasi Santa Catarina, Brazil",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/cards/local-culinary",
+    "alt": "Local cooking at Awasi Santa Catarina, Brazil",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/cards/stand-up-paddle",
+    "alt": "Stand up paddling on the bay at Awasi Santa Catarina, Brazil",
+    "section": "experiences"
    }
   ]
  },

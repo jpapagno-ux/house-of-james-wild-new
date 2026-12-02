@@ -10899,5 +10899,172 @@
     "plungePool": false
    }
   ]
+ },
+ "belmond-savute-elephant-lodge": {
+  "rooms": [
+   {
+    "name": "Tented Room",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "About 50 sq m",
+     "Four-poster bed"
+    ],
+    "lede": "Four-poster bed on a raised bamboo platform.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/botswana/chobe/belmond-savute-elephant-lodge/belmond-savute-elephant-lodge-tented-room",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/botswana/chobe/belmond-savute-elephant-lodge/belmond-savute-elephant-lodge-bathroom"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "belmond-eagle-island-lodge": {
+  "rooms": [
+   {
+    "name": "Tented Room",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "82 sq m",
+     "Oversized king bed",
+     "Private plunge pool"
+    ],
+    "lede": "Indoor shower and bathtub, and a walled outdoor shower with delta views.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/botswana/okavango-delta/belmond-eagle-island-lodge/belmond-eagle-island-lodge-tented-room",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/botswana/okavango-delta/belmond-eagle-island-lodge/belmond-eagle-island-lodge-bathroom"
+    ],
+    "plungePool": true
+   }
+  ]
+ },
+ "belmond-mount-nelson": {
+  "rooms": [
+   {
+    "name": "Rooms",
+    "sleeps": null,
+    "facts": [
+     "32 to 63 sq m"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/cape-town/belmond-mount-nelson/belmond-mount-nelson-deluxe-room"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Suites",
+    "sleeps": null,
+    "facts": [
+     "44 to 377 sq m"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/cape-town/belmond-mount-nelson/belmond-mount-nelson-deluxe-suite-living-room"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Speciality Suites",
+    "sleeps": null,
+    "facts": [
+     "Including the Garden Cottage Suites"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Signature Suites",
+    "sleeps": null,
+    "facts": [
+     "88 to 180 sq m"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "The Thebe Magugu Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "somalisa": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "King-size bed",
+     "Copper slipper bath",
+     "Wood-burning fireplace"
+    ],
+    "lede": "Indoor and outdoor showers and a private viewing deck, under the shade of an acacia grove.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/somalisa/g5",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/somalisa/g7",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/somalisa/g6",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/somalisa/g8"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-retreat-rwanda": {
+  "rooms": [
+   {
+    "name": "Luxury Pool Villa",
+    "sleeps": null,
+    "facts": [
+     "Private plunge pool",
+     "Private garden",
+     "Bath"
+    ],
+    "lede": "Indoor and outdoor rain showers.",
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Superior King Suite",
+    "sleeps": null,
+    "facts": [
+     "Private patio",
+     "Rain shower"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe King Room",
+    "sleeps": null,
+    "facts": [
+     "Private patio",
+     "Teak vanity",
+     "Indoor rain shower"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

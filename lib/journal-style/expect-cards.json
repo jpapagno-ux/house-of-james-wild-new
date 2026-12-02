@@ -16844,5 +16844,264 @@
       }
     ],
     "also": null
+  },
+  "belmond-savute-elephant-lodge": {
+    "experiences": [
+      {
+        "title": "Game Drives",
+        "line": "In the Savute Channel, Chobe National Park.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "San Bushmen Paintings",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-rock-paintings",
+          "alt": "Ochre rock paintings of antelope on a sandstone face (AI generated picture)"
+        }
+      },
+      {
+        "title": "The Baobab Trees",
+        "line": null,
+        "photo": "belmond-savute-elephant-lodge-baobab"
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Lookout Hide over a Permanent Waterhole",
+        "line": "The waterhole holds water all year.",
+        "photo": "belmond-savute-elephant-lodge-elephants"
+      },
+      {
+        "title": "Spa Tent",
+        "line": "Treatments with elephants heard in the distance.",
+        "photo": "belmond-savute-elephant-lodge-spa-tent"
+      },
+      {
+        "title": "Twelve Tented Rooms on Raised Bamboo Platforms",
+        "line": null,
+        "photo": "belmond-savute-elephant-lodge-view-over-the-plains"
+      }
+    ],
+    "also": "A pool with views over the plains, an airstrip and helipad, and all meals and drinks included."
+  },
+  "belmond-eagle-island-lodge": {
+    "experiences": [
+      {
+        "title": "Mokoro Trips",
+        "line": "Included.",
+        "photo": "belmond-eagle-island-lodge-mokoro"
+      },
+      {
+        "title": "Powerboat Trips",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
+      },
+      {
+        "title": "Game Drives",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Nature Walks",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": "Included.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Helicopter Safaris",
+        "line": "At extra cost.",
+        "photo": "belmond-eagle-island-lodge-delta-from-the-air"
+      }
+    ],
+    "features": [
+      {
+        "title": "The Open-Air Fish Eagle Bar",
+        "line": null,
+        "photo": "belmond-eagle-island-lodge-fish-eagle-bar-sunset"
+      },
+      {
+        "title": "Xaxaba Island, Okavango Delta",
+        "line": "A UNESCO World Heritage Site, reached only by air.",
+        "photo": "belmond-eagle-island-lodge-thatched-rooms"
+      },
+      {
+        "title": "Dining on the Veranda",
+        "line": "All meals and drinks included.",
+        "photo": "belmond-eagle-island-lodge-veranda-sunset"
+      }
+    ],
+    "also": "Fishing is included, horseback safaris are at extra cost, and the lodge has its own airstrip and helipad."
+  },
+  "belmond-mount-nelson": {
+    "experiences": [
+      {
+        "title": "Afternoon Tea in the Lounge",
+        "line": null,
+        "photo": "belmond-mount-nelson-afternoon-tea"
+      },
+      {
+        "title": "Librisa Spa",
+        "line": "Set in three restored Victorian heritage homes.",
+        "photo": "belmond-mount-nelson-librisa-spa"
+      },
+      {
+        "title": "Two Outdoor Pools",
+        "line": null,
+        "photo": "belmond-mount-nelson-pool"
+      }
+    ],
+    "features": [
+      {
+        "title": "Nine Acres of Gardens",
+        "line": null,
+        "photo": "belmond-mount-nelson-gardens"
+      },
+      {
+        "title": "Near Table Mountain",
+        "line": "In the Gardens district of Cape Town.",
+        "photo": "belmond-mount-nelson-exterior-table-mountain"
+      },
+      {
+        "title": "A Hotel since 1899, Pink since 1918",
+        "line": "Still known as The Nellie.",
+        "photo": "belmond-mount-nelson-exterior-facade"
+      }
+    ],
+    "also": "Tennis courts, a Kids' Club, dining at The Verandah, Oasis and Planet Bar, and a complimentary shuttle to the V&A Waterfront."
+  },
+  "somalisa": {
+    "experiences": [
+      {
+        "title": "Elephants at the Elephant Pool",
+        "line": "Right beside camp.",
+        "photo": "g2"
+      },
+      {
+        "title": "Game Drives",
+        "line": "In Hwange National Park.",
+        "photo": "g9"
+      },
+      {
+        "title": "Walking Safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "A Pool that Looks onto the Elephant Pool",
+        "line": null,
+        "photo": "g1"
+      },
+      {
+        "title": "Kudhinda Fabric and Contemporary Design",
+        "line": "Kudhinda is a local Zimbabwean fabric.",
+        "photo": "g3"
+      },
+      {
+        "title": "Dining under Canvas",
+        "line": null,
+        "photo": "g4"
+      }
+    ],
+    "also": "Cultural visits, a treehouse retreat over a waterhole 25 minutes away, solar power throughout and the first GOLD Green Tourism Certification awarded in Zimbabwe."
+  },
+  "the-retreat-rwanda": {
+    "experiences": [
+      {
+        "title": "Cooking Class",
+        "line": null,
+        "photo": "g10"
+      },
+      {
+        "title": "Cocktail Making",
+        "line": null,
+        "photo": "g8"
+      },
+      {
+        "title": "Kimironko Market",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Solar-Heated Saltwater Pool with Jacuzzi",
+        "line": null,
+        "photo": "g6"
+      },
+      {
+        "title": "Fusion and Heaven Restaurants",
+        "line": "With a Wine Lounge and bar.",
+        "photo": "g9"
+      },
+      {
+        "title": "In Kigali's Kiyovu Neighbourhood",
+        "line": "Solar-powered, with locally crafted teak furniture.",
+        "photo": "g2"
+      }
+    ],
+    "also": "Nyamirambo Women's Center, banana beer making, a culinary tour, Kigali city and walking tours, art and culture outings, a wellness spa, an open-air gym, a yoga deck and a Made in Rwanda boutique."
   }
 }

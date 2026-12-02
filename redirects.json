@@ -220,11 +220,6 @@
     "permanent": true
   },
   {
-    "source": "/stays/beyond-lake-serengeti-under-canvas",
-    "destination": "/destinations/africa/tanzania",
-    "permanent": false
-  },
-  {
     "source": "/stays/blue-reef",
     "destination": "/stays/blue-reef-island",
     "permanent": false
@@ -233,5 +228,10 @@
     "source": "/stays/bintana-sa-paraiso",
     "destination": "/destinations/asia/philippines",
     "permanent": false
+  },
+  {
+    "source": "/stays/the-original-camp-by-serian",
+    "destination": "/stays/ngare-camp-by-serian",
+    "permanent": true
   }
 ]

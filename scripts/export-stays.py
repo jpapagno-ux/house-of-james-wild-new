@@ -107,6 +107,11 @@ FIX = {
         ]
 },
 }
+# Facts filed from a brand's own website where the library record is empty or wrong (scripts/data/stay-facts.json,
+# James, 2 Dec 2026). Each entry keeps its source; the fields are applied like the hand corrections above.
+import pathlib as _pl
+for _slug, _e in json.load(open(_pl.Path(__file__).resolve().parent / "data" / "stay-facts.json")).get("stays", {}).items():
+    FIX.setdefault(_slug, {}).update(_e["fields"])
 
 # Sentence corrections inside a record's "why" copy, re-applied on every export.
 # James, 30 Oct 2026: Wild Together is his and Miriam's own series, filmed by

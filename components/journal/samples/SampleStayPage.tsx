@@ -147,10 +147,10 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
     ...(ef ? ef.signals.map((g) => ({ icon: "frond" as FieldIconName, label: SIGNAL_LABEL[g.key], value: g.line, wide: true })) : []),
     ...(v.suited.length && !ef ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
     ...(s.bestMonths ? [{ icon: "sun" as FieldIconName, label: "Best months", value: s.bestMonths }] : []),
-    ...(stays ? [{ icon: "porthole" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "porthole" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
+    ...(stays ? [{ icon: "tree-ring" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "tree-ring" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
     ...(stays ? (stays.from ? [{ icon: "key" as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "key" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
-    ...(s.airport ? [{ icon: "signal-flag" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
-    ...(pwName ? [{ icon: "wave" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
+    ...(s.airport ? [{ icon: "signpost" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
+    ...(pwName ? [{ icon: "compass" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
   ];
   const cut = (ef?.whyItMadeTheCut ?? []).map((x) => { const m = /^([^.]{2,24})\.\s+(.*)$/.exec(x); return m ? { title: m[1], body: m[2] } : { title: "", body: x }; });
   // split only where a sentence ends before a space, so a decimal ("6.5 miles") never breaks the opening line

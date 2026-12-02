@@ -21441,5 +21441,262 @@
    }
   },
   "extra": []
+ },
+ "jabulani": {
+  "describe": {
+   "elephant-herd-sundowners": {
+    "alt": "A guide and a child at the dam as the elephant herd lines the far bank at sunset, Jabulani",
+    "section": "experiences"
+   },
+   "g1": {
+    "alt": "A couple at the dam as the elephant herd drinks, Jabulani",
+    "section": "experiences"
+   },
+   "wildlife": {
+    "alt": "A rhino and her calf seen from the game drive vehicle, Jabulani",
+    "section": "experiences"
+   },
+   "superior-suite": {
+    "alt": "A Superior Suite with its stone bath and netted four-poster bed, Jabulani",
+    "section": "rooms"
+   },
+   "dining": {
+    "alt": "A table of shared dishes from above, Jabulani",
+    "section": "dining"
+   },
+   "sundowners": {
+    "alt": "Platters of sundowner snacks, Jabulani",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "kruger-shalati": {
+  "describe": {
+   "g3": {
+    "alt": "The Selati Bridge and the train over the Sabie River from the air, Kruger Shalati",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The train and its pool on the bridge from above, Kruger Shalati",
+    "section": "exterior"
+   },
+   "g6": {
+    "alt": "The pool deck above the Sabie River, Kruger Shalati",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "A Carriage Suite with its window onto the river, Kruger Shalati",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "A table laid on the deck, Kruger Shalati",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "A table set with wines in the bush, Kruger Shalati",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "lepogo-lodges": {
+  "describe": {
+   "g1": {
+    "alt": "A Noka Camp villa on the rock face above the valley, Lepogo Lodges",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "An elephant bull in the green season at Lapalala",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "The pool terrace at Melote House, Lepogo Lodges",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "A Noka Camp villa with glass walls onto the wilderness, Lepogo Lodges",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "The dining deck at dusk, Noka Camp",
+    "section": "dining"
+   },
+   "g6": {
+    "alt": "Fishing from the rocks on the river with a guide, Lepogo Lodges",
+    "section": "experiences"
+   }
+  },
+  "extra": []
+ },
+ "birkenhead-house": {
+  "describe": {
+   "g1": {
+    "alt": "Birkenhead House on its promontory above the sea, from the air",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Two southern right whales from above in Walker Bay",
+    "section": "experiences"
+   },
+   "g4": {
+    "alt": "A couple walking in the shallows on the beach below Birkenhead House",
+    "section": "experiences"
+   },
+   "g5": {
+    "alt": "A couple on the Hermanus cliff path",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "A sundowner table above the sea at Birkenhead House",
+    "section": "dining"
+   },
+   "room-11": {
+    "alt": "A bedroom at Birkenhead House",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "the-silo-hotel": {
+  "describe": {
+   "g4": {
+    "alt": "A suite lounge behind the pillowed-glass windows, looking over the harbour, The Silo Hotel",
+    "section": "rooms"
+   },
+   "g5": {
+    "alt": "A bedroom with pillowed-glass windows over the water, The Silo Hotel",
+    "section": "rooms"
+   },
+   "g2": {
+    "alt": "A lounge hung with contemporary African art, The Silo Hotel",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A dining table by the pillowed-glass window, The Silo Hotel",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "A guest with tea in a suite, The Silo Hotel",
+    "section": "rooms"
+   },
+   "silo-room": {
+    "alt": "A Silo Room with its desk and art, The Silo Hotel",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "hermanus-private-residences": {
+  "describe": {
+   "g1": {
+    "alt": "The cliff path and the sea at sunset, Hermanus",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "A stone house and its courtyard, Hermanus Private Residences",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The living room at Kliphuis, open to the sea",
+    "section": "rooms"
+   },
+   "g3": {
+    "alt": "A bedroom at Poseidon House with a sea view",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "A marble bathroom at Light House",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "beyond-lake-serengeti-under-canvas": {
+  "describe": {
+   "g1": {
+    "alt": "The camp at dusk under an acacia, a lantern walkway in front, Serengeti Under Canvas",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "A hot air balloon over the Serengeti woodland",
+    "section": "experiences"
+   },
+   "g4": {
+    "alt": "A coffee stop beside the vehicle at sunrise, Serengeti Under Canvas",
+    "section": "experiences"
+   },
+   "g5": {
+    "alt": "The boma and the fire at dusk, Serengeti Under Canvas",
+    "section": "dining"
+   },
+   "g2": {
+    "alt": "A tent and its loungers, Serengeti Under Canvas",
+    "section": "exterior"
+   },
+   "tent-patio": {
+    "alt": "A guest on a tent veranda looking out to the plains, Serengeti Under Canvas",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "seseka-thornybush": {
+  "describe": {
+   "g2": {
+    "alt": "The lounge deck above the Monwana riverbed, Saseka Tented Camp",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The lap pool at Saseka Tented Camp",
+    "section": "pool"
+   },
+   "g4": {
+    "alt": "The boma lit by lanterns at dusk, Saseka Tented Camp",
+    "section": "dining"
+   },
+   "g1": {
+    "alt": "A hanging chair on the deck at Saseka Tented Camp",
+    "section": "exterior"
+   },
+   "g6": {
+    "alt": "The open-air lounge at Saseka Tented Camp",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "The bar and dining room at Saseka Tented Camp",
+    "section": "dining"
+   },
+   "639f68bc3_f2c72ca8e_68d598fb8c62cd764b79f24a_1869335c": {
+    "alt": "A tented suite and its plunge pool lit at dusk, Saseka Tented Camp",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "thornybush-reserve": {
+  "describe": {
+   "elephants": {
+    "alt": "An elephant herd at the water with a game drive vehicle beyond, Thornybush",
+    "section": "experiences"
+   },
+   "leopards": {
+    "alt": "Two leopards grooming, Thornybush",
+    "section": "experiences"
+   },
+   "lions": {
+    "alt": "A lioness in the grass, Thornybush",
+    "section": "experiences"
+   },
+   "wild-dogs": {
+    "alt": "Two wild dogs at play, Thornybush",
+    "section": "experiences"
+   },
+   "7222ae51e_d0b6c2b97_682dce9137e43a8c270e294e_Copy_20of_20Thornybush_20Game_20Lodge_20-_20Main_20Area.": {
+    "alt": "The deck and loungers above the riverbed at Thornybush Game Lodge",
+    "section": "exterior"
+   }
+  },
+  "extra": []
  }
 }

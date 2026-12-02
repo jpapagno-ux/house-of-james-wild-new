@@ -12,7 +12,9 @@ import Stamp from "./Stamp";
 // it (Film first, then six frames from the stay's own set: choose one and it becomes the lead), one primary button,
 // the save link, and one line beneath the button: "Founder favorite, Founder vetted or House vetted · {Ledger ID} · Why".
 // The film is the house's own WideFilmLayer, unchanged: muted, looping, the still shown first, and the still kept
-// where a film should not play (reduced motion, Save-Data). Choosing any photograph stops the film.
+// where a film should not play (reduced motion, Save-Data). Choosing any photograph stops the film. While the film
+// leads, "Pause film" holds it on its frame and "Play film" runs it on; the choice is remembered for that viewer, so
+// a traveller who turns films off sees the still on every stay until they press Play film or the Film tile.
 // The photographs turn on their own, one every few seconds, and the strip follows; a Pause button stops them, as
 // does choosing a frame, pointing at the strip or tabbing into it. Reduced motion keeps them still. On a stay with a
 // film the film stays the lead; choose a photograph and press Play to turn through the photographs instead.
@@ -46,11 +48,16 @@ type Props = {
 
 const FILM = -1;
 const EVERY_MS = 6000;
+const FILMS_OFF = "jw-films-off";
 
 export default function JournalHero({ eyebrow, name, place, tagline, frames, film, watch, offer, ledgerId, vetting = "House vetted", entry, credit, cta, save, whyHref, photoCount = 0 }: Props) {
   const [at, setAt] = useState(film ? FILM : 0);
   const reduce = useReducedMotionSafe();
   const [paused, setPaused] = useState(false);
+  // the film's own control, remembered for this viewer only (a convenience; the page works without it)
+  const [filmOff, setFilmOff] = useState(false);
+  useEffect(() => { try { if (window.localStorage.getItem(FILMS_OFF) === "1") setFilmOff(true); } catch { /* no storage: films play */ } }, []);
+  const toggleFilm = () => setFilmOff((x) => { const next = !x; try { window.localStorage.setItem(FILMS_OFF, next ? "1" : "0"); } catch { /* fine */ } return next; });
   const [held, setHeld] = useState(false); // pointing at the strip, or keyboard focus inside it
   const strip = useRef<HTMLUListElement>(null);
   const turning = !reduce && !paused && !held && at !== FILM && frames.length > 1;
@@ -66,7 +73,11 @@ export default function JournalHero({ eyebrow, name, place, tagline, frames, fil
     const left = li.offsetLeft - (ul.clientWidth - li.clientWidth) / 2;
     ul.scrollTo({ left: Math.max(0, left), behavior: reduce ? "auto" : "smooth" });
   }, [at, reduce]);
-  const choose = (i: number) => { setAt(i); setPaused(true); };
+  const choose = (i: number) => {
+    // pressing the Film tile is a request to see it move
+    if (i === FILM && filmOff) { setFilmOff(false); try { window.localStorage.setItem(FILMS_OFF, "0"); } catch { /* fine */ } }
+    setAt(i); setPaused(true);
+  };
   const poster = film?.kind === "mp4" ? film.poster : frames[0]?.url;
   const tiles = (film ? 1 : 0) + frames.length;
   return (
@@ -81,7 +92,7 @@ export default function JournalHero({ eyebrow, name, place, tagline, frames, fil
         <>
           {/* eslint-disable-next-line @next/next/no-img-element -- the film's own poster frame, a Cloudinary still already sized for the hero */}
           {poster && <img src={poster} alt={film.title} className="absolute inset-0 h-full w-full object-cover" fetchPriority="high" />}
-          <WideFilmLayer film={film} />
+          <WideFilmLayer film={film} paused={filmOff} />
         </>
       )}
       <span aria-hidden className="absolute inset-0 hidden md:block bg-[linear-gradient(180deg,rgba(26,24,22,0.55)_0%,rgba(26,24,22,0.12)_32%,rgba(38,20,22,0.25)_58%,rgba(38,20,22,0.9)_100%)]" />
@@ -124,6 +135,12 @@ export default function JournalHero({ eyebrow, name, place, tagline, frames, fil
               <p className="flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-[9.5px] tracking-[0.2em] md:tracking-[0.24em] uppercase text-white/80">
                 <span>{film ? "Film · " : ""}{frames.length} photographs · choose a frame</span>
                 {photoCount > frames.length && <button type="button" onClick={() => openPhotos()} className="inline-flex items-center border border-white/40 px-2 py-1 uppercase tracking-[0.18em] text-white hover:border-white">View all {photoCount}</button>}
+                {!reduce && film && at === FILM && (
+                  <button type="button" onClick={toggleFilm} aria-pressed={filmOff} aria-label={filmOff ? `Play the film: ${film.title}` : `Pause the film: ${film.title}`} className="inline-flex items-center gap-1.5 border border-white/40 px-2 py-1 uppercase tracking-[0.18em] text-white hover:border-white">
+                    <svg aria-hidden viewBox="0 0 12 12" className="h-2.5 w-2.5" fill="currentColor">{filmOff ? <path d="M3 1.5v9l7-4.5z" /> : <path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" />}</svg>
+                    {filmOff ? "Play film" : "Pause film"}
+                  </button>
+                )}
                 {!reduce && frames.length > 1 && at !== FILM && (
                   <button type="button" onClick={() => setPaused((x) => !x)} aria-pressed={paused} className="inline-flex items-center gap-1.5 border border-white/40 px-2 py-1 uppercase tracking-[0.18em] text-white hover:border-white">
                     <svg aria-hidden viewBox="0 0 12 12" className="h-2.5 w-2.5" fill="currentColor">{paused ? <path d="M3 1.5v9l7-4.5z" /> : <path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" />}</svg>

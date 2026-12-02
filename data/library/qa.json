@@ -900,7 +900,6 @@
    "name": "&Beyond Serengeti Under Canvas",
    "country": "Tanzania",
    "missing": [
-    "hero_photo",
     "coordinates"
    ],
    "released": true
@@ -956,9 +955,7 @@
    "slug": "birkenhead-house",
    "name": "Birkenhead House",
    "country": "South Africa",
-   "missing": [
-    "hero_photo"
-   ],
+   "missing": [],
    "released": true
   },
   {
@@ -2450,9 +2447,7 @@
    "slug": "hermanus-private-residences",
    "name": "Hermanus Private Residences",
    "country": "South Africa",
-   "missing": [
-    "hero_photo"
-   ],
+   "missing": [],
    "released": true
   },
   {
@@ -2811,7 +2806,6 @@
    "name": "Jabulani",
    "country": "South Africa",
    "missing": [
-    "hero_photo",
     "stay_copy"
    ],
    "released": true
@@ -3194,7 +3188,6 @@
    "name": "Kruger Shalati",
    "country": "South Africa",
    "missing": [
-    "hero_photo",
     "stay_copy"
    ],
    "released": true
@@ -3555,7 +3548,6 @@
    "name": "Lepogo Lodges",
    "country": "South Africa",
    "missing": [
-    "hero_photo",
     "stay_copy"
    ],
    "released": true
@@ -6074,9 +6066,7 @@
    "slug": "the-silo-hotel",
    "name": "The Silo Hotel",
    "country": "South Africa",
-   "missing": [
-    "hero_photo"
-   ],
+   "missing": [],
    "released": true
   },
   {

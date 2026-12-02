@@ -5,7 +5,7 @@
 const CLD = "https://res.cloudinary.com/jhlnq5h5/video/upload";
 
 export type WideFilm =
-  | { kind: "mp4"; src: string; srcMobile: string; poster: string; title: string; credit: string; hero?: boolean }
+  | { kind: "mp4"; src: string; srcMobile: string; poster: string; title: string; credit: string; hero?: boolean; /** below 720p: the film plays on phones only and the photograph holds the hero on larger screens (James, 2 Dec 2026) */ phoneOnly?: boolean }
   | { kind: "vimeo"; id: string; title: string; credit: string; hero?: boolean };
 
 export const STAY_FILMS: Record<string, WideFilm> = {
@@ -64,6 +64,51 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     srcMobile: `${CLD}/q_auto,vc_auto,w_960/jwco/stays/iguazu/film.mp4`,
     poster: `${CLD}/so_4,q_auto,f_jpg,w_1920/jwco/stays/iguazu/film.jpg`,
     title: "Awasi Iguazú, Argentina",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+  },
+  // Awasi's own lodge films from awasi.com, as the hero on each Awasi page (James, 2 Dec 2026: "use their videos for each
+  // lodge as the hero versus the photo... with credit to them"). Awasi publishes Patagonia and Atacama at 540p only and
+  // Mendoza and Santa Catarina at 720p; higher quality files are on the Awasi ask list.
+  // Awasi Patagonia (94 s, 540p)
+  "awasi-patagonia": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-patagonia/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-patagonia/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-patagonia/film.jpg`,
+    title: "Awasi Patagonia, Chile",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+    phoneOnly: true,
+  },
+  // Awasi Atacama (87 s, 540p)
+  "awasi-atacama": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-atacama/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-atacama/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-atacama/film.jpg`,
+    title: "Awasi Atacama, Chile",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+    phoneOnly: true,
+  },
+  // Awasi Mendoza (80 s, 720p)
+  "awasi-mendoza": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-mendoza/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-mendoza/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-mendoza/film.jpg`,
+    title: "Awasi Mendoza, Argentina",
+    credit: "Film courtesy of Awasi",
+    hero: true,
+  },
+  // Awasi Santa Catarina (87 s, 720p)
+  "awasi-santa-catarina": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/awasi-santa-catarina/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/awasi-santa-catarina/film.mp4`,
+    poster: `${CLD}/so_4,q_auto,f_jpg/jwco/stays/awasi-santa-catarina/film.jpg`,
+    title: "Awasi Santa Catarina, Brazil",
     credit: "Film courtesy of Awasi",
     hero: true,
   },
@@ -133,6 +178,12 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     credit: "Film courtesy of Kokomo Private Island Fiji",
     hero: true,
   },
+  // The brands' own header films from jabulanisafari.com, krugershalati.com, lepogolodges.com and theroyalportfolio.com (James, 2 Dec 2026: "add videos to hero pages if you can").
+  "jabulani": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1280/jwco/stays/jabulani/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/jabulani/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1280/jwco/stays/jabulani/film.jpg`, title: "Jabulani, Kapama Private Game Reserve", credit: "Film courtesy of Jabulani", hero: true },
+  "kruger-shalati": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/kruger-shalati/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/kruger-shalati/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1920/jwco/stays/kruger-shalati/film.jpg`, title: "Kruger Shalati, the Train on the Bridge", credit: "Film courtesy of Kruger Shalati", hero: true },
+  "lepogo-lodges": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/lepogo-lodges/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/lepogo-lodges/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1920/jwco/stays/lepogo-lodges/film.jpg`, title: "Noka Camp, Lepogo Lodges", credit: "Film courtesy of Lepogo Lodges", hero: true },
+  "birkenhead-house": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/birkenhead-house/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/birkenhead-house/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1920/jwco/stays/birkenhead-house/film.jpg`, title: "Birkenhead House, Hermanus", credit: "Film courtesy of The Royal Portfolio", hero: true },
+  "the-silo-hotel": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1360/jwco/stays/the-silo-hotel/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/the-silo-hotel/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1360/jwco/stays/the-silo-hotel/film.jpg`, title: "The Silo Hotel, Cape Town", credit: "Film courtesy of The Royal Portfolio", hero: true },
 };
 
 /** Back-compat for the in-page film band (components/stay/AmbientFilm). */

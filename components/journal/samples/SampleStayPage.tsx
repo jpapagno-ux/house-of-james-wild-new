@@ -111,9 +111,11 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
   const ef = efEdition(s.ledgerId);
   return (
     <section id="journal-hero" aria-label={s.name} className="jw-onphoto relative isolate h-[100svh] min-h-[600px] overflow-hidden bg-ink-deep text-white">
-      {film
+      {/* a film below 720p plays on phones only: the photograph holds the hero on larger screens, and no film is fetched there */}
+      {film && !film.phoneOnly
         ? <video className="absolute inset-0 h-full w-full object-cover" autoPlay muted loop playsInline poster={film.poster} aria-label={film.title}><source src={film.srcMobile} media="(max-width: 767px)" /><source src={film.src} /></video>
         : <Image src={hero.url} alt={hero.alt} fill priority sizes="100vw" className="object-cover" />}
+      {film?.phoneOnly && <video className="absolute inset-0 h-full w-full object-cover md:hidden" autoPlay muted loop playsInline poster={film.poster} aria-label={film.title}><source src={film.srcMobile} media="(max-width: 767px)" /></video>}
       <span aria-hidden className="absolute inset-0" style={{ background: SCRIM }} />
       <div className={`${WRAP} relative flex h-full flex-col justify-end pb-28 md:pb-20`}>
         <p className={`${T.label} text-white/85`}>{ef ? `The Exceptional Few · ${collectionNo(ef.collectionNumber)}${s.country ? ` · ${s.country}` : ""}` : eyebrow ?? `Volume I · Stays${s.country ? ` · ${s.country}` : ""}`}</p>
@@ -121,7 +123,7 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
         {(ef?.heroLine ?? s.tagline) && <p className={`${T.lead} mt-4 max-w-2xl text-white/90`}>{ef?.heroLine ?? s.tagline}</p>}
         <div className="mt-8 flex flex-wrap items-center gap-5">
           <a href="#reserve" className="ledger-btn ledger-btn--house">Check your dates</a>
-          {film && <p className={`${T.label} text-white/70`}>{film.credit}</p>}
+          {film && <p className={`${T.label} text-white/70${film.phoneOnly ? " md:hidden" : ""}`}>{film.credit}</p>}
         </div>
       </div>
       {ef && <div aria-hidden className="pointer-events-none absolute right-4 top-24 md:top-auto md:right-10 md:bottom-20"><span className="block md:hidden"><EFStamp no={ef.collectionNumber} size={150} rotate={-6} seed={ef.collectionNumber * 7 + 3} onPhoto /></span><span className="hidden md:block"><EFStamp no={ef.collectionNumber} size={230} rotate={-6} seed={ef.collectionNumber * 7 + 3} onPhoto /></span></div>}
@@ -145,10 +147,10 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
     ...(ef ? ef.signals.map((g) => ({ icon: "frond" as FieldIconName, label: SIGNAL_LABEL[g.key], value: g.line, wide: true })) : []),
     ...(v.suited.length && !ef ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
     ...(s.bestMonths ? [{ icon: "sun" as FieldIconName, label: "Best months", value: s.bestMonths }] : []),
-    ...(stays ? [{ icon: "porthole" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "porthole" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
+    ...(stays ? [{ icon: "tree-ring" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "tree-ring" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
     ...(stays ? (stays.from ? [{ icon: "key" as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "key" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
-    ...(s.airport ? [{ icon: "signal-flag" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
-    ...(pwName ? [{ icon: "wave" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
+    ...(s.airport ? [{ icon: "signpost" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
+    ...(pwName ? [{ icon: "compass" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
   ];
   const cut = (ef?.whyItMadeTheCut ?? []).map((x) => { const m = /^([^.]{2,24})\.\s+(.*)$/.exec(x); return m ? { title: m[1], body: m[2] } : { title: "", body: x }; });
   // split only where a sentence ends before a space, so a decimal ("6.5 miles") never breaks the opening line

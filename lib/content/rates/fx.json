@@ -1,9 +1,9 @@
 {
   "base": "USD",
-  "date": "2026-11-01",
-  "source": "European Central Bank reference rate (2026-10-30)",
+  "date": "2026-12-02",
+  "source": "European Central Bank reference rate (2026-12-01)",
   "rates": {
-    "ZAR": 16.69,
-    "EUR": 0.8951
+    "ZAR": 17.34,
+    "EUR": 0.9168
   }
 }

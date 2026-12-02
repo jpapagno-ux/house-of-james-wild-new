@@ -11996,7 +11996,7 @@
       {
         "title": "Twice daily game drives",
         "line": null,
-        "photo": null
+        "photo": "card-twice-daily-game-drives"
       },
       {
         "title": "Guided bush walks",
@@ -12006,7 +12006,7 @@
       {
         "title": "Wine tastings",
         "line": null,
-        "photo": null
+        "photo": "card-wine-tastings"
       },
       {
         "title": "Birding safaris",
@@ -12016,7 +12016,7 @@
       {
         "title": "Spa and wellness",
         "line": null,
-        "photo": null
+        "photo": "card-spa-and-wellness"
       },
       {
         "title": "Kids activities",
@@ -12026,7 +12026,7 @@
       {
         "title": "Private bush dinners",
         "line": null,
-        "photo": null
+        "photo": "card-private-bush-dinners"
       },
       {
         "title": "Photography",
@@ -12038,7 +12038,7 @@
       {
         "title": "Bold stone and glass architecture",
         "line": null,
-        "photo": null
+        "photo": "card-bold-stone-and-glass-architecture"
       },
       {
         "title": "Private plunge pools",
@@ -12063,22 +12063,22 @@
       {
         "title": "Private game drives with your own guide and tracker",
         "line": null,
-        "photo": null
+        "photo": "card-private-game-drives-with-your-own-guide"
       },
       {
         "title": "Bush walks",
         "line": null,
-        "photo": null
+        "photo": "card-bush-walks"
       },
       {
         "title": "Family safaris",
         "line": null,
-        "photo": null
+        "photo": "card-family-safaris"
       },
       {
         "title": "Tennis and fitness",
         "line": null,
-        "photo": null
+        "photo": "card-tennis-and-fitness"
       },
       {
         "title": "Swimming",
@@ -12093,12 +12093,12 @@
       {
         "title": "Wellness and spa treatments",
         "line": null,
-        "photo": null
+        "photo": "card-wellness-and-spa-treatments"
       },
       {
         "title": "Kids activities",
         "line": null,
-        "photo": null
+        "photo": "card-kids-activities"
       }
     ],
     "features": [
@@ -12252,22 +12252,22 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null
+        "photo": "card-game-drives"
       },
       {
         "title": "Guided bush walks",
         "line": null,
-        "photo": null
+        "photo": "card-guided-bush-walks"
       },
       {
         "title": "Migration viewing",
         "line": null,
-        "photo": null
+        "photo": "card-migration-viewing"
       },
       {
         "title": "Birding safaris",
         "line": null,
-        "photo": null
+        "photo": "card-birding-safaris"
       },
       {
         "title": "Spa and wellness",
@@ -12282,12 +12282,12 @@
       {
         "title": "Poolside wildlife watching",
         "line": null,
-        "photo": null
+        "photo": "card-poolside-wildlife-watching"
       },
       {
         "title": "Kids’ activities",
         "line": null,
-        "photo": null
+        "photo": "card-kids-activities"
       },
       {
         "title": "Hot air balloon safaris",
@@ -12297,7 +12297,7 @@
       {
         "title": "Community visits",
         "line": null,
-        "photo": null
+        "photo": "card-community-visits"
       }
     ],
     "features": []
@@ -12307,7 +12307,7 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null
+        "photo": "card-game-drives"
       },
       {
         "title": "Great Migration viewing",
@@ -12322,7 +12322,7 @@
       {
         "title": "Hot air balloon safaris",
         "line": null,
-        "photo": null
+        "photo": "card-hot-air-balloon-safaris"
       },
       {
         "title": "Wine tastings",
@@ -12347,19 +12347,19 @@
       {
         "title": "Private dining",
         "line": null,
-        "photo": null
+        "photo": "card-private-dining"
       }
     ],
     "features": [
       {
         "title": "Infinity pool overlooking the Serengeti plains",
         "line": null,
-        "photo": null
+        "photo": "card-infinity-pool-overlooking-the-serengeti"
       },
       {
         "title": "Contemporary architecture and décor",
         "line": null,
-        "photo": null
+        "photo": "card-contemporary-architecture-and-d-cor"
       },
       {
         "title": "Exclusive-use villa on Sasakwa Hill",
@@ -12384,7 +12384,7 @@
       {
         "title": "Guided bush walks",
         "line": null,
-        "photo": null
+        "photo": "card-guided-bush-walks"
       },
       {
         "title": "Wine tastings",
@@ -12394,7 +12394,7 @@
       {
         "title": "Birding",
         "line": null,
-        "photo": null
+        "photo": "card-birding"
       },
       {
         "title": "Bush dinners",
@@ -12409,7 +12409,7 @@
       {
         "title": "Wellness and spa treatments",
         "line": null,
-        "photo": null
+        "photo": "card-wellness-and-spa-treatments"
       },
       {
         "title": "Kids activities",
@@ -12421,7 +12421,7 @@
       {
         "title": "Award-winning glass and wood design",
         "line": null,
-        "photo": null
+        "photo": "card-award-winning-glass-and-wood-design"
       },
       {
         "title": "River views from every suite",
@@ -12431,7 +12431,7 @@
       {
         "title": "Private plunge pools",
         "line": null,
-        "photo": null
+        "photo": "card-private-plunge-pools"
       },
       {
         "title": "Gourmet dining and interactive kitchen",
@@ -12446,17 +12446,17 @@
       {
         "title": "Private game drives with your own guide and tracker",
         "line": null,
-        "photo": null
+        "photo": "card-private-game-drives-with-your-own-guide"
       },
       {
         "title": "Bush walks",
         "line": null,
-        "photo": null
+        "photo": "card-bush-walks"
       },
       {
         "title": "Wine tastings",
         "line": null,
-        "photo": null
+        "photo": "card-wine-tastings"
       },
       {
         "title": "Birding",
@@ -12466,7 +12466,7 @@
       {
         "title": "Wellness and spa treatments",
         "line": null,
-        "photo": null
+        "photo": "card-wellness-and-spa-treatments"
       },
       {
         "title": "Interactive kitchen and dining",
@@ -12498,12 +12498,12 @@
       {
         "title": "Dedicated chef, butler, and team",
         "line": null,
-        "photo": null
+        "photo": "card-dedicated-chef-butler-and-team"
       },
       {
         "title": "Contemporary glass and wood design",
         "line": null,
-        "photo": null
+        "photo": "card-contemporary-glass-and-wood-design"
       }
     ],
     "also": "Also at the stay: Flexible schedules and custom safaris; Family and group friendly."
@@ -12563,12 +12563,12 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null
+        "photo": "card-game-drives"
       },
       {
         "title": "Witness the Great Migration crossings",
         "line": null,
-        "photo": null
+        "photo": "card-witness-the-great-migration-crossings"
       },
       {
         "title": "Bird-watching",
@@ -12578,7 +12578,7 @@
       {
         "title": "Hot air balloon safaris",
         "line": null,
-        "photo": null
+        "photo": "card-hot-air-balloon-safaris"
       },
       {
         "title": "Wine experiences",
@@ -12595,7 +12595,7 @@
       {
         "title": "Riverfront tents with private decks",
         "line": null,
-        "photo": null
+        "photo": "card-riverfront-tents-with-private-decks"
       },
       {
         "title": "Eco-friendly solar power",
@@ -12620,12 +12620,12 @@
       {
         "title": "Private game drives with your own guide",
         "line": null,
-        "photo": null
+        "photo": "card-private-game-drives-with-your-own-guide"
       },
       {
         "title": "Migration viewing",
         "line": null,
-        "photo": null
+        "photo": "card-migration-viewing"
       },
       {
         "title": "Bush walks",
@@ -12635,17 +12635,17 @@
       {
         "title": "Wine tastings",
         "line": null,
-        "photo": null
+        "photo": "card-wine-tastings"
       },
       {
         "title": "Spa and wellness",
         "line": null,
-        "photo": null
+        "photo": "card-spa-and-wellness"
       },
       {
         "title": "Poolside relaxation",
         "line": null,
-        "photo": null
+        "photo": "card-poolside-relaxation"
       },
       {
         "title": "Kids activities",
@@ -12665,7 +12665,7 @@
       {
         "title": "Twice-daily game drives",
         "line": null,
-        "photo": null
+        "photo": "card-twice-daily-game-drives"
       },
       {
         "title": "Guided bush walks",
@@ -12675,12 +12675,12 @@
       {
         "title": "Sundowner cruises on Malilangwe Dam",
         "line": null,
-        "photo": null
+        "photo": "card-sundowner-cruises-on-malilangwe-dam"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null
+        "photo": "card-birding"
       },
       {
         "title": "Rock art site visits",
@@ -12720,22 +12720,22 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null
+        "photo": "card-game-drives"
       },
       {
         "title": "Guided bush walks",
         "line": null,
-        "photo": null
+        "photo": "card-guided-bush-walks"
       },
       {
         "title": "Migration viewing",
         "line": null,
-        "photo": null
+        "photo": "card-migration-viewing"
       },
       {
         "title": "Spa and wellness",
         "line": null,
-        "photo": null
+        "photo": "card-spa-and-wellness"
       },
       {
         "title": "Yoga",
@@ -12760,7 +12760,7 @@
       {
         "title": "Hot air balloon safaris",
         "line": null,
-        "photo": null
+        "photo": "card-hot-air-balloon-safaris"
       }
     ],
     "features": []
@@ -12770,12 +12770,12 @@
       {
         "title": "Private game drives",
         "line": null,
-        "photo": null
+        "photo": "card-private-game-drives"
       },
       {
         "title": "Bush walks",
         "line": null,
-        "photo": null
+        "photo": "card-bush-walks"
       },
       {
         "title": "Great Migration viewing",
@@ -12785,17 +12785,17 @@
       {
         "title": "Tennis and fitness",
         "line": null,
-        "photo": null
+        "photo": "card-tennis-and-fitness"
       },
       {
         "title": "Wine tastings",
         "line": null,
-        "photo": null
+        "photo": "card-wine-tastings"
       },
       {
         "title": "Spa and wellness",
         "line": null,
-        "photo": null
+        "photo": "card-spa-and-wellness"
       },
       {
         "title": "Birding",
@@ -12810,7 +12810,7 @@
       {
         "title": "Hot air balloon safaris",
         "line": null,
-        "photo": null
+        "photo": "card-hot-air-balloon-safaris"
       }
     ],
     "features": []
@@ -12882,17 +12882,17 @@
       {
         "title": "Morning and evening game drives",
         "line": null,
-        "photo": null
+        "photo": "card-morning-and-evening-game-drives"
       },
       {
         "title": "Guided bush walks",
         "line": null,
-        "photo": null
+        "photo": "card-guided-bush-walks"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null
+        "photo": "card-birding"
       },
       {
         "title": "Photography safaris",
@@ -12902,7 +12902,7 @@
       {
         "title": "Wine tastings",
         "line": null,
-        "photo": null
+        "photo": "card-wine-tastings"
       },
       {
         "title": "Stargazing",
@@ -12912,24 +12912,24 @@
       {
         "title": "Spa and wellness",
         "line": null,
-        "photo": null
+        "photo": "card-spa-and-wellness"
       }
     ],
     "features": [
       {
         "title": "Cutting edge contemporary design",
         "line": null,
-        "photo": null
+        "photo": "card-cutting-edge-contemporary-design"
       },
       {
         "title": "All suites on the Sweni River",
         "line": null,
-        "photo": null
+        "photo": "card-all-suites-on-the-sweni-river"
       },
       {
         "title": "Gourmet dining and private wine studio",
         "line": null,
-        "photo": null
+        "photo": "card-gourmet-dining-and-private-wine-studio"
       },
       {
         "title": "Plunge pool and spa",

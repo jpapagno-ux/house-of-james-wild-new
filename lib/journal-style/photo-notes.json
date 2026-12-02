@@ -11163,7 +11163,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-twice-daily-game-drives",
+    "alt": "A Singita game vehicle on a track at golden hour",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-wine-tastings",
+    "alt": "A glass of red wine held up in the Singita wine cellar",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-spa-and-wellness",
+    "alt": "A spa foot ritual on the sand by the river at Singita Boulders",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-private-bush-dinners",
+    "alt": "A bush picnic of fruit, cheese and tarts on striped cushions",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-bold-stone-and-glass-architecture",
+    "alt": "A Singita Boulders suite of stone and thatch among the trees",
+    "section": "exterior"
+   }
+  ]
  },
  "singita-castleton": {
   "describe": {
@@ -11200,7 +11226,38 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "A white rhino grazing beside a Singita game vehicle at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-bush-walks",
+    "alt": "A young guest learning to track with a Singita guide in the grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-family-safaris",
+    "alt": "A family watching elephants at the river below Singita Castleton",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-tennis-and-fitness",
+    "alt": "The grass tennis court at Singita Castleton under old trees",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-wellness-and-spa-treatments",
+    "alt": "A treatment bed in the spa room at Singita Castleton, the bush through the windows",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-kids-activities",
+    "alt": "Children making pizzas with a Singita chef in the farmhouse kitchen",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-ebony": {
   "describe": {
@@ -11323,7 +11380,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-guided-bush-walks",
+    "alt": "A young guest and a Singita guide reading tracks in the long grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-birding",
+    "alt": "A collared sunbird on an aloe flower",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-wellness-and-spa-treatments",
+    "alt": "Morning stretch on a fallen tree in the Kruger bush at sunrise",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-award-winning-glass-and-wood-design",
+    "alt": "A Lebombo suite of glass and wood, its deck open to the N'wanetsi River",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-private-plunge-pools",
+    "alt": "A private deck and plunge pool above the Lebombo bush",
+    "section": "pool"
+   }
+  ]
  },
  "singita-lebombo-villa": {
   "describe": {
@@ -11352,7 +11435,38 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "A Singita guide at the wheel of a game vehicle at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-bush-walks",
+    "alt": "Guests on a guided bush walk through golden dust",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-wine-tastings",
+    "alt": "The Singita sommelier with a glass of red wine in the cellar",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-wellness-and-spa-treatments",
+    "alt": "Yoga on a deck above the bush at Singita Lebombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-dedicated-chef-butler-and-team",
+    "alt": "A Singita chef at the open kitchen of Lebombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-contemporary-glass-and-wood-design",
+    "alt": "The glass and timber suites of Singita Lebombo in the tree canopy",
+    "section": "exterior"
+   }
+  ]
  },
  "singita-sweni": {
   "describe": {
@@ -11397,7 +11511,48 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-morning-and-evening-game-drives",
+    "alt": "A Singita game vehicle under a leadwood tree at sunrise in the Kruger",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-guided-bush-walks",
+    "alt": "Guests on a guided bush walk through golden dust",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-birding",
+    "alt": "A sunbird on aloe flowers",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-wine-tastings",
+    "alt": "The Singita sommelier with a glass of red wine in the cellar",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-spa-and-wellness",
+    "alt": "A massage on a deck in the riverine trees at Singita Sweni",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-cutting-edge-contemporary-design",
+    "alt": "The lounge at Singita Sweni, glass walls and soft furnishings among the trees",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-all-suites-on-the-sweni-river",
+    "alt": "A Sweni suite of glass and steel above the Sweni River",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-gourmet-dining-and-private-wine-studio",
+    "alt": "A plated lunch and white wine at Singita Sweni",
+    "section": "dining"
+   }
+  ]
  },
  "skybeds-khwai": {
   "describe": {
@@ -13431,7 +13586,43 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-guided-bush-walks",
+    "alt": "A Singita guide showing a guest a plant on a bush walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-migration-viewing",
+    "alt": "Wildebeest scrambling up a dusty riverbank in the Great Migration",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-birding-safaris",
+    "alt": "A guide scanning the Grumeti plains with binoculars beside the game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-poolside-wildlife-watching",
+    "alt": "A guest at the edge of the infinity pool above a waterhole at Faru Faru",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-kids-activities",
+    "alt": "A young guest grinning from a Singita game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-community-visits",
+    "alt": "Dancers in beadwork and feathers on a community visit",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-kilima": {
   "describe": {
@@ -13480,7 +13671,33 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-game-drives",
+    "alt": "A lioness resting beside a Singita game vehicle on the Serengeti grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over the green hills of the Grumeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-private-dining",
+    "alt": "A plated dish of roasted beetroot on whipped cheese at Singita Kilima",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-infinity-pool-overlooking-the-serengeti",
+    "alt": "Day bed cushions beside the infinity pool, the Serengeti plains beyond",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-contemporary-architecture-and-d-cor",
+    "alt": "The stone and wood lounge at Singita Kilima",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-mara-river": {
   "describe": {
@@ -13529,7 +13746,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-witness-the-great-migration-crossings",
+    "alt": "Wildebeest crossing a river in the Great Migration",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over the Serengeti woodland",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-riverfront-tents-with-private-decks",
+    "alt": "A tent deck with a plunge pool over the Mara River",
+    "section": "pool"
+   }
+  ]
  },
  "singita-milele": {
   "describe": {
@@ -13570,7 +13808,33 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-milele/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "A Singita game vehicle on the Serengeti grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-migration-viewing",
+    "alt": "Wildebeest of the Great Migration passing a Singita game vehicle under an acacia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-wine-tastings",
+    "alt": "Two guests with wine on the Milele deck above the plains",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-spa-and-wellness",
+    "alt": "A sound bath with a singing bowl on the deck at Milele",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-poolside-relaxation",
+    "alt": "The plunge pool and sun loungers on the Milele terrace above the plains",
+    "section": "pool"
+   }
+  ]
  },
  "singita-sabora": {
   "describe": {
@@ -13603,7 +13867,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-guided-bush-walks",
+    "alt": "A Singita guide with guests on a walk on the Grumeti plains",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-migration-viewing",
+    "alt": "The Great Migration seen from the air, a river of wildebeest across the grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-spa-and-wellness",
+    "alt": "A massage with warm wooden tools in the Singita spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over the Serengeti woodland",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-sasakwa": {
   "describe": {
@@ -13644,7 +13934,38 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-private-game-drives",
+    "alt": "A Singita game vehicle under an acacia at a Serengeti sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-bush-walks",
+    "alt": "A Singita guide showing guests a seed head on a bush walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-tennis-and-fitness",
+    "alt": "The clay tennis court at Sasakwa under old trees, the plains beyond",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-wine-tastings",
+    "alt": "Wine poured at a table set for lunch at Singita Sasakwa",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-spa-and-wellness",
+    "alt": "A therapist preparing a treatment in the Sasakwa spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/expect/card-hot-air-balloon-safaris",
+    "alt": "A hot air balloon over a wooded Grumeti hill",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-serengeti-house": {
   "describe": {
@@ -14680,7 +15001,23 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-pamushana/expect/card-twice-daily-game-drives",
+    "alt": "A Singita game vehicle beside a baobab at sunrise in the Malilangwe",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/expect/card-sundowner-cruises-on-malilangwe-dam",
+    "alt": "A pontoon boat on Malilangwe Dam below the sandstone cliffs",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/expect/card-birding",
+    "alt": "A woodland kingfisher in the fig trees at Malilangwe",
+    "section": "experiences"
+   }
+  ]
  },
  "six-senses-zil-pasyon": {
   "describe": {

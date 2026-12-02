@@ -40,7 +40,7 @@ export default function HeroFilm({ film }: { film: Film }) {
       </video>
       {off !== null && (
         <button type="button" onClick={toggle} aria-pressed={off} aria-label={off ? `Play the film: ${film.title}` : `Pause the film: ${film.title}`}
-          className={`absolute bottom-24 right-5 md:bottom-6 md:right-10 z-10 inline-flex items-center gap-1.5 border border-white/50 bg-[rgba(26,24,22,0.35)] px-2.5 py-1.5 font-mono text-[9.5px] uppercase tracking-[0.18em] text-white hover:border-white${phone}`}>
+          className={`absolute bottom-10 right-5 md:bottom-6 md:right-10 z-10 inline-flex items-center gap-1.5 border border-white/50 bg-[rgba(26,24,22,0.35)] px-2.5 py-1.5 font-mono text-[9.5px] uppercase tracking-[0.18em] text-white hover:border-white${phone}`}>
           <svg aria-hidden viewBox="0 0 12 12" className="h-2.5 w-2.5" fill="currentColor">{off ? <path d="M3 1.5v9l7-4.5z" /> : <path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" />}</svg>
           {off ? "Play film" : "Pause film"}
         </button>

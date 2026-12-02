@@ -11066,5 +11066,1456 @@
     "plungePool": false
    }
   ]
+ },
+ "stanley-livingstone-lodge": {
+  "rooms": [
+   {
+    "name": "Reserve View Suite",
+    "sleeps": null,
+    "facts": [
+     "70 sq m",
+     "Private entrance"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Garden View Suite",
+    "sleeps": null,
+    "facts": [
+     "70 sq m",
+     "Private entrance"
+    ],
+    "lede": "Two suites interconnect for families.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "babylonstoren": {
+  "rooms": [
+   {
+    "name": "Suites",
+    "sleeps": null,
+    "facts": [
+     "Private patio",
+     "Garden or vineyard views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Garden Cottages",
+    "sleeps": null,
+    "facts": [
+     "Private patio",
+     "Garden or vineyard views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Houses",
+    "sleeps": null,
+    "facts": [
+     "Private patio",
+     "Garden or vineyard views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "bumi-hills-safari-lodge": {
+  "rooms": [
+   {
+    "name": "Lake-View Suite",
+    "sleeps": null,
+    "facts": [
+     "Air conditioning",
+     "Freestanding bath",
+     "Indoor and outdoor showers",
+     "Private viewing deck"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Baobab Villa",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Own butler, guide and safari vehicle"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "camp-hwange-muddy-teak": {
+  "rooms": [
+   {
+    "name": "Camp Hwange Room",
+    "sleeps": null,
+    "facts": [
+     "Eight rooms",
+     "Canvas walls under thatch",
+     "Faces the waterhole"
+    ],
+    "lede": "One is a two-roomed family room with independent bathrooms.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Muddy Teak Tent",
+    "sleeps": null,
+    "facts": [
+     "Four large tents",
+     "Private use only"
+    ],
+    "lede": "With your own guide, vehicle and pool.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "chamilandu-lodge": {
+  "rooms": [
+   {
+    "name": "Treehouse Chalet",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "Four-poster bed",
+     "Open-air shower",
+     "Large veranda"
+    ],
+    "lede": "Thatched and raised on stilts above the Luangwa River, with views of the river and the Chindeni Hills.",
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/fe14999b7_0549cebb3_682e71f13b0889bbaaac4037_Chamilandu-Bushcamp_2019_Chanalandu-2016-06-35.webp"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "chem-chem": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "Private verandah",
+     "Reading nook",
+     "Indoor and outdoor showers"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Unit",
+    "sleeps": null,
+    "facts": [
+     "One in camp"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "chiawa-safaris": {
+  "rooms": [
+   {
+    "name": "Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "Eight tents",
+     "About 100 sq m",
+     "Bench wallow plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Safari Suite",
+    "sleeps": null,
+    "facts": [
+     "Almost 220 sq m",
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Safari Sleepout",
+    "sleeps": null,
+    "facts": [
+     "Open-air star bed on the Zambezi"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "chindeni-lodge": {
+  "rooms": [
+   {
+    "name": "Meru-Style Tent",
+    "sleeps": null,
+    "facts": [
+     "Four-poster bed",
+     "Private plunge pool",
+     "Indoor and outdoor showers",
+     "Veranda over the lagoon"
+    ],
+    "lede": "Four elevated tents beneath ebony trees, one of them a family suite.",
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "chisa-busanga-camp": {
+  "rooms": [
+   {
+    "name": "Nest",
+    "sleeps": null,
+    "facts": [
+     "Four Nests",
+     "Window above the bed for stargazing"
+    ],
+    "lede": "Inspired by weaver bird nests. The whole camp can be booked privately.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "dulini-daunara-lodge": {
+  "rooms": [
+   {
+    "name": "Luxury Tented Suite",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "Air conditioned"
+    ],
+    "lede": "Three in camp.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Tented Suite",
+    "sleeps": 4,
+    "facts": [
+     "Sleeps 4",
+     "Two bedrooms",
+     "Two bathrooms",
+     "Air conditioned"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "dulini-moya-lodge": {
+  "rooms": [
+   {
+    "name": "Luxury Garden Suite",
+    "sleeps": null,
+    "facts": [
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "River-Facing Suite",
+    "sleeps": null,
+    "facts": [
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "dulini-river-lodge": {
+  "rooms": [
+   {
+    "name": "Luxury River Suite",
+    "sleeps": null,
+    "facts": [
+     "River facing",
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "elephann-pan-khwai": {
+  "rooms": [
+   {
+    "name": "Canvas Tent",
+    "sleeps": null,
+    "facts": [
+     "En suite bathroom",
+     "Private deck over the pan"
+    ],
+    "lede": "Eight tents, including one family tent.",
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/d861d107e_18faed861_69b7f24362fdc3eb676ce965_Gallery-1100x733-room.webp"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "elsas-kopje": {
+  "rooms": [
+   {
+    "name": "Cottage Suite",
+    "sleeps": null,
+    "facts": [
+     "Open fronted"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Honeymoon Suite",
+    "sleeps": null,
+    "facts": [
+     "Views",
+     "Outdoor bath"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Panoramic views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Private House",
+    "sleeps": null,
+    "facts": [
+     "Infinity pool",
+     "Garden",
+     "Exclusive use"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "entamanu-lodge": {
+  "rooms": [
+   {
+    "name": "Cottage",
+    "sleeps": null,
+    "facts": [
+     "En-suite bathroom",
+     "Private veranda over the Crater"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Private veranda over the Crater"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "entamanu-private-lodge": {
+  "rooms": [
+   {
+    "name": "Family Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two in camp",
+     "Private veranda over the Crater"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Standard Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two in camp",
+     "Private veranda over the Crater"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "entara-esirai-camp": {
+  "rooms": [
+   {
+    "name": "Mobile Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "Eight tents",
+     "En suite"
+    ],
+    "lede": "A triple is available for children.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "etosha-mountain-lodge": {
+  "rooms": [
+   {
+    "name": "Chalet",
+    "sleeps": null,
+    "facts": [
+     "Eight twin or double",
+     "Air conditioned",
+     "Indoor shower and bathtub",
+     "180-degree views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Chalet",
+    "sleeps": null,
+    "facts": [
+     "Air conditioned",
+     "Private plunge pool on the veranda"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "gibbs-farm": {
+  "rooms": [
+   {
+    "name": "Farm Cottage",
+    "sleeps": null,
+    "facts": [
+     "One bedroom",
+     "Outdoor shower"
+    ],
+    "lede": "Seventeen cottages among the organic gardens and coffee fields.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Farm House",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "En-suite bedrooms"
+    ],
+    "lede": "Bustani and Deutsches.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "giraffe-manor": {
+  "rooms": [
+   {
+    "name": "Rooms and Suites",
+    "sleeps": null,
+    "facts": [
+     "Twelve in the manor",
+     "Individually styled",
+     "Garden or forest views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "gomoti-plains-camp": {
+  "rooms": [
+   {
+    "name": "Classic Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "En suite bathroom",
+     "Private deck",
+     "Floodplain views"
+    ],
+    "lede": "Ten tents, including two family tents.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "gorongosa-safaris": {
+  "rooms": [
+   {
+    "name": "Luxury Safari Tents",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Bush Camp Suites",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Private Wilderness Camps",
+    "sleeps": null,
+    "facts": [],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "gwe-gwe-beach-lodge": {
+  "rooms": [
+   {
+    "name": "Suite",
+    "sleeps": null,
+    "facts": [
+     "Private deck",
+     "Sea view",
+     "Direct beach access"
+    ],
+    "lede": "Fifteen suites on the dune.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "ila-safari-lodge": {
+  "rooms": [
+   {
+    "name": "Riverside Tent",
+    "sleeps": null,
+    "facts": [
+     "Ten tents",
+     "Open to the Kafue River"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/safaris/zambia/ila-safari-lodge/hero"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Family Suite",
+    "sleeps": null,
+    "facts": [
+     "Two in camp",
+     "Larger"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "jacks-camp": {
+  "rooms": [
+   {
+    "name": "Tent",
+    "sleeps": null,
+    "facts": [
+     "Nine tents",
+     "Private plunge pool",
+     "Persian rugs",
+     "Salt pan views"
+    ],
+    "lede": "Bedouin-style, with vintage décor.",
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "jacks-private-camp": {
+  "rooms": [
+   {
+    "name": "Tent",
+    "sleeps": null,
+    "facts": [
+     "Three tents",
+     "Private veranda",
+     "Persian rugs",
+     "Salt pan views"
+    ],
+    "lede": "Vintage style, in an exclusive-use camp.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "khwai-leadwood-camp": {
+  "rooms": [
+   {
+    "name": "Luxury Tent",
+    "sleeps": null,
+    "facts": [
+     "Private deck",
+     "En suite bathroom",
+     "River views"
+    ],
+    "lede": "Seven tents, including family units.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "khwai-lediba": {
+  "rooms": [
+   {
+    "name": "Canvas Tent",
+    "sleeps": null,
+    "facts": [
+     "En suite bathroom",
+     "Private deck",
+     "River or lagoon views"
+    ],
+    "lede": "Seven tents, including two family tents.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "kichakani-camp": {
+  "rooms": [
+   {
+    "name": "Mobile Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "Ten tents",
+     "En suite bathroom",
+     "Private veranda"
+    ],
+    "lede": "Classic campaign-style décor.",
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/1e8dc299e_a06590a83_692ec00720e7d258c3d20e14_kichakani-camp.webp"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "lekkerwater-dehoop": {
+  "rooms": [
+   {
+    "name": "Oceanfront Suite",
+    "sleeps": null,
+    "facts": [
+     "Seven suites",
+     "Panoramic sea views",
+     "Private deck"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "linyanti-ebony-camp": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "King-size bed",
+     "Indoor and outdoor showers",
+     "Writing desk"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Unit",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Own lounge",
+     "Private viewing deck",
+     "Freestanding bath"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "lolebezi-lodge": {
+  "rooms": [
+   {
+    "name": "Luxury Suite",
+    "sleeps": null,
+    "facts": [
+     "Four suites",
+     "Private plunge pool",
+     "Air conditioning",
+     "Zambezi River views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Luxury Family Suite",
+    "sleeps": null,
+    "facts": [
+     "Adjoining walkway",
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Luxury Villa",
+    "sleeps": null,
+    "facts": [
+     "Exclusive use",
+     "Private lounge, sala and deck",
+     "Private vehicle and guide"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "matetsi-victoria-falls": {
+  "rooms": [
+   {
+    "name": "River Suite",
+    "sleeps": null,
+    "facts": [
+     "Sixteen suites",
+     "Private plunge pool",
+     "Indoor and outdoor rain showers",
+     "Deck over the Zambezi"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "River Family Suite",
+    "sleeps": null,
+    "facts": [
+     "Two in camp",
+     "Private plunge pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "River House",
+    "sleeps": null,
+    "facts": [
+     "Four bedrooms",
+     "Exclusive use"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "meno-a-kwena-camp": {
+  "rooms": [
+   {
+    "name": "Classic Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "En suite bathroom",
+     "Private veranda over the Boteti River"
+    ],
+    "lede": "Ten tents, including family and honeymoon options.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "mfuwe-lodge": {
+  "rooms": [
+   {
+    "name": "Room",
+    "sleeps": null,
+    "facts": [
+     "Thirteen rooms",
+     "Air conditioned",
+     "Private veranda"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Room",
+    "sleeps": null,
+    "facts": [
+     "Three in the lodge",
+     "Air conditioned"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suite",
+    "sleeps": null,
+    "facts": [
+     "Two in the lodge",
+     "Air conditioned"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "north-island-okavango": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "Eight suites",
+     "Outdoor shower",
+     "Private deck",
+     "Water or bush views"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "nyungwe-tea-forest-resort": {
+  "rooms": [
+   {
+    "name": "Canopy Villa",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Wood-burning stove",
+     "Forest balcony"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Canopy Treehouse",
+    "sleeps": null,
+    "facts": [
+     "Deep soaking tub"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "asilia-olivers-camp": {
+  "rooms": [
+   {
+    "name": "Tent",
+    "sleeps": null,
+    "facts": [
+     "En suite bathroom",
+     "Indoor and outdoor showers",
+     "Private deck"
+    ],
+    "lede": "Fifteen tents in two wings, including two family tents and a honeymoon tent.",
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/3e71cc5eb_b501b94cc_694a588aacb51a0205be498e_Asilia_Camp-Lodges_Olivers_Camp-Carousel3.jpg",
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/2b9f4b8bd_e406f3b9a_694a57fac9b8fcb9baa84fca_Asilia_Camp-Lodges_Olivers_Camp-Carousel5.jpg"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "one-only-gorillas-nest": {
+  "rooms": [
+   {
+    "name": "Forest Treehouse",
+    "sleeps": null,
+    "facts": [
+     "Fireplace",
+     "Soaking tub",
+     "Outdoor shower",
+     "Private deck"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Susa Treehouse",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Fireplace"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Virunga Suite",
+    "sleeps": null,
+    "facts": [
+     "Open-air bathtub"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Ingagi Suite",
+    "sleeps": null,
+    "facts": [
+     "Alfresco bath",
+     "Spacious deck"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Silverback Suite",
+    "sleeps": null,
+    "facts": [
+     "Private pool",
+     "Firepit"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "pods-camp-bay": {
+  "rooms": [
+   {
+    "name": "Rooms and Suites",
+    "sleeps": null,
+    "facts": [
+     "Seventeen in the hotel",
+     "Glass walls",
+     "Private terrace or balcony"
+    ],
+    "lede": "Some have a private plunge pool or direct beach access.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "potato-bush-camp": {
+  "rooms": [
+   {
+    "name": "Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "Three tents",
+     "Plunge pool",
+     "Outdoor lounge over the Zambezi"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "The House",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Plunge pool",
+     "Outdoor lounge over the Zambezi"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "sable-alley-khwai": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "Outdoor shower",
+     "Private deck over the lagoon"
+    ],
+    "lede": "Twelve suites, including two family units and one honeymoon tent.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "salas-camp": {
+  "rooms": [
+   {
+    "name": "Classic Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "Private plunge pool",
+     "River view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/561dd4ece_231995ae4_6979cc67c0cc109b6910d1fc_Hero-Image.jpg"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Family Tent",
+    "sleeps": null,
+    "facts": [
+     "Private plunge pool",
+     "River view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Luxury Tent",
+    "sleeps": null,
+    "facts": [
+     "Private plunge pool",
+     "River view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "saruni-leopard-hill": {
+  "rooms": [
+   {
+    "name": "Star Tent",
+    "sleeps": null,
+    "facts": [
+     "Retractable roof",
+     "Private deck",
+     "Outdoor shower"
+    ],
+    "lede": "Six tents: four doubles, one honeymoon tent and one family tent.",
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/a74cb7f16_d17197fdb_69bbb6c591ca0e2832439f99_216259304.jpg"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "saruni-samburu-lodge": {
+  "rooms": [
+   {
+    "name": "Villa",
+    "sleeps": null,
+    "facts": [
+     "Open fronted",
+     "Panoramic views",
+     "Private veranda",
+     "Outdoor shower"
+    ],
+    "lede": "Six villas, including family, single and honeymoon villas.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "sausage-tree-camp": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "Seven suites",
+     "Own plunge pool",
+     "Zambezi view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Kigelia House",
+    "sleeps": 4,
+    "facts": [
+     "Sleeps 4",
+     "Own plunge pool",
+     "Zambezi view"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "sayari-camp-asilia": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "Walk-in shower",
+     "Free standing tub",
+     "Private outdoor shower",
+     "Wraparound veranda"
+    ],
+    "lede": "Fifteen suites, including two family tents and a honeymoon tent.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Retreat",
+    "sleeps": null,
+    "facts": [
+     "Two in camp",
+     "Dedicated chef and guide",
+     "Private vehicle"
+    ],
+    "lede": "For families and groups.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "serengeti-lamai-camp-by-serian": {
+  "rooms": [
+   {
+    "name": "Tent",
+    "sleeps": null,
+    "facts": [
+     "Eight tents",
+     "En-suite bathroom",
+     "24-hour electricity"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/6315bedee_cd3d1e7a6_6936e9e4fabd85bd10fc731c_Serian-Serengeti-Lamai-Interior.jpg"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Family Suite",
+    "sleeps": null,
+    "facts": [
+     "Two in camp",
+     "En-suite bathroom"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "shawa-luangwa-camp": {
+  "rooms": [
+   {
+    "name": "Couples Suite",
+    "sleeps": null,
+    "facts": [
+     "Raised on stilts",
+     "270-degree view",
+     "En-suite bathtub"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Suite",
+    "sleeps": null,
+    "facts": [
+     "Raised on stilts",
+     "270-degree view",
+     "En-suite bathtub"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Suite",
+    "sleeps": null,
+    "facts": [
+     "Raised on stilts",
+     "270-degree view",
+     "En-suite bathtub"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "time-tide-chongwe-2": {
+  "rooms": [
+   {
+    "name": "Classic Safari Tent",
+    "sleeps": null,
+    "facts": [
+     "Eight tents",
+     "Panoramic river view",
+     "Open-air bathroom",
+     "Porch with lounge chairs"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Cassia Suite",
+    "sleeps": 2,
+    "facts": [
+     "One bedroom",
+     "Sleeps 2",
+     "Clawfoot bath",
+     "River-view pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Albida Suite",
+    "sleeps": 4,
+    "facts": [
+     "Two bedrooms",
+     "Two bathrooms",
+     "Sleeps 4",
+     "River-view pool"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "wilderness-mara": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "Eight suites",
+     "River or savannah views",
+     "Spacious deck"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "For private groups or families"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "wilderness-qorokwe": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": null,
+    "facts": [
+     "Eight suites",
+     "Twin beds"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Unit",
+    "sleeps": null,
+    "facts": [
+     "Own plunge pool",
+     "Own deck"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "zannier-sonop": {
+  "rooms": [
+   {
+    "name": "One-Bedroom Tent",
+    "sleeps": null,
+    "facts": [
+     "Panoramic terrace"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [
+     "https://media.base44.com/images/public/6a7932161e9318dca1f24474/d1a83a027_d0a294c57_67e2fc609f2d17dfef44f76e_zannier-sonop.avif"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two-Bedroom Tent",
+    "sleeps": null,
+    "facts": [
+     "Lounge",
+     "Wide terrace"
+    ],
+    "lede": null,
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

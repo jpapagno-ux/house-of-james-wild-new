@@ -811,7 +811,7 @@
       {
         "title": "Inti Raymi and the other Cusco festivals",
         "line": null,
-        "photo": null
+        "photo": "g3"
       },
       {
         "title": "Dinner at El Tupay",
@@ -821,7 +821,11 @@
       {
         "title": "Peruvian cooking at Oqre",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-andean-ingredients",
+          "alt": "Andean ingredients on a wooden table: native potatoes, purple and white corn, aji peppers and quinoa (AI generated picture)"
+        }
       },
       {
         "title": "Live music in the hotel",
@@ -836,14 +840,18 @@
       {
         "title": "The train to Machu Picchu, three and a half hours away",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/peru-sacred-valley-train",
+          "alt": "A blue train beside the Urubamba river in the Sacred Valley of Peru (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "97 rooms and 20 suites in a former monastery",
         "line": null,
-        "photo": null
+        "photo": "g4"
       },
       {
         "title": "A courtyard with a 300 year old Andean cedar",
@@ -853,7 +861,7 @@
       {
         "title": "The baroque San Antonio de Abad Chapel",
         "line": null,
-        "photo": null
+        "photo": "g2"
       },
       {
         "title": "Two restaurants, Oqre and El Tupay, and the Oqre Bar",

@@ -10417,7 +10417,23 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/expect/card-cultural-dining-at-upper-union",
+    "alt": "Plates and glasses at Upper Union restaurant",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/expect/card-wellness-spa-moments",
+    "alt": "The garden entrance of the Cape Cadogan spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/expect/card-table-mountain-views",
+    "alt": "A sunrise breakfast on Lion's Head above Cape Town",
+    "section": "dining"
+   }
+  ]
  },
  "cheetah-plains": {
   "describe": {
@@ -10586,7 +10602,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/ellerman-house/expect/card-art-tours",
+    "alt": "Contemporary South African art in the Ellerman House gallery",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ellerman-house/expect/card-wine-cellar-exploration",
+    "alt": "The Ellerman House wine cellar with its stone tasting table",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/ellerman-house/expect/card-fine-dining-culinary-workshops",
+    "alt": "Wine glasses and bottles laid for dinner at Ellerman House",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/ellerman-house/expect/card-spa-wellness",
+    "alt": "The Ellerman House spa lounge",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ellerman-house/expect/card-private-villa-exclusivity",
+    "alt": "The Ellerman House villas and pools from the air above Bantry Bay",
+    "section": "pool"
+   }
+  ]
  },
  "feline-fields-lodge": {
   "describe": {
@@ -10685,7 +10727,28 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/expect/card-botanical-4x4-tour",
+    "alt": "A Grootbos vehicle on a flower safari through the fynbos",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/expect/card-horse-riding",
+    "alt": "Horse riding through the Grootbos reserve above Walker Bay",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/expect/card-shark-cage-diving",
+    "alt": "A shark cage dive boat off Gansbaai",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/expect/card-guided-nature-walks",
+    "alt": "A guided walk through the milkwood forest at Grootbos",
+    "section": "experiences"
+   }
+  ]
  },
  "kwande-private-game-reserve": {
   "describe": {
@@ -10771,7 +10834,28 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/la-cle/expect/card-private-wine-tastings",
+    "alt": "Rosé poured at La Clé",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/la-cle/expect/card-farm-to-table-dining",
+    "alt": "A farm picnic spread at La Clé",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/la-cle/expect/card-guided-mountain-walks",
+    "alt": "A mountain walk on the boardwalk above Franschhoek",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/la-cle/expect/card-e-bike-and-cycling-tours",
+    "alt": "A guest with a bicycle on the La Clé veranda",
+    "section": "experiences"
+   }
+  ]
  },
  "la-residence": {
   "describe": {
@@ -11014,7 +11098,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "Big cats beside an andBeyond game vehicle in Phinda",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-rhino-conservation-experiences",
+    "alt": "Guests on foot watching white rhinos in Phinda",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-wellness-treatments",
+    "alt": "A massage in the open sala at Phinda Homestead",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-fully-exclusive-use-villa",
+    "alt": "The Phinda Homestead pool and house at dusk",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-personal-chef-butler-guide-and-tracker",
+    "alt": "A private boma dinner set in a ring of timber at Phinda",
+    "section": "dining"
+   }
+  ]
  },
  "royal-malewane": {
   "describe": {
@@ -12210,7 +12320,43 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/beyond-kichwa-camp/expect/card-twice-daily-game-drives",
+    "alt": "Black rhino beside an andBeyond game vehicle in the Masai Mara",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kichwa-camp/expect/card-maasai-cultural-visits",
+    "alt": "Maasai dancers round the fire circle at Kichwa Tembo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kichwa-camp/expect/card-hot-air-ballooning",
+    "alt": "A hot air balloon over the Mara at dawn, an andBeyond vehicle in front",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kichwa-camp/expect/card-birding",
+    "alt": "A Maasai guide and guests with binoculars, giraffes beyond",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kichwa-camp/expect/card-bush-breakfasts-and-sundowners",
+    "alt": "A riverside breakfast set beside the andBeyond vehicle",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/beyond-kichwa-camp/expect/card-pool-and-wellness-activities",
+    "alt": "The Kichwa Tembo pool deck at sunset among euphorbia trees",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/beyond-kichwa-camp/expect/card-iconic-mara-location-for-great-migration",
+    "alt": "Zebras below the tents of Kichwa Tembo on the Mara escarpment",
+    "section": "experiences"
+   }
+  ]
  },
  "beyond-kleins-camp": {
   "describe": {
@@ -12258,6 +12404,26 @@
    {
     "id": "jwco/stays/beyond-kleins-camp/exp-bush-lunch",
     "alt": "A picnic laid out under a tree on the concession at Klein's Camp, Serengeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kleins-camp/expect/card-night-drives",
+    "alt": "An andBeyond vehicle's lights in the Kuka Hills at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kleins-camp/expect/card-birding",
+    "alt": "Guests with binoculars under a lone acacia at Klein's Camp",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-kleins-camp/expect/card-guided-bush-walks",
+    "alt": "A walking safari across the grass of the Kuka Hills",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/beyond-kleins-camp/expect/card-maasai-community-visits",
+    "alt": "Maasai jumping dance on a community visit near Klein's Camp",
     "section": "experiences"
    }
   ]
@@ -12630,7 +12796,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/asilia-dunia-camp/expect/card-game-drives",
+    "alt": "An Asilia game vehicle on the Serengeti grass at Dunia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-dunia-camp/expect/card-great-migration-viewing",
+    "alt": "Wildebeest and zebra crossing a river in the Great Migration",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/asilia-dunia-camp/expect/card-birding-safaris",
+    "alt": "A lilac-breasted roller in flight",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-dunia-camp/expect/card-photographic-safaris",
+    "alt": "An Asilia game vehicle among the wildebeest herds near Dunia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-dunia-camp/expect/card-all-female-team",
+    "alt": "The all-female team of Dunia Camp in front of the tents",
+    "section": "experiences"
+   }
+  ]
  },
  "encounter-mara-camp-by-asilia": {
   "describe": {
@@ -12651,7 +12843,18 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/encounter-mara-camp-by-asilia/expect/card-walking-safaris",
+    "alt": "An Asilia walking guide scanning the plains with binoculars",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/encounter-mara-camp-by-asilia/expect/card-sundowners",
+    "alt": "Sundowners by the fire on the Encounter Mara deck",
+    "section": "dining"
+   }
+  ]
  },
  "governors-camp": {
   "describe": {
@@ -12935,7 +13138,23 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/expect/card-riverbed-dinners",
+    "alt": "A fire on the dry riverbed at Kokoko Camp at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/expect/card-outdoor-showers",
+    "alt": "A Kokoko tent with its bucket shower open to the sky",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/expect/card-private-bush-setting",
+    "alt": "A Kokoko tent in the Ruaha bush at sunrise",
+    "section": "exterior"
+   }
+  ]
  },
  "manyara-tree-lodge-by-and-beyond": {
   "describe": {
@@ -13209,6 +13428,11 @@
     "id": "jwco/stays/beyond-mnemba-by-and-beyond/feat-conservation",
     "alt": "Divers tending a coral nursery on the seabed off Mnemba Island, Zanzibar",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/beyond-mnemba-by-and-beyond/expect/card-sand-flat-picnics",
+    "alt": "A lantern-lit table on the sand at Mnemba Island at sunset",
+    "section": "experiences"
    }
   ]
  },
@@ -13280,7 +13504,28 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-community-visits",
+    "alt": "A Maasai host carrying lanterns through the Naboisho bush at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-renowned-for-big-cats-and-high-wildlife",
+    "alt": "Lion cubs climbing over a lioness in the Naboisho Conservancy",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-pool-with-savanna-views",
+    "alt": "A table for two beside the Naboisho pool at sunset",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-walking-and-night-safaris",
+    "alt": "An Asilia vehicle with its red night light on the plains at dusk",
+    "section": "experiences"
+   }
+  ]
  },
  "namiri-plains-camp-by-asilia": {
   "describe": {
@@ -13325,7 +13570,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-walking-safaris",
+    "alt": "Guests watching an elephant among the fever trees near Namiri Plains",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-cheetah-and-lion-tracking",
+    "alt": "Two cheetahs on a termite mound in the eastern Serengeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-prime-location-for-big-cats",
+    "alt": "A cheetah on the Namiri plains at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-sleek-modern-suites",
+    "alt": "A Namiri Plains suite open to the plains",
+    "section": "exterior"
+   }
+  ]
  },
  "ngare-camp-by-serian": {
   "describe": {
@@ -13499,7 +13765,28 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-rhino-tracking",
+    "alt": "Two black rhinos on the Ol Pejeta plains",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-riverside-tents",
+    "alt": "The bar deck of Ol Pejeta Bush Camp above the river",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-rhino-and-big-five-sightings",
+    "alt": "A white rhino grazing beside an Asilia vehicle at Ol Pejeta",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-family-friendly",
+    "alt": "An Asilia guide showing two children tracks in the grass",
+    "section": "experiences"
+   }
+  ]
  },
  "rubondo-island-camp-asilia": {
   "describe": {
@@ -13524,7 +13811,28 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-chimpanzee-trekking",
+    "alt": "A chimpanzee in the Rubondo Island forest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-birding-safaris",
+    "alt": "A yellow-billed kite on the Rubondo shore",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-wild-chimpanzee-encounters",
+    "alt": "Two chimpanzees in the Rubondo undergrowth",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-birding-paradise",
+    "alt": "A grey-headed kingfisher on Rubondo Island",
+    "section": "experiences"
+   }
+  ]
  },
  "saruni-eagle-view": {
   "describe": {
@@ -14330,7 +14638,23 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/the-highlands-by-asilia-highlands/expect/card-crater-game-drives",
+    "alt": "Flamingos on a crater lake in the Ngorongoro highlands",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/the-highlands-by-asilia-highlands/expect/card-birding",
+    "alt": "A kingfisher on a branch",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/the-highlands-by-asilia-highlands/expect/card-wood-burning-stoves-and-panoramic-views",
+    "alt": "A guest by the fire beside the hot tub at The Highlands",
+    "section": "experiences"
+   }
+  ]
  },
  "ubuntu-migration-camp-asilia": {
   "describe": {
@@ -14363,7 +14687,33 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-game-drives",
+    "alt": "Wildebeest scrambling up a riverbank in the Great Migration",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-migration-viewing",
+    "alt": "Wildebeest of the Great Migration close up",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-walking-safaris-northern-location",
+    "alt": "A walking safari through the acacia country",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-sundowners",
+    "alt": "Guests ordering drinks at the Ubuntu bar on the grass",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-mobile-camp-follows-the-migration",
+    "alt": "Ubuntu Migration Camp tents beneath the acacias",
+    "section": "exterior"
+   }
+  ]
  },
  "wilderness-usawa": {
   "describe": {
@@ -14956,7 +15306,48 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-snorkelling-and-scuba-diving",
+    "alt": "Snorkellers over the reef off Miavana from above",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-lemur-trekking",
+    "alt": "A golden-crowned sifaka in the forest near Miavana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-blue-safaris",
+    "alt": "A Miavana boat moored off the beach villas",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-helicopter-excursions",
+    "alt": "The Miavana helicopter landed for a sunset picnic",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-spa-treatments-and-yoga",
+    "alt": "A massage under the palms at Miavana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-chefs-on-standby-for-in-villa-dining-at",
+    "alt": "Breakfast under a parasol on the beach at Miavana",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-a-15-000-hectare-marine-protected-area",
+    "alt": "Coral and a clownfish anemone in the Miavana marine reserve",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/miavana-by-time-tide/expect/card-guided-forest-and-reef-exploration",
+    "alt": "A crowned lemur in the palms near Miavana",
+    "section": "experiences"
+   }
+  ]
  },
  "nyamatusi-camp": {
   "describe": {
@@ -15350,7 +15741,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Guests watching an elephant from the game vehicle at Chinzombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/expect/card-walking-safaris",
+    "alt": "A walking safari on the Luangwa sand at sunrise",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/expect/card-seasonal-boat-safaris-january-to-april",
+    "alt": "A boat on the Luangwa at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/expect/card-in-room-spa-treatments",
+    "alt": "A massage on the Chinzombo villa deck under the trees",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/expect/card-sundowners",
+    "alt": "Two guests on the Chinzombo deck above the Luangwa",
+    "section": "experiences"
+   }
+  ]
  },
  "time-tide-mchenja": {
   "describe": {
@@ -21919,7 +22336,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/asilia-olivers-camp/expect/card-walking-safaris",
+    "alt": "An Asilia walking guide scanning the plains with binoculars",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-olivers-camp/expect/card-sundowners",
+    "alt": "Beanbags on the Oliver's Camp deck above the Tarangire bush at sunset",
+    "section": "experiences"
+   }
+  ]
  },
  "one-only-gorillas-nest": {
   "describe": {
@@ -22039,7 +22467,28 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/time-tide-chongwe-2/expect/card-morning-and-afternoon-game-drives",
+    "alt": "A Chongwe game vehicle among the winterthorn trees",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chongwe-2/expect/card-walking-safaris",
+    "alt": "A guide pointing out birds to a guest among the palms",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chongwe-2/expect/card-canoeing-and-boating-safaris",
+    "alt": "Canoes on the Chongwe River below the escarpment",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chongwe-2/expect/card-tiger-fishing",
+    "alt": "Tiger fishing on the Zambezi at Chongwe",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-mara": {
   "describe": {

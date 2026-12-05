@@ -13035,5 +13035,148 @@
     "plungePool": false
    }
   ]
+ },
+ "ellerman-house": {
+  "rooms": [
+   {
+    "name": "Classic House Room",
+    "sleeps": null,
+    "facts": [
+     "King-Size Bed",
+     "30 sq m (323 sq ft)"
+    ],
+    "lede": "A quietly positioned room where soft natural light and calm interiors create a sense of retreat away from the ocean-facing spaces of the house.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/classic-house-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Superior House Room",
+    "sleeps": null,
+    "facts": [
+     "King-Size Bed",
+     "30 sq m (323 sq ft)"
+    ],
+    "lede": "Filled with natural light, these rooms look towards Bantry Bay, where sea views and peaceful interiors sit in easy balance.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/superior-house-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Spa Room",
+    "sleeps": null,
+    "facts": [
+     "King-Size Bed",
+     "37 sq m (398 sq ft)"
+    ],
+    "lede": "Beside the spa and opening onto a shared balcony, these rooms extend indoor comfort into relaxed outdoor spaces facing the water.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/deluxe-spa-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/deluxe-spa-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe House Room",
+    "sleeps": null,
+    "facts": [
+     "King-Size Bed",
+     "44 sq m (474 sq ft)"
+    ],
+    "lede": "Framed by ocean and garden views, these rooms open onto private balconies where the Atlantic light shifts through the day.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/deluxe-house-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/deluxe-house-room-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/deluxe-house-room-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ellerman House Suites",
+    "sleeps": null,
+    "facts": [
+     "King-Size Bed",
+     "102 sq m (1,098 sq ft)"
+    ],
+    "lede": "A spacious suite where living, dining and sleeping areas flow onto a private balcony framed by art and Atlantic views.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/ellerman-house-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/ellerman-house-suites-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa One",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Carved into the granite cliffs, these contemporary residences combine spacious living areas, private balconies and panoramic ocean views, with dedicated hospitality for each villa.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/villa-one-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/villa-one-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/villa-one-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Two",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Carved into the granite cliffs, these contemporary residences combine spacious living areas, private balconies and panoramic ocean views, with dedicated hospitality for each villa.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/villa-two-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/villa-two-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ellerman-house/rooms/villa-two-3"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "ngala-safari-lodge-by-beyond": {
+  "rooms": [
+   {
+    "name": "Cottage",
+    "sleeps": null,
+    "facts": [],
+    "lede": "One of 20 Cottages shaded by mopane and tamboti trees, with nostalgic safari touches and glass-fronted views.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ngala-safari-lodge-by-beyond/rooms/cottage-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ngala-safari-lodge-by-beyond/rooms/cottage-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Family Cottage",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Three interleading Family Cottages for families travelling together, with the lodge's WILDchild programme close at hand.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ngala-safari-lodge-by-beyond/rooms/family-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Family Villa",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A private Family Villa for generations travelling together, shaded by mopane and tamboti trees.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ngala-safari-lodge-by-beyond/rooms/family-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ngala-safari-lodge-by-beyond/rooms/family-villa-2"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

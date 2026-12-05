@@ -184,7 +184,7 @@
       {
         "title": "Sand Flat Picnics",
         "line": "Set out on the sand at low tide.",
-        "photo": null
+        "photo": "card-sand-flat-picnics"
       }
     ],
     "features": [
@@ -224,7 +224,7 @@
       {
         "title": "Night Drives",
         "line": "After dark, on the concession.",
-        "photo": null,
+        "photo": "card-night-drives",
         "ai": {
           "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
           "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
@@ -232,7 +232,7 @@
       },
       {
         "title": "Birding",
-        "photo": null,
+        "photo": "card-birding",
         "ai": {
           "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
           "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
@@ -250,12 +250,12 @@
       {
         "title": "Guided Bush Walks",
         "line": "On foot on the concession.",
-        "photo": null
+        "photo": "card-guided-bush-walks"
       },
       {
         "title": "Maasai Community Visits",
         "line": "The land is leased from Maasai landlords.",
-        "photo": null
+        "photo": "card-maasai-community-visits"
       }
     ],
     "features": []
@@ -3150,12 +3150,12 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null
+        "photo": "card-game-drives"
       },
       {
         "title": "Great Migration viewing",
         "line": null,
-        "photo": null
+        "photo": "card-great-migration-viewing"
       },
       {
         "title": "Big cat and black rhino tracking in the Moru Kopjes",
@@ -3170,12 +3170,12 @@
       {
         "title": "Birding safaris",
         "line": null,
-        "photo": null
+        "photo": "card-birding-safaris"
       },
       {
         "title": "Photographic safaris",
         "line": null,
-        "photo": null
+        "photo": "card-photographic-safaris"
       }
     ],
     "features": [
@@ -3187,7 +3187,7 @@
       {
         "title": "All-female team",
         "line": null,
-        "photo": null
+        "photo": "card-all-female-team"
       },
       {
         "title": "Prime migration location",
@@ -3232,7 +3232,7 @@
       {
         "title": "Community visits",
         "line": null,
-        "photo": null
+        "photo": "card-community-visits"
       },
       {
         "title": "Sundowners",
@@ -3254,17 +3254,17 @@
       {
         "title": "Renowned for big cats and high wildlife density",
         "line": null,
-        "photo": null
+        "photo": "card-renowned-for-big-cats-and-high-wildlife"
       },
       {
         "title": "Pool with savanna views",
         "line": null,
-        "photo": null
+        "photo": "card-pool-with-savanna-views"
       },
       {
         "title": "Walking and night safaris",
         "line": null,
-        "photo": null
+        "photo": "card-walking-and-night-safaris"
       }
     ],
     "also": "Also at the stay: Family friendly; Eco friendly and solar powered; Warm and personal service."
@@ -4083,7 +4083,7 @@
       {
         "title": "Twice daily game drives",
         "line": null,
-        "photo": null
+        "photo": "card-twice-daily-game-drives"
       },
       {
         "title": "Guided bush walks",
@@ -4093,34 +4093,34 @@
       {
         "title": "Maasai cultural visits",
         "line": null,
-        "photo": null
+        "photo": "card-maasai-cultural-visits"
       },
       {
         "title": "Hot air ballooning",
         "line": null,
-        "photo": null
+        "photo": "card-hot-air-ballooning"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null
+        "photo": "card-birding"
       },
       {
         "title": "Bush breakfasts and sundowners",
         "line": null,
-        "photo": null
+        "photo": "card-bush-breakfasts-and-sundowners"
       },
       {
         "title": "Pool and wellness activities",
         "line": null,
-        "photo": null
+        "photo": "card-pool-and-wellness-activities"
       }
     ],
     "features": [
       {
         "title": "Iconic Mara location for Great Migration",
         "line": null,
-        "photo": null
+        "photo": "card-iconic-mara-location-for-great-migration"
       },
       {
         "title": "Beautiful pool with endless savanna views",
@@ -4560,17 +4560,17 @@
       {
         "title": "Cultural Dining at Upper Union",
         "line": null,
-        "photo": null
+        "photo": "card-cultural-dining-at-upper-union"
       },
       {
         "title": "Wellness & Spa Moments",
         "line": null,
-        "photo": null
+        "photo": "card-wellness-spa-moments"
       },
       {
         "title": "Table Mountain Views",
         "line": null,
-        "photo": null
+        "photo": "card-table-mountain-views"
       },
       {
         "title": "City & Nature Discoveries",
@@ -5942,22 +5942,22 @@
       {
         "title": "Art Tours",
         "line": null,
-        "photo": null
+        "photo": "card-art-tours"
       },
       {
         "title": "Wine Cellar Exploration",
         "line": null,
-        "photo": null
+        "photo": "card-wine-cellar-exploration"
       },
       {
         "title": "Fine Dining & Culinary Workshops",
         "line": null,
-        "photo": null
+        "photo": "card-fine-dining-culinary-workshops"
       },
       {
         "title": "Spa & Wellness",
         "line": null,
-        "photo": null
+        "photo": "card-spa-wellness"
       },
       {
         "title": "Indigenous Gardens Stroll",
@@ -5974,7 +5974,7 @@
       {
         "title": "Private Villa Exclusivity",
         "line": null,
-        "photo": null
+        "photo": "card-private-villa-exclusivity"
       },
       {
         "title": "World-Class Art Collection",
@@ -6004,7 +6004,7 @@
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Birding",
@@ -6024,7 +6024,7 @@
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null
+        "photo": "card-sundowners"
       },
       {
         "title": "Hot air ballooning",
@@ -6333,7 +6333,7 @@
       {
         "title": "Botanical 4x4 Tour",
         "line": null,
-        "photo": null
+        "photo": "card-botanical-4x4-tour"
       },
       {
         "title": "Whale Watching",
@@ -6343,12 +6343,12 @@
       {
         "title": "Horse Riding",
         "line": null,
-        "photo": null
+        "photo": "card-horse-riding"
       },
       {
         "title": "Shark Cage Diving",
         "line": null,
-        "photo": null
+        "photo": "card-shark-cage-diving"
       },
       {
         "title": "Birdwatching",
@@ -6358,7 +6358,7 @@
       {
         "title": "Guided Nature Walks",
         "line": null,
-        "photo": null
+        "photo": "card-guided-nature-walks"
       }
     ],
     "features": []
@@ -7756,7 +7756,7 @@
       {
         "title": "Riverbed dinners",
         "line": null,
-        "photo": null
+        "photo": "card-riverbed-dinners"
       },
       {
         "title": "Star gazing",
@@ -7773,12 +7773,12 @@
       {
         "title": "Outdoor showers",
         "line": null,
-        "photo": null
+        "photo": "card-outdoor-showers"
       },
       {
         "title": "Private bush setting",
         "line": null,
-        "photo": null
+        "photo": "card-private-bush-setting"
       },
       {
         "title": "Expert guiding",
@@ -8091,12 +8091,12 @@
       {
         "title": "Private wine tastings",
         "line": null,
-        "photo": null
+        "photo": "card-private-wine-tastings"
       },
       {
         "title": "Farm-to-table dining",
         "line": null,
-        "photo": null
+        "photo": "card-farm-to-table-dining"
       },
       {
         "title": "Cooking classes",
@@ -8111,12 +8111,12 @@
       {
         "title": "Guided mountain walks",
         "line": null,
-        "photo": null
+        "photo": "card-guided-mountain-walks"
       },
       {
         "title": "E-bike and cycling tours",
         "line": null,
-        "photo": null
+        "photo": "card-e-bike-and-cycling-tours"
       },
       {
         "title": "Art and culinary workshops",
@@ -9315,12 +9315,12 @@
       {
         "title": "Snorkelling and scuba diving",
         "line": null,
-        "photo": null
+        "photo": "card-snorkelling-and-scuba-diving"
       },
       {
         "title": "Lemur trekking",
         "line": null,
-        "photo": null
+        "photo": "card-lemur-trekking"
       },
       {
         "title": "Whale watching (July to September)",
@@ -9330,7 +9330,7 @@
       {
         "title": "Blue safaris",
         "line": null,
-        "photo": null
+        "photo": "card-blue-safaris"
       },
       {
         "title": "Kiteboarding",
@@ -9350,7 +9350,7 @@
       {
         "title": "Helicopter excursions",
         "line": null,
-        "photo": null
+        "photo": "card-helicopter-excursions"
       },
       {
         "title": "Turtle monitoring",
@@ -9365,7 +9365,7 @@
       {
         "title": "Spa treatments and yoga",
         "line": null,
-        "photo": null
+        "photo": "card-spa-treatments-and-yoga"
       }
     ],
     "features": [
@@ -9377,17 +9377,17 @@
       {
         "title": "Chefs on standby for in-villa dining at any hour",
         "line": null,
-        "photo": null
+        "photo": "card-chefs-on-standby-for-in-villa-dining-at"
       },
       {
         "title": "A 15,000 hectare marine protected area",
         "line": null,
-        "photo": null
+        "photo": "card-a-15-000-hectare-marine-protected-area"
       },
       {
         "title": "Guided forest and reef exploration",
         "line": null,
-        "photo": null
+        "photo": "card-guided-forest-and-reef-exploration"
       }
     ],
     "also": "Also at the stay: Family and honeymoon friendly; Conservation and community at its core; Infinity pool."
@@ -9644,12 +9644,12 @@
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Cheetah and lion tracking",
         "line": null,
-        "photo": null
+        "photo": "card-cheetah-and-lion-tracking"
       },
       {
         "title": "Photographic safaris in specialised vehicles",
@@ -9676,12 +9676,12 @@
       {
         "title": "Prime location for big cats",
         "line": null,
-        "photo": null
+        "photo": "card-prime-location-for-big-cats"
       },
       {
         "title": "Sleek, modern suites",
         "line": null,
-        "photo": null
+        "photo": "card-sleek-modern-suites"
       },
       {
         "title": "Pool and spa",
@@ -10448,7 +10448,7 @@
       {
         "title": "Rhino tracking",
         "line": null,
-        "photo": null
+        "photo": "card-rhino-tracking"
       },
       {
         "title": "Walking safaris",
@@ -10490,12 +10490,12 @@
       {
         "title": "Riverside tents",
         "line": null,
-        "photo": null
+        "photo": "card-riverside-tents"
       },
       {
         "title": "Rhino and Big Five sightings",
         "line": null,
-        "photo": null
+        "photo": "card-rhino-and-big-five-sightings"
       },
       {
         "title": "Hands-on conservation",
@@ -10505,7 +10505,7 @@
       {
         "title": "Family friendly",
         "line": null,
-        "photo": null
+        "photo": "card-family-friendly"
       }
     ],
     "also": "Also at the stay: Eco friendly and solar powered; Guided bush walks."
@@ -10978,7 +10978,7 @@
       {
         "title": "Private game drives with your own guide and tracker",
         "line": null,
-        "photo": null
+        "photo": "card-private-game-drives-with-your-own-guide"
       },
       {
         "title": "Walking safaris",
@@ -10988,7 +10988,7 @@
       {
         "title": "Rhino conservation experiences",
         "line": null,
-        "photo": null
+        "photo": "card-rhino-conservation-experiences"
       },
       {
         "title": "River cruises (seasonal)",
@@ -11008,14 +11008,14 @@
       {
         "title": "Wellness treatments",
         "line": null,
-        "photo": null
+        "photo": "card-wellness-treatments"
       }
     ],
     "features": [
       {
         "title": "Fully exclusive-use villa",
         "line": null,
-        "photo": null
+        "photo": "card-fully-exclusive-use-villa"
       },
       {
         "title": "Private pool, gym, and kitchen",
@@ -11025,7 +11025,7 @@
       {
         "title": "Personal chef, butler, guide, and tracker",
         "line": null,
-        "photo": null
+        "photo": "card-personal-chef-butler-guide-and-tracker"
       },
       {
         "title": "Flexible schedules",
@@ -11376,7 +11376,7 @@
       {
         "title": "Chimpanzee trekking",
         "line": null,
-        "photo": null
+        "photo": "card-chimpanzee-trekking"
       },
       {
         "title": "Forest walks",
@@ -11391,7 +11391,7 @@
       {
         "title": "Birding safaris",
         "line": null,
-        "photo": null
+        "photo": "card-birding-safaris"
       },
       {
         "title": "Catch-and-release fishing",
@@ -11423,7 +11423,7 @@
       {
         "title": "Wild chimpanzee encounters",
         "line": null,
-        "photo": null
+        "photo": "card-wild-chimpanzee-encounters"
       },
       {
         "title": "Boating and fishing on Lake Victoria",
@@ -11433,7 +11433,7 @@
       {
         "title": "Birding paradise",
         "line": null,
-        "photo": null
+        "photo": "card-birding-paradise"
       }
     ],
     "also": "Also at the stay: Remote and adventurous."
@@ -14477,7 +14477,7 @@
       {
         "title": "Crater game drives",
         "line": null,
-        "photo": null
+        "photo": "card-crater-game-drives"
       },
       {
         "title": "Olmoti volcano hikes",
@@ -14497,7 +14497,7 @@
       {
         "title": "Birding",
         "line": null,
-        "photo": null
+        "photo": "card-birding"
       },
       {
         "title": "Sundowners",
@@ -14524,7 +14524,7 @@
       {
         "title": "Wood-burning stoves and panoramic views",
         "line": null,
-        "photo": null
+        "photo": "card-wood-burning-stoves-and-panoramic-views"
       },
       {
         "title": "Exclusive location on the edge of Olmoti Crater",
@@ -14704,17 +14704,17 @@
       {
         "title": "Morning and afternoon game drives",
         "line": null,
-        "photo": null
+        "photo": "card-morning-and-afternoon-game-drives"
       },
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Seasonal boat safaris (January to April)",
         "line": null,
-        "photo": null
+        "photo": "card-seasonal-boat-safaris-january-to-april"
       },
       {
         "title": "Sleepout under the stars",
@@ -14734,12 +14734,12 @@
       {
         "title": "In-room spa treatments",
         "line": null,
-        "photo": null
+        "photo": "card-in-room-spa-treatments"
       },
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null
+        "photo": "card-sundowners"
       }
     ],
     "features": []
@@ -15051,12 +15051,12 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null
+        "photo": "card-game-drives"
       },
       {
         "title": "Migration viewing",
         "line": null,
-        "photo": null
+        "photo": "card-migration-viewing"
       },
       {
         "title": "River crossings in the north",
@@ -15071,7 +15071,7 @@
       {
         "title": "Walking safaris (northern location)",
         "line": null,
-        "photo": null
+        "photo": "card-walking-safaris-northern-location"
       },
       {
         "title": "Hot-air balloon safaris (southern location)",
@@ -15081,7 +15081,7 @@
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null
+        "photo": "card-sundowners"
       },
       {
         "title": "Birding safaris",
@@ -15098,7 +15098,7 @@
       {
         "title": "Mobile camp follows the migration",
         "line": null,
-        "photo": null
+        "photo": "card-mobile-camp-follows-the-migration"
       },
       {
         "title": "Intimate tents with bush views",
@@ -18928,7 +18928,7 @@
       {
         "title": "Walking Safaris",
         "line": null,
-        "photo": null,
+        "photo": "card-walking-safaris",
         "ai": {
           "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
           "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
@@ -18964,7 +18964,7 @@
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null,
+        "photo": "card-sundowners",
         "ai": {
           "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
           "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
@@ -19546,7 +19546,7 @@
       {
         "title": "Morning and Afternoon Game Drives",
         "line": null,
-        "photo": null,
+        "photo": "card-morning-and-afternoon-game-drives",
         "ai": {
           "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
           "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
@@ -19555,7 +19555,7 @@
       {
         "title": "Walking Safaris",
         "line": null,
-        "photo": null,
+        "photo": "card-walking-safaris",
         "ai": {
           "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
           "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
@@ -19564,7 +19564,7 @@
       {
         "title": "Canoeing and Boating Safaris",
         "line": "Seasonal.",
-        "photo": null,
+        "photo": "card-canoeing-and-boating-safaris",
         "ai": {
           "id": "jwco/illustrations/stay-cards/zambezi-canoe",
           "alt": "A canoe on the sandy bank of a calm river channel (AI generated picture)"
@@ -19573,7 +19573,7 @@
       {
         "title": "Tiger Fishing",
         "line": "Seasonal.",
-        "photo": null,
+        "photo": "card-tiger-fishing",
         "ai": {
           "id": "jwco/illustrations/stay-cards/river-fishing-rod",
           "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"

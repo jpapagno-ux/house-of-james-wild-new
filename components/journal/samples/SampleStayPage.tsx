@@ -4,6 +4,7 @@ import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
 import AccordionRow from "@/components/journal/AccordionRow";
 import IggiMark from "@/components/iggi/IggiMark";
 import PathwayStamp from "@/components/pathways/PathwayStamp";
+import HeroFilm from "./HeroFilm";
 import { pathwayStays } from "@/lib/content/pathways";
 import { PATHWAYS_ON } from "@/lib/content/pathways/flag";
 import TEMPLATE from "@/lib/journal-style/template-stays.json";
@@ -112,10 +113,9 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
   return (
     <section id="journal-hero" aria-label={s.name} className="jw-onphoto relative isolate h-[100svh] min-h-[600px] overflow-hidden bg-ink-deep text-white">
       {/* a film below 720p plays on phones only: the photograph holds the hero on larger screens, and no film is fetched there */}
-      {film && !film.phoneOnly
-        ? <video className="absolute inset-0 h-full w-full object-cover" autoPlay muted loop playsInline poster={film.poster} aria-label={film.title}><source src={film.srcMobile} media="(max-width: 767px)" /><source src={film.src} /></video>
-        : <Image src={hero.url} alt={hero.alt} fill priority sizes="100vw" className="object-cover" />}
-      {film?.phoneOnly && <video className="absolute inset-0 h-full w-full object-cover md:hidden" autoPlay muted loop playsInline poster={film.poster} aria-label={film.title}><source src={film.srcMobile} media="(max-width: 767px)" /></video>}
+      {/* the film carries its own Pause film / Play film control, remembered for the viewer (James, 2 Dec 2026) */}
+      {(!film || film.phoneOnly) && <Image src={hero.url} alt={hero.alt} fill priority sizes="100vw" className="object-cover" />}
+      {film && <HeroFilm film={film} />}
       <span aria-hidden className="absolute inset-0" style={{ background: SCRIM }} />
       <div className={`${WRAP} relative flex h-full flex-col justify-end pb-28 md:pb-20`}>
         <p className={`${T.label} text-white/85`}>{ef ? `The Exceptional Few · ${collectionNo(ef.collectionNumber)}${s.country ? ` · ${s.country}` : ""}` : eyebrow ?? `Volume I · Stays${s.country ? ` · ${s.country}` : ""}`}</p>

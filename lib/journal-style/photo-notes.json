@@ -9579,6 +9579,21 @@
     "id": "jwco/stays/lalibela-reserve/b4-9",
     "alt": "The main lounge beneath its thatched roof",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/lalibela-reserve/expect/card-open-vehicle-big-five-safaris-at-dawn-and-dusk",
+    "alt": "A guest photographing from a game vehicle on the Lalibela grasslands",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lalibela-reserve/expect/card-malaria-free-wilderness-in-10-500-ha-reserve",
+    "alt": "A picnic under a lone tree on the Lalibela plains at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lalibela-reserve/expect/card-all-tourism-profits-reinvested-in-conservation-communities",
+    "alt": "A herd of elephants in the Lalibela thicket",
+    "section": "experiences"
    }
   ]
  },
@@ -10698,7 +10713,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/expect/card-game-drives-morning-evening",
+    "alt": "A game vehicle on the track beside the Khwai River, from the air",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/expect/card-guided-walking-safaris",
+    "alt": "A guided walk across the Khwai floodplain at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/expect/card-mokoro-dugout-canoe-rides",
+    "alt": "A mokoro in the lily channels near Feline Fields",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/expect/card-vintage-design-elegant-d-cor",
+    "alt": "Inside a Feline Fields bell tent, open to the floodplain",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/expect/card-wellness-tent-wooden-hot-tub-love-puddle",
+    "alt": "The wellness tent with its massage table and wooden hot tub",
+    "section": "experiences"
+   }
+  ]
  },
  "grootbos-private-nature-reserve": {
   "describe": {
@@ -10785,7 +10826,18 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kwande-private-game-reserve/expect/card-family-safaris",
+    "alt": "Kwandwe guides with a young guest in the veld",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kwande-private-game-reserve/expect/card-conservation-activities",
+    "alt": "The Kwandwe team at work with a rhino on a conservation operation",
+    "section": "experiences"
+   }
+  ]
  },
  "la-cle": {
   "describe": {
@@ -11020,7 +11072,28 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/monachira-camp/expect/card-game-drives",
+    "alt": "A lioness beside a Monachira game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/expect/card-sundowners",
+    "alt": "Sundowners on the riverbank at dusk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/expect/card-waterfront-tents-with-private-decks-and-outdoor-showers",
+    "alt": "A Monachira tent on the edge of the Delta at sunset",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/expect/card-pool-and-fire-pit",
+    "alt": "The Monachira fire pit on the sand at dusk",
+    "section": "experiences"
+   }
+  ]
  },
  "ngala-safari-lodge-by-beyond": {
   "describe": {
@@ -11178,7 +11251,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/samara-karoo-reserve/expect/card-cheetah-tracking-on-foot",
+    "alt": "Two cheetah cubs in the Karoo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/expect/card-guided-bush-walks",
+    "alt": "A guided walk with an elephant in the Samara bush",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/expect/card-star-beds",
+    "alt": "The Samara star bed deck under the Karoo hills",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/expect/card-conservation-activities",
+    "alt": "Guests planting spekboom on a conservation morning",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/expect/card-wellness-treatments",
+    "alt": "A massage outdoors in the Karoo",
+    "section": "experiences"
+   }
+  ]
  },
  "sans-camp": {
   "describe": {
@@ -11408,7 +11507,23 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-ebony/expect/card-guided-game-drives-through-big-five-territory",
+    "alt": "A young guest with binoculars on a game drive",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-ebony/expect/card-cultural-wine-tasting-in-the-newly-unveiled-wine-cellar",
+    "alt": "The wine cellar at Singita Ebony",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-ebony/expect/card-spa-treatments-and-wellness-programs",
+    "alt": "A foot treatment on the riverbank",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-ebony-villa": {
   "describe": {
@@ -11441,7 +11556,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-private-game-drives-with-dedicated-guide-and-tracker",
+    "alt": "A game vehicle crossing the Sand River",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-bush-walks",
+    "alt": "A father and daughter walking towards giraffes",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-kids-activities",
+    "alt": "Two boys with binoculars on a game drive",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-dedicated-chef-and-staff",
+    "alt": "A chef laying a table for lunch",
+    "section": "dining"
+   }
+  ]
  },
  "singita-lebombo": {
   "describe": {
@@ -12685,7 +12821,13 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/borana/expect/card-infinity-pool",
+    "alt": "The Borana Lodge pool above the Laikipia hills",
+    "section": "pool"
+   }
+  ]
  },
  "chumbe-island-zanzibar": {
   "describe": {
@@ -13281,7 +13423,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/expect/card-day-and-night-game-drives",
+    "alt": "White rhinos beside a Lewa game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/expect/card-guided-bush-walks",
+    "alt": "Guests on foot with a herd of rhinos",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/expect/card-horseback-and-camel-safaris",
+    "alt": "Riders with Grevy's zebras in the Lewa hills",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/expect/card-farm-and-community-visits",
+    "alt": "Schoolchildren with a tablet at a Lewa community school",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/expect/card-swimming-hiking-and-tennis",
+    "alt": "The Lewa tennis court and pool among the trees, from the air",
+    "section": "pool"
+   }
+  ]
  },
  "loldia-house": {
   "describe": {
@@ -13894,7 +14062,38 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/saruni-wild-lodge/expect/card-guided-game-drives",
+    "alt": "A guest watching an elephant from the vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/expect/card-bush-dinners",
+    "alt": "A bush dinner under an acacia on the plains",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/expect/card-sundowners",
+    "alt": "Guests round the campfire at night",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/expect/card-maasai-cultural-experiences",
+    "alt": "A guest with Maasai warriors",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/expect/card-birdwatching",
+    "alt": "A vulturine guineafowl in the bush",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/expect/card-ultra-intimate-camp-with-only-three-tents",
+    "alt": "A Saruni Wild tent under the moon",
+    "section": "exterior"
+   }
+  ]
  },
  "sasaab": {
   "describe": {
@@ -13927,7 +14126,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/sasaab/expect/card-guided-bush-walks",
+    "alt": "A guide and a boy climbing a rock at sunrise",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sasaab/expect/card-camel-safaris",
+    "alt": "Camels walking through the river at Sasaab",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sasaab/expect/card-samburu-village-visits",
+    "alt": "Samburu warriors in the jumping dance",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sasaab/expect/card-swimming-pool",
+    "alt": "A Sasaab room with its own pool",
+    "section": "pool"
+   }
+  ]
  },
  "segera-retreat": {
   "describe": {
@@ -14474,7 +14694,38 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-serengeti-house/expect/card-private-game-drives-with-your-own-guide",
+    "alt": "A game vehicle under an acacia at sunset in the Grumeti",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-serengeti-house/expect/card-bush-walks",
+    "alt": "A guide showing a guest plants on a walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-serengeti-house/expect/card-tennis-and-fitness",
+    "alt": "The gym at Singita Serengeti House",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-serengeti-house/expect/card-spa-and-wellness",
+    "alt": "A massage with warm stones",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-serengeti-house/expect/card-infinity-pool",
+    "alt": "The Singita Serengeti House pool and deck",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-serengeti-house/expect/card-tennis-court-and-gym",
+    "alt": "A racquet and balls on the tennis court",
+    "section": "experiences"
+   }
+  ]
  },
  "sirikoi-lodge": {
   "describe": {
@@ -14746,7 +14997,18 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-usawa/expect/card-private-small-and-exclusive",
+    "alt": "An Usawa tent at dusk on the plains",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/wilderness-usawa/expect/card-moves-with-the-great-migration-for-best-wildlife",
+    "alt": "Wildebeest of the Great Migration, close together",
+    "section": "experiences"
+   }
+  ]
  },
  "beyond-sussuvlei-desert-lodge": {
   "describe": {
@@ -15433,7 +15695,28 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/expect/card-game-drives",
+    "alt": "An elephant beside a Royal Zambezi game vehicle",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/expect/card-riverside-suites-with-private-decks-and-plunge-pools",
+    "alt": "A guest on a riverside deck over the Zambezi at sunset",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/expect/card-award-winning-cuisine",
+    "alt": "Lunch on a boat on the Zambezi with an elephant on the bank",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/expect/card-dedicated-safari-guides",
+    "alt": "A Royal Zambezi guide leading a walk by the river",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-katanza-house": {
   "describe": {
@@ -15503,7 +15786,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-malilangwe-house/expect/card-bush-walks-minimum-age-16",
+    "alt": "A tracker reading the sand on a bush walk",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-malilangwe-house/expect/card-fishing",
+    "alt": "Fishing from a pontoon on Malilangwe Dam",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-malilangwe-house/expect/card-sundowner-cruises-on-the-dam",
+    "alt": "A sundowner on the dam at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-malilangwe-house/expect/card-rock-art-site-visits",
+    "alt": "Ancient rock art in the Malilangwe sandstone",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-malilangwe-house/expect/card-wellness-yoga-and-fitness",
+    "alt": "The Malilangwe House treatment room",
+    "section": "experiences"
+   }
+  ]
  },
  "singita-pamushana": {
   "describe": {
@@ -16534,7 +16843,28 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/expect/card-scenic-drives",
+    "alt": "A Wolwedans vehicle on the red dunes",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/expect/card-sundowners",
+    "alt": "Sundowners on the dunes at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/expect/card-interpretive-desert-walk-with-a-local-guide",
+    "alt": "A guide showing a guest the desert grass",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/expect/card-hot-air-ballooning-and-horse-riding-at-extra-cost",
+    "alt": "A balloon's shadow over fairy circles in the NamibRand",
+    "section": "experiences"
+   }
+  ]
  },
  "tswalu-reserve-loapi": {
   "describe": {
@@ -16826,6 +17156,11 @@
     "id": "jwco/stays/monwana/family-suite",
     "alt": "A Monwana suite bath with a view to the bush",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/expect/card-private-guides-for-tailored-safaris",
+    "alt": "A leopard beside the Monwana game vehicle in Thornybush",
+    "section": "experiences"
    }
   ]
  },
@@ -17996,6 +18331,11 @@
     "id": "jwco/stays/leeu-house/expect/great-heart",
     "alt": "The Great Heart Wine Boutique in Franschhoek",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leeu-house/expect/card-fine-dining",
+    "alt": "The conservatory dining room at Leeu House, open to the garden",
+    "section": "dining"
    }
   ]
  },
@@ -21980,7 +22320,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/babylonstoren/expect/card-farm-tours-and-harvesting",
+    "alt": "A harvest basket of broccoli from the Babylonstoren garden",
+    "section": "experiences"
+   }
+  ]
  },
  "bumi-hills-safari-lodge": {
   "describe": {
@@ -21989,7 +22335,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/bumi-hills-safari-lodge/expect/card-game-drives",
+    "alt": "A Bumi Hills guide watching elephants on the Lake Kariba shore at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/bumi-hills-safari-lodge/expect/card-sunset-cruises-on-lake-kariba",
+    "alt": "A boat crossing Lake Kariba at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/bumi-hills-safari-lodge/expect/card-fishing",
+    "alt": "A Bumi Hills guide holding a catch on Lake Kariba",
+    "section": "experiences"
+   }
+  ]
  },
  "camp-hwange-muddy-teak": {
   "describe": {
@@ -22153,7 +22515,18 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/gibbs-farm/expect/card-elephant-cave-and-falls-walk",
+    "alt": "Guests on a forest walk through the Gibbs Farm highlands",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/gibbs-farm/expect/card-coffee-processing",
+    "alt": "Roasting coffee over the fire at Gibbs Farm",
+    "section": "experiences"
+   }
+  ]
  },
  "giraffe-manor": {
   "describe": {
@@ -22171,7 +22544,23 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/gomoti-plains-camp/expect/card-game-drives",
+    "alt": "Guests on a game drive in the Gomoti plains",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/gomoti-plains-camp/expect/card-birding",
+    "alt": "A guide pointing out birds on the Gomoti floodplain",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/gomoti-plains-camp/expect/card-sundowners",
+    "alt": "Lanterns and tables set out on the plains at dusk",
+    "section": "experiences"
+   }
+  ]
  },
  "gorongosa-safaris": {
   "describe": {
@@ -22189,7 +22578,23 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/gwe-gwe-beach-lodge/expect/card-beach-walks",
+    "alt": "The Gwe Gwe lodge above its beach on the Wild Coast, from the air",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/gwe-gwe-beach-lodge/expect/card-marine-wildlife-viewing",
+    "alt": "Dolphins in the surf off the Wild Coast",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/gwe-gwe-beach-lodge/expect/card-kayaking-the-estuary",
+    "alt": "Kayaks on the estuary below Gwe Gwe Beach Lodge",
+    "section": "experiences"
+   }
+  ]
  },
  "ila-safari-lodge": {
   "describe": {
@@ -22207,7 +22612,28 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/jacks-camp/expect/card-meerkat-encounters",
+    "alt": "Guests among a family of habituated meerkats",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/jacks-camp/expect/card-game-drives-across-the-pans",
+    "alt": "Zebra splashing past a game vehicle on the Makgadikgadi",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/jacks-camp/expect/card-guided-bushman-walks",
+    "alt": "Zu/'hoasi guides walking across the salt pans",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/jacks-camp/expect/card-stargazing",
+    "alt": "The Milky Way over a fire on the Makgadikgadi pans",
+    "section": "experiences"
+   }
+  ]
  },
  "jacks-private-camp": {
   "describe": {
@@ -22216,7 +22642,18 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/jacks-private-camp/expect/card-meerkat-encounters",
+    "alt": "Meerkats standing sentry on the Kalahari sand",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/jacks-private-camp/expect/card-private-game-drives",
+    "alt": "A private game vehicle beside the Jack's Private Camp tents",
+    "section": "experiences"
+   }
+  ]
  },
  "khwai-leadwood-camp": {
   "describe": {
@@ -22225,7 +22662,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/khwai-leadwood-camp/expect/card-walking-safaris",
+    "alt": "A guided walk with an elephant in the Khwai woodland",
+    "section": "experiences"
+   }
+  ]
  },
  "khwai-lediba": {
   "describe": {
@@ -22243,7 +22686,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kichakani-camp/expect/card-game-drives-tracking-the-great-migration",
+    "alt": "Wildebeest under an acacia on the Serengeti plains",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kichakani-camp/expect/card-bush-breakfasts-and-picnics",
+    "alt": "A camp chef cooking breakfast in the bush",
+    "section": "dining"
+   }
+  ]
  },
  "lekkerwater-dehoop": {
   "describe": {
@@ -22274,7 +22728,18 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/lolebezi-lodge/expect/card-morning-and-afternoon-game-drives",
+    "alt": "Lions beside a Lolebezi game vehicle in the Lower Zambezi",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lolebezi-lodge/expect/card-catch-and-release-fishing",
+    "alt": "A Lolebezi guide holding a tigerfish on the Zambezi",
+    "section": "experiences"
+   }
+  ]
  },
  "matetsi-victoria-falls": {
   "describe": {
@@ -22283,7 +22748,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/matetsi-victoria-falls/expect/card-game-drives-and-walking-safaris",
+    "alt": "Guests on a Matetsi game drive with their guide and tracker",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/matetsi-victoria-falls/expect/card-boat-cruises-on-the-zambezi",
+    "alt": "A boat on the Zambezi at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/matetsi-victoria-falls/expect/card-guided-victoria-falls-tours",
+    "alt": "Two guests looking out at Victoria Falls",
+    "section": "experiences"
+   }
+  ]
  },
  "meno-a-kwena-camp": {
   "describe": {
@@ -22292,7 +22773,13 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/meno-a-kwena-camp/expect/card-guided-bush-walks",
+    "alt": "Zu/'hoasi guides leading a bush walk near Meno a Kwena",
+    "section": "experiences"
+   }
+  ]
  },
  "mfuwe-lodge": {
   "describe": {
@@ -22301,7 +22788,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/mfuwe-lodge/expect/card-village-and-community-visits",
+    "alt": "A Mfuwe guide with villagers on a community visit",
+    "section": "experiences"
+   }
+  ]
  },
  "north-island-okavango": {
   "describe": {
@@ -22310,7 +22803,23 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/north-island-okavango/expect/card-game-drives",
+    "alt": "A game vehicle reflected in an Okavango pan at sunset",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/north-island-okavango/expect/card-mokoro-and-motorboat-excursions",
+    "alt": "A mokoro poled through the Okavango reeds",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/north-island-okavango/expect/card-guided-island-walks",
+    "alt": "A guided walk with zebras on an Okavango island",
+    "section": "experiences"
+   }
+  ]
  },
  "nyungwe-tea-forest-resort": {
   "describe": {
@@ -22387,7 +22896,23 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/sable-alley-khwai/expect/card-game-drives",
+    "alt": "A lion beside a game vehicle on a Khwai track",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sable-alley-khwai/expect/card-mokoro-and-boat-excursions",
+    "alt": "A mokoro on the Khwai channels",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sable-alley-khwai/expect/card-birdwatching",
+    "alt": "A guide with binoculars leading guests beside the water",
+    "section": "experiences"
+   }
+  ]
  },
  "salas-camp": {
   "describe": {
@@ -22396,7 +22921,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/salas-camp/expect/card-game-drives",
+    "alt": "A Sala's Camp vehicle at sunrise on the Mara plains",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/salas-camp/expect/card-sundowners",
+    "alt": "A riverside picnic in the bush, from the air",
+    "section": "experiences"
+   }
+  ]
  },
  "saruni-leopard-hill": {
   "describe": {
@@ -22509,7 +23045,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-mara/expect/card-maasai-village-visits",
+    "alt": "Maasai hosts showing children fire-making",
+    "section": "experiences"
+   }
+  ]
  },
  "wilderness-qorokwe": {
   "describe": {

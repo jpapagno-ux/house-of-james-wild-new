@@ -79,7 +79,7 @@
 
 ## Where the house sells (James, 1 Nov 2026)
 - No Habitas properties anywhere (Habitas closed Tulum and Namibia; records are excluded in the library).
-- No Middle East stays, pages or maps (e.g. UAE, Oman, Jordan, Saudi Arabia, Qatar, Israel). Turkey may be added later.
+- No Middle East stays, pages or maps (e.g. UAE, Oman, Jordan, Saudi Arabia, Qatar, Israel). Turkey is open and sold as Europe (James, 5 Dec 2026: keep the three stays and the Turkey country page).
 - Egypt and Morocco are Africa, not the Middle East, and can be sold.
 - No Malawi (James, 31 Oct 2026). Ethiopia is a future country (Lale's Camp held).
 
@@ -89,7 +89,7 @@
   desktop; Why I Added It (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
   as swipe cards with filed prices; a photo chapter; What You Can Expect (experiences and features, once); offers; Iggi in
   his card, above the map; map; How to Reserve (no sample quote; one line for the host call); questions; the pathway.
-- Film first on the hero (James, 2 Dec 2026: "if we see any videos on the websites for the properties, let's use those for our heroes"): when completing a stay, look on the brand's own site for a film; where one exists, copy it to Cloudinary (`jwco/stays/<stay>/film`), file it in `lib/content/stay-films.ts` with `hero: true` and the credit "Film courtesy of <brand>". The photograph stays as the poster and where film cannot play. Never a film from a booking site or a third party. Quality floor (James, 2 Dec 2026): a film below 720p is filed `phoneOnly: true`, so it plays on phones and the photograph holds the hero on larger screens until the brand sends a better file (Awasi Patagonia and Atacama today).
+- Film first on the hero (James, 2 Dec 2026: "if we see any videos on the websites for the properties, let's use those for our heroes"): when completing a stay, look on the brand's own site for a film; where one exists, copy it to Cloudinary (`jwco/stays/<stay>/film`), file it in `lib/content/stay-films.ts` with `hero: true` and the credit "Film courtesy of <brand>". The photograph stays as the poster and where film cannot play. Never a film from a booking site or a third party. Quality floor (James, 2 Dec 2026): a film below 720p is filed `phoneOnly: true`, so it plays on phones and the photograph holds the hero on larger screens until the brand sends a better file (Awasi Patagonia and Atacama today). A brand film that carries the brand's own small logo is kept (James, 5 Dec 2026, on the andBeyond films); trim title cards only.
 - Say each thing once. One house icon and one heading style per section. The anchor is for Voyages and Timeless Voyages only (James, 1 Dec 2026): on stays, hotels and reserves How to Reserve and the from price carry the key (`/icons/field/key.svg`). The whole cruise set stays on the voyage pages (James, 2 Dec 2026): stay, hotel and reserve pages use the land set only, drawn in the same hand: tree ring (rooms), signpost (map, nearest airport), compass (Wild Pathway), lantern (questions), tag (offers), key (reserve, from price). No advisor line or pathway chips under the hero.
 - Round two (James, 23 Nov 2026): the intro is a written traveller introduction of two or three sentences from the
   stay's own filed facts, kept in `lib/journal-style/intros.json` (no Ledger ID or "filed in the Ledger" wording on the

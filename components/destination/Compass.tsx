@@ -19,6 +19,8 @@ import { AVOID_BY_ROUTE, avoidsFor } from "@/lib/content/preview/costa-rica-avoi
 
 export type CompassStay = { slug: string; name: string; kind: string; area?: string | null; tagline?: string | null; bestMonths?: string | null; image?: string | null };
 
+import { HOUSE_AI_LINE, COMPASS_FULL } from "@/lib/iggi/disclosure";
+
 const CALL_URL = "https://calendly.com/jameswildco/meet-your-host"; // placeholder until James's live link
 const HL = "!text-crimson-light";
 
@@ -155,6 +157,7 @@ export default function Compass({ country = "Costa Rica", stays, advisorHref = "
           <p className="ledger-eyebrow !text-white/70">{global ? "The James Wild Compass · a few questions, one reading" : `The ${country} Compass · three questions, one reading`}</p>
           <Heading id="compass-heading" className="ledger-display text-[2rem] md:text-5xl mt-3 leading-tight">{global ? <>Find Where You&rsquo;re Meant to Go, <span className="italic">Then Talk to a Person.</span></> : <>Find Your {country}, <span className="italic">Then Talk to a Person.</span></>}</Heading>
           <p className="mt-4 text-[16px] md:text-[17px] text-white/75 max-w-2xl leading-relaxed">{global ? "Start with the kind of place you're drawn to. The Compass reads the Ledger, the places James has vetted, sets out where we'd send you, and holds back one place he doesn't publish." : `Tell the Compass who's travelling, which ${country} you're drawn to and when. It reads the Ledger, sets out the stays we'd choose, and holds back one place James doesn't publish.`}</p>
+          <p className="mt-3 text-[14px] text-white/60 max-w-2xl leading-relaxed">{HOUSE_AI_LINE}</p>
         </div>
         <div className="hidden lg:block w-[220px] h-[220px] justify-self-end"><Rose bearing={bearing} /></div>
       </div>
@@ -181,8 +184,14 @@ export default function Compass({ country = "Costa Rica", stays, advisorHref = "
                   <span className="mt-2 inline-flex items-center gap-1.5 text-[14px] text-white/80">Open <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.5} aria-hidden="true" /></span>
                 </Link>
               ))}
+              <Link href={`/plan?from=compass&drawn=${encodeURIComponent(drawnOpt.label)}`} className="border border-white/30 hover:border-white p-5" data-event="compass_person">
+                <span className="ledger-eyebrow !text-white/60">Not sure yet</span>
+                <span className="block ledger-display text-2xl mt-1">Talk to a person</span>
+                <span className="mt-2 inline-flex items-center gap-1.5 text-[14px] text-white/80">James or an advisor of the house <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.5} aria-hidden="true" /></span>
+              </Link>
             </div>
           )}
+          {drawnOpt && !place && <p className="mt-4 text-[14px] text-white/70 max-w-2xl leading-relaxed">The full Compass, with draft routes, runs for {COMPASS_FULL.join(", ")} today. More destinations join as their routes are filed; for the rest, open the destination or talk to a person now.</p>}
           {place && <p className="mt-5 text-[15px] text-white/75">Drawn to <span className="text-paper">{drawnOpt?.label}</span> · reading <span className="text-paper">{place}</span> <button type="button" onClick={() => { setPlace(null); reset(); }} className="ml-3 ledger-eyebrow !text-white/60 hover:!text-white">Change</button></p>}
         </div>
       )}

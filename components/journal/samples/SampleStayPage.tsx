@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
 import AccordionRow from "@/components/journal/AccordionRow";
 import IggiMark from "@/components/iggi/IggiMark";
+import { HOUSE_AI_LINE } from "@/lib/iggi/disclosure";
 import PathwayStamp from "@/components/pathways/PathwayStamp";
 import HeroFilm from "./HeroFilm";
 import { pathwayStays } from "@/lib/content/pathways";
@@ -386,6 +387,7 @@ export function SampleIggi({ name, children }: { name: string; children: React.R
           <p className={`${T.label} text-stone-text`}>Iggi · the house field guide</p>
           <h2 className={`${T.h2} mt-2 text-graphite`}>Ask Iggi About {name}</h2>
           <p className={`${T.lead} mt-3 max-w-2xl text-graphite`}>Iggi is the house&rsquo;s AI guide. He answers from the Ledger, says where each answer comes from, and hands prices and bookings to a person.</p>
+          <p className={`${T.body} mt-2 max-w-2xl text-stone-text`}>{HOUSE_AI_LINE}</p>
           <p className={`${T.label} mt-5 text-stone-text`}>Try asking</p>
           <ul className={`${T.body} mt-2 space-y-1 text-graphite`}>
             <li>Which room suits us?</li>

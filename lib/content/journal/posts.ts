@@ -13,6 +13,7 @@ import { AKAGERA_BODY } from "./akagera-rewilding-magashi-peninsula";
 import { MARSH_PRIDE_BODY } from "./marsh-pride-topi-boys-masai-mara";
 import { THREE_ASIA_BODY } from "./three-new-asia-stays";
 import { ITALIAN_HERITAGE_BODY } from "./italian-heritage-journey-hidden-hotels";
+import { CHARLESTON_BODY } from "./charleston-around-the-corner";
 import { cayugaImg as cy } from "../collections/cayuga";
 import { pathwayHref } from "../pathways/flag";
 
@@ -109,6 +110,57 @@ export const POSTS: Record<string, JournalPost> = {
     about: ["Sassi of Matera", "Sextantio Le Grotte della Civita", "Locanda del Gallo", "Castello di Vicarello", "Capofaro Resort", "Salina", "Aeolian Islands", "Pension Briol", "South Tyrol", "Italian genealogy"],
     oldUrl: "/memoir/blog-tracing-my-italian-heritage-through-italys-hidden-stays",
     approved: true, // James, 19 Nov 2026: "Go ahead live"; pull quote approved; Naples confirmed; no blog photos, so the licensed hero stands
+  },
+  "charleston-historic-inns-around-the-corner": {
+    slug: "charleston-historic-inns-around-the-corner",
+    ledgerId: "WED-2026-000026",
+    shelf: "Field notes",
+    title: "Around the Corner: Three Historic Inns in Charleston",
+    seoTitle: "Three Historic Inns in Charleston's Historic District",
+    description: "Fulton Lane Inn and Kings Courtyard Inn on King Street and John Rutledge House Inn on Broad Street: three family-owned Charleston inns, what makes each different, who each suits and how to plan a walking stay in the historic district.",
+    dek: "A garden lane off King Street, three courtyards behind an 1853 front, and the 1763 home of a signer of the Constitution. The first city in a new set of journeys close to home.",
+    answer: "Three family-owned Charming Inns in Charleston's historic district joined the Ledger on 6 December 2026. Fulton Lane Inn is 45 rooms on a quiet lane off King Street, with breakfast delivered to the room. Kings Courtyard Inn is 41 rooms in an 1853 King Street landmark built around three courtyards, and welcomes dogs. John Rutledge House Inn is 19 rooms in the 1763 Broad Street home of John Rutledge, a signer of the Constitution and a National Historic Landmark. Fly into Charleston International Airport (CHS) and stay three or four nights.",
+    place: "Charleston, South Carolina",
+    published: "2026-12-06",
+    modified: "2026-12-06",
+    hero: { url: hi("jwco/stays/john-rutledge-house-inn/hero"), alt: "The 1763 John Rutledge House with its ironwork balconies on Broad Street, Charleston", w: 2048, h: 1363, credit: "Photograph courtesy of John Rutledge House Inn" },
+    body: CHARLESTON_BODY,
+    figures: [
+      { after: "why-charleston-and-why-inns", layout: "pair", images: [
+        { url: hi("jwco/stays/fulton-lane-inn/g2"), alt: "Fulton Lane Inn sign beside the planted brick lane", w: 2048, h: 1362, caption: "The lane off King Street.", credit: "Fulton Lane Inn" },
+        { url: hi("jwco/stays/fulton-lane-inn/g6"), alt: "Continental breakfast delivered to the room at Fulton Lane Inn", w: 2048, h: 1513, caption: "Breakfast, delivered.", credit: "Fulton Lane Inn" },
+      ] },
+      { after: "fulton-lane-inn-king-street-without-the-noise", layout: "wide", images: [{ url: hi("jwco/stays/fulton-lane-inn/rooms/cathedral-suites-1"), alt: "A Cathedral Suite at Fulton Lane Inn, with its canopy bed and tall windows", w: 3000, h: 2033, caption: "A Cathedral Suite.", credit: "Fulton Lane Inn" }] },
+      { after: "kings-courtyard-inn-three-courtyards-behind-an-1853-front", layout: "bleed", images: [{ url: hi("jwco/stays/kings-courtyard-inn/g1"), alt: "Ivy walls and arched doors in the courtyard at Kings Courtyard Inn", w: 2200, h: 1467, caption: "One of the three courtyards.", credit: "Kings Courtyard Inn" }] },
+      { after: "john-rutledge-house-inn-a-signer-s-house-on-broad-street", layout: "pair", images: [
+        { url: hi("jwco/stays/john-rutledge-house-inn/g5"), alt: "The ballroom with marble fireplace at John Rutledge House Inn", w: 2048, h: 1365, caption: "Marble fireplaces from the 1850 renovation.", credit: "John Rutledge House Inn" },
+        { url: hi("jwco/stays/john-rutledge-house-inn/g9"), alt: "Afternoon tea set out at John Rutledge House Inn", w: 2048, h: 1365, caption: "Afternoon tea.", credit: "John Rutledge House Inn" },
+      ] },
+    ],
+    pull: { text: "You do not need a car or a tour bus. You need good shoes and a place to come back to.", after: "why-charleston-and-why-inns" },
+    close: "James Wild & Co",
+    faqTitle: "Questions About Charleston's Historic Inns",
+    planPlace: "Charleston",
+    faqs: [
+      { q: "What are the best historic inns in Charleston's historic district?", a: "The house has selected three family-owned Charming Inns: Fulton Lane Inn on a lane off King Street, Kings Courtyard Inn in an 1853 King Street landmark, and John Rutledge House Inn, the 1763 Broad Street home of John Rutledge." },
+      { q: "Which Charleston inn is best for a romantic weekend?", a: "Fulton Lane Inn, for its quiet lane off King Street, breakfast delivered to the room and Cathedral Suites with vaulted ceilings and a two-person whirlpool tub." },
+      { q: "Which Charleston inn is dog friendly?", a: "Kings Courtyard Inn welcomes dogs, and select Carriage House Rooms at John Rutledge House Inn are dog friendly. Note it when you book." },
+      { q: "Is John Rutledge House Inn historic?", a: "Yes. It was built in 1763 as the home of John Rutledge, a signer of the United States Constitution; George Washington took breakfast there in 1791. It is a National Historic Landmark and has been an inn since 1989." },
+      { q: "How many nights do you need in Charleston?", a: "Three or four nights gives you the historic district on foot, afternoons back at the inn and dinner out each evening, without rushing." },
+    ],
+    stays: [
+      { slug: "fulton-lane-inn", name: "Fulton Lane Inn", line: "King Street, Charleston · 45 rooms and suites", note: "New to the Ledger. Breakfast delivered to the room, sherry in the evening.", image: { url: hi("jwco/stays/fulton-lane-inn/hero"), alt: "Fulton Lane Inn on its garden lane off King Street", w: 2048, h: 1367 } },
+      { slug: "kings-courtyard-inn", name: "Kings Courtyard Inn", line: "King Street, Charleston · 41 rooms and suites", note: "New to the Ledger. Three courtyards, and the dog is welcome.", image: { url: hi("jwco/stays/kings-courtyard-inn/hero"), alt: "The ivy courtyard at Kings Courtyard Inn", w: 1921, h: 919 } },
+      { slug: "john-rutledge-house-inn", name: "John Rutledge House Inn", line: "Broad Street, Charleston · 19 rooms and suites", note: "New to the Ledger. A National Historic Landmark, built in 1763.", image: { url: hi("jwco/stays/john-rutledge-house-inn/hero"), alt: "John Rutledge House Inn on Broad Street", w: 2048, h: 1363 } },
+    ],
+    links: [
+      { label: "South Carolina", href: "/destinations/usa-canada/south-carolina", line: "Every South Carolina stay in the Ledger." },
+      { label: "Plan Charleston with James", href: "/plan?place=Charleston", line: "Tell the house which inn, and when." },
+      { label: "Meet James", href: "/about/founder", line: "Forty-four years on the road." },
+    ],
+    keywords: ["Charleston historic inns", "best inns in Charleston SC", "Charleston historic district hotel", "Fulton Lane Inn", "Kings Courtyard Inn", "John Rutledge House Inn", "dog friendly hotel Charleston", "romantic weekend Charleston", "boutique hotel King Street Charleston"],
+    about: ["Charleston, South Carolina", "Fulton Lane Inn", "Kings Courtyard Inn", "John Rutledge House Inn", "Charming Inns", "King Street", "Broad Street", "John Rutledge"],
+    approved: false, // James reads it on the Proofs sheet before it is indexed
   },
   "auko-siempang-kaia-new-asia-stays": {
     slug: "auko-siempang-kaia-new-asia-stays",

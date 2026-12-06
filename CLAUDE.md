@@ -34,6 +34,16 @@
   guide and voyage plates and the email header show the place only. Do not paint the hare or Iggi into new plates.
 - Full rule: `docs/brand-colours.md`.
 
+## Around the Corner (James, 6 Dec 2026, JW-ATC-001 Addendum A)
+- Charleston pilot. Charming Inns is an approved partner: Fulton Lane Inn, Kings Courtyard Inn, John Rutledge House Inn
+  (STY-2026-000797 to 000799), filed under South Carolina (DST-2026-000116); the Charleston place (DST-2026-000117)
+  stays coming soon until its guide is written. Facts, rooms and photographs from each inn's own site only.
+- Collection address /stays/around-the-corner. Breadcrumb label stays "USA & Canada"; structured data says United States.
+- Parchment `#EDE7DA` as one panel only. Antique Brass and Coastal Mist are decoration only; text in them only on Ironwork.
+- Third-party press rankings may be shown, attributed to the publication as the brand's own site prints them.
+- Approved Library fields (independent property, walking times to named sights, recommended nights) and Iggi intents
+  come later: the intents after the site is built.
+
 ## Sources (James, 31 Oct 2026)
 - Facts, photos and pins for a property come only from that brand's own website (or its owner's
   media kit). Never use competitors as a source: other agencies, tour operators, booking sites,

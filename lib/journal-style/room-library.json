@@ -13178,5 +13178,242 @@
     "plungePool": false
    }
   ]
+ },
+ "fulton-lane-inn": {
+  "rooms": [
+   {
+    "name": "Standard Rooms",
+    "sleeps": null,
+    "facts": [
+     "King, two queen or two double beds"
+    ],
+    "lede": "Individually appointed rooms a few steps from the shops and restaurants of King Street.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/standard-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/standard-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe King",
+    "sleeps": null,
+    "facts": [
+     "King bed",
+     "Fireplace in select rooms"
+    ],
+    "lede": "Fresh colours and light woods, a canopy bed and a two-person whirlpool tub.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/deluxe-king-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/deluxe-king-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two Room Suites",
+    "sleeps": null,
+    "facts": [
+     "King bed",
+     "Queen sofa bed",
+     "Fireplace"
+    ],
+    "lede": "A canopied king bedroom and a separate living room, with a two-person whirlpool tub.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/two-room-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/two-room-suites-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Petite Suites",
+    "sleeps": null,
+    "facts": [
+     "King bed",
+     "Fireplace"
+    ],
+    "lede": "King Street views, tall ceilings and a sitting area by the fire.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/petite-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/petite-suites-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Cathedral Suites",
+    "sleeps": null,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Vaulted ceilings and tall windows over King Street, made for a romantic stay.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/cathedral-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/rooms/cathedral-suites-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "kings-courtyard-inn": {
+  "rooms": [
+   {
+    "name": "Standard Rooms",
+    "sleeps": null,
+    "facts": [
+     "One king, one queen or two double beds"
+    ],
+    "lede": "Original hardwood floors and historic detail, with working fireplaces in select rooms.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/standard-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/standard-rooms-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/standard-rooms-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Kings",
+    "sleeps": null,
+    "facts": [
+     "King bed",
+     "Gas fireplace"
+    ],
+    "lede": "Mahogany four-poster rice beds, working gas fireplaces and jetted tubs.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/deluxe-kings-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/deluxe-kings-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Courtyard King Room",
+    "sleeps": null,
+    "facts": [
+     "King bed",
+     "Shower only"
+    ],
+    "lede": "Beside one of the inn's interior courtyards, a quiet retreat in the middle of downtown.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/courtyard-king-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Suites",
+    "sleeps": null,
+    "facts": [
+     "King bed and queen bed",
+     "Two bathrooms"
+    ],
+    "lede": "Two bedrooms behind one door, each with its own bathroom, for families and friends.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/two-bedroom-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/two-bedroom-suites-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Parlor Suites",
+    "sleeps": null,
+    "facts": [
+     "600 sq ft (56 sq m)",
+     "King bed",
+     "Sleeper sofa"
+    ],
+    "lede": "A Charleston pied-à-terre: a living room with a gas fireplace and plaster moulding, and a four-poster bedroom.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/parlor-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/rooms/parlor-suites-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "john-rutledge-house-inn": {
+  "rooms": [
+   {
+    "name": "Main House Ground Floor Rooms",
+    "sleeps": null,
+    "facts": [
+     "King or two queen beds",
+     "Showers only"
+    ],
+    "lede": "Period antiques in the historic Main House; reached by stairs.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/main-house-ground-floor-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/main-house-ground-floor-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Carriage House Rooms",
+    "sleeps": null,
+    "facts": [
+     "King, queen or two queen beds",
+     "Some rooms dog friendly"
+    ],
+    "lede": "Set apart from the Main House, quieter and more private.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/carriage-house-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/carriage-house-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Main House Deluxe Rooms",
+    "sleeps": null,
+    "facts": [
+     "King or two double beds",
+     "Marble gas fireplace"
+    ],
+    "lede": "Twelve-foot ceilings, Italian marble fireplaces and canopy beds in the king rooms; up the grand staircase.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/main-house-deluxe-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/main-house-deluxe-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Main House Mini Suite",
+    "sleeps": null,
+    "facts": [
+     "500 sq ft (46 sq m)",
+     "King bed",
+     "Whirlpool tub"
+    ],
+    "lede": "A king canopy bed, a marble fireplace and a whirlpool tub in the historic Main House.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/main-house-mini-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Main House Grand Suites",
+    "sleeps": null,
+    "facts": [
+     "900 sq ft (84 sq m)",
+     "King or queen bed",
+     "Sleeper sofa"
+    ],
+    "lede": "Separate sleeping and living rooms behind original wood doors, with canopy beds and marble fireplaces.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/main-house-grand-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/rooms/main-house-grand-suites-2"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

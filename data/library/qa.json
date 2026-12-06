@@ -2193,6 +2193,14 @@
    "released": false
   },
   {
+   "stay_id": "6b15b34f4b689df5d6fcfa1c",
+   "slug": "fulton-lane-inn",
+   "name": "Fulton Lane Inn",
+   "country": "South Carolina",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6afd877da1a15915eca3c1ea",
    "slug": "furnas-lake-forest-living",
    "name": "Furnas Lake Forest Living",
@@ -2918,6 +2926,16 @@
    "released": true
   },
   {
+   "stay_id": "6b15b34f4b689df5d6fcfa1e",
+   "slug": "john-rutledge-house-inn",
+   "name": "John Rutledge House Inn",
+   "country": "South Carolina",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6b02054b72708caa6a5a7fdb",
    "slug": "jungle-bay-dominica",
    "name": "Jungle Bay Dominica",
@@ -3142,6 +3160,16 @@
     "stay_copy"
    ],
    "released": false
+  },
+  {
+   "stay_id": "6b15b34f4b689df5d6fcfa1d",
+   "slug": "kings-courtyard-inn",
+   "name": "Kings Courtyard Inn",
+   "country": "South Carolina",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
   },
   {
    "stay_id": "6ae86a86abf66f88c2c86510",

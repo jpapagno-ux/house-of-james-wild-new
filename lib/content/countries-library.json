@@ -4665,6 +4665,88 @@
    "atlasName": "Slovenia"
   },
   {
+   "slug": "south-carolina",
+   "name": "South Carolina",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2026-000116",
+   "subtitle": "A historic district made for walking",
+   "leading": "South Carolina's Lowcountry city of Charleston keeps its historic district close enough to walk: King Street's shops and restaurants, Broad Street's eighteenth century houses and St. Michael's Church. The house sends travellers who want an independent inn inside that history, with breakfast in the room and the city at the door.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/hero",
+    "alt": "South Carolina, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "A historic district made for walking",
+     "title": "Charleston",
+     "blocks": [
+      {
+       "p": "The house's Charleston stays sit inside the historic district, a few steps from King Street and Broad Street. Fulton Lane Inn and Kings Courtyard Inn are on King Street itself; John Rutledge House Inn is the 1763 home of John Rutledge, a signer of the United States Constitution, on Broad Street, a short walk from St. Michael's Church."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/hero",
+      "alt": "South Carolina: Charleston"
+     }
+    },
+    {
+     "eyebrow": "Where the house sends you",
+     "title": "Arriving in Charleston",
+     "blocks": [
+      {
+       "h": "Arriving",
+       "p": "Charleston International Airport (CHS) has nonstop flights from cities across the United States."
+      },
+      {
+       "h": "Where to stay",
+       "p": "Three family-owned Charming Inns in the historic district: Fulton Lane Inn, Kings Courtyard Inn and John Rutledge House Inn."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/hero",
+      "alt": "South Carolina: Arriving in Charleston"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly into Charleston International Airport (CHS), which has nonstop flights from cities across the United States; the inns are in the downtown historic district."
+    ],
+    [
+     "Who it suits",
+     "Couples, friends and families who want a walkable historic city and a small independent inn."
+    ],
+    [
+     "Signature experiences",
+     "Walking King Street's shops, galleries and restaurants, Broad Street's historic houses and St. Michael's Church, with afternoon wine or tea and evening sherry back at the inn."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Where does the house send travellers in South Carolina?",
+     "a": "To Charleston's historic district, where the house has selected three family-owned inns: Fulton Lane Inn and Kings Courtyard Inn on King Street, and John Rutledge House Inn on Broad Street."
+    },
+    {
+     "q": "How do you get to Charleston, South Carolina?",
+     "a": "Fly into Charleston International Airport (CHS), which has nonstop flights from cities across the United States."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Charleston International Airport (CHS)",
+     "Serves 3 stays in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "CHS",
+   "bestShort": "Ask James",
+   "atlasName": "South Carolina"
+  },
+  {
    "slug": "spain",
    "name": "Spain",
    "region": "europe",

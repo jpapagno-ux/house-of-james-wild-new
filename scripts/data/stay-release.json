@@ -2549,6 +2549,18 @@
   {
    "slug": "shinta-mani-mustang",
    "batch": "2026-11-28 Nepal (James: build Shinta Mani Mustang)"
+  },
+  {
+   "slug": "fulton-lane-inn",
+   "batch": "2026-12-06 library sync"
+  },
+  {
+   "slug": "john-rutledge-house-inn",
+   "batch": "2026-12-06 library sync"
+  },
+  {
+   "slug": "kings-courtyard-inn",
+   "batch": "2026-12-06 library sync"
   }
  ]
 }

@@ -10,6 +10,12 @@ export type SisterGroup = { key: string; name: string; line: string; slugs: stri
 
 export const GROUPS: SisterGroup[] = [
   {
+    key: "charming-inns",
+    name: "Charming Inns",
+    line: "Family-owned historic inns in Charleston's historic district, on King Street and Broad Street.",
+    slugs: ["fulton-lane-inn", "kings-courtyard-inn", "john-rutledge-house-inn"],
+  },
+  {
     key: "chable",
     name: "Chablé",
     line: "Chablé Yucatán, a hacienda with its own cenote in the Yucatán jungle, and Chablé Maroma on the Riviera Maya coast.",

@@ -23331,5 +23331,244 @@
    }
   },
   "extra": []
+ },
+ "fulton-lane-inn": {
+  "describe": {
+   "hero": {
+    "alt": "Red brick facade of Fulton Lane Inn on its garden lane, off King Street, Charleston",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The rear of Fulton Lane Inn with palms and a brick walk",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Fulton Lane Inn sign beside the planted brick lane",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The green lane leading to Fulton Lane Inn",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "Gas lantern on the brick wall at Fulton Lane Inn",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "Ferns and palms along the walk to Fulton Lane Inn",
+    "section": "exterior"
+   },
+   "g6": {
+    "alt": "Continental breakfast delivered to the room at Fulton Lane Inn",
+    "section": "dining"
+   },
+   "g7": {
+    "alt": "A fireplace and reading chair in a Fulton Lane Inn room",
+    "section": "rooms"
+   },
+   "standard-rooms-1": {
+    "alt": "Standard Rooms at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "standard-rooms-2": {
+    "alt": "Standard Rooms at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "deluxe-king-1": {
+    "alt": "Deluxe King at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "deluxe-king-2": {
+    "alt": "Deluxe King at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "two-room-suites-1": {
+    "alt": "Two Room Suites at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "two-room-suites-2": {
+    "alt": "Two Room Suites at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "petite-suites-1": {
+    "alt": "Petite Suites at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "petite-suites-2": {
+    "alt": "Petite Suites at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "cathedral-suites-1": {
+    "alt": "Cathedral Suites at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   },
+   "cathedral-suites-2": {
+    "alt": "Cathedral Suites at Fulton Lane Inn, Charleston",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "kings-courtyard-inn": {
+  "describe": {
+   "hero": {
+    "alt": "Ivy-covered courtyard with tables at Kings Courtyard Inn, King Street, Charleston",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Ivy walls and arched doors in the courtyard at Kings Courtyard Inn",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Arched black doors set in ivy at Kings Courtyard Inn",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The King Street facade of Kings Courtyard Inn with blue awnings",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "Guests talking in a courtyard at Kings Courtyard Inn",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "Guests at courtyard tables seen from above, Kings Courtyard Inn",
+    "section": "exterior"
+   },
+   "g6": {
+    "alt": "A guest and her dog in the courtyard at Kings Courtyard Inn",
+    "section": "exterior"
+   },
+   "g7": {
+    "alt": "Breakfast served at a courtyard table, Kings Courtyard Inn",
+    "section": "dining"
+   },
+   "g8": {
+    "alt": "Evening sherry at Kings Courtyard Inn",
+    "section": "dining"
+   },
+   "standard-rooms-1": {
+    "alt": "Standard Rooms at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "standard-rooms-2": {
+    "alt": "Standard Rooms at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "standard-rooms-3": {
+    "alt": "Standard Rooms at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "deluxe-kings-1": {
+    "alt": "Deluxe Kings at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "deluxe-kings-2": {
+    "alt": "Deluxe Kings at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "courtyard-king-room-1": {
+    "alt": "Courtyard King Room at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "two-bedroom-suites-1": {
+    "alt": "Two Bedroom Suites at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "two-bedroom-suites-2": {
+    "alt": "Two Bedroom Suites at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "parlor-suites-1": {
+    "alt": "Parlor Suites at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   },
+   "parlor-suites-2": {
+    "alt": "Parlor Suites at Kings Courtyard Inn, Charleston",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "john-rutledge-house-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The 1763 John Rutledge House with its ironwork balconies on Broad Street, Charleston",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Wrought ironwork facade of John Rutledge House Inn",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The garden courtyard behind John Rutledge House Inn",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The ironwork piazza at John Rutledge House Inn",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "Red umbrellas in the courtyard at John Rutledge House Inn",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "The ballroom with marble fireplace at John Rutledge House Inn",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "Period parlour at John Rutledge House Inn",
+    "section": "rooms"
+   },
+   "g7": {
+    "alt": "Ironwork steps at the entrance of John Rutledge House Inn",
+    "section": "exterior"
+   },
+   "g8": {
+    "alt": "Breakfast with fruit and pastries at John Rutledge House Inn",
+    "section": "dining"
+   },
+   "g9": {
+    "alt": "Afternoon tea set out at John Rutledge House Inn",
+    "section": "dining"
+   },
+   "main-house-ground-floor-rooms-1": {
+    "alt": "Main House Ground Floor Rooms at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "main-house-ground-floor-rooms-2": {
+    "alt": "Main House Ground Floor Rooms at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "carriage-house-rooms-1": {
+    "alt": "Carriage House Rooms at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "carriage-house-rooms-2": {
+    "alt": "Carriage House Rooms at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "main-house-deluxe-rooms-1": {
+    "alt": "Main House Deluxe Rooms at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "main-house-deluxe-rooms-2": {
+    "alt": "Main House Deluxe Rooms at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "main-house-mini-suite-1": {
+    "alt": "Main House Mini Suite at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "main-house-grand-suites-1": {
+    "alt": "Main House Grand Suites at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   },
+   "main-house-grand-suites-2": {
+    "alt": "Main House Grand Suites at John Rutledge House Inn, Charleston",
+    "section": "rooms"
+   }
+  },
+  "extra": []
  }
 }

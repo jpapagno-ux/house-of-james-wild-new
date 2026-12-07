@@ -1,5 +1,5 @@
 {
- "exportedOn": "2026-12-06",
+ "exportedOn": "2026-12-07",
  "stays": [
   {
    "slug": "beyond-amazon-explorer",
@@ -19962,7 +19962,6 @@
     "paras": [],
     "items": [
      "Continental breakfast delivered to your room",
-     "Afternoon wine and hors d'oeuvres",
      "Evening sherry",
      "24-hour concierge",
      "Off-street parking for a fee",
@@ -20011,7 +20010,7 @@
     "stays"
    ],
    "arrivalHubIds": [],
-   "placeSlug": null
+   "placeSlug": "charleston"
   },
   {
    "slug": "futangue-hotel-spa",
@@ -26822,7 +26821,7 @@
     "stays"
    ],
    "arrivalHubIds": [],
-   "placeSlug": null
+   "placeSlug": "charleston"
   },
   {
    "slug": "jungle-bay-dominica",
@@ -29097,7 +29096,7 @@
     "stays"
    ],
    "arrivalHubIds": [],
-   "placeSlug": null
+   "placeSlug": "charleston"
   },
   {
    "slug": "kinsterna-hotel",

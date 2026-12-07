@@ -37,6 +37,19 @@
    ]
   },
   {
+   "slug": "charleston",
+   "name": "Charleston",
+   "ledgerId": "DST-2026-000117",
+   "parentSlug": "south-carolina",
+   "regionSlug": "usa-canada",
+   "subtitle": "South Carolina's historic district, walked from an independent inn",
+   "stays": [
+    "fulton-lane-inn",
+    "john-rutledge-house-inn",
+    "kings-courtyard-inn"
+   ]
+  },
+  {
    "slug": "crete",
    "name": "Crete",
    "ledgerId": "DST-2026-000102",

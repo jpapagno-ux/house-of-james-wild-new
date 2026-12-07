@@ -5,6 +5,7 @@ import { FIJI_GUIDES } from "./guides-fiji.ts";
 import { TAHITI_ISLAND_GUIDES } from "./guides-tahiti-islands.ts";
 import { MALDIVES_GUIDES } from "./guides-maldives.ts";
 import { AUSTRALIA_GUIDES } from "./guides-australia.ts";
+import { CHARLESTON_GUIDES } from "./guides-charleston.ts";
 import { THAILAND_GUIDES } from "./guides-thailand.ts";
 import { CAMBODIA_GUIDES } from "./guides-cambodia.ts";
 import { NEW_ZEALAND_GUIDES } from "./guides-new-zealand.ts";
@@ -1407,6 +1408,7 @@ export const GUIDES: Record<string, Guide> = {
   ...FIJI_GUIDES,
   ...MALDIVES_GUIDES,
   ...AUSTRALIA_GUIDES,
+  ...CHARLESTON_GUIDES,
   ...NEW_ZEALAND_GUIDES,
   ...THAILAND_GUIDES,
   ...CAMBODIA_GUIDES,

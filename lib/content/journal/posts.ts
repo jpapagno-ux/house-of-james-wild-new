@@ -154,6 +154,7 @@ export const POSTS: Record<string, JournalPost> = {
       { slug: "john-rutledge-house-inn", name: "John Rutledge House Inn", line: "Broad Street, Charleston · 19 rooms and suites", note: "New to the Ledger. A National Historic Landmark, built in 1763.", image: { url: hi("jwco/stays/john-rutledge-house-inn/hero"), alt: "John Rutledge House Inn on Broad Street", w: 2048, h: 1363 } },
     ],
     links: [
+      { label: "The Charleston guide", href: "/destinations/usa-canada/south-carolina/charleston", line: "Where to eat, what to see, and a few secrets." },
       { label: "South Carolina", href: "/destinations/usa-canada/south-carolina", line: "Every South Carolina stay in the Ledger." },
       { label: "Plan Charleston with James", href: "/plan?place=Charleston", line: "Tell the house which inn, and when." },
       { label: "Meet James", href: "/about/founder", line: "Forty-four years on the road." },

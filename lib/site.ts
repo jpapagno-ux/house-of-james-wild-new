@@ -265,6 +265,7 @@ export const LIVE_ROUTES: { path: string; priority: number; changeFrequency: "da
   { path: "/destinations/asia/indonesia/komodo", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/asia/indonesia/bali", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/south-america/chile/rapa-nui", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/destinations/usa-canada/south-carolina/charleston", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/south-america/chile/atacama", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/south-america/chile/patagonia", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/europe/slovenia/ljubljana", priority: 0.8, changeFrequency: "monthly" },

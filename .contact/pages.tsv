@@ -1,11 +1,5 @@
-merrion-main	https://www.merrionhotel.com/stay-at-the-merrion/main-house-rooms-suites/
-merrion-garden	https://www.merrionhotel.com/stay-at-the-merrion/our-garden-wing-rooms-suites/
-merrion-history	https://www.merrionhotel.com/all-about-the-merrion/history/
-merrion-location	https://www.merrionhotel.com/all-about-the-merrion/location/
-merrion-awards	https://www.merrionhotel.com/all-about-the-merrion/awards-accolades/
-duisdale-stay	https://sonascollection.com/our-hotels/duisdale/stay/
-duisdale-howto	https://sonascollection.com/our-hotels/duisdale/how-to-get-to-us/
-kinloch-bed2	https://kinloch-lodge.co.uk/bedrooms/bedrooms/
-wilder-rooms	https://www.thewilder.ie/rooms.htm
-wilder-story	https://www.thewilder.ie/our-story.htm
-wilder-faq	https://www.thewilder.ie/faqs.htm
+boath-wp	https://www.boath-house.com/wp-json/wp/v2/pages?per_page=50&_fields=slug,title,content
+kinloch-bed3	https://kinloch-lodge.co.uk/bedrooms
+kinloch-cosy	https://kinloch-lodge.co.uk/bedrooms/cosy-double
+merrion-dine2	https://www.merrionhotel.com/dine/
+nesswalk-faq	https://www.nesswalk.com/faqs/

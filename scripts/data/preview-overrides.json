@@ -1,0 +1,88 @@
+{
+ "note": "Celtic Edition development preview (James, 9 Dec 2026: 'Provide a development preview for review before production publication'). These destinations stay coming_soon in the Library; this branch shows them. On approval: set them live in the Library and empty this list.",
+ "destinations_live": [
+  "DST-2026-000035",
+  "DST-2026-000118",
+  "DST-2026-000119",
+  "DST-2026-000120",
+  "DST-2026-000121"
+ ],
+ "destination_fields": {
+  "DST-2026-000026": {
+   "leading_description": "Ireland is a country of Atlantic edges, Georgian cities and deeply rooted hospitality. Begin in Dublin, in a townhouse a short walk from St Stephen's Green, give a day to the Wicklow Mountains, and keep the west coast for a journey of its own along the Wild Atlantic Way.",
+   "section_1_subtitle": "The Dublin Urban Edition",
+   "section_1_title": "Georgian Dublin, Literary Dublin, and the Mountains an Hour Away",
+   "section_1_description": "<p><strong>Georgian Dublin<br></strong>The squares and doorways of Dublin 2: St Stephen's Green, Merrion Square and Fitzwilliam Square. The house stays in three townhouses here: The Wilder Townhouse on Adelaide Road, Number 31 on Leeson Close, and The Merrion, four Georgian townhouses of the 1760s on Upper Merrion Street.</p><p><strong>Literary and cultural Dublin<br></strong>Trinity College, the National Gallery and the National Concert Hall are all on foot from the townhouses, and the evening belongs to traditional music.</p><p><strong>Irish food<br></strong>Restaurant Patrick Guilbaud at The Merrion, breakfast in The Wilder's Garden Room, and Irish seafood across the city.</p><p><strong>The Wicklow Mountains, Powerscourt and Glendalough<br></strong>About 50 km south of the city: the gardens of Powerscourt Estate, the high road over the Sally Gap, and Glendalough, the valley of the two lakes, where St Kevin founded his monastery in the sixth century. The house plans it as one day with a private driver.</p><p><strong>Dalkey and Killiney<br></strong>Dublin by the sea, south along the coast: village streets, Dalkey Island and the long curve of Killiney Bay.</p>",
+   "section_2_subtitle": "Beyond Dublin",
+   "section_2_title": "The Wild Atlantic Way, Country Houses, and the Road to Scotland",
+   "section_2_description": "<p><strong>The Wild Atlantic Way<br></strong>About 2,500 km of coast from Muff in County Donegal to Kinsale in County Cork, through nine counties. Connemara, Achill Island and the harbours and headlands of the west are best given a journey of their own.</p><p><strong>Where the house stays<br></strong>In Dublin, The Wilder Townhouse, Number 31 and The Merrion; beyond the city, Castle Leslie, Hayfield Manor, Breac.House and the guesthouses of the west.</p><p><strong>Suggested journeys<br></strong>The Celtic Passage: three nights in Dublin with a day in Wicklow, then a short flight to Edinburgh and on through Glencoe to the Isle of Skye and Inverness, ten days in all.</p>",
+   "fact_blocks": {
+    "best_months": "May to September is generally the most favourable period for sightseeing and coastal walks. Spring and autumn can offer quieter roads, but Ireland's weather is changeable throughout the year.",
+    "how_to_get_there": "Most international visitors arrive by air into Dublin (DUB), about 8 to 8.5 hours nonstop from Miami, with Cork and Shannon for the south and west. Dublin's townhouses are 30 to 45 minutes from the airport.",
+    "who_its_for": "Travellers who value landscape, history, local culture and unhurried exploration: couples, families and solo travellers who want characterful stays rather than a packaged tour.",
+    "signature_experiences": "Georgian and literary Dublin on foot, a day at Powerscourt, the Sally Gap and Glendalough, Dalkey and Killiney by the sea, and the Wild Atlantic Way."
+   },
+   "faq_blocks": [
+    {
+     "question": "When is the best time to visit Ireland?",
+     "answer": "Ireland can be visited year-round. May through September generally offers the best conditions for sightseeing and coastal walks, while spring and autumn bring fewer visitors and distinctive light, though weather remains changeable in every season."
+    },
+    {
+     "question": "Where should I stay in Dublin?",
+     "answer": "In Georgian Dublin 2. The house has three townhouses: The Wilder Townhouse near St Stephen's Green, Number 31 on Leeson Close, and The Merrion on Upper Merrion Street."
+    },
+    {
+     "question": "How far is Glendalough from Dublin?",
+     "answer": "About 50 km south of the city centre, in Wicklow Mountains National Park. With Powerscourt and the Sally Gap it makes a full day of 7 to 8 hours with stops."
+    },
+    {
+     "question": "How many days do you need in Ireland?",
+     "answer": "Three nights for Dublin and a day in Wicklow. A week allows one or two regions beyond the city; ten to fourteen days suit Dublin with the south, Connemara or the Wild Atlantic Way."
+    },
+    {
+     "question": "How long is the Wild Atlantic Way?",
+     "answer": "About 2,500 km, officially from Muff in County Donegal to Kinsale in County Cork, through nine counties: Donegal, Sligo, Leitrim, Mayo, Galway, Clare, Limerick, Kerry and Cork."
+    },
+    {
+     "question": "Can you combine Ireland and Scotland?",
+     "answer": "Yes. The Celtic Passage begins with three nights in Dublin, flies to Edinburgh in about 70 to 80 minutes, and drives on through Glencoe and the Isle of Skye to Inverness."
+    },
+    {
+     "question": "Is Ireland safe for travellers?",
+     "answer": "Ireland is generally considered a safe destination. As anywhere, take normal precautions in cities, on the road and when walking in remote coastal or rural areas."
+    }
+   ]
+  },
+  "DST-2026-000035": {
+   "leading_description": "Scotland puts its cities and its wild places within a day's drive of each other. Begin in Edinburgh, in a lighthouse ship, a castle-gate suite or a country house beneath Arthur's Seat, then drive north across Rannoch Moor to Glencoe, along the Road to the Isles to the Skye ferry, and home from Inverness.",
+   "section_1_subtitle": "The Edinburgh Urban Edition",
+   "section_1_title": "Edinburgh, Then the Highlands and the Isles",
+   "section_1_description": "<p><strong>Edinburgh<br></strong>The Old and New Towns are a UNESCO World Heritage site. The house has four stays: Fingal, a 1963 lighthouse tender moored in Leith; Gleneagles Townhouse on St Andrew Square; The Witchery by the Castle on the Royal Mile; and Prestonfield House in twenty acres beneath Arthur's Seat.</p><p><strong>Glencoe and Fort William<br></strong>From Edinburgh, about 2.5 to 3 hours by Callander, Loch Lubnaig and Rannoch Moor to Glencoe House, Lord Strathcona's 1896 mansion above Loch Leven, or to Inverlochy Castle beneath Ben Nevis.</p><p><strong>The Road to the Isles<br></strong>West from Fort William past Glenfinnan and Arisaig to Mallaig, where CalMac's ferry crosses to Armadale on Skye in about 45 minutes.</p><p><strong>The Isle of Skye<br></strong>Kinloch Lodge and Duisdale House in Sleat, and The Three Chimneys near Dunvegan. The house recommends four nights, in May or September.</p><p><strong>Inverness and Nairn<br></strong>Ness Walk on the River Ness, or Boath House and its walled garden near Nairn, for the last night before the flight home.</p>",
+   "section_2_subtitle": "Find Your Stillness in Scotland",
+   "section_2_title": "Castles, Whisky, Wildlife and the Open Road",
+   "section_2_description": "<p><strong>Castle and country-house stays<br></strong>Inverlochy Castle, where Queen Victoria stayed a week in 1873; Prestonfield, rebuilt for Sir James Dick in the seventeenth century; Glencoe House and Boath House.</p><p><strong>Whisky and the table<br></strong>Talisker and Torabhaig on Skye, The Three Chimneys at Colbost, Rhubarb at Prestonfield and Skye's langoustines, oysters, venison and lamb.</p><p><strong>Wildlife and wilderness<br></strong>Red deer on the hill, white-tailed eagles and sea cliffs on Skye, seals and dolphins in the firths. Follow the Scottish Outdoor Access Code.</p><p><strong>Walking and photography<br></strong>Glencoe, the Quiraing and the Old Man of Storr, with long light in May and September.</p><p><strong>Scenic self-drive journeys<br></strong>The Celtic Passage: a one-way car from Edinburgh Airport to Inverness Airport, by Glencoe, the Road to the Isles and Skye. Many western roads are single track with passing places.</p>",
+   "fact_blocks": {
+    "best_months": "May to September, with the longest days and the Skye ferries on their summer timetable; May and September for a quieter Skye. Winter brings Hogmanay.",
+    "how_to_get_there": "Fly into Edinburgh (EDI), about 70 to 80 minutes from Dublin, or Glasgow (GLA); fly home from Inverness (INV), about 1 hour 40 minutes to London Heathrow.",
+    "who_its_for": "Couples, food lovers, walkers and photographers who want a city, the Highlands and an island in one journey.",
+    "signature_experiences": "Edinburgh's Old and New Towns, Rannoch Moor and Glencoe, the Road to the Isles and the Mallaig ferry, Skye's Trotternish and Cuillin, and a castle or country-house night."
+   }
+  }
+ },
+ "destination_faqs_prepend": {
+  "DST-2026-000035": [
+   {
+    "question": "Where should I stay in Edinburgh?",
+    "answer": "The house has four: Fingal, a lighthouse ship in Leith; Gleneagles Townhouse on St Andrew Square; The Witchery by the Castle on the Royal Mile; and Prestonfield House beneath Arthur's Seat."
+   },
+   {
+    "question": "How many nights do you need on the Isle of Skye?",
+    "answer": "Four nights is the James Wild recommendation; two give an introduction, and five to seven allow the whole island with Raasay."
+   },
+   {
+    "question": "How do you get to Skye from Glencoe?",
+    "answer": "By the Road to the Isles to Mallaig, about 2 to 3 hours, then CalMac's ferry to Armadale, about 45 minutes; booking is essential. When it cannot sail, drive round by the Skye Bridge, about 4 hours from Glencoe."
+   }
+  ]
+ }
+}

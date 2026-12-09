@@ -1,0 +1,1019 @@
+{
+ "title": "The Celtic Passage · overland",
+ "crumbs": [
+  "Home",
+  "Overland",
+  "Ireland and Scotland",
+  "The Celtic Passage"
+ ],
+ "ledgerline": "The Route Ledger · <span class=\"mono\" style=\"letter-spacing: .08em\">ITN-LAND-2026-581427</span>",
+ "h1note": "",
+ "mark1": "",
+ "mark2": "",
+ "markline": "",
+ "heroalt": "",
+ "herolabel": "",
+ "dayeyebrow": "Day by day",
+ "daytitle": "The Route, Day by Day",
+ "staylabel": "Stay",
+ "movelabel": "Getting there",
+ "stripcols": "",
+ "feat_title": "",
+ "features": [],
+ "navon": "Overland",
+ "map_eyebrow": "The route, drawn",
+ "dates_head": [
+  "Rates",
+  "Quoted against your dates",
+  ""
+ ],
+ "exp_title": "What you will do, stop by stop",
+ "calc": {
+  "title": "Build your price",
+  "note": "Quoted against your dates from each stay's own rates. Illustrative planning figures are not shown until the stays' 2027 rates are filed.",
+  "opts": [
+   {
+    "label": "Quoted against your dates",
+    "sub": "",
+    "pp": 0,
+    "photo": "",
+    "sleeps": "",
+    "bed": "",
+    "size": "",
+    "feats": ""
+   }
+  ],
+  "adds": []
+ },
+ "kind": "overland",
+ "ctaline": "Tell Iggi your month and your crew, or text James on 561.479.6355. He'll call with a plan.",
+ "ctabtn": "Plan This Journey",
+ "copy_approved": false,
+ "prices_final": false,
+ "booking_live": false,
+ "dayintro": "Each day as James would plan it. Driving times are indicative and exclude sightseeing unless stated.",
+ "id": "the-celtic-passage",
+ "h1": "The Celtic Passage",
+ "sub": "10 Days · 9 Nights · Ireland and Scotland, from city hideaways to wild isles",
+ "side": [
+  [
+   "1",
+   "Dublin and Wicklow",
+   "Days 1 to 3",
+   "Fly into Dublin (DUB)"
+  ],
+  [
+   "2",
+   "Edinburgh",
+   "Days 4 to 5",
+   "Fly Dublin to Edinburgh, 70 to 80 min"
+  ],
+  [
+   "3",
+   "Glencoe",
+   "Day 6",
+   "Edinburgh to Glencoe by road, 2.5 to 3 hr"
+  ],
+  [
+   "4",
+   "Isle of Skye",
+   "Days 7 to 8",
+   "The Road to the Isles and the Mallaig ferry"
+  ],
+  [
+   "5",
+   "Inverness",
+   "Day 9",
+   "Skye to Inverness, 3.5 to 4 hr"
+  ],
+  [
+   "E",
+   "Inverness Airport (INV)",
+   "Day 10",
+   "Return the car, fly home"
+  ]
+ ],
+ "meta": [
+  [
+   "Ledger ID",
+   "ITN-LAND-2026-581427"
+  ],
+  [
+   "Countries",
+   "Ireland and Scotland"
+  ],
+  [
+   "Duration",
+   "10 days / 9 nights; 8 to 9 hotel nights, or longer on Skye"
+  ],
+  [
+   "Journey type",
+   "Self-drive with optional private arrangements · flight · ferry"
+  ],
+  [
+   "In · Out",
+   "Dublin (DUB) · Inverness (INV)"
+  ],
+  [
+   "Dates",
+   "Private · any day you choose, May to September"
+  ],
+  [
+   "Best months",
+   "May to September; May and September for a quieter Skye"
+  ],
+  [
+   "Car",
+   "One-way rental, Edinburgh Airport to Inverness Airport, 4 to 5 days"
+  ],
+  [
+   "Designed by",
+   "James Wild · journey design since 1982"
+  ],
+  [
+   "Volume",
+   "Overland · The Other Europe"
+  ]
+ ],
+ "quote": "\"Small houses with extraordinary stories, tables worth travelling for, and islands where the weather sets the pace.\"",
+ "overview_title": "What Is the Best Self-Drive Route Through Ireland and Scotland?",
+ "answer": "The Celtic Passage is a ten day, nine night self-drive journey from James Wild & Co: three nights in Dublin at The Wilder Townhouse with a day in the Wicklow Mountains, a short flight to Edinburgh for two nights aboard Fingal in Leith, then a car north to Glencoe House, the Road to the Isles and the Mallaig ferry to two nights at Kinloch Lodge on Skye, and a last night near Inverness at Ness Walk or Boath House. Go between May and September.",
+ "striptitle": "Ten days at a glance",
+ "strip": [
+  [
+   "D1",
+   "#5E7F52"
+  ],
+  [
+   "D2",
+   "#5E7F52"
+  ],
+  [
+   "D3",
+   "#5E7F52"
+  ],
+  [
+   "D4",
+   "#4E6A7A"
+  ],
+  [
+   "D5",
+   "#4E6A7A"
+  ],
+  [
+   "D6",
+   "#6F6A4A"
+  ],
+  [
+   "D7",
+   "#3F6670"
+  ],
+  [
+   "D8",
+   "#3F6670"
+  ],
+  [
+   "D9",
+   "#7A6A55"
+  ],
+  [
+   "D10",
+   "#1F1D1B"
+  ]
+ ],
+ "strip_labels": [
+  "Dublin and Wicklow",
+  "Edinburgh",
+  "Glencoe",
+  "Isle of Skye",
+  "Inverness",
+  "Home"
+ ],
+ "days": [
+  {
+   "stayLinks": [
+    [
+     "The Wilder Townhouse",
+     "/stays/the-wilder"
+    ],
+    [
+     "Number 31",
+     "/stays/number-31"
+    ],
+    [
+     "The Merrion",
+     "/stays/the-merrion"
+    ]
+   ],
+   "n": "DAY 01",
+   "title": "Arrive in Dublin",
+   "line": "Dublin Airport to the townhouse · 30 to 45 min",
+   "body": "Fly into Dublin (DUB), about 8 to 8.5 hours nonstop from Miami, and drive 30 to 45 minutes into the city. The Wilder Townhouse is a red brick Victorian house of 42 rooms on Adelaide Road, a few minutes from St Stephen's Green. Walk the Georgian squares in the afternoon light and keep dinner close.",
+   "stay": "The Wilder Townhouse",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "Private car · 30 to 45 min",
+   "acts": "Arrival · Georgian Dublin · dinner nearby",
+   "img": "PHOTO · THE WILDER TOWNHOUSE",
+   "imgAlt": "",
+   "head": true,
+   "stage": "St 01",
+   "stageName": "Dublin",
+   "stageMeta": "DAYS 1 TO 3 · 3 NIGHTS · IRELAND",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "The Wilder Townhouse",
+     "/stays/the-wilder"
+    ],
+    [
+     "Number 31",
+     "/stays/number-31"
+    ],
+    [
+     "The Merrion",
+     "/stays/the-merrion"
+    ]
+   ],
+   "n": "DAY 02",
+   "title": "Literary Dublin",
+   "line": "On foot from the townhouse",
+   "body": "Trinity College in the morning, then Grafton Street, Merrion Square and the Georgian doorways of Dublin 2. Dublin is a UNESCO City of Literature; spend the afternoon with its writers and the evening in a traditional pub.",
+   "stay": "The Wilder Townhouse",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "On foot",
+   "acts": "Trinity College · literary heritage · traditional pubs",
+   "img": "PHOTO · GEORGIAN DUBLIN",
+   "imgAlt": "",
+   "head": false,
+   "stage": "St 01",
+   "stageName": "Dublin",
+   "stageMeta": "",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "The Wilder Townhouse",
+     "/stays/the-wilder"
+    ],
+    [
+     "Number 31",
+     "/stays/number-31"
+    ],
+    [
+     "The Merrion",
+     "/stays/the-merrion"
+    ]
+   ],
+   "n": "DAY 03",
+   "title": "The Wicklow Mountains",
+   "line": "A full day by road · 7 to 8 hr with stops",
+   "body": "South into County Wicklow with a private driver: the gardens of Powerscourt Estate, the high road over the Sally Gap, and Glendalough, the valley of the two lakes, where St Kevin founded his monastery in the sixth century, about 50 km from Dublin. Back to the townhouse for the night.",
+   "stay": "The Wilder Townhouse",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "Private driver · 7 to 8 hr including stops",
+   "acts": "Powerscourt · Sally Gap · Glendalough",
+   "img": "PHOTO · GLENDALOUGH",
+   "imgAlt": "",
+   "head": false,
+   "stage": "St 01",
+   "stageName": "Dublin",
+   "stageMeta": "",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "Fingal",
+     "/stays/fingal-edinburgh"
+    ],
+    [
+     "Gleneagles Townhouse",
+     "/stays/gleneagles-townhouse"
+    ],
+    [
+     "The Witchery by the Castle",
+     "/stays/the-witchery-by-the-castle"
+    ],
+    [
+     "Prestonfield House",
+     "/stays/prestonfield-house"
+    ]
+   ],
+   "n": "DAY 04",
+   "title": "Dublin to Edinburgh",
+   "line": "Flight · 70 to 80 min",
+   "body": "A short morning flight from Dublin to Edinburgh, about 70 to 80 minutes, then 35 to 50 minutes by car to Leith. Fingal, a lighthouse tender built in 1963 and retired in 2000, is moored in Alexandra Dock. The Old Town in the afternoon, by tram from the Port of Leith stop two minutes from the ship.",
+   "stay": "Fingal",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "Flight 70 to 80 min · car 35 to 50 min",
+   "acts": "Edinburgh Old Town",
+   "img": "PHOTO · FINGAL",
+   "imgAlt": "",
+   "head": true,
+   "stage": "St 02",
+   "stageName": "Edinburgh",
+   "stageMeta": "DAYS 4 TO 5 · 2 NIGHTS · SCOTLAND",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "Fingal",
+     "/stays/fingal-edinburgh"
+    ],
+    [
+     "Gleneagles Townhouse",
+     "/stays/gleneagles-townhouse"
+    ],
+    [
+     "The Witchery by the Castle",
+     "/stays/the-witchery-by-the-castle"
+    ],
+    [
+     "Prestonfield House",
+     "/stays/prestonfield-house"
+    ]
+   ],
+   "n": "DAY 05",
+   "title": "Leith, Dean Village and Stockbridge",
+   "line": "On foot and by tram",
+   "body": "Dean Village and Stockbridge along the Water of Leith, then back to the docks for the Royal Yacht Britannia, a five minute walk from Fingal. Dinner on board in the Lighthouse Restaurant.",
+   "stay": "Fingal",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "On foot and by tram",
+   "acts": "Dean Village · Stockbridge · Royal Yacht Britannia",
+   "img": "PHOTO · LEITH",
+   "imgAlt": "",
+   "head": false,
+   "stage": "St 02",
+   "stageName": "Edinburgh",
+   "stageMeta": "",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "Glencoe House",
+     "/stays/glencoe-house"
+    ],
+    [
+     "Inverlochy Castle Hotel",
+     "/stays/inverlochy-castle-hotel"
+    ]
+   ],
+   "n": "DAY 06",
+   "title": "Into the Highlands",
+   "line": "Edinburgh to Glencoe · 2.5 to 3 hr",
+   "body": "Collect the car at Edinburgh Airport and drive north west: Callander, Loch Lubnaig and the long road across Rannoch Moor into Glencoe, about 2.5 to 3 hours without stops. Glencoe House was built in 1896 for Lord Strathcona and looks over Loch Leven; book a suite or a Strathcona Lodge with its own hot tub.",
+   "stay": "Glencoe House",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "Self-drive · 2.5 to 3 hr",
+   "acts": "Callander · Loch Lubnaig · Rannoch Moor",
+   "img": "PHOTO · GLENCOE",
+   "imgAlt": "",
+   "head": true,
+   "stage": "St 03",
+   "stageName": "Glencoe",
+   "stageMeta": "DAY 6 · 1 NIGHT · THE HIGHLANDS",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "Kinloch Lodge",
+     "/stays/kinloch-lodge"
+    ],
+    [
+     "The Three Chimneys",
+     "/stays/the-three-chimneys"
+    ],
+    [
+     "Duisdale House Hotel",
+     "/stays/duisdale-house-hotel"
+    ]
+   ],
+   "n": "DAY 07",
+   "title": "The Road to the Isles",
+   "line": "Glencoe to Mallaig and the ferry · 2 to 3 hr plus 45 min crossing",
+   "body": "Past Fort William and Ben Nevis to Glenfinnan and its viaduct, then the coast at Arisaig and the harbour at Mallaig. CalMac's ferry crosses to Armadale in Sleat in about 45 minutes; book it ahead, vehicles too. If the sailing is off, drive round by the Skye Bridge instead, about 4 hours from Glencoe. Kinloch Lodge is a short drive from the slipway.",
+   "stay": "Kinloch Lodge",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "Self-drive 2 to 3 hr · CalMac ferry about 45 min",
+   "acts": "Fort William · Glenfinnan · Arisaig · Mallaig ferry",
+   "img": "PHOTO · KINLOCH LODGE",
+   "imgAlt": "",
+   "head": true,
+   "stage": "St 04",
+   "stageName": "Isle of Skye",
+   "stageMeta": "DAYS 7 TO 8 · 2 NIGHTS · THE ISLAND",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "Kinloch Lodge",
+     "/stays/kinloch-lodge"
+    ],
+    [
+     "The Three Chimneys",
+     "/stays/the-three-chimneys"
+    ],
+    [
+     "Duisdale House Hotel",
+     "/stays/duisdale-house-hotel"
+    ]
+   ],
+   "n": "DAY 08",
+   "title": "Northern Skye",
+   "line": "A circuit by road · 3.5 to 4.5 hr driving",
+   "body": "North through Broadford to Portree and its harbour, then the Trotternish peninsula: the Old Man of Storr, Kilt Rock at Staffin and the Quiraing. Single track roads with passing places; go early, and leave time to stop. Back to Kinloch for dinner by the loch.",
+   "stay": "Kinloch Lodge",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "Self-drive · 3.5 to 4.5 hr",
+   "acts": "Portree · Old Man of Storr · Quiraing",
+   "img": "PHOTO · THE QUIRAING",
+   "imgAlt": "",
+   "head": false,
+   "stage": "St 04",
+   "stageName": "Isle of Skye",
+   "stageMeta": "",
+   "mark": ""
+  },
+  {
+   "stayLinks": [
+    [
+     "Ness Walk",
+     "/stays/ness-walk"
+    ],
+    [
+     "Boath House",
+     "/stays/boath-house"
+    ]
+   ],
+   "n": "DAY 09",
+   "title": "Skye to Inverness",
+   "line": "Southern Skye to Inverness · 3.5 to 4 hr",
+   "body": "Over the Skye Bridge to Eilean Donan Castle, then along Loch Ness by Fort Augustus to Inverness. The last night is yours to choose: Ness Walk on the river in the city, or Boath House, a Georgian mansion with a walled garden near Nairn.",
+   "stay": "Ness Walk or Boath House",
+   "meals": "Breakfast where the stay includes it; confirmed with your quote",
+   "move": "Self-drive · 3.5 to 4 hr",
+   "acts": "Skye Bridge · Eilean Donan Castle · Loch Ness",
+   "img": "PHOTO · NESS WALK",
+   "imgAlt": "",
+   "head": true,
+   "stage": "St 05",
+   "stageName": "Inverness",
+   "stageMeta": "DAY 9 · 1 NIGHT · THE HIGHLAND GATEWAY",
+   "mark": ""
+  },
+  {
+   "n": "DAY 10",
+   "title": "Home from Inverness",
+   "line": "Return the car at Inverness Airport",
+   "body": "Return the car at Inverness Airport and fly home: about 1 hour 40 minutes to London Heathrow, then about 9 to 10 hours to Miami, or home through Amsterdam, subject to schedules.",
+   "stay": "",
+   "meals": "Breakfast at your stay",
+   "move": "Flights home",
+   "acts": "Departure",
+   "img": "PHOTO · INVERNESS",
+   "imgAlt": "",
+   "head": true,
+   "stage": "St 06",
+   "stageName": "Home",
+   "stageMeta": "DAY 10 · DEPARTURE",
+   "mark": ""
+  }
+ ],
+ "getThere": {
+  "eyebrow": "How to get there",
+  "title": "Fly In, Fly Across, Drive North, Take the Ferry",
+  "intro": "Choose your own gateway. These are the legs as the house plans them, with Miami as the example; all times are indicative.",
+  "points": [
+   [
+    "Miami to Dublin",
+    "About 8 to 8.5 hours nonstop. Dublin Airport to the townhouse is 30 to 45 minutes by car."
+   ],
+   [
+    "Dublin to Edinburgh",
+    "About 70 to 80 minutes by air. Edinburgh Airport to Fingal in Leith is 35 to 50 minutes."
+   ],
+   [
+    "The car",
+    "Collect an automatic compact SUV, such as a Volvo XC40, BMW X1 or Volkswagen T-Roc, at Edinburgh Airport on Day 6 and return it at Inverness Airport: four to five rental days, one way. Insurance, fuel, the one-way fee and the ferry booking are quoted with it."
+   ],
+   [
+    "Mallaig to Armadale",
+    "CalMac's ferry crosses in about 45 minutes. Booking is essential, for cars and foot passengers; the summer timetable runs 26 March to 17 October 2027. When it cannot sail, take the Skye Bridge, about 4 hours by road from Glencoe."
+   ],
+   [
+    "Home",
+    "Inverness to London Heathrow is about 1 hour 40 minutes, then about 9 to 10 hours to Miami; or home through Amsterdam, subject to schedules."
+   ]
+  ]
+ },
+ "herofacts": [
+  [
+   "Duration",
+   "10 days · 9 nights"
+  ],
+  [
+   "Route",
+   "Dublin → Edinburgh → Glencoe → Skye → Inverness"
+  ],
+  [
+   "Travel",
+   "Flight, self-drive, ferry"
+  ],
+  [
+   "Best months",
+   "May to September"
+  ]
+ ],
+ "suits": [
+  [
+   "Couples",
+   "City townhouses, then a castle road and an island lodge.",
+   "Small houses with stories, and a different table every night."
+  ],
+  [
+   "Food lovers",
+   "The Three Chimneys, Restaurant Patrick Guilbaud, Rhubarb.",
+   "Swap a night to plan the route around a table."
+  ],
+  [
+   "Walkers and photographers",
+   "The Wicklow Mountains, Glencoe and Trotternish.",
+   "Long May and September evenings for the light."
+  ],
+  [
+   "First visits to Scotland",
+   "Edinburgh, the Highlands and Skye in one line.",
+   "No backtracking: in at Dublin, out at Inverness."
+  ]
+ ],
+ "twice": [
+  [
+   "The ferry cannot sail",
+   "Weather or schedules close the Mallaig to Armadale crossing.",
+   "Drive round by the Skye Bridge, about 4 hours from Glencoe."
+  ],
+  [
+   "More time on Skye",
+   "Two nights only reach the north of the island.",
+   "Add a night at The Three Chimneys or Duisdale; the house recommends four on Skye."
+  ]
+ ],
+ "experiences": [
+  {
+   "kicker": "Dublin · Days 1 to 3",
+   "title": "Georgian Dublin and Trinity College",
+   "info": "The squares, doorways and Trinity College of Dublin 2, on foot from the townhouse.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  },
+  {
+   "kicker": "Dublin · Day 3",
+   "title": "Powerscourt, the Sally Gap and Glendalough",
+   "info": "A day in the Wicklow Mountains: gardens, a high mountain road and St Kevin's monastic valley.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  },
+  {
+   "kicker": "Edinburgh · Days 4 to 5",
+   "title": "The Royal Yacht Britannia",
+   "info": "A five minute walk along the dock from Fingal.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  },
+  {
+   "kicker": "Edinburgh · Day 5",
+   "title": "Dean Village and Stockbridge",
+   "info": "The Water of Leith walkway between two of the city's quietest corners.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  },
+  {
+   "kicker": "The Highlands · Day 6",
+   "title": "Rannoch Moor and Glencoe",
+   "info": "The great empty moor, then the mountains of Glencoe.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  },
+  {
+   "kicker": "The Road to the Isles · Day 7",
+   "title": "Glenfinnan and the Mallaig ferry",
+   "info": "The viaduct and the monument, the white sands of Arisaig, then CalMac to Armadale.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  },
+  {
+   "kicker": "Isle of Skye · Day 8",
+   "title": "Trotternish: the Storr and the Quiraing",
+   "info": "Skye's northern peninsula of pinnacles and landslips, with Kilt Rock at Staffin.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  },
+  {
+   "kicker": "The road east · Day 9",
+   "title": "Eilean Donan and Loch Ness",
+   "info": "The castle on its island at the meeting of three lochs, then the Great Glen to Inverness.",
+   "dur": "",
+   "incl": "",
+   "season": "May to September"
+  }
+ ],
+ "lodges_title": "Five stops, city to island",
+ "lodges": [
+  {
+   "name": "The Wilder Townhouse",
+   "line": "Dublin · Days 1 to 3",
+   "chips": [
+    "3 nights",
+    "42 rooms",
+    "Michelin Key 2024 and 2025"
+   ],
+   "photos": [
+    "The Wilder Townhouse"
+   ],
+   "body": "A red brick Victorian house on Adelaide Road, a few minutes from St Stephen's Green, with breakfast in the Garden Room and a garden terrace.",
+   "rows": [
+    [
+     "Location",
+     "22 Adelaide Road, Dublin 2"
+    ],
+    [
+     "Nights",
+     "3 · Days 1 to 3"
+    ],
+    [
+     "Instead",
+     "<a href=\"/stays/number-31\">Number 31</a> or <a href=\"/stays/the-merrion\">The Merrion</a>"
+    ],
+    [
+     "Stay page",
+     "<a href=\"/stays/the-wilder\">The Wilder Townhouse</a>"
+    ]
+   ]
+  },
+  {
+   "name": "Fingal",
+   "line": "Edinburgh · Days 4 to 5",
+   "chips": [
+    "2 nights",
+    "23 cabins",
+    "A 1963 lighthouse tender"
+   ],
+   "photos": [
+    "Fingal"
+   ],
+   "body": "A former Northern Lighthouse Board ship moored in Alexandra Dock in Leith, two miles from the city centre, with cabins named after Stevenson lighthouses.",
+   "rows": [
+    [
+     "Location",
+     "Alexandra Dock, Leith, Edinburgh"
+    ],
+    [
+     "Nights",
+     "2 · Days 4 to 5"
+    ],
+    [
+     "Instead",
+     "<a href=\"/stays/gleneagles-townhouse\">Gleneagles Townhouse</a>, <a href=\"/stays/the-witchery-by-the-castle\">The Witchery</a> or <a href=\"/stays/prestonfield-house\">Prestonfield House</a>"
+    ],
+    [
+     "Stay page",
+     "<a href=\"/stays/fingal-edinburgh\">Fingal</a>"
+    ]
+   ]
+  },
+  {
+   "name": "Glencoe House",
+   "line": "Glencoe · Day 6",
+   "chips": [
+    "1 night",
+    "8 suites and 6 lodges",
+    "Breakfast included"
+   ],
+   "photos": [
+    "Glencoe House"
+   ],
+   "body": "Lord Strathcona's 1896 mansion above Loch Leven, with suites and lodges that have their own hot tubs facing the glen.",
+   "rows": [
+    [
+     "Location",
+     "Glencoe"
+    ],
+    [
+     "Nights",
+     "1 · Day 6"
+    ],
+    [
+     "Instead",
+     "<a href=\"/stays/inverlochy-castle-hotel\">Inverlochy Castle</a>, beneath Ben Nevis"
+    ],
+    [
+     "Stay page",
+     "<a href=\"/stays/glencoe-house\">Glencoe House</a>"
+    ]
+   ]
+  },
+  {
+   "name": "Kinloch Lodge",
+   "line": "Isle of Skye · Days 7 to 8",
+   "chips": [
+    "2 nights",
+    "Family run for five decades",
+    "Loch na Dal"
+   ],
+   "photos": [
+    "Kinloch Lodge"
+   ],
+   "body": "A seventeenth century farmhouse on the shore of Loch na Dal in Sleat, a short drive from the Armadale ferry, with views to the Cuillin.",
+   "rows": [
+    [
+     "Location",
+     "Sleat, Isle of Skye"
+    ],
+    [
+     "Nights",
+     "2 · Days 7 to 8"
+    ],
+    [
+     "Instead",
+     "<a href=\"/stays/the-three-chimneys\">The Three Chimneys</a> or <a href=\"/stays/duisdale-house-hotel\">Duisdale House Hotel</a>"
+    ],
+    [
+     "Stay page",
+     "<a href=\"/stays/kinloch-lodge\">Kinloch Lodge</a>"
+    ]
+   ]
+  },
+  {
+   "name": "Ness Walk or Boath House",
+   "line": "Inverness · Day 9",
+   "chips": [
+    "1 night",
+    "City or country"
+   ],
+   "photos": [
+    "Ness Walk"
+   ],
+   "body": "Ness Walk, a nineteenth century house on the River Ness in Inverness, or Boath House, a Georgian mansion with a four hundred year old walled garden near Nairn.",
+   "rows": [
+    [
+     "Location",
+     "Inverness, or Auldearn near Nairn"
+    ],
+    [
+     "Nights",
+     "1 · Day 9"
+    ],
+    [
+     "Stay pages",
+     "<a href=\"/stays/ness-walk\">Ness Walk</a> · <a href=\"/stays/boath-house\">Boath House</a>"
+    ]
+   ]
+  }
+ ],
+ "incl": [
+  "Nine nights: three at The Wilder Townhouse, two at Fingal, one at Glencoe House, two at Kinloch Lodge and one at Ness Walk or Boath House (or the alternatives named on each stop)",
+  "A private driver for the Wicklow day",
+  "The Dublin to Edinburgh flight",
+  "A one-way rental car, Edinburgh Airport to Inverness Airport, with the Mallaig to Armadale ferry booked",
+  "24-hour support from James Wild & Co. while you travel"
+ ],
+ "excl": [
+  "International flights to Dublin and home from Inverness",
+  "Travel insurance",
+  "Fuel, parking and tolls",
+  "Meals not included in your stays' rates",
+  "Gratuities"
+ ],
+ "founder": {
+  "eyebrow": "Designed by the founder",
+  "title": "Another Side of Europe",
+  "p1": "James Papagno has designed journeys since 1982. These stays are proposed additions, filed from each hotel's own information; James has not yet stayed at them. He and his wife plan to travel this route from 12 to 22 May 2027, and the page will carry their photographs and notes after that.",
+  "p2": "From the Georgian doorways of Dublin to the hidden lanes of Edinburgh, and onward through the Highlands to Skye: small houses with extraordinary stories, tables worth travelling for, roads that lead somewhere unexpected, and islands where the weather sets the pace.",
+  "film": "Founder's film to come"
+ },
+ "approve": {
+  "title": "From city hideaways to wild isles",
+  "seal_bottom": "DUBLIN · EDINBURGH · SKYE",
+  "seal_mark": "PLANNED · MAY 2027",
+  "why": [
+   "In at Dublin, out at Inverness, with no backtracking.",
+   "One short flight and one ferry; the Skye Bridge when the ferry cannot sail.",
+   "Every stay on the route has its own page in the Ledger."
+  ],
+  "quote": "Stay somewhere remarkable, explore without haste."
+ },
+ "vettedLine": "Designed by James Wild · stays not yet visited",
+ "faqs": [
+  [
+   "What is The Celtic Passage?",
+   "A nine night self-drive journey through Ireland and Scotland from James Wild & Co: three nights in Dublin with a day in the Wicklow Mountains, two in Edinburgh aboard Fingal in Leith, one at Glencoe House, two on the Isle of Skye at Kinloch Lodge, and a last night near Inverness at Ness Walk or Boath House."
+  ],
+  [
+   "When is the best time to drive through Ireland and Scotland?",
+   "May to September, with the longest days for the Highland roads and the Skye ferries. May and September are quieter on Skye than high summer."
+  ],
+  [
+   "How do you get from Dublin to Edinburgh?",
+   "By air: the flight takes about 70 to 80 minutes. Fingal is 35 to 50 minutes by car from Edinburgh Airport."
+  ],
+  [
+   "How do you get to the Isle of Skye from Glencoe?",
+   "By the Road to the Isles to Mallaig, about 2 to 3 hours with Glenfinnan and Arisaig on the way, then CalMac's ferry to Armadale, about 45 minutes. Booking is essential. When the ferry cannot sail, drive round by the Skye Bridge, about 4 hours from Glencoe."
+  ],
+  [
+   "Do I need a car for The Celtic Passage?",
+   "In Scotland, yes. Collect an automatic compact SUV at Edinburgh Airport on Day 6 and return it at Inverness Airport on Day 10, a one-way rental of four to five days. Dublin and Edinburgh are best on foot, with a private driver for the Wicklow day."
+  ],
+  [
+   "Can the journey be shorter or longer?",
+   "Yes. It can be shortened to eight hotel nights, or extended with more nights on Skye, where the house recommends four in all."
+  ],
+  [
+   "Has James stayed at these hotels?",
+   "Not yet. These are proposed stays, filed from each hotel's own information. James and his wife plan to travel the route in May 2027, and the page will be updated after those visits."
+  ]
+ ],
+ "reltitle": "More from The Other Europe",
+ "related": [
+  [
+   "DESTINATION",
+   "Isle of Skye",
+   "At the edge of Scotland: regions, seasons and the three island stays."
+  ],
+  [
+   "DESTINATION",
+   "Scotland",
+   "Every Scottish stay, the months to go and the routes."
+  ],
+  [
+   "DESTINATION",
+   "Ireland",
+   "Dublin's townhouses, Wicklow and the Wild Atlantic Way."
+  ]
+ ],
+ "relatedHrefs": [
+  "/destinations/europe/scotland/isle-of-skye",
+  "/destinations/europe/scotland",
+  "/destinations/europe/ireland"
+ ],
+ "slides": [
+  {
+   "kicker": "The Celtic Passage · 10 days",
+   "title": "The Celtic Passage",
+   "line": "From city hideaways to wild isles: Dublin, Edinburgh, Glencoe and Skye.",
+   "photo": "",
+   "bg": "linear-gradient(160deg,#1A2A2E 0%,#3F6670 50%,#6F6A4A 100%)"
+  }
+ ],
+ "map_title": "Dublin to Inverness, by Air, Road and Ferry",
+ "map_coord": "57°09′N 5°50′W · ITN-LAND-2026-581427",
+ "seo": {
+  "path": "/overland/scotland/the-celtic-passage",
+  "title": "The Celtic Passage: 10-Day Ireland and Scotland Self-Drive, Dublin to Skye",
+  "description": "Ten days from Dublin to the Isle of Skye: Georgian Dublin and the Wicklow Mountains, Edinburgh aboard Fingal, Glencoe, the Road to the Isles and the Mallaig ferry, then Inverness. Designed by James Wild.",
+  "keywords": [
+   "Ireland and Scotland itinerary",
+   "Scotland self-drive itinerary",
+   "Dublin to Edinburgh to Skye",
+   "Road to the Isles",
+   "Isle of Skye itinerary",
+   "10 day Ireland and Scotland"
+  ]
+ },
+ "touristType": [
+  "Couples",
+  "Food lovers",
+  "Walkers"
+ ],
+ "bestFor": {
+  "who": "Couples",
+  "why": "Townhouses in Dublin and Edinburgh, a Highland mansion and an island lodge, with the car only where the roads are worth it."
+ },
+ "photoCredit": "Photographs courtesy of The Wilder Townhouse, Fingal, Glencoe House, Kinloch Lodge and Ness Walk.",
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "TouristTrip",
+   "@id": "https://www.jameswildco.com/overland/scotland/the-celtic-passage#trip",
+   "name": "The Celtic Passage",
+   "url": "https://www.jameswildco.com/overland/scotland/the-celtic-passage",
+   "description": "The Celtic Passage is a ten day, nine night self-drive journey from James Wild & Co: three nights in Dublin at The Wilder Townhouse with a day in the Wicklow Mountains, a short flight to Edinburgh for two nights aboard Fingal in Leith, then a car north to Glencoe House, the Road to the Isles and the Mallaig ferry to two nights at Kinloch Lodge on Skye, and a last night near Inverness at Ness Walk or Boath House. Go between May and September.",
+   "touristType": [
+    "Couples",
+    "Food lovers",
+    "Walkers"
+   ],
+   "provider": {
+    "@type": "TravelAgency",
+    "name": "James Wild & Co",
+    "url": "https://www.jameswildco.com",
+    "telephone": "+1-561-479-6355",
+    "email": "james@jameswildco.com",
+    "identifier": [
+     "FL Seller of Travel ST45327",
+     "IATAN 10783883"
+    ]
+   },
+   "itinerary": {
+    "@type": "ItemList",
+    "numberOfItems": 6,
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+       "@type": "TouristDestination",
+       "name": "Dublin",
+       "description": "Days 1 to 3 · The Wilder Townhouse",
+       "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 53.333,
+        "longitude": -6.256
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+       "@type": "TouristDestination",
+       "name": "Edinburgh",
+       "description": "Days 4 to 5 · Fingal, Leith",
+       "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 55.981,
+        "longitude": -3.173
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+       "@type": "TouristDestination",
+       "name": "Glencoe",
+       "description": "Day 6 · Glencoe House",
+       "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 56.683,
+        "longitude": -5.102
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+       "@type": "TouristDestination",
+       "name": "Isle of Skye",
+       "description": "Days 7 to 8 · Kinloch Lodge",
+       "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 57.15,
+        "longitude": -5.84
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+       "@type": "TouristDestination",
+       "name": "Inverness",
+       "description": "Day 9 · Ness Walk or Boath House",
+       "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 57.4778,
+        "longitude": -4.2247
+       }
+      }
+     },
+     {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+       "@type": "TouristDestination",
+       "name": "Inverness Airport (INV)",
+       "description": "Day 10 · flights home"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

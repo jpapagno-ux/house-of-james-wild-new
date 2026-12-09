@@ -8219,6 +8219,95 @@
    "placeSlug": null
   },
   {
+   "slug": "boath-house",
+   "name": "Boath House",
+   "ledgerId": "STY-2026-000807",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Georgian mansion near Nairn with a four hundred year old walled garden",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/g7"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Inverness Airport (INV)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "The house and the lodge Bedrooms in the Georgian mansion, a four bedroom lodge, and studios and a cabin in the grounds. Room names to follow from the house."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "The beaches of the Moray Firth and the Bay of Findhorn",
+     "Fishing on the river",
+     "Cawdor and the Nairn coast"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A four hundred year old walled garden",
+     "Garden café and store",
+     "A sauna and a cabin in the woods"
+    ]
+   },
+   "onlyHere": [
+    "Boath House is a Georgian mansion at Auldearn, near Nairn and the Bay of Findhorn. Its four hundred year old walled garden holds a café, a store, a studio, a cabin and a sauna, and the house has bedrooms in the mansion and a four bedroom lodge."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "A Garden Night Before the Flight Home For travellers who want their last Highland night in a country house with a walled garden, twenty minutes from Inverness Airport rather than in the city."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Inverness Airport (INV). Boath House is at Auldearn, near Nairn, on the Moray Firth coast.",
+    "signature_experiences": "The walled garden, the sauna and the beaches of the Moray Firth.",
+    "who_its_for": "Couples ending a Highland drive near Inverness Airport."
+   },
+   "faqs": [
+    {
+     "q": "Where is Boath House?",
+     "a": "At Auldearn, near Nairn on the Moray Firth coast of the Scottish Highlands."
+    },
+    {
+     "q": "What is in the walled garden at Boath House?",
+     "a": "A four hundred year old walled garden with a café, a store, a studio, a cabin and a sauna."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "scottish-highlands"
+  },
+  {
    "slug": "boluntiku-hotel",
    "name": "Bolontiku",
    "ledgerId": "STY-2026-000044",
@@ -15087,6 +15176,109 @@
    "placeSlug": null
   },
   {
+   "slug": "duisdale-house-hotel",
+   "name": "Duisdale House Hotel",
+   "ledgerId": "STY-2026-000810",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Victorian mansion on Sleat facing the Sound of Sleat and Knoydart",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/g6"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "family"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Inverness Airport (INV)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Cosy Single, Standard and Deluxe",
+     "Rooms in the main house",
+     "Seaview Deluxe",
+     "Rooms looking over the Sound of Sleat to Knoydart",
+     "Master Suite",
+     "60 square metres with a separate lounge",
+     "Lodge",
+     "28 square metres in the grounds",
+     "Cottage",
+     "Two bedrooms with its own lounge"
+    ]
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A picnic on the shore",
+     "The road through Sleat",
+     "The Armadale ferry to Mallaig and the Small Isles beyond"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Two AA Rosette restaurant",
+     "The Chart Room bar",
+     "Hot tub and swim spa",
+     "Yacht moorings"
+    ]
+   },
+   "onlyHere": [
+    "Duisdale House is a former Victorian mansion on the Sleat peninsula of Skye, in gardens facing the Sound of Sleat and the mountains of Knoydart. Part of the Sonas Collection, it has a two AA Rosette restaurant, the Chart Room bar, yacht moorings and a hot tub and swim spa in the garden."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Sea Views in Sleat For travellers arriving on the Armadale ferry who want a relaxed island house with the sea in front of it, a garden hot tub and a cottage or lodge for families."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Duisdale is on the Sleat peninsula, a short drive from the Armadale ferry (from Mallaig) and from the Skye Bridge.",
+    "signature_experiences": "Sea views to Knoydart, the garden hot tub and dinner in the two AA Rosette restaurant.",
+    "who_its_for": "Couples and families who want a relaxed house in Skye's south with a cottage or lodge option."
+   },
+   "faqs": [
+    {
+     "q": "Where is Duisdale House Hotel?",
+     "a": "On the Sleat peninsula in the south of the Isle of Skye, facing the Sound of Sleat and Knoydart."
+    },
+    {
+     "q": "What rooms does Duisdale House Hotel have?",
+     "a": "Cosy Single, Standard, Deluxe and Seaview Deluxe rooms, the Master Suite, a Lodge and a two bedroom Cottage."
+    },
+    {
+     "q": "Does Duisdale have a spa?",
+     "a": "It has a hot tub and swim spa in the garden."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "isle-of-skye"
+  },
+  {
    "slug": "dukes-camp-okavango",
    "name": "Duke's Camp Okavango",
    "ledgerId": "STY-2026-000067",
@@ -19455,6 +19647,110 @@
    "placeSlug": null
   },
   {
+   "slug": "fingal-edinburgh",
+   "name": "Fingal",
+   "ledgerId": "STY-2026-000800",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A retired lighthouse ship moored in Leith, with 23 cabins named after Stevenson lighthouses",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g7",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/g8"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "luxury"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Edinburgh Airport (EDI)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Classic Cabin",
+     "Luxury Cabin",
+     "More space and a larger bathroom",
+     "Classic Duplex Suite",
+     "A cabin over two levels",
+     "Luxury Duplex Suite",
+     "The larger duplex, over two levels",
+     "Skerryvore Suite",
+     "The ship's finest suite"
+    ]
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "The Royal Yacht Britannia, a five minute walk along the dock",
+     "The restaurants and bars of the Shore in Leith",
+     "The tram into Edinburgh's New Town and Old Town"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "23 cabins named after Stevenson lighthouses",
+     "The Lighthouse Restaurant and Bar",
+     "A ballroom on board",
+     "The Port of Leith tram stop two minutes away"
+    ]
+   },
+   "onlyHere": [
+    "Fingal was built in 1963 by Blythswood in Glasgow for the Northern Lighthouse Board and served Scotland's lighthouses until 2000. Owned by The Royal Yacht Britannia Trust, she opened as a floating hotel in 2019, moored in Alexandra Dock in Leith, two miles from the centre of Edinburgh and a five minute walk from Britannia."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Edinburgh, From the Water For travellers who want the city without its crowds: a cabin aboard a working ship of Scotland's lighthouse service, dinner in the Lighthouse Restaurant, and the tram into town two minutes from the gangway."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Edinburgh Airport (EDI). Fingal is moored in Alexandra Dock in Leith, two miles from the city centre, with the Port of Leith tram stop two minutes away.",
+    "signature_experiences": "Sleeping aboard a 1963 lighthouse tender, dinner in the Lighthouse Restaurant, and a walk to the Royal Yacht Britannia.",
+    "who_its_for": "Couples and city travellers who want Edinburgh with a story and a quieter waterfront base."
+   },
+   "faqs": [
+    {
+     "q": "What is Fingal in Edinburgh?",
+     "a": "A former Northern Lighthouse Board ship, built in 1963 and retired in 2000, now a floating hotel moored in Alexandra Dock in Leith, owned by The Royal Yacht Britannia Trust."
+    },
+    {
+     "q": "How many cabins does Fingal have?",
+     "a": "23 cabins, each named after a lighthouse built by the Stevenson family, from Classic Cabins to the Skerryvore Suite."
+    },
+    {
+     "q": "How far is Fingal from Edinburgh city centre?",
+     "a": "About two miles. The Port of Leith tram stop is two minutes from the ship, and the Royal Yacht Britannia is a five minute walk."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "edinburgh"
+  },
+  {
    "slug": "flower-island-resort",
    "name": "Flower Island\nResort",
    "ledgerId": "STY-2026-000598",
@@ -20673,6 +20969,206 @@
     "6ae6974acaf3f42cf0fd70c6"
    ],
    "placeSlug": null
+  },
+  {
+   "slug": "glencoe-house",
+   "name": "Glencoe House",
+   "ledgerId": "STY-2026-000804",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Lord Strathcona's 1896 mansion above Loch Leven, with hot tubs facing the glen",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g7",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g8",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/g9"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "adventure",
+    "luxury"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Glasgow Airport (GLA), about 2 hours by road",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Glencoe House Suites Eight suites in the mansion. Suite 1 (120 square metres) and Suite 2 (127 square metres) each have a private terrace and hot tub with views to Loch Leven.",
+     "Strathcona Lodges Six lodges 50 metres from the house, each with a walled garden and hot tub."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Walks in Glencoe from the door",
+     "The drive through the glen and over Rannoch Moor",
+     "Loch Leven and the West Highland coast"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Eight suites and six Strathcona Lodges",
+     "Breakfast and VAT included",
+     "Private hot tubs",
+     "No pets"
+    ]
+   },
+   "onlyHere": [
+    "Glencoe House was built in 1896 for Lord Strathcona, Donald Alexander Smith, to a design by Sir Robert Rowand Anderson, on a 48,000 acre estate he bought for £13,330. It looks over Loch Leven to the mountains of Glencoe, two hours from Glasgow and three from Edinburgh."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Glen From Your Own Terrace For travellers who want Glencoe's mountains at the window and a hot tub under them at the end of a day on the hill, with breakfast included."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Glencoe House is about two hours by road from Glasgow and three from Edinburgh, in the village of Glencoe.",
+    "signature_experiences": "A suite with a hot tub facing Loch Leven, walks in Glencoe and the drive over Rannoch Moor.",
+    "who_its_for": "Couples and walkers who want mountain scenery and privacy for a night or two on the road north."
+   },
+   "faqs": [
+    {
+     "q": "Who built Glencoe House?",
+     "a": "Lord Strathcona, Donald Alexander Smith, in 1896, to a design by Sir Robert Rowand Anderson."
+    },
+    {
+     "q": "What rooms does Glencoe House have?",
+     "a": "Eight suites in the mansion and six Strathcona Lodges with walled gardens and hot tubs, 50 metres from the house."
+    },
+    {
+     "q": "How far is Glencoe House from Glasgow and Edinburgh?",
+     "a": "About two hours from Glasgow and three hours from Edinburgh by road."
+    },
+    {
+     "q": "Is breakfast included at Glencoe House?",
+     "a": "Yes. Breakfast and VAT are included."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "scottish-highlands"
+  },
+  {
+   "slug": "gleneagles-townhouse",
+   "name": "Gleneagles Townhouse",
+   "ledgerId": "STY-2026-000801",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Georgian townhouse on St Andrew Square, with The Spence and a rooftop bar",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/gleneagles-townhouse/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/gleneagles-townhouse/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/gleneagles-townhouse/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/gleneagles-townhouse/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "luxury",
+    "honeymoon"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Edinburgh Airport (EDI)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Nook Room",
+     "The house's smallest room, a quiet base for a short city stay",
+     "House Room",
+     "A generous double for city weekends",
+     "Town Room",
+     "More space, with views over the New Town",
+     "Master Room",
+     "39 to 40 square metres with views over St Andrew Square"
+    ]
+   },
+   "experiences": {
+    "paras": [
+     "The New Town's Georgian streets from the door. A walk up to the Old Town and the Royal Mile."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "33 bedrooms",
+     "The Spence, an all-day restaurant",
+     "Lamplighters, the rooftop bar",
+     "A members' club",
+     "Check-in from 3 pm, check-out by 11 am"
+    ]
+   },
+   "onlyHere": [
+    "Gleneagles Townhouse is the Edinburgh house of Gleneagles, set in a Georgian building on St Andrew Square in the New Town. It has 33 bedrooms, The Spence restaurant beneath a domed ceiling, Lamplighters bar on the rooftop and a members' club."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The New Town, Front Door Open For travellers who want Edinburgh's grandest square at the door, an all-day restaurant in the old banking hall and the rooftop at Lamplighters for the evening."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Edinburgh Airport (EDI). The Townhouse is on St Andrew Square in the New Town.",
+    "signature_experiences": "Dinner at The Spence, a drink on the rooftop at Lamplighters, and the New Town on foot.",
+    "who_its_for": "Couples and city travellers who want a central, polished Edinburgh base."
+   },
+   "faqs": [
+    {
+     "q": "Where is Gleneagles Townhouse?",
+     "a": "On St Andrew Square in Edinburgh's New Town."
+    },
+    {
+     "q": "How many rooms does Gleneagles Townhouse have?",
+     "a": "33 bedrooms, from Nook Rooms to Master Rooms with views over St Andrew Square."
+    },
+    {
+     "q": "What are check-in and check-out times at Gleneagles Townhouse?",
+     "a": "Check-in is from 3 pm and check-out by 11 am."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "edinburgh"
   },
   {
    "slug": "gomoti-plains-camp",
@@ -25156,6 +25652,103 @@
    "placeSlug": null
   },
   {
+   "slug": "inverlochy-castle-hotel",
+   "name": "Inverlochy Castle Hotel",
+   "ledgerId": "STY-2026-000805",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Victorian castle beneath Ben Nevis, where Queen Victoria stayed a week in 1873",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g7",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/g8"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "luxury"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Glasgow Airport (GLA) or Inverness Airport (INV)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "In the castle Single Room, Small Double, Large Double or Twin, Superior Double or Twin, Junior Suite and Suite.",
+     "The Gate Lodge A lodge at the castle gates, priced with the Junior Suites.",
+     "The Walled Garden Small Walled Garden Room, Walled Garden Junior Suite and Walled Garden Attic Suite."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Ben Nevis and Glen Nevis",
+     "Afternoon tea in the castle",
+     "The walled garden"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Bed and full Scottish breakfast",
+     "Dining by Michel Roux Jr",
+     "No lifts in the castle"
+    ]
+   },
+   "onlyHere": [
+    "Inverlochy Castle was built in the nineteenth century at Torlundy, beneath Ben Nevis and three miles from Fort William. Queen Victoria stayed a week in 1873 and wrote that she never saw a lovelier or more romantic spot. Dining is by Michel Roux Jr."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "A Castle Night on the Road North For couples who want one grand night in the Highlands: a castle bedroom, dinner by Michel Roux Jr and Ben Nevis at the end of the drive."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Inverlochy Castle is at Torlundy, outside Fort William, reached by road from Glasgow or Inverness.",
+    "signature_experiences": "A castle bedroom beneath Ben Nevis, dinner by Michel Roux Jr and afternoon tea.",
+    "who_its_for": "Couples who want a castle stay for a night or two in the West Highlands."
+   },
+   "faqs": [
+    {
+     "q": "Where is Inverlochy Castle Hotel?",
+     "a": "At Torlundy, outside Fort William, beneath Ben Nevis in the Scottish Highlands."
+    },
+    {
+     "q": "Did Queen Victoria stay at Inverlochy Castle?",
+     "a": "Yes. She stayed for a week in 1873 and wrote that she never saw a lovelier or more romantic spot."
+    },
+    {
+     "q": "What does a night at Inverlochy Castle include?",
+     "a": "The published tariff is per room per night with a full Scottish breakfast. A one-night supplement of £80 applies."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "scottish-highlands"
+  },
+  {
    "slug": "isla-palenque-resort",
    "name": "Isla Palenque Resort",
    "ledgerId": "STY-2026-000117",
@@ -29097,6 +29690,103 @@
    ],
    "arrivalHubIds": [],
    "placeSlug": "charleston"
+  },
+  {
+   "slug": "kinloch-lodge",
+   "name": "Kinloch Lodge",
+   "ledgerId": "STY-2026-000808",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A family-run seventeenth century lodge on the shore of Loch na Dal, Sleat",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g7",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g8",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kinloch-lodge/g9"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "luxury"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Inverness Airport (INV)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Bedrooms and suites Rooms in the lodge and the North Lodge, many looking over Loch na Dal. Room names to follow from the lodge."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Fishing with a ghillie",
+     "Foraging on the shore",
+     "Red deer on the hill",
+     "The Sleat peninsula and Armadale"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Family run for five decades",
+     "Dining room overlooking the loch",
+     "Drawing rooms with window seats over the water"
+    ]
+   },
+   "onlyHere": [
+    "Kinloch Lodge stands on the shore of Loch na Dal in Sleat, with views to the Cuillin. The farmhouse dates from the mid 1600s; Godfrey Macdonald, 8th Lord Macdonald, and Claire Macdonald opened it as a hotel in 1972, and today it belongs to the Wickman family, Skye hoteliers. It has been family run for five decades."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Skye's Quiet South For travellers who want the island slowly: a lodge by the water in Sleat, a short drive from the Mallaig ferry at Armadale, with ghillies, foragers and the loch on the doorstep."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Reach Skye by the CalMac ferry from Mallaig to Armadale, or by road over the Skye Bridge. Kinloch Lodge is in Sleat, on the shore of Loch na Dal.",
+    "signature_experiences": "Dinner over the loch, fishing with a ghillie and foraging on the shore.",
+    "who_its_for": "Couples and slow travellers who want a family-run lodge in Skye's quieter south."
+   },
+   "faqs": [
+    {
+     "q": "Where is Kinloch Lodge?",
+     "a": "In Sleat, in the south of the Isle of Skye, on the shore of Loch na Dal with views to the Cuillin."
+    },
+    {
+     "q": "How old is Kinloch Lodge?",
+     "a": "The farmhouse dates from the mid 1600s. It opened as a hotel in 1972 under Lord and Lady Macdonald and is now owned by the Wickman family."
+    },
+    {
+     "q": "How do you get to Kinloch Lodge?",
+     "a": "By the Mallaig to Armadale ferry, which lands in Sleat, or by road over the Skye Bridge."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "isle-of-skye"
   },
   {
    "slug": "kinsterna-hotel",
@@ -40616,6 +41306,111 @@
    "placeSlug": null
   },
   {
+   "slug": "ness-walk",
+   "name": "Ness Walk",
+   "ledgerId": "STY-2026-000806",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A nineteenth century house on the banks of the River Ness in Inverness",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g7",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/g8"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "luxury",
+    "honeymoon"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Inverness Airport (INV)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Laurel Rooms",
+     "The house's entry rooms, with a full breakfast",
+     "Oak Rooms",
+     "Some look over the gardens",
+     "Cedar Rooms",
+     "Larger rooms",
+     "Suites",
+     "Wellingtonia and Rowan, about 90 square metres",
+     "Accessible Rooms",
+     "Rooms designed for guests with limited mobility"
+    ]
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Walks along the River Ness and to the Ness Islands",
+     "Inverness city centre on foot",
+     "Loch Ness and the road to Skye"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "47 rooms and suites",
+     "Torrish restaurant and the bar",
+     "Full breakfast included",
+     "Champagne on arrival"
+    ]
+   },
+   "onlyHere": [
+    "Ness Walk is a 47 room hotel in a nineteenth century building on the banks of the River Ness, a short walk from the centre of Inverness. Its restaurant is Torrish, and guests are welcomed with champagne."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Last Night by the River For travellers ending a Highland journey in Inverness: a riverside room, dinner at Torrish and the airport a short drive away in the morning."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Inverness Airport (INV). Ness Walk is on the River Ness, a short walk from Inverness city centre.",
+    "signature_experiences": "Dinner at Torrish and an evening walk along the River Ness.",
+    "who_its_for": "Travellers starting or ending a Highland route in Inverness."
+   },
+   "faqs": [
+    {
+     "q": "Where is Ness Walk?",
+     "a": "On the banks of the River Ness in Inverness, a short walk from the city centre."
+    },
+    {
+     "q": "How many rooms does Ness Walk have?",
+     "a": "47 rooms and suites: Laurel, Oak and Cedar Rooms, the Wellingtonia and Rowan Suites, and Accessible Rooms."
+    },
+    {
+     "q": "Is breakfast included at Ness Walk?",
+     "a": "Yes, a full breakfast is included."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "scottish-highlands"
+  },
+  {
    "slug": "ngala-safari-lodge-by-beyond",
    "name": "Ngala Safari Lodge by &Beyond",
    "ledgerId": "STY-2026-000184",
@@ -42342,6 +43137,118 @@
     "6ae697427ca51cd40af01fc0"
    ],
    "placeSlug": null
+  },
+  {
+   "slug": "number-31",
+   "name": "Number 31",
+   "ledgerId": "STY-2026-092055",
+   "country": "Ireland",
+   "countrySlug": "ireland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Georgian townhouse and a 1950s modernist mews, joined by a garden, in Dublin 2",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/g7"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "solo"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 53.3333778,
+    "lng": -6.2536154
+   },
+   "airport": "Dublin Airport (DUB)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Intimate Double Room",
+     "The house's smallest double",
+     "Plush Double Rooms and Plush Twin Room",
+     "Generous rooms in the townhouse",
+     "Fabulous Double Room",
+     "The larger double",
+     "And All That Jazz Family Room",
+     "Space for a family",
+     "Sam's Room",
+     "Named for the architect of the mews"
+    ]
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "The National Concert Hall, 8 minutes on foot",
+     "Grafton Street, 10 minutes",
+     "Trinity College, 17 minutes",
+     "Day trips to Wicklow and Dalkey"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A Georgian townhouse and a modernist mews joined by a garden",
+     "Sam Stephenson's sunken lounge",
+     "Rooms over four floors with no lift",
+     "Four parking spaces at €10"
+    ]
+   },
+   "onlyHere": [
+    "Number 31 joins a Georgian townhouse to a modernist mews by the architect Sam Stephenson, who bought the old stables in 1957 and built the sunken lounge that is still the heart of the house. A garden lies between the two, on a quiet close in Dublin 2."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Mid-Century Dublin, Ten Minutes From Grafton Street For travellers who like a house with a story: breakfast in a Georgian home, a drink in Sam Stephenson's sunken lounge, and the city's best streets a short walk away."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Dublin Airport (DUB). Number 31 is at 31 Leeson Close in Dublin 2, ten minutes on foot from Grafton Street.",
+    "signature_experiences": "The sunken lounge, breakfast in the Georgian house and Dublin's Georgian squares on foot.",
+    "who_its_for": "Couples and solo travellers who love design and a walkable city base; rooms are over four floors with no lift."
+   },
+   "faqs": [
+    {
+     "q": "Where is Number 31 in Dublin?",
+     "a": "At 31 Leeson Close, Dublin 2 D02 CP70, about ten minutes on foot from Grafton Street."
+    },
+    {
+     "q": "Who designed Number 31?",
+     "a": "The mews and its sunken lounge were built by the architect Sam Stephenson, who bought the stables in 1957; they join a Georgian townhouse across a garden."
+    },
+    {
+     "q": "Does Number 31 have a lift?",
+     "a": "No. Rooms are over four floors and there is no lift."
+    },
+    {
+     "q": "Is there parking at Number 31?",
+     "a": "Yes, four spaces at €10."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "dublin"
   },
   {
    "slug": "nyamatusi-camp",
@@ -46063,6 +46970,106 @@
    ],
    "arrivalHubIds": [],
    "placeSlug": null
+  },
+  {
+   "slug": "prestonfield-house",
+   "name": "Prestonfield House",
+   "ledgerId": "STY-2026-000803",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A seventeenth century country house in twenty acres beneath Arthur's Seat",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/g7"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "luxury"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Edinburgh Airport (EDI)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Luxury Bedrooms",
+     "Opulent rooms in the main house",
+     "Classic Rooms",
+     "Larger rooms with period decoration",
+     "Estate Rooms",
+     "The house's most generous bedrooms",
+     "Suites"
+    ]
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Walks on Arthur's Seat and Holyrood Park",
+     "The Old Town a short drive away",
+     "Afternoon tea in the drawing rooms"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Twenty acres of parkland beneath Arthur's Seat",
+     "Rhubarb restaurant",
+     "Check-in from 3 pm, check-out by 11 am"
+    ]
+   },
+   "onlyHere": [
+    "Prestonfield stands in twenty acres of parkland beneath Arthur's Seat, minutes from the city. Sir James Dick bought the estate in 1677 and rebuilt the house to a design by Sir William Bruce; Benjamin Franklin was among its guests. Today it belongs to James Thomson, founder of The Witchery, and its restaurant is Rhubarb."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "A Country House Inside the City For travellers who want Edinburgh by day and a candlelit country house by night, with peacocks on the lawns and Arthur's Seat behind."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Edinburgh Airport (EDI). Prestonfield is on Priestfield Road, minutes from the city centre beneath Arthur's Seat.",
+    "signature_experiences": "Dinner at Rhubarb, afternoon tea and a walk on Arthur's Seat.",
+    "who_its_for": "Couples who want a romantic, quieter Edinburgh base with parkland around it."
+   },
+   "faqs": [
+    {
+     "q": "Where is Prestonfield House?",
+     "a": "On Priestfield Road in Edinburgh, in twenty acres of parkland beneath Arthur's Seat, minutes from the city centre."
+    },
+    {
+     "q": "Who designed Prestonfield House?",
+     "a": "Sir James Dick bought the estate in 1677 and rebuilt the house to a design by Sir William Bruce."
+    },
+    {
+     "q": "What suites does Prestonfield have?",
+     "a": "The Lord Provost Suite, The Winston Churchill Suite, The Allan Ramsay Suite, The Benjamin Franklin Suite and The Owners Suite, alongside Luxury, Classic and Estate rooms."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "edinburgh"
   },
   {
    "slug": "pu-u-hoko-ranch",
@@ -60174,6 +61181,129 @@
    "placeSlug": null
   },
   {
+   "slug": "the-merrion",
+   "name": "The Merrion",
+   "ledgerId": "STY-2026-754219",
+   "country": "Ireland",
+   "countrySlug": "ireland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Four Georgian townhouses of the 1760s opposite Government Buildings, Dublin",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g7",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/g8"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "luxury",
+    "honeymoon",
+    "family"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 53.3385678,
+    "lng": -6.2528614
+   },
+   "airport": "Dublin Airport (DUB)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Garden Wing Merrion Queen Room (30 square metres), Superior King Room (34), Garden Wing Suite (82) and The Penthouse Suite (204).",
+     "Main House Deluxe King Room (40 square metres), Junior Suite (53), Merrion Suite (62) and Speciality Suite (73), in the original Georgian townhouses."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Merrion Square, the National Gallery and Trinity College nearby",
+     "Afternoon tea among the art",
+     "Day trips to Wicklow, Powerscourt and Glendalough"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Restaurant Patrick Guilbaud, the Garden Room and the Cellar Bar",
+     "Spa with an 18 metre pool",
+     "A private art collection",
+     "Two period gardens",
+     "Check-in from 15:00, check-out by 12:00"
+    ]
+   },
+   "onlyHere": [
+    "The Merrion is made of four Grade I listed Georgian townhouses built in the 1760s by Lord Monck on Upper Merrion Street, opposite Government Buildings. Number 24, Mornington House, was the birthplace of the Duke of Wellington. A Garden Wing wraps two period gardens, and the house holds one of Ireland's largest private art collections."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Georgian Dublin at Its Grandest For travellers who want Dublin's finest address: Restaurant Patrick Guilbaud downstairs, art on every wall, an 18 metre pool and the Georgian squares at the door."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Dublin Airport (DUB). The Merrion is on Upper Merrion Street in Dublin 2, opposite Government Buildings.",
+    "signature_experiences": "Dinner at Restaurant Patrick Guilbaud, the art collection, the spa pool and Georgian Dublin on foot.",
+    "who_its_for": "Couples and families who want Dublin's grand Georgian hotel at the centre of the city."
+   },
+   "faqs": [
+    {
+     "q": "Where is The Merrion Hotel?",
+     "a": "On Upper Merrion Street in Dublin 2, opposite Government Buildings."
+    },
+    {
+     "q": "What is the history of The Merrion?",
+     "a": "It is made of four Grade I listed Georgian townhouses built in the 1760s by Lord Monck. Number 24, Mornington House, was the birthplace of the Duke of Wellington."
+    },
+    {
+     "q": "Does The Merrion have a pool?",
+     "a": "Yes. The spa has an 18 metre pool."
+    },
+    {
+     "q": "What are check-in and check-out times at The Merrion?",
+     "a": "Check-in is from 15:00 and check-out is by 12:00."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": {
+    "primary": "PATH-08",
+    "secondary": [],
+    "setting": "Georgian Dublin, arrival hub",
+    "intentions": [
+     "heritage",
+     "city",
+     "arrival"
+    ],
+    "suitability": [
+     "couples",
+     "families",
+     "solo"
+    ],
+    "status": "approved",
+    "classifiedBy": "Claude, delegated by James (Ireland pilot shortlist, 31 Oct 2026)",
+    "classifiedAt": "2026-10-31"
+   },
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "dublin"
+  },
+  {
    "slug": "nami-project",
    "name": "Room & Wild \n The Nami Project",
    "ledgerId": "STY-2026-000299",
@@ -61270,6 +62400,296 @@
    ],
    "arrivalHubIds": [],
    "placeSlug": null
+  },
+  {
+   "slug": "the-three-chimneys",
+   "name": "The Three Chimneys",
+   "ledgerId": "STY-2026-000809",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A restaurant in a crofter's cottage on Loch Dunvegan, with six suites next door",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/g6"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "luxury"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Inverness Airport (INV)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Suites in The House Over-By Five split-level suites looking over Loch Dunvegan, plus one family and accessible suite. Breakfast is included, and a table for dinner is reserved for staying guests."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Dunvegan and the north west of Skye",
+     "The road to Glendale and Neist Point",
+     "Evenings over Loch Dunvegan"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Six suites in The House Over-By",
+     "Breakfast included",
+     "A dinner table reserved for staying guests",
+     "A helipad"
+    ]
+   },
+   "onlyHere": [
+    "The Three Chimneys began in the 1960s as Joy MacAskill's tea room in a crofter's cottage at Colbost, near Dunvegan, looking over Loch Dunvegan toward the Outer Hebrides. Shirley and Eddie Spears bought it in 1985 and made it one of Scotland's best known restaurants. The House Over-By, next door, holds the suites."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Dinner at the Edge of the Island For travellers who plan a Skye trip around one table: a reserved dinner in the cottage and a split-level suite over the loch to walk back to."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "The Three Chimneys is at Colbost, near Dunvegan in the north west of Skye, reached by road over the Skye Bridge or from the Armadale ferry.",
+    "signature_experiences": "Dinner in the cottage restaurant and a suite over Loch Dunvegan.",
+    "who_its_for": "Couples and food lovers who want Skye's best known restaurant and a quiet suite next door."
+   },
+   "faqs": [
+    {
+     "q": "Where is The Three Chimneys on Skye?",
+     "a": "At Colbost, near Dunvegan in the north west of the Isle of Skye, overlooking Loch Dunvegan toward the Outer Hebrides."
+    },
+    {
+     "q": "Can you stay at The Three Chimneys?",
+     "a": "Yes. The House Over-By, next to the restaurant, has five split-level suites and one family and accessible suite, with breakfast included and a dinner table reserved."
+    },
+    {
+     "q": "What is the history of The Three Chimneys?",
+     "a": "It began as a tea room run by Joy MacAskill in the 1960s; Shirley and Eddie Spears bought it in 1985."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "isle-of-skye"
+  },
+  {
+   "slug": "the-wilder",
+   "name": "The Wilder Townhouse",
+   "ledgerId": "STY-2026-657557",
+   "country": "Ireland",
+   "countrySlug": "ireland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Victorian red brick townhouse of 42 rooms near St Stephen's Green, Dublin",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-wilder-townhouse/g7"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon",
+    "solo"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 53.3325064,
+    "lng": -6.2575326
+   },
+   "airport": "Dublin Airport (DUB)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Shoe Box and Small Room",
+     "Compact rooms for solo travellers and short stays",
+     "Popular Double",
+     "The house's classic double",
+     "Townhouse Deluxe",
+     "More room and period detail",
+     "Townhouse Suite and Lady Jane Suite",
+     "The house's suites"
+    ]
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "St Stephen's Green and the Iveagh Gardens nearby",
+     "Georgian Dublin, Trinity College and Grafton Street on foot",
+     "Day trips to Wicklow, Powerscourt and Glendalough"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "42 rooms",
+     "Breakfast in the Garden Room",
+     "A garden terrace",
+     "Michelin Key, 2024 and 2025"
+    ]
+   },
+   "onlyHere": [
+    "The Wilder Townhouse is a Victorian red brick house at 22 Adelaide Road, a few minutes from St Stephen's Green in Dublin. It has 42 rooms, breakfast in the Garden Room and a garden terrace, and it holds a Michelin Key, awarded in 2024 and kept in 2025, as its own site notes."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Dublin at Townhouse Pace For travellers who want Georgian Dublin on foot and a small, quiet house to return to, with breakfast in the Garden Room and the Green around the corner."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Dublin Airport (DUB). The Wilder Townhouse is at 22 Adelaide Road in Dublin 2, a few minutes from St Stephen's Green.",
+    "signature_experiences": "Breakfast in the Garden Room, Georgian Dublin on foot and a day in the Wicklow Mountains.",
+    "who_its_for": "Couples and solo travellers who want a small, walkable townhouse base in Dublin."
+   },
+   "faqs": [
+    {
+     "q": "Where is The Wilder Townhouse?",
+     "a": "At 22 Adelaide Road, Dublin D02 ET61, a few minutes from St Stephen's Green."
+    },
+    {
+     "q": "How many rooms does The Wilder Townhouse have?",
+     "a": "42 rooms, from the Shoe Box and Small Room to the Townhouse Suite and the Lady Jane Suite."
+    },
+    {
+     "q": "Does The Wilder Townhouse have a Michelin Key?",
+     "a": "Yes. Its own site notes a Michelin Key awarded in 2024 and kept in 2025."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "dublin"
+  },
+  {
+   "slug": "the-witchery-by-the-castle",
+   "name": "The Witchery by the Castle",
+   "ledgerId": "STY-2026-000802",
+   "country": "Scotland",
+   "countrySlug": "scotland",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Nine theatrical suites in sixteenth century buildings at the gates of Edinburgh Castle",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "honeymoon"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Edinburgh Airport (EDI)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Nine suites The Vestry, The Sempill, The Old Rectory (the largest), The Library, The Inner Sanctum, The Heriot, The Guardroom, The Armoury and The Turret, each decorated in its own way."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Edinburgh Castle at the top of the street",
+     "The Royal Mile and the Old Town's closes on foot",
+     "Dinner at The Witchery restaurant"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Nine suites",
+     "Champagne when you book direct",
+     "Breakfast for residents",
+     "Children aged 10 and over only; no groups larger than six"
+    ]
+   },
+   "onlyHere": [
+    "James Thomson opened The Witchery in 1979 at the top of the Royal Mile, beside the gates of Edinburgh Castle. Its suites sit in Boswell's Court, built in 1595 for the merchant Thomas Lowthian, and in the buildings around it."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "A Night at the Castle Gates For couples who want Edinburgh at its most theatrical: a suite of antiques, tapestries and candlelight a few steps from the Castle, with champagne on arrival and breakfast for residents."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Edinburgh Airport (EDI). The Witchery is on Castlehill at the top of the Royal Mile, beside Edinburgh Castle.",
+    "signature_experiences": "A suite in a 1595 merchant's house, dinner at The Witchery and the Castle at the door.",
+    "who_its_for": "Couples on a romantic city stay; children 10 and over only."
+   },
+   "faqs": [
+    {
+     "q": "Where is The Witchery by the Castle?",
+     "a": "On Castlehill at the top of Edinburgh's Royal Mile, beside the gates of Edinburgh Castle."
+    },
+    {
+     "q": "How many suites does The Witchery have?",
+     "a": "Nine: The Vestry, The Sempill, The Old Rectory, The Library, The Inner Sanctum, The Heriot, The Guardroom, The Armoury and The Turret."
+    },
+    {
+     "q": "Can children stay at The Witchery?",
+     "a": "Children aged 10 and over are welcome; groups are limited to six."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": "edinburgh"
   },
   {
    "slug": "thornybush-reserve",

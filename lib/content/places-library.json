@@ -101,6 +101,33 @@
    ]
   },
   {
+   "slug": "dublin",
+   "name": "Dublin",
+   "ledgerId": "DST-2026-000118",
+   "parentSlug": "ireland",
+   "regionSlug": "europe",
+   "subtitle": "Georgian squares, literary rooms and a townhouse to come home to",
+   "stays": [
+    "number-31",
+    "the-merrion",
+    "the-wilder"
+   ]
+  },
+  {
+   "slug": "edinburgh",
+   "name": "Edinburgh",
+   "ledgerId": "DST-2026-000119",
+   "parentSlug": "scotland",
+   "regionSlug": "europe",
+   "subtitle": "Old Town, New Town and the port of Leith",
+   "stays": [
+    "fingal-edinburgh",
+    "gleneagles-townhouse",
+    "prestonfield-house",
+    "the-witchery-by-the-castle"
+   ]
+  },
+  {
    "slug": "ionian-islands",
    "name": "Ionian Islands",
    "ledgerId": "DST-2026-000100",
@@ -110,6 +137,19 @@
    "stays": [
     "nobelos-seaside-lodge",
     "olea-all-suite-hotel"
+   ]
+  },
+  {
+   "slug": "isle-of-skye",
+   "name": "Isle of Skye",
+   "ledgerId": "DST-2026-000121",
+   "parentSlug": "scotland",
+   "regionSlug": "europe",
+   "subtitle": "At the Edge of Scotland: where the land ends, the journey begins",
+   "stays": [
+    "duisdale-house-hotel",
+    "kinloch-lodge",
+    "the-three-chimneys"
    ]
   },
   {
@@ -186,6 +226,20 @@
    "subtitle": "Uyuni and the Altiplano, Bolivia",
    "stays": [
     "explora-at-uyuni-flats"
+   ]
+  },
+  {
+   "slug": "scottish-highlands",
+   "name": "Scottish Highlands",
+   "ledgerId": "DST-2026-000120",
+   "parentSlug": "scotland",
+   "regionSlug": "europe",
+   "subtitle": "Glencoe, Ben Nevis and the road north to Inverness",
+   "stays": [
+    "boath-house",
+    "glencoe-house",
+    "inverlochy-castle-hotel",
+    "ness-walk"
    ]
   },
   {

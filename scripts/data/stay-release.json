@@ -2561,6 +2561,62 @@
   {
    "slug": "kings-courtyard-inn",
    "batch": "2026-12-06 library sync"
+  },
+  {
+   "slug": "boath-house",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "duisdale-house-hotel",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "fingal-edinburgh",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "glencoe-house",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "gleneagles-townhouse",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "inverlochy-castle-hotel",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "kinloch-lodge",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "ness-walk",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "number-31",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "prestonfield-house",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "the-merrion",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "the-three-chimneys",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "the-wilder",
+   "batch": "2026-12-09 library sync"
+  },
+  {
+   "slug": "the-witchery-by-the-castle",
+   "batch": "2026-12-09 library sync"
   }
  ]
 }

@@ -2775,72 +2775,82 @@
    "region": "europe",
    "regionName": "Europe",
    "ledgerId": "DST-2026-000026",
-   "subtitle": "Why Journey To Ireland",
-   "leading": "Ireland is a country of Atlantic edges, layered history, and deeply rooted hospitality, where rugged landscapes meet lively towns and quiet country roads. A carefully crafted journey reveals its character through coastal villages, ancestral places, considered stays, and time to follow the weather, music, and conversation.",
+   "subtitle": "The Dublin Urban Edition",
+   "leading": "Ireland is a country of Atlantic edges, Georgian cities and deeply rooted hospitality. Begin in Dublin, in a townhouse a short walk from St Stephen's Green, give a day to the Wicklow Mountains, and keep the west coast for a journey of its own along the Wild Atlantic Way.",
    "hero": {
     "src": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/67703e856_267b6510b_6a8727d01dbe6232fb5fd6b5_Ariel_20House_20Hero.png",
     "alt": "Ireland, Europe"
    },
    "story": [
     {
-     "eyebrow": "Why Journey To Ireland",
-     "title": "A More Intimate Way to Experience the Emerald Isle",
+     "eyebrow": "The Dublin Urban Edition",
+     "title": "Georgian Dublin, Literary Dublin, and the Mountains an Hour Away",
      "blocks": [
       {
-       "p": "Ireland rewards travelers who leave room for detours. Rather than moving from landmark to landmark, a thoughtfully designed journey might trace the wild edge of Connemara, follow harbors and headlands, or travel north and west through landscapes shaped by the Atlantic. The distinction is in the pace and the detail, with time for cliffside walks, historic houses, village pubs, and the changing light that gives each region its own atmosphere."
+       "h": "Georgian Dublin",
+       "p": "The squares and doorways of Dublin 2: St Stephen's Green, Merrion Square and Fitzwilliam Square. The house stays in three townhouses here: The Wilder Townhouse on Adelaide Road, Number 31 on Leeson Close, and The Merrion, four Georgian townhouses of the 1760s on Upper Merrion Street."
       },
       {
-       "p": "The country’s stays make the journey feel personal. From coastal bases such as Breac.House and King Sitric to heritage properties including Castle Leslie, The Merrion, and Hayfield Manor, accommodation becomes part of the story rather than simply a place to sleep. My Epic Africa creates journeys around these contrasts, balancing Ireland’s untamed coastline with its gardens, cities, country estates, and warm local welcome."
+       "h": "Literary and cultural Dublin",
+       "p": "Trinity College, the National Gallery and the National Concert Hall are all on foot from the townhouses, and the evening belongs to traditional music."
+      },
+      {
+       "h": "Irish food",
+       "p": "Restaurant Patrick Guilbaud at The Merrion, breakfast in The Wilder's Garden Room, and Irish seafood across the city."
+      },
+      {
+       "h": "The Wicklow Mountains, Powerscourt and Glendalough",
+       "p": "About 50 km south of the city: the gardens of Powerscourt Estate, the high road over the Sally Gap, and Glendalough, the valley of the two lakes, where St Kevin founded his monastery in the sixth century. The house plans it as one day with a private driver."
+      },
+      {
+       "h": "Dalkey and Killiney",
+       "p": "Dublin by the sea, south along the coast: village streets, Dalkey Island and the long curve of Killiney Bay."
       }
      ],
      "image": {
       "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_limit,w_2560/q_auto:good/f_jpg/jwco/stays/europe/breac-house/hero",
-      "alt": "Ireland: A More Intimate Way to Experience the Emerald Isle"
+      "alt": "Ireland: Georgian Dublin, Literary Dublin, and the Mountains an Hour Away"
      }
     },
     {
-     "eyebrow": "The Character Of Ireland",
-     "title": "Coastlines, Culture, and Country House Hospitality",
+     "eyebrow": "Beyond Dublin",
+     "title": "The Wild Atlantic Way, Country Houses, and the Road to Scotland",
      "blocks": [
       {
-       "h": "Atlantic Landscapes",
-       "p": "Ireland’s western seaboard is defined by weather, sea, and scale. Connemara, Achill Island, the harbors and headlands of the coast, and the landscapes of North by Northwest Ireland offer a sense of space and exposure that is best experienced slowly, with scenic drives and walks shaped by the conditions of the day."
+       "h": "The Wild Atlantic Way",
+       "p": "About 2,500 km of coast from Muff in County Donegal to Kinsale in County Cork, through nine counties. Connemara, Achill Island and the harbours and headlands of the west are best given a journey of their own."
       },
       {
-       "h": "History In The Landscape",
-       "p": "Ancient ruins, stone walls, historic estates, and old market towns make Ireland’s past part of the present journey. Places such as Castle Leslie and The Merrion add a refined sense of heritage, while regional stays in Limerick, Cahersiveen, and beyond create a closer connection to local character."
+       "h": "Where the house stays",
+       "p": "In Dublin, The Wilder Townhouse, Number 31 and The Merrion; beyond the city, Castle Leslie, Hayfield Manor, Breac.House and the guesthouses of the west."
       },
       {
-       "h": "The Irish Welcome",
-       "p": "Ireland’s hospitality is often found in small, memorable moments: a conversation over dinner, traditional music in a village gathering place, or the easy warmth of a well-run guesthouse. Properties including Aiteall Boutique Accommodation, Ariel House, Number 31, and The Wilder bring distinct interpretations of that welcome."
-      },
-      {
-       "h": "A Journey With Room To Breathe",
-       "p": "Ireland is particularly rewarding when an itinerary is not overfilled. A carefully crafted route can connect Dublin, the southern counties, Connemara, the Atlantic coast, and the northwest while preserving time for weather-led walks, unplanned discoveries, and evenings in characterful hotels and country retreats."
+       "h": "Suggested journeys",
+       "p": "The Celtic Passage: three nights in Dublin with a day in Wicklow, then a short flight to Edinburgh and on through Glencoe to the Isle of Skye and Inverness, ten days in all."
       }
      ],
      "image": {
       "src": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/eec19dde3_da1e04ac4_697a1381f7ac415cea3407e4_castle-leslie-exterior.jpg",
-      "alt": "Ireland: Coastlines, Culture, and Country House Hospitality"
+      "alt": "Ireland: The Wild Atlantic Way, Country Houses, and the Road to Scotland"
      }
     }
    ],
    "facts": [
     [
      "Best months",
-     "May through September is generally the most favorable period for sightseeing and coastal walks. Spring and autumn can offer quieter roads and fewer visitors, but Ireland’s weather is changeable throughout the year."
+     "May to September is generally the most favourable period for sightseeing and coastal walks. Spring and autumn can offer quieter roads, but Ireland's weather is changeable throughout the year."
     ],
     [
      "Getting there",
-     "Most international visitors arrive by air into Dublin, with additional access through airports including Cork and Shannon depending on the itinerary. Ireland can also be reached by ferry from Great Britain and France, and onward travel is typically by private vehicle, rental car, or a carefully planned driver-led route."
+     "Most international visitors arrive by air into Dublin (DUB), about 8 to 8.5 hours nonstop from Miami, with Cork and Shannon for the south and west. Dublin's townhouses are 30 to 45 minutes from the airport."
     ],
     [
      "Who it suits",
-     "Ireland suits travelers who value landscape, history, local culture, and unhurried exploration. It works particularly well for couples, families, solo travelers, and guests seeking a high-touch journey built around characterful stays rather than a standard packaged tour."
+     "Travellers who value landscape, history, local culture and unhurried exploration: couples, families and solo travellers who want characterful stays rather than a packaged tour."
     ],
     [
      "Signature experiences",
-     "Signature experiences include tracing the Atlantic coast, exploring Connemara and Achill Island, following harbors and headlands, visiting historic estates and ruins, discovering Ireland’s literary and musical traditions, and staying in distinctive properties such as Breac.House, Castle Leslie, The Merrion, Hayfield Manor, and The Wilder."
+     "Georgian and literary Dublin on foot, a day at Powerscourt, the Sally Gap and Glendalough, Dalkey and Killiney by the sea, and the Wild Atlantic Way."
     ]
    ],
    "faqs": [
@@ -2849,24 +2859,28 @@
      "a": "Ireland can be visited year-round. May through September generally offers the best conditions for sightseeing and coastal walks, while spring and autumn bring fewer visitors and distinctive light, though weather remains changeable in every season."
     },
     {
-     "q": "Is Ireland safe for travelers?",
-     "a": "Ireland is generally considered a safe destination for travelers. As with any country, visitors should take normal precautions in cities, on the road, and when walking in remote coastal or rural areas."
+     "q": "Where should I stay in Dublin?",
+     "a": "In Georgian Dublin 2. The house has three townhouses: The Wilder Townhouse near St Stephen's Green, Number 31 on Leeson Close, and The Merrion on Upper Merrion Street."
+    },
+    {
+     "q": "How far is Glendalough from Dublin?",
+     "a": "About 50 km south of the city centre, in Wicklow Mountains National Park. With Powerscourt and the Sally Gap it makes a full day of 7 to 8 hours with stops."
     },
     {
      "q": "How many days do you need in Ireland?",
-     "a": "A week allows time to explore one or two regions without rushing. Ten to fourteen days is more suitable for combining Dublin with the south, Connemara, the Atlantic coast, or the north and northwest."
+     "a": "Three nights for Dublin and a day in Wicklow. A week allows one or two regions beyond the city; ten to fourteen days suit Dublin with the south, Connemara or the Wild Atlantic Way."
     },
     {
-     "q": "What is Ireland famous for?",
-     "a": "Ireland is famous for its dramatic Atlantic coastline, green countryside, rich literary and musical traditions, historic ruins, castles, and welcoming hospitality. It is also known for distinctive regional landscapes, from Connemara to the western peninsulas and island communities."
+     "q": "How long is the Wild Atlantic Way?",
+     "a": "About 2,500 km, officially from Muff in County Donegal to Kinsale in County Cork, through nine counties: Donegal, Sligo, Leitrim, Mayo, Galway, Clare, Limerick, Kerry and Cork."
     },
     {
-     "q": "What are the best places to visit in Ireland?",
-     "a": "The best places depend on the style of journey, but compelling regions include Dublin, County Cork and Kerry, Connemara, Achill Island, Limerick, and the north and northwest. The itineraries Connemara at the Wild Edge, Harbors, Headlands & Irish Hearths, and North by Northwest Ireland are designed around these varied landscapes and local character."
+     "q": "Can you combine Ireland and Scotland?",
+     "a": "Yes. The Celtic Passage begins with three nights in Dublin, flies to Edinburgh in about 70 to 80 minutes, and drives on through Glencoe and the Isle of Skye to Inverness."
     },
     {
-     "q": "What are the best things to do on an Ireland trip?",
-     "a": "Travelers can explore coastal paths, historic estates, villages, gardens, ruins, and lively towns, while making time for traditional music and regional food. Ireland is especially well suited to scenic road journeys that combine outdoor discovery with distinctive guesthouses, hotels, and country stays."
+     "q": "Is Ireland safe for travellers?",
+     "a": "Ireland is generally considered a safe destination. As anywhere, take normal precautions in cities, on the road and when walking in remote coastal or rural areas."
     }
    ],
    "contentStatus": "published",
@@ -2892,20 +2906,20 @@
    ],
    "airports": [
     [
+     "Dublin Airport (DUB)",
+     "Serves 4 stays in the Ledger here"
+    ],
+    [
      "Donegal Airport (CFN)",
      "Serves 1 stay in the Ledger here"
     ],
     [
      "City of Derry Airport (LDY)",
      "Serves 1 stay in the Ledger here"
-    ],
-    [
-     "Dublin Airport (DUB)",
-     "Serves 1 stay in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "CFN · LDY",
+   "flyInto": "DUB · CFN",
    "bestShort": "May–Sep",
    "atlasName": "Ireland"
   },
@@ -4564,6 +4578,172 @@
    "flyInto": "KGL",
    "bestShort": "Jun–Sep",
    "atlasName": "Rwanda"
+  },
+  {
+   "slug": "scotland",
+   "name": "Scotland",
+   "region": "europe",
+   "regionName": "Europe",
+   "ledgerId": "DST-2026-000035",
+   "subtitle": "The Edinburgh Urban Edition",
+   "leading": "Scotland puts its cities and its wild places within a day's drive of each other. Begin in Edinburgh, in a lighthouse ship, a castle-gate suite or a country house beneath Arthur's Seat, then drive north across Rannoch Moor to Glencoe, along the Road to the Isles to the Skye ferry, and home from Inverness.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/hero",
+    "alt": "Scotland, Europe"
+   },
+   "story": [
+    {
+     "eyebrow": "The Edinburgh Urban Edition",
+     "title": "Edinburgh, Then the Highlands and the Isles",
+     "blocks": [
+      {
+       "h": "Edinburgh",
+       "p": "The Old and New Towns are a UNESCO World Heritage site. The house has four stays: Fingal, a 1963 lighthouse tender moored in Leith; Gleneagles Townhouse on St Andrew Square; The Witchery by the Castle on the Royal Mile; and Prestonfield House in twenty acres beneath Arthur's Seat."
+      },
+      {
+       "h": "Glencoe and Fort William",
+       "p": "From Edinburgh, about 2.5 to 3 hours by Callander, Loch Lubnaig and Rannoch Moor to Glencoe House, Lord Strathcona's 1896 mansion above Loch Leven, or to Inverlochy Castle beneath Ben Nevis."
+      },
+      {
+       "h": "The Road to the Isles",
+       "p": "West from Fort William past Glenfinnan and Arisaig to Mallaig, where CalMac's ferry crosses to Armadale on Skye in about 45 minutes."
+      },
+      {
+       "h": "The Isle of Skye",
+       "p": "Kinloch Lodge and Duisdale House in Sleat, and The Three Chimneys near Dunvegan. The house recommends four nights, in May or September."
+      },
+      {
+       "h": "Inverness and Nairn",
+       "p": "Ness Walk on the River Ness, or Boath House and its walled garden near Nairn, for the last night before the flight home."
+      }
+     ],
+     "image": {
+      "src": "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b/69f0db08a569af612e24d540_Scotland%20-%20Section%201%20Image.jpg",
+      "alt": "Scotland: Edinburgh, Then the Highlands and the Isles"
+     }
+    },
+    {
+     "eyebrow": "Find Your Stillness in Scotland",
+     "title": "Castles, Whisky, Wildlife and the Open Road",
+     "blocks": [
+      {
+       "h": "Castle and country-house stays",
+       "p": "Inverlochy Castle, where Queen Victoria stayed a week in 1873; Prestonfield, rebuilt for Sir James Dick in the seventeenth century; Glencoe House and Boath House."
+      },
+      {
+       "h": "Whisky and the table",
+       "p": "Talisker and Torabhaig on Skye, The Three Chimneys at Colbost, Rhubarb at Prestonfield and Skye's langoustines, oysters, venison and lamb."
+      },
+      {
+       "h": "Wildlife and wilderness",
+       "p": "Red deer on the hill, white-tailed eagles and sea cliffs on Skye, seals and dolphins in the firths. Follow the Scottish Outdoor Access Code."
+      },
+      {
+       "h": "Walking and photography",
+       "p": "Glencoe, the Quiraing and the Old Man of Storr, with long light in May and September."
+      },
+      {
+       "h": "Scenic self-drive journeys",
+       "p": "The Celtic Passage: a one-way car from Edinburgh Airport to Inverness Airport, by Glencoe, the Road to the Isles and Skye. Many western roads are single track with passing places."
+      }
+     ],
+     "image": {
+      "src": "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b/69f0dac492cf52d62033cf37_Scotland%20-%20Section%202%20Image.jpg",
+      "alt": "Scotland: Castles, Whisky, Wildlife and the Open Road"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Best months",
+     "May to September, with the longest days and the Skye ferries on their summer timetable; May and September for a quieter Skye. Winter brings Hogmanay."
+    ],
+    [
+     "Getting there",
+     "Fly into Edinburgh (EDI), about 70 to 80 minutes from Dublin, or Glasgow (GLA); fly home from Inverness (INV), about 1 hour 40 minutes to London Heathrow."
+    ],
+    [
+     "Who it suits",
+     "Couples, food lovers, walkers and photographers who want a city, the Highlands and an island in one journey."
+    ],
+    [
+     "Signature experiences",
+     "Edinburgh's Old and New Towns, Rannoch Moor and Glencoe, the Road to the Isles and the Mallaig ferry, Skye's Trotternish and Cuillin, and a castle or country-house night."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Where should I stay in Edinburgh?",
+     "a": "The house has four: Fingal, a lighthouse ship in Leith; Gleneagles Townhouse on St Andrew Square; The Witchery by the Castle on the Royal Mile; and Prestonfield House beneath Arthur's Seat."
+    },
+    {
+     "q": "How many nights do you need on the Isle of Skye?",
+     "a": "Four nights is the James Wild recommendation; two give an introduction, and five to seven allow the whole island with Raasay."
+    },
+    {
+     "q": "How do you get to Skye from Glencoe?",
+     "a": "By the Road to the Isles to Mallaig, about 2 to 3 hours, then CalMac's ferry to Armadale, about 45 minutes; booking is essential. When it cannot sail, drive round by the Skye Bridge, about 4 hours from Glencoe."
+    },
+    {
+     "q": "When is the best time to visit Scotland?",
+     "a": "VisitScotland describes each season rather than naming a best month. Spring brings gardens in flower and longer days; summer has daylight late into the evening, island hopping and Highland Games in August; autumn brings colour, misty lochs and dark starry skies; winter has snow on the hills and Hogmanay."
+    },
+    {
+     "q": "How do you get to Scotland?",
+     "a": "Scotland's international airports are Aberdeen, Edinburgh, Glasgow, Glasgow Prestwick and Inverness. Hubs for connections include London Heathrow, Paris Charles de Gaulle, Amsterdam Schiphol, Frankfurt, Reykjavík Keflavík and Madrid. By sea, DFDS sails Amsterdam to Newcastle, just over an hour's drive from the Scottish border."
+    },
+    {
+     "q": "Which UNESCO World Heritage sites are in Scotland?",
+     "a": "Scotland has seven World Heritage sites among its 16 UNESCO designations. They include St Kilda (1986), the Old and New Towns of Edinburgh (1995), the Heart of Neolithic Orkney (1999), New Lanark (2001), the Forth Bridge (2015) and the Flow Country (2024)."
+    },
+    {
+     "q": "What other UNESCO places can you visit in Scotland?",
+     "a": "Besides its World Heritage sites, Scotland has two Biosphere Reserves (Galloway and Southern Ayrshire, and Wester Ross), three Global Geoparks (the Isle of Arran, the North West Highlands and Shetland) and four Creative Cities."
+    },
+    {
+     "q": "Can you combine Scotland with England?",
+     "a": "Yes. Newcastle is just over an hour's drive from the Scottish border, and the house's English stays in Somerset and Staffordshire can be joined to a Scottish journey. James plans both as one trip."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [
+    {
+     "area": "Across Scotland",
+     "note": "From the Ledger's best-months notes",
+     "months": [
+      "good",
+      "good",
+      "good",
+      "good",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "good",
+      "good",
+      "good"
+     ]
+    }
+   ],
+   "airports": [
+    [
+     "Inverness Airport (INV)",
+     "Serves 6 stays in the Ledger here"
+    ],
+    [
+     "Edinburgh Airport (EDI)",
+     "Serves 4 stays in the Ledger here"
+    ],
+    [
+     "Glasgow Airport (GLA)",
+     "Serves 2 stays in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "INV · EDI",
+   "bestShort": "May–Sep",
+   "atlasName": "United Kingdom"
   },
   {
    "slug": "seychelles",

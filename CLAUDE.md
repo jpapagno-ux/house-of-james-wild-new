@@ -7,7 +7,9 @@
 - House Crimson `#8B2525` is the single accent: seal, logo and rule, Ledger IDs, key dates, "Plan with James".
   One or two crimson touches per screen. `--jw-accent` / `.ledger-crimson` / `text-crimson` are Graphite now; use
   `text-house` / `.ledger-id` for real crimson.
-- The one gradient, Ink to Garnet (`#1A1816, #2E2B28, #3A1C1F, #5A1F23`): hero photo fades, the ticker, the opening.
+- No colour tints or faded colour washes (James, 9 Dec 2026: "we did away with the faded colors and tints"). The one gradient
+  is Ink to Graphite (`#1A1816, #2E2B28`), neutral: hero photo fades, volume entrances, the ticker, the opening. Garnet is
+  retired; `npm run check:palette` fails if it comes back. Wild Pathway colour on stay pages (below) is the only exception.
 - Volumes (the Heritage set) come only from `lib/volumes.ts`: a 5px tab, map pins and an occasional volume-mist
   panel, never sections, buttons or chips; volume words use the deep (`volumeInk`). Never write a volume hex anywhere
   else: `volumeCss()` feeds the CSS variables and `npm run check:palette` (before every build) fails on drift.
@@ -20,7 +22,7 @@
   the pathway stamp sits on the hero photograph in white ink, transparent, with one press-in and a slight drift (none
   under reduced motion); one slim tinted pathway row under the jump links; a faint pathway tint on the page ground
   (cards stay white); the bottom bar in the deep pathway colour. This is the one exception to the white ground and to
-  Ink to Garnet as the hero fade, and it lives only inside `.journal-style` stay pages. Pathway colour comes only from
+  the neutral hero fade, and it lives only inside `.journal-style` stay pages. Pathway colour comes only from
   the pathway scope (`.pathway-0N`, `--jw-path`): never write a pathway hex in a component. House Crimson stays the
   single accent. A stay with no approved pathway keeps the ink hero. No other tinted bands or sections.
 - Stay pages: Field questions fold (first one open); every answer stays in the page source and the FAQ markup is

@@ -95,7 +95,7 @@ export default function JournalHero({ eyebrow, name, place, tagline, frames, fil
           <WideFilmLayer film={film} paused={filmOff} />
         </>
       )}
-      <span aria-hidden className="absolute inset-0 hidden md:block bg-[linear-gradient(180deg,rgba(26,24,22,0.55)_0%,rgba(26,24,22,0.12)_32%,rgba(38,20,22,0.25)_58%,rgba(38,20,22,0.9)_100%)]" />
+      <span aria-hidden className="absolute inset-0 hidden md:block bg-[linear-gradient(180deg,rgba(26,24,22,0.55)_0%,rgba(26,24,22,0.12)_32%,rgba(26,24,22,0.25)_58%,rgba(26,24,22,0.9)_100%)]" />
       <span aria-hidden className="absolute inset-0 md:hidden bg-[linear-gradient(180deg,rgba(26,24,22,0.55)_0%,rgba(26,24,22,0.05)_22%,rgba(26,24,22,0.05)_58%,rgba(26,24,22,0.78)_100%)]" />
       </div>
       <div className="relative z-10 max-w-ledger mx-auto px-5 md:px-10 pt-[calc(var(--jw-header-h)+1.5rem)] md:pt-[calc(var(--jw-header-h)+2.5rem)] pb-6 md:pb-10 md:min-h-[86svh] flex flex-col">

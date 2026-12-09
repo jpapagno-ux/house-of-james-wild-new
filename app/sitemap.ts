@@ -1,3 +1,4 @@
+import { GATHERINGS, gatheringPath, gatheringRecord } from "@/lib/content/gatherings";
 import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/seo";
 import { LIVE_ROUTES } from "@/lib/site";
@@ -28,6 +29,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   REGION_DATA.filter((r) => r.ready || r.slug === "polar-antarctica").forEach((r) => add(`/destinations/${r.slug}`, 0.7, "monthly"));
   COUNTRIES.forEach((c) => add(`/destinations/${c.region}/${c.slug}`, 0.7, "monthly"));
   add("/stays/white-desert", 0.7, "monthly");
+  // Gatherings residences (Volume III, 9 Dec 2026).
+  GATHERINGS.filter((g) => gatheringRecord(g).hero).forEach((g) => add(gatheringPath(g), 0.6, "monthly"));
   STAY_PAGES.forEach((s) => { if (!RESERVES.some((r) => r.slug === s.slug)) add(`/stays/${s.slug}`, 0.6, "monthly"); }); // a reserve lives at /safaris/<slug>
   return [...out.values()];
 }

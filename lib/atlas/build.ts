@@ -5,6 +5,7 @@ import { parseMonths } from "./match";
 import DECISIONS from "./category-decisions.json";
 import HOLDS from "./holds.json";
 import FEEDERS from "./feeders.json";
+import { GATHERINGS, gatheringPath, gatheringRecord } from "@/lib/content/gatherings";
 import { STAYS, pageReady, type StayData } from "@/lib/content/stays";
 import { RESERVES, campHref, campReady, campStatus } from "@/lib/content/reserves";
 import { SHIP_REGISTRY } from "@/lib/content/ships/registry";
@@ -122,6 +123,22 @@ export function atlasBuild(): AtlasBuild {
         tagline: c.intro || null, image: c.hero, mark: st ? statusLine(st.status, st.date) : null, collections: [], interests: ["wildlife"], standing: st ? STANDING[st.status] ?? 0 : 0, sleeps: cap.length ? Math.max(...cap) : null,
         verdict: classifyReserveCamp(c.kind), keys: [c.ledgerId, `${r.slug}/${c.slug}`, c.slug] });
     }
+  }
+
+  // Gatherings (Volume III, 9 Dec 2026): each family and group residence with a page of its own at /gatherings/<slug>.
+  feed("gatherings");
+  for (const g of GATHERINGS) {
+    const rec = gatheringRecord(g);
+    if (!rec.hero) continue;
+    const p = g.parent ? (STAYS as StayData[]).find((s) => s.slug === g.parent) : undefined;
+    const pathways = p?.pathway?.status === "approved" ? [p.pathway.primary, ...p.pathway.secondary] : [];
+    push({
+      id: `gathering:${g.slug}`, kind: "stay", name: g.name, href: gatheringPath(g), filedAs: "Private house", country: g.country, countries: g.country ? [g.country] : [],
+      region: g.regionSlug, regionLabel: regionLabel(g.regionSlug), tagline: g.line, image: rec.hero, mark: statusLine(rec.status as HouseStatus | null, null), collections: [],
+      interests: stayInterests({ pathways, tags: ["family", ...(p?.bestFor ?? [])], setting: p?.pathway?.setting ?? null, filed: "private_house" }),
+      standing: STANDING[rec.status ?? ""] ?? 0, bestMonths: bestMonths(g.country), seasonOf: "country", familyFiled: true, exclusiveUse: true, departures: null, sleeps: g.sleeps ?? null, price: null, booking: "request",
+      verdict: classifyReserveCamp("residence"), keys: [`gathering:${g.slug}`, g.slug],
+    });
   }
 
   // Ships: the voyage finder's own rows (facts, fares and open months), with her dated departures where published.

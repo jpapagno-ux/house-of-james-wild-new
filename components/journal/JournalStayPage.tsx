@@ -48,6 +48,8 @@ import TalkSheet, { TalkButton, TalkRow } from "./TalkSheet";
 import RESERVE_PAGES from "@/lib/journal-style/reserves.json";
 import { KIND_LABEL, campHref, campStatus, reserveFrom, usd, type Reserve, type ReserveCamp } from "@/lib/content/reserves";
 import type { StayData } from "@/lib/content/stays";
+import { GATHERINGS, gatheringPath, gatheringRecord, pathwaySlugOf, sleepsLine, teamOf, type Gathering } from "@/lib/content/gatherings";
+import GatheringTeam from "./GatheringTeam";
 
 // JWC-STYLE-01, Stages 1 to 9: the Modern Journal stay page, for the pilot's sample stays only (lib/journal-style/
 // pages.json). It is reached through the flag or the ?journal=1 preview switch (next.config.ts rewrites); the live
@@ -64,15 +66,16 @@ const JAMES_CALL = "https://calendly.com/jameswildco/meet-your-host";
 // reserve (Stage 10, James, 26 Nov 2026): an African reserve's own record on the locked template, its lodges and private
 // residences together as one row of cards in the rooms' place, each card entering that lodge's page.
 // camp (Stage 10): one lodge or residence on a reserve, its suites as the rooms, the other lodges beneath them.
-export default function JournalStayPage({ slug, sample, preview = false, reserve, camp }: { slug: string; sample?: Variant; /** the layout switch strip, on the preview samples only */ preview?: boolean; reserve?: Reserve; camp?: { reserve: Reserve; camp: ReserveCamp; record: StayData } }) {
-  const v = journalStay(slug, camp?.record);
-  if (!v) notFound();
+export default function JournalStayPage({ slug, sample, preview = false, reserve, camp, gathering }: { /** Volume III: a family or group residence (lib/content/gatherings), the same template with the offer told for a group */ gathering?: Gathering; slug: string; sample?: Variant; /** the layout switch strip, on the preview samples only */ preview?: boolean; reserve?: Reserve; camp?: { reserve: Reserve; camp: ReserveCamp; record: StayData } }) {
+  const v0 = journalStay(slug, camp?.record ?? (gathering ? gatheringRecord(gathering) : undefined));
+  if (!v0) notFound();
+  const v = gathering ? gatheringView(v0, gathering) : v0;
   const { s, rates, offers, planHref } = v;
-  const path = reserve ? `/safaris/${reserve.slug}` : camp ? (campHref(camp.reserve, camp.camp) ?? `/safaris/${camp.reserve.slug}`) : v.path;
+  const path = gathering ? gatheringPath(gathering) : reserve ? `/safaris/${reserve.slug}` : camp ? (campHref(camp.reserve, camp.camp) ?? `/safaris/${camp.reserve.slug}`) : v.path;
   const reserveName = camp ? camp.reserve.name : null;
   const region = s.regionSlug ? regionBySlug(s.regionSlug) : undefined;
   const countryPath = region && s.countrySlug ? `/destinations/${region.slug}/${s.countrySlug}` : null;
-  const trail = camp ? [{ name: "Home", path: "/" }, { name: "Safaris", path: "/safaris" }, { name: reserveName as string, path: `/safaris/${camp.reserve.slug}` }, { name: s.name, path }] : reserve ? [{ name: "Home", path: "/" }, { name: "Safaris", path: "/safaris" }, { name: s.name, path }] : [{ name: "Home", path: "/" }, { name: "Stays", path: "/stays" }, ...(region && isBuilt(`/destinations/${region.slug}`) ? [{ name: region.name, path: `/destinations/${region.slug}` }] : []), ...(countryPath && isBuilt(countryPath) ? [{ name: s.country as string, path: countryPath }] : []), { name: s.name, path }];
+  const trail = gathering ? [{ name: "Home", path: "/" }, { name: "Gatherings", path: "/gatherings" }, { name: s.name, path }] : camp ? [{ name: "Home", path: "/" }, { name: "Safaris", path: "/safaris" }, { name: reserveName as string, path: `/safaris/${camp.reserve.slug}` }, { name: s.name, path }] : reserve ? [{ name: "Home", path: "/" }, { name: "Safaris", path: "/safaris" }, { name: s.name, path }] : [{ name: "Home", path: "/" }, { name: "Stays", path: "/stays" }, ...(region && isBuilt(`/destinations/${region.slug}`) ? [{ name: region.name, path: `/destinations/${region.slug}` }] : []), ...(countryPath && isBuilt(countryPath) ? [{ name: s.country as string, path: countryPath }] : []), { name: s.name, path }];
   const chart = s.countrySlug ? CHARTS[s.countrySlug] ?? (LIB_CHARTS as unknown as Record<string, ChartData>)[s.countrySlug] : undefined;
   const hasMap = !!(s.coords && chart);
 
@@ -102,7 +105,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
   ) : null;
   // Wild Pathways: the stay's approved pathway gives the page its second colour (the bar under the hero, the section
   // rules, the stamp, the chips, the bar's top edge). Only an approved classification shows, and only with the flag on.
-  const pw = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === s.slug) ?? null : null;
+  const pw = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === pathwaySlugOf(s.slug)) ?? null : null;
   const pwScope = pw ? `pathway-${pw.primary.id.slice(-2)}` : "";
   // Rooms (James, 20 Nov 2026): every room carries a photograph and what it includes, from the house room library.
   // A priced stay keeps its rate-card rooms and takes the library's photograph and features for the same room; a
@@ -146,6 +149,17 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
   })) : [];
   const lodgeFrom = lodge && !held ? (() => { const f = lodge.rooms.map((m) => m.from).filter((x): x is number => !!x); return f.length ? Math.min(...f) : null; })() : null;
   const others = camp ? camp.reserve.camps.filter((c) => c.slug !== camp.camp.slug).map((c) => ({ c, href: campHref(camp.reserve, c) })) : [];
+  // Gatherings: "Where everyone sleeps", the whole house first, each room with who it suits (James's own fit line).
+  const shotFor2 = (name: string) => { const w = name.toLowerCase().replace(/^the\s+/, "").split(/[^a-z]+/).filter((x) => x.length > 3 && !/whole|room|suite|house|villa/.test(x)); return w.length ? v.photos.find((p) => w.every((x) => p.alt.toLowerCase().includes(x))) ?? null : null; };
+  const houseRows = gathering ? [...gathering.rooms].sort((a, b) => Number(!!b.whole) - Number(!!a.whole)).map((r) => {
+    const shot = r.whole ? v.frames[0] : shotFor2(r.name);
+    return {
+      name: r.name, sleeps: r.sleeps && /^\d+$/.test(r.sleeps) ? Number(r.sleeps) : null, list: null, now: null, basis: r.whole ? "the whole house, quoted for your dates" : "",
+      facts: [...(r.bedrooms ? [`${/bedroom/i.test(r.bedrooms) ? r.bedrooms : `${r.bedrooms} ${r.bedrooms === "1" ? "bedroom" : "bedrooms"}`}`] : []), ...(r.sleeps ? [`Sleeps ${r.sleeps}`] : []), ...(r.count && r.count !== "1" ? [`${r.count} of them`] : [])],
+      lede: r.inside, features: r.fit ? [`Who it suits: ${r.fit}`] : [], flag: r.whole ? "Whole house" : undefined, photo: shot ? { url: shot.url, alt: shot.alt } : null,
+      action: <a href="#reserve" className="ledger-btn-ghost">{r.whole ? "Plan the whole house" : `Plan with ${r.name}`}</a>,
+    };
+  }) : [];
   const r0 = rates?.rooms[0];
   const nights = rates?.window?.nights ?? 0;
   const slip = rates && r0 && rates.window && nights > 0 ? (() => {
@@ -221,7 +235,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
               others={(s.countrySlug ? staysIn(s.countrySlug) : []).filter((x) => x.coords && x.slug !== s.slug).map((x) => x.coords as { lat: number; lng: number })}
               rows={[...(s.airport ? [{ label: "Airport", value: s.airport }] : []), ...(s.airportDirections ? [{ label: "Transfer", value: s.airportDirections }] : []), ...(s.bestMonths ? [{ label: "Best months", value: s.bestMonths }] : [])]}
               note={s.bestMonthsNote} routes={v.routes.filter((r) => isBuilt(r.href))} />;
-  const iggiEl = IGGI_ON && <IggiPanel ctx={{ entityType: "stay", entitySlug: s.slug, countrySlug: s.countrySlug ?? null, ledgerId: s.ledgerId ?? null, sourcePage: path, volume: s.volumes?.[0] ?? "stays" }} heading={`Ask Iggi about ${s.name}`} />;
+  const iggiEl = IGGI_ON && <IggiPanel ctx={{ entityType: "stay", entitySlug: s.slug, countrySlug: s.countrySlug ?? null, ledgerId: s.ledgerId ?? null, sourcePage: path, volume: gathering ? "gatherings" : s.volumes?.[0] ?? "stays" }} heading={gathering ? `Ask Iggi about a gathering at ${s.name}` : `Ask Iggi about ${s.name}`} />;
   const questionsEl = <JournalQuestions no={N.questions} name={s.name} faqs={s.faqs} schema={s.faqs.length > 0 && s.reviewed} />;
   // the sample order, as a traveller asks: what to expect, any saving, where it is (Iggi first, then the map), how to book, questions
   // Rooms where no room cards are filed: the house room record, or the filed rooms text. Shared by both layouts.
@@ -235,7 +249,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
                 {inSection("rooms").length > 0 && <p className="mt-6"><PhotoLink tab="rooms">See all {inSection("rooms").length} room photographs</PhotoLink></p>}
               </section>
   ) : null;
-  const jumpS: [string, string][] = [["Why it is here", "why"], ...(camp ? [["Suites", "rooms"] as [string, string]] : reserve ? [["Lodges", "rooms"] as [string, string]] : roomRows.length || roomsFallbackEl ? [["Rooms", "rooms"] as [string, string]] : []), ["What to expect", "expect"], ...(offerRows.length ? [["Offers", "offers"] as [string, string]] : []), ...(hasMap ? [["Map", "location"] as [string, string]] : []), ["Reserve", "reserve"], ...(s.faqs.length ? [["Questions", "questions"] as [string, string]] : [])];
+  const jumpS: [string, string][] = [["Why it is here", "why"], ...(gathering ? [["Who sleeps where", "rooms"] as [string, string], ["Your team", "team"] as [string, string]] : camp ? [["Suites", "rooms"] as [string, string]] : reserve ? [["Lodges", "rooms"] as [string, string]] : roomRows.length || roomsFallbackEl ? [["Rooms", "rooms"] as [string, string]] : []), ["What to expect", "expect"], ...(offerRows.length ? [["Offers", "offers"] as [string, string]] : []), ...(hasMap ? [["Map", "location"] as [string, string]] : []), ["Reserve", "reserve"], ...(s.faqs.length ? [["Questions", "questions"] as [string, string]] : [])];
   const pwRow = pw && wow ? (
     <div className="-mx-5 md:-mx-10 px-5 md:px-10 py-5 flex flex-wrap items-center gap-x-6 gap-y-3" style={{ background: "linear-gradient(180deg, color-mix(in srgb, var(--jw-path) 16%, #fff), transparent)" }}>
               <p className="font-mono text-[10.5px] tracking-[0.24em] uppercase text-pathway-text">Wild Pathways · {pw.primary.setting}</p>
@@ -255,7 +269,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
         {sample && <style>{`@media (max-width:767px){.journal-style.jw-sample #reserve ol{display:none}.journal-style.jw-sample #reserve form{scroll-margin-top:88px}.journal-style.jw-sample #reserve{scroll-margin-top:72px}}`}</style>}
         {/* Motion (James, 23 Nov 2026): a slow hero drift, sections that arrive, pinned photo chapters. CSS only, off under reduced motion. */}
         {sample && <style>{`.jw-sample #expect ul.grid.grid-cols-3{max-width:none!important;gap:16px}.jw-sample #expect ul.grid.grid-cols-3 button{border:0!important;padding:0!important}@keyframes jw-hero-drift{to{transform:translate3d(0,9%,0) scale(1.06)}}@keyframes jw-arrive{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.jw-sample #journal-hero>img,.jw-sample #journal-hero>video{transform-origin:50% 0;animation:jw-hero-drift linear both;animation-timeline:scroll(root block);animation-range:0 100svh}.jw-sample :is(#why,#rooms,#expect,#offers,#talk,#location,#reserve,#questions){animation:jw-arrive linear both;animation-timeline:view();animation-range:entry 0% entry 28%}.jw-sample .jw-chapter-text{animation:jw-arrive linear both;animation-timeline:view();animation-range:entry 10% entry 70%}}}`}</style>}
-        {sample && <SampleHero v={v} variant={sample} eyebrow={reserve ? `Wild & Co Safaris · Reserve · ${reserve.area}` : camp ? `Wild & Co Safaris · ${reserveName} · ${KIND_LABEL[camp.camp.kind]}` : undefined} />}
+        {sample && <SampleHero v={v} variant={sample} eyebrow={gathering ? `Volume III · Gatherings${s.country ? ` · ${s.country}` : ""}` : reserve ? `Wild & Co Safaris · Reserve · ${reserve.area}` : camp ? `Wild & Co Safaris · ${reserveName} · ${KIND_LABEL[camp.camp.kind]}` : undefined} />}
         {!sample && <div className="relative">
           <JournalHero eyebrow={`Volume I · Stays${s.country ? ` · ${s.country}` : ""}`} name={s.name} place={s.country} tagline={s.tagline} frames={v.frames.map((f) => ({ url: f.url, alt: f.alt }))}
           film={v.heroFilm} watch={v.video ? { label: "Watch the film", href: "#film" } : null} offer={heroOffer} ledgerId={s.ledgerId} vetting={vettingLabel(s.status, s.slug)} entry={entryNo(s.ledgerId) ?? null} credit={v.credit} cta={{ label: "Check your dates", href: "#reserve" }} save={<SaveToFolio slug={s.slug} name={s.name} inline />} whyHref="#why" photoCount={v.photos.length} />
@@ -263,10 +277,10 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
         </div>}
         {pw && wow && <div aria-hidden className="h-1.5" style={{ background: "linear-gradient(90deg, var(--jw-path), color-mix(in srgb, var(--jw-path) 45%, #fff))" }} />}
         <JournalJumpRow advisor={!sample} items={sample ? jumpS : jump} extra={v.photos.length > 1 ? <PhotoLink>Photos ({v.photos.length})</PhotoLink> : undefined} />
-        {sample && <><div className="max-w-ledger mx-auto px-5 md:px-10">{crumbs}</div><SampleBody v={v} variant={sample} rooms={camp ? suiteRows : reserve ? campRows : roomRows} roomsFallback={reserve || camp ? undefined : roomsFallbackEl} basis={basis} promo={rates?.promo ?? null} bar={<DatesBar slug={camp ? camp.reserve.slug : s.slug} reserveHref="#reserve" />}
+        {sample && <><div className="max-w-ledger mx-auto px-5 md:px-10">{crumbs}</div><SampleBody v={v} variant={sample} rooms={gathering ? houseRows : camp ? suiteRows : reserve ? campRows : roomRows} roomsFallback={reserve || camp || gathering ? undefined : roomsFallbackEl} basis={basis} promo={rates?.promo ?? null} bar={<DatesBar slug={camp ? camp.reserve.slug : s.slug} reserveHref="#reserve" />}
           after={camp && others.length ? <div className="mt-10 pt-6 border-t border-stone-keyline"><p className="font-mono text-[11px] tracking-[0.24em] uppercase text-stone-text">Also at {reserveName}</p><ul className="mt-3 flex flex-wrap gap-x-8 gap-y-2">{others.map(({ c, href }) => <li key={c.slug}>{href ? <Link href={href} className="ledger-btn-ghost">{c.name}</Link> : <span className="font-serif italic">{c.name}</span>}</li>)}<li><Link href={`/safaris/${camp.reserve.slug}`} className="ledger-btn-ghost">All of {reserveName}</Link></li></ul></div> : undefined}
-          stays={camp ? { label: "Suites", title: "Where You’ll Sleep", glanceLabel: camp.camp.kind === "residence" ? "The residence" : "Suites", glanceValue: camp.camp.units.filter((u) => !/residence/i.test(u) || camp.camp.kind === "residence").join(", ") || `${suiteRows.length} suite type${suiteRows.length === 1 ? "" : "s"}`, from: lodgeFrom ? `${usd(lodgeFrom)} ${camp.camp.kind === "residence" ? "per night, the whole residence" : "per person, per night"}` : null } : reserve ? { label: "Lodges & residences", title: "Where You’ll Stay", glanceLabel: "On the reserve", glanceValue: [`${reserve.camps.filter((c) => c.kind !== "residence").length} lodges`, `${reserve.camps.filter((c) => c.kind === "residence").length} private residences`].join(", "), from: resFrom ? `${usd(resFrom)} per person, per night` : null } : undefined}
-          footnote={camp ? `From rates as filed for ${s.name} · priced again for your dates · part of ${reserveName}` : reserve ? "From rates per person, per night, sharing, as filed for each lodge · residences are priced per night for the whole house · priced again for your dates" : rates ? `From rates for two adults, before ${pct(rates.tax)} tax · checked ${day(rates.checked, true)} · priced again for your dates` : null} /></>}
+          stays={gathering ? { label: "Where everyone sleeps", title: "Where Everyone Sleeps", glanceLabel: "Sleeps", glanceValue: [sleepsLine(gathering)?.replace(/^Sleeps /, ""), gathering.bedrooms].filter(Boolean).join(" · ") || `${houseRows.length} room types`, from: null } : camp ? { label: "Suites", title: "Where You’ll Sleep", glanceLabel: camp.camp.kind === "residence" ? "The residence" : "Suites", glanceValue: camp.camp.units.filter((u) => !/residence/i.test(u) || camp.camp.kind === "residence").join(", ") || `${suiteRows.length} suite type${suiteRows.length === 1 ? "" : "s"}`, from: lodgeFrom ? `${usd(lodgeFrom)} ${camp.camp.kind === "residence" ? "per night, the whole residence" : "per person, per night"}` : null } : reserve ? { label: "Lodges & residences", title: "Where You’ll Stay", glanceLabel: "On the reserve", glanceValue: [`${reserve.camps.filter((c) => c.kind !== "residence").length} lodges`, `${reserve.camps.filter((c) => c.kind === "residence").length} private residences`].join(", "), from: resFrom ? `${usd(resFrom)} per person, per night` : null } : undefined}
+          footnote={gathering ? `Priced for the whole house and your dates${gathering.booking?.rateBasis ? ` · ${gathering.booking.rateBasis}` : ""}` : camp ? `From rates as filed for ${s.name} · priced again for your dates · part of ${reserveName}` : reserve ? "From rates per person, per night, sharing, as filed for each lodge · residences are priced per night for the whole house · priced again for your dates" : rates ? `From rates for two adults, before ${pct(rates.tax)} tax · checked ${day(rates.checked, true)} · priced again for your dates` : null} /></>}
         <div className="max-w-ledger mx-auto px-5 md:px-10">
           {!sample && pwRow}
           {!sample && crumbs}
@@ -293,13 +307,13 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
             {!sample && <JournalDetail no={N.detail} features={features} reasons={reasons} featurePhoto={inSection("dining")[0] ?? inSection("pool")[1] ?? inSection("pool")[0] ?? null} reasonPhoto={inSection("exterior")[0] ?? inSection("rooms")[1] ?? null}>{strip("pool", "pool and beach photographs") ?? strip("exterior", "photographs of the grounds")}</JournalDetail>}
 
             {!sample && <>{offersEl}{reserveEl(slip)}{hostEl}{mapEl}{iggiEl}{questionsEl}</>}
-            {sample && <><SampleExpect v={v} cards={experienceCards}>{strip("experiences", "experience photographs")}</SampleExpect>{offersEl}<TalkRow name={s.name} hasIggi={!!iggiEl} />{mapEl}{reserveEl(null, true)}{v.hostReady && v.host.host?.calendlyUrl && <p className="!-mt-10"><a href={v.host.host.calendlyUrl} className="ledger-btn-ghost">Meet the host first: book the group call</a></p>}{questionsEl}</>}
+            {sample && <><SampleExpect v={v} cards={experienceCards} labels={gathering ? { label: "Days for every age", title: "What the Family Will Do", rows: ["Experiences, by age", "At the house"] } : undefined}>{strip("experiences", "experience photographs")}</SampleExpect>{gathering && <GatheringTeam g={gathering} team={teamOf(gathering)} />}{!gathering && GATHERINGS.some((g) => g.parent === s.slug) && <section aria-label="For families and groups" className="border-t border-[color:var(--jw-keyline)] pt-8"><p className="font-mono text-[11px] tracking-[0.24em] uppercase text-stone-text">Gatherings · for families and groups</p><ul className="mt-3 flex flex-wrap gap-x-8 gap-y-2">{GATHERINGS.filter((g) => g.parent === s.slug).map((g) => <li key={g.slug}><Link href={gatheringPath(g)} className="ledger-btn-ghost">{g.name}{sleepsLine(g) ? `, ${sleepsLine(g)?.toLowerCase()}` : ""}</Link></li>)}</ul></section>}{offersEl}<TalkRow name={s.name} hasIggi={!!iggiEl} />{mapEl}{reserveEl(null, true)}{v.hostReady && v.host.host?.calendlyUrl && <p className="!-mt-10"><a href={v.host.host.calendlyUrl} className="ledger-btn-ghost">Meet the host first: book the group call</a></p>}{questionsEl}</>}
 
             {pw && <FollowThePathway primary={pw.primary} secondary={pw.secondary} related={onPathway(pw.primaryPathway).filter((x) => x.slug !== s.slug).slice(0, 4)} pathwayHref={(p) => pathwayHref(p.key)} />}
             {sign && <Postcard line={sign} signature={<Signature className="w-28" />} place={s.country} ledgerId={s.ledgerId} postmark={s.country} />}
 
             <section aria-label="Plan with the house" className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-t border-[color:var(--jw-keyline)] pt-10">
-              <div><p className="font-mono text-[10px] tracking-[0.24em] uppercase text-stone-text">Every enquiry goes to the house</p><p className="font-display italic text-[30px] md:text-[34px] text-graphite mt-1">Let us plan your {s.country ? `${s.country} ` : ""}stay</p></div>
+              <div><p className="font-mono text-[10px] tracking-[0.24em] uppercase text-stone-text">Every enquiry goes to the house</p><p className="font-display italic text-[30px] md:text-[34px] text-graphite mt-1">{gathering ? "Let us plan your gathering" : <>Let us plan your {s.country ? `${s.country} ` : ""}stay</>}</p></div>
               <Link href={planHref} className="ledger-btn ledger-btn--house self-start md:self-center">Plan with James</Link>
             </section>
           </div>
@@ -327,4 +341,13 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
       })} />
     </div>
   );
+}
+
+// Gatherings: the stay view with the offer told for a group. Experiences become picture cards with who they suit; the
+// house's water, team and children's arrangements become the second row; the enquiry carries the house and the volume.
+function gatheringView(v: NonNullable<ReturnType<typeof journalStay>>, g: Gathering): NonNullable<ReturnType<typeof journalStay>> {
+  const ages = (e: Gathering["experiences"][number]) => [e.description, e.ages.length ? `For ${e.ages.join(", ").toLowerCase()}.` : ""].filter(Boolean).join(" ");
+  const expect = { experiences: g.experiences.map((e) => ({ title: e.name, line: ages(e) || null, photo: e.image ? { url: e.image.url, alt: e.image.alt, described: true } : null })), features: [], also: g.notFor ? `A note from James: ${g.notFor}` : null };
+  return { ...v, expect: expect as unknown as typeof v.expect, planHref: `/plan?volume=gatherings&trip=${encodeURIComponent(g.name)}`,
+    answer: `${g.name} is a family and group residence${g.country ? ` in ${g.country}` : ""}, filed in Gatherings, Volume III of the James Wild & Co Ledger.${g.line ? ` ${g.line.replace(/\.$/, "")}.` : ""}${g.bestFor ? ` Best for: ${g.bestFor.replace(/\.$/, "")}.` : ""}` };
 }

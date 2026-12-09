@@ -105,7 +105,7 @@ export const VOLUMES: MegaMenu[] = [
     tone: volumeLeather("gatherings"),
     intro: "Family residences for the generations who travel together.",
     browse: [
-      { label: "Families and generations", href: "/gatherings#residences-h" },
+      { label: "Find a house for your group", href: "/gatherings#finder-h" },
       { label: "Private safari houses", href: "/gatherings#reserve-houses-h" },
       { label: "Plan a gathering", href: "/plan?volume=gatherings" },
     ],

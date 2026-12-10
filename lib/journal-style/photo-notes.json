@@ -23570,5 +23570,795 @@
    }
   },
   "extra": []
+ },
+ "the-wilder": {
+  "describe": {
+   "hero": {
+    "alt": "The Victorian red-brick facade and gates of The Wilder Townhouse on Adelaide Road, Dublin",
+    "section": "experiences"
+   },
+   "g1": {
+    "alt": "The red-brick Wilder Townhouse and its terrace",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Breakfast laid in the Garden Room",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "An arched doorway onto the garden terrace",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The bar at The Wilder Townhouse",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "Champagne set out in a guest room",
+    "section": "dining"
+   },
+   "g6": {
+    "alt": "A guest bedroom with prints above the bed",
+    "section": "rooms"
+   },
+   "g7": {
+    "alt": "A suite sitting room with velvet chairs",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "number-31": {
+  "describe": {
+   "hero": {
+    "alt": "The garden at Number 31 with Georgian houses behind, Dublin",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The garden terrace at Number 31",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The ivy-covered entrance on Leeson Close",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Sam Stephenson's sunken lounge at Number 31",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "A fire lit in the lounge",
+    "section": "rooms"
+   },
+   "g5": {
+    "alt": "A guest room with a shell headboard",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "A room with classical columns",
+    "section": "rooms"
+   },
+   "g7": {
+    "alt": "A double room at Number 31",
+    "section": "rooms"
+   },
+   "fabulous-double-room-1": {
+    "alt": "Fabulous Double Room at Number 31",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "the-merrion": {
+  "describe": {
+   "hero": {
+    "alt": "Wisteria in the period gardens at The Merrion, Dublin",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The Georgian facade of The Merrion on Upper Merrion Street",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "A horse sculpture in the gardens",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The garden terrace",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The Garden Room restaurant",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "The Cellar Bar",
+    "section": "dining"
+   },
+   "g6": {
+    "alt": "Restaurant Patrick Guilbaud",
+    "section": "dining"
+   },
+   "g7": {
+    "alt": "The swimming pool at The Merrion spa",
+    "section": "pool"
+   },
+   "g8": {
+    "alt": "A Main House room",
+    "section": "rooms"
+   },
+   "merrion-queen-room-1": {
+    "alt": "Merrion Queen Room at The Merrion",
+    "section": "rooms"
+   },
+   "superior-king-room-1": {
+    "alt": "Superior King Room at The Merrion",
+    "section": "rooms"
+   },
+   "superior-king-room-2": {
+    "alt": "Superior King Room at The Merrion",
+    "section": "rooms"
+   },
+   "garden-wing-suite-1": {
+    "alt": "Garden Wing Suite at The Merrion",
+    "section": "rooms"
+   },
+   "garden-wing-suite-2": {
+    "alt": "Garden Wing Suite at The Merrion",
+    "section": "rooms"
+   },
+   "the-penthouse-suite-1": {
+    "alt": "The Penthouse Suite at The Merrion",
+    "section": "rooms"
+   },
+   "the-penthouse-suite-2": {
+    "alt": "The Penthouse Suite at The Merrion",
+    "section": "rooms"
+   },
+   "the-penthouse-suite-3": {
+    "alt": "The Penthouse Suite at The Merrion",
+    "section": "rooms"
+   },
+   "deluxe-king-room-1": {
+    "alt": "Deluxe King Room at The Merrion",
+    "section": "rooms"
+   },
+   "junior-suite-1": {
+    "alt": "Junior Suite at The Merrion",
+    "section": "rooms"
+   },
+   "speciality-suite-1": {
+    "alt": "Speciality Suite at The Merrion",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "fingal-edinburgh": {
+  "describe": {
+   "hero": {
+    "alt": "Fingal, a former lighthouse tender, berthed at Alexandra Dock in Leith, Edinburgh",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Fingal at dusk in the Port of Leith",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Fingal's bow on the dock",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The ship beside the Leith dock buildings",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The Lighthouse Restaurant aboard Fingal",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "The Bridge private dining room",
+    "section": "dining"
+   },
+   "g6": {
+    "alt": "The double-height ballroom",
+    "section": "rooms"
+   },
+   "g7": {
+    "alt": "Fingal at anchor in her working years",
+    "section": "exterior"
+   },
+   "g8": {
+    "alt": "A lighthouse lamp from Fingal's story",
+    "section": "exterior"
+   },
+   "skerryvore-suite-1": {
+    "alt": "Skerryvore Suite at Fingal",
+    "section": "rooms"
+   },
+   "skerryvore-suite-2": {
+    "alt": "Skerryvore Suite at Fingal",
+    "section": "rooms"
+   },
+   "luxury-cabin-1": {
+    "alt": "Luxury Cabin at Fingal",
+    "section": "rooms"
+   },
+   "luxury-cabin-2": {
+    "alt": "Luxury Cabin at Fingal",
+    "section": "rooms"
+   },
+   "classic-duplex-suite-1": {
+    "alt": "Classic Duplex Suite at Fingal",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "gleneagles-townhouse": {
+  "describe": {
+   "hero": {
+    "alt": "The front door of Gleneagles Townhouse on St Andrew Square, Edinburgh",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The Spence restaurant",
+    "section": "dining"
+   },
+   "g2": {
+    "alt": "Lamplighters rooftop bar",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "Morning at the Townhouse",
+    "section": "exterior"
+   },
+   "master-room-1": {
+    "alt": "Master Room at Gleneagles Townhouse",
+    "section": "rooms"
+   },
+   "nook-room-1": {
+    "alt": "Nook Room at Gleneagles Townhouse",
+    "section": "rooms"
+   },
+   "house-room-1": {
+    "alt": "House Room at Gleneagles Townhouse",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "the-witchery-by-the-castle": {
+  "describe": {
+   "hero": {
+    "alt": "The candlelit close leading to The Witchery by the Castle, Edinburgh",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The Witchery sign against the spires of the Old Town",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Carved gilded panelling",
+    "section": "rooms"
+   },
+   "g3": {
+    "alt": "Dinner served by candlelight",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "The Original Dining Room",
+    "section": "dining"
+   },
+   "the-turret-1": {
+    "alt": "The Turret at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-armoury-1": {
+    "alt": "The Armoury at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-guardroom-1": {
+    "alt": "The Guardroom at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-guardroom-2": {
+    "alt": "The Guardroom at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-vestry-1": {
+    "alt": "The Vestry at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-sempill-1": {
+    "alt": "The Sempill at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-old-rectory-1": {
+    "alt": "The Old Rectory at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-library-1": {
+    "alt": "The Library at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-inner-sanctum-1": {
+    "alt": "The Inner Sanctum at The Witchery by the Castle",
+    "section": "rooms"
+   },
+   "the-heriot-1": {
+    "alt": "The Heriot at The Witchery by the Castle",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "prestonfield-house": {
+  "describe": {
+   "hero": {
+    "alt": "Prestonfield House beneath Arthur's Seat, Edinburgh, with a Highland cow in the park",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The white house and terrace on a summer day",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "A carved stone in the gardens",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The black and white hall",
+    "section": "rooms"
+   },
+   "g4": {
+    "alt": "Rhubarb restaurant set for dinner",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "The Leather Room",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "The Prestonfield gate sign",
+    "section": "exterior"
+   },
+   "g7": {
+    "alt": "Prestonfield House in an early photograph",
+    "section": "exterior"
+   },
+   "classic-rooms-1": {
+    "alt": "Classic Rooms at Prestonfield House",
+    "section": "rooms"
+   },
+   "classic-rooms-2": {
+    "alt": "Classic Rooms at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-owners-suite-1": {
+    "alt": "The Owners Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-owners-suite-2": {
+    "alt": "The Owners Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-lord-provost-suite-1": {
+    "alt": "The Lord Provost Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-winston-churchill-suite-1": {
+    "alt": "The Winston Churchill Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-winston-churchill-suite-2": {
+    "alt": "The Winston Churchill Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-allan-ramsay-suite-1": {
+    "alt": "The Allan Ramsay Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-allan-ramsay-suite-2": {
+    "alt": "The Allan Ramsay Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-benjamin-franklin-suite-1": {
+    "alt": "The Benjamin Franklin Suite at Prestonfield House",
+    "section": "rooms"
+   },
+   "the-benjamin-franklin-suite-2": {
+    "alt": "The Benjamin Franklin Suite at Prestonfield House",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "glencoe-house": {
+  "describe": {
+   "hero": {
+    "alt": "Glencoe House among the trees above Loch Leven, Glencoe",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Glencoe House at dusk",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The view toward Loch Leven from Suite 7",
+    "section": "rooms"
+   },
+   "g3": {
+    "alt": "Tea on the terrace of Suite 1",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "A private hot tub looking over the glen",
+    "section": "pool"
+   },
+   "g5": {
+    "alt": "Glencoe Lochan in autumn",
+    "section": "experiences"
+   },
+   "g6": {
+    "alt": "The Strathcona Lodge terraces at night",
+    "section": "exterior"
+   },
+   "g7": {
+    "alt": "A suite dining table",
+    "section": "dining"
+   },
+   "g8": {
+    "alt": "Glencoe House in 1910",
+    "section": "exterior"
+   },
+   "g9": {
+    "alt": "The 1896 date stone",
+    "section": "exterior"
+   },
+   "glencoe-house-suites-1": {
+    "alt": "Glencoe House Suites at Glencoe House",
+    "section": "rooms"
+   },
+   "glencoe-house-suites-2": {
+    "alt": "Glencoe House Suites at Glencoe House",
+    "section": "rooms"
+   },
+   "glencoe-house-suites-3": {
+    "alt": "Glencoe House Suites at Glencoe House",
+    "section": "rooms"
+   },
+   "strathcona-lodges-1": {
+    "alt": "Strathcona Lodges at Glencoe House",
+    "section": "rooms"
+   },
+   "strathcona-lodges-2": {
+    "alt": "Strathcona Lodges at Glencoe House",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "inverlochy-castle-hotel": {
+  "describe": {
+   "hero": {
+    "alt": "Inverlochy Castle and its gardens beneath Ben Nevis, Fort William",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Inverlochy Castle on a summer day",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The castle in its woodland setting",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The castle facade and lawns",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The drive with Ben Nevis behind",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "The walled garden from above",
+    "section": "exterior"
+   },
+   "g6": {
+    "alt": "The walled garden rooms",
+    "section": "exterior"
+   },
+   "g7": {
+    "alt": "Aerial view toward Loch Linnhe",
+    "section": "experiences"
+   },
+   "g8": {
+    "alt": "Afternoon tea at the castle",
+    "section": "dining"
+   },
+   "suite-1": {
+    "alt": "Suite at Inverlochy Castle",
+    "section": "rooms"
+   },
+   "small-double-1": {
+    "alt": "Small Double at Inverlochy Castle",
+    "section": "rooms"
+   },
+   "walled-garden-attic-suite-1": {
+    "alt": "Walled Garden Attic Suite at Inverlochy Castle",
+    "section": "rooms"
+   },
+   "gate-lodge-1": {
+    "alt": "Gate Lodge at Inverlochy Castle",
+    "section": "rooms"
+   },
+   "gate-lodge-2": {
+    "alt": "Gate Lodge at Inverlochy Castle",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "ness-walk": {
+  "describe": {
+   "hero": {
+    "alt": "Ness Walk at sunset, Inverness",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Ness Walk on a sunny day",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Autumn flowers in front of the hotel",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The hotel and its gardens",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The courtyard at night",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "The lounge",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "The bar",
+    "section": "dining"
+   },
+   "g7": {
+    "alt": "Dinner at Torrish",
+    "section": "dining"
+   },
+   "g8": {
+    "alt": "The River Ness and Inverness from above",
+    "section": "experiences"
+   },
+   "oak-rooms-1": {
+    "alt": "Oak Rooms at Ness Walk",
+    "section": "rooms"
+   },
+   "laurel-rooms-1": {
+    "alt": "Laurel Rooms at Ness Walk",
+    "section": "rooms"
+   },
+   "laurel-rooms-2": {
+    "alt": "Laurel Rooms at Ness Walk",
+    "section": "rooms"
+   },
+   "cedar-rooms-1": {
+    "alt": "Cedar Rooms at Ness Walk",
+    "section": "rooms"
+   },
+   "cedar-rooms-2": {
+    "alt": "Cedar Rooms at Ness Walk",
+    "section": "rooms"
+   },
+   "suites-1": {
+    "alt": "Suites at Ness Walk",
+    "section": "rooms"
+   },
+   "suites-2": {
+    "alt": "Suites at Ness Walk",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "boath-house": {
+  "describe": {
+   "hero": {
+    "alt": "Boath House, a Georgian mansion set in lawns near Nairn",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The columned hall at Boath House",
+    "section": "rooms"
+   },
+   "g2": {
+    "alt": "A cabin in the woods by the burn",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The dining room",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "A bedroom with a roll-top bath",
+    "section": "rooms"
+   },
+   "g5": {
+    "alt": "The beach at the Moray Firth coast",
+    "section": "experiences"
+   },
+   "g6": {
+    "alt": "Fishing on the river",
+    "section": "experiences"
+   },
+   "g7": {
+    "alt": "Food from the Garden Cafe",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "kinloch-lodge": {
+  "describe": {
+   "hero": {
+    "alt": "Kinloch Lodge on the shore of Loch na Dal, Isle of Skye",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The white lodge in winter light",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Kinloch Lodge at dusk",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The loch and hills around the lodge",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "A window seat looking over the loch",
+    "section": "rooms"
+   },
+   "g5": {
+    "alt": "A bedroom with a view to the loch",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "A ghillie fishing on Skye",
+    "section": "experiences"
+   },
+   "g7": {
+    "alt": "Gathering seaweed on the shore",
+    "section": "experiences"
+   },
+   "g8": {
+    "alt": "A red deer stag on Skye",
+    "section": "experiences"
+   },
+   "g9": {
+    "alt": "The dining room",
+    "section": "dining"
+   }
+  },
+  "extra": []
+ },
+ "the-three-chimneys": {
+  "describe": {
+   "hero": {
+    "alt": "The Three Chimneys and the House Over-By above Loch Dunvegan, Isle of Skye",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The whitewashed cottage restaurant",
+    "section": "dining"
+   },
+   "g2": {
+    "alt": "The restaurant lit at night",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "A table by the stone fireplace",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "A suite sitting room looking over the loch",
+    "section": "rooms"
+   },
+   "g5": {
+    "alt": "The terrace outside the cottage",
+    "section": "exterior"
+   },
+   "g6": {
+    "alt": "The road to Glendale and Neist Point",
+    "section": "experiences"
+   },
+   "suites-1": {
+    "alt": "Suites at The Three Chimneys",
+    "section": "rooms"
+   },
+   "suites-2": {
+    "alt": "Suites at The Three Chimneys",
+    "section": "rooms"
+   },
+   "suites-3": {
+    "alt": "Suites at The Three Chimneys",
+    "section": "rooms"
+   }
+  },
+  "extra": []
+ },
+ "duisdale-house-hotel": {
+  "describe": {
+   "hero": {
+    "alt": "Duisdale House among the trees on the Sleat peninsula, Isle of Skye",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A sea-view room looking to the mountains",
+    "section": "rooms"
+   },
+   "g2": {
+    "alt": "A picnic on the shore",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "The road through Sleat at dusk",
+    "section": "experiences"
+   },
+   "g4": {
+    "alt": "The Chart Room bar",
+    "section": "dining"
+   },
+   "g5": {
+    "alt": "The lounge with a log fire",
+    "section": "rooms"
+   },
+   "g6": {
+    "alt": "The hot tub and swim spa at night",
+    "section": "pool"
+   },
+   "master-suite-1": {
+    "alt": "Master Suite at Duisdale House Hotel",
+    "section": "rooms"
+   },
+   "master-suite-2": {
+    "alt": "Master Suite at Duisdale House Hotel",
+    "section": "rooms"
+   },
+   "lodge-1": {
+    "alt": "Lodge at Duisdale House Hotel",
+    "section": "rooms"
+   },
+   "lodge-2": {
+    "alt": "Lodge at Duisdale House Hotel",
+    "section": "rooms"
+   },
+   "cottage-1": {
+    "alt": "Cottage at Duisdale House Hotel",
+    "section": "rooms"
+   },
+   "cottage-2": {
+    "alt": "Cottage at Duisdale House Hotel",
+    "section": "rooms"
+   },
+   "seaview-deluxe-1": {
+    "alt": "Seaview Deluxe at Duisdale House Hotel",
+    "section": "rooms"
+   },
+   "seaview-deluxe-2": {
+    "alt": "Seaview Deluxe at Duisdale House Hotel",
+    "section": "rooms"
+   }
+  },
+  "extra": []
  }
 }

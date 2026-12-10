@@ -5,6 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 scripts/library-split.py "${EXPORT:-data/library/export.json}"
+python3 scripts/preview-overrides.py
 python3 scripts/stay-qa.py data/library/stays.json data/library/destinations.json
 python3 scripts/export-stays.py data/library/stays.json data/library/destinations.json lib/content/stays.json
 python3 scripts/export-countries.py data/library/destinations.json

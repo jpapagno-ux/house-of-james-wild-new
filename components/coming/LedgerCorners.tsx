@@ -2,7 +2,7 @@ import cs from "./coming.module.css";
 import { GRADIENT, HOUSE } from "@/lib/palette";
 
 // The leather is the Ink to Garnet gradient's two garnet stops; the tip shading is Ink.
-const [, , GARNET_DEEP, GARNET] = GRADIENT.stops;
+const [GARNET, GARNET_DEEP] = GRADIENT.stops; // neutral since 9 Dec 2026 (no colour tints); names kept
 
 // Ledger corners (James, 2 Nov 2026: "classic ledger books have leather corner pieces ... it should read as craft,
 // not grunge"). Two right-angle leather guards, top left and bottom right, in the house oxblood:

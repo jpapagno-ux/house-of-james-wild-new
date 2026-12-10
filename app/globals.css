@@ -15,7 +15,7 @@
   /* The main action: House Crimson ("Plan with James"). The river waters re-tint it; nothing else does. */
   :root { --jw-action: #8B2525; --jw-action-deep: #6E1C1C; }
   /* The one gradient, Ink to Garnet: hero photo fades, the ticker band and the opening only. */
-  :root { --jw-gradient: linear-gradient(90deg, #1A1816, #2E2B28, #3A1C1F, #5A1F23); --jw-gradient-v: linear-gradient(180deg, #1A1816, #2E2B28, #3A1C1F, #5A1F23); --jw-hero-fade: linear-gradient(180deg, rgba(38,20,22,0) 0%, rgba(38,20,22,0) 45%, rgba(38,20,22,0.88) 100%); }
+  :root { --jw-gradient: linear-gradient(90deg, #1A1816, #2E2B28); --jw-gradient-v: linear-gradient(180deg, #1A1816, #2E2B28); --jw-hero-fade: linear-gradient(180deg, rgba(26,24,22,0) 0%, rgba(26,24,22,0) 45%, rgba(26,24,22,0.82) 100%); }
   /* Grounds: Paper page and cards, hairline rules, Stone Mist the only band (the alternate is Paper, so two Stone Mist bands
      never sit in a row). */
   :root { --jw-ground: #FFFFFF; --jw-rule-fine: #DCD7D0; --jw-rule: #CFC8BF; --jw-band-rgb: 244 242 239; --jw-band-alt-rgb: 255 255 255; }
@@ -647,8 +647,8 @@ html[data-map-clear] :is(#record-bar, [data-quiet-actions], nav[aria-label="Quic
 @media (min-width: 1024px) { .jw-entrance { --jw-foot: 0px; } }
 .jw-entrance__body { flex: 1; width: 100%; padding-top: 112px; padding-bottom: calc(var(--jw-foot) + 5rem); }
 @media (min-width: 1024px) { .jw-entrance__body { padding-top: 196px; padding-bottom: 7.5rem; } }
-.jw-entrance__fade { background: linear-gradient(180deg, rgba(26,24,22,0.55) 0%, rgba(26,24,22,0) 24%, rgba(26,24,22,0) 30%, rgba(26,24,22,0.38) 52%, rgba(58,28,31,0.74) 78%, rgba(90,31,35,0.9) 100%); }
-@media (min-width: 1024px) { .jw-entrance__fade { background: linear-gradient(180deg, rgba(26,24,22,0.5) 0%, rgba(26,24,22,0) 26%, rgba(26,24,22,0) 42%, rgba(46,43,40,0.34) 62%, rgba(58,28,31,0.7) 84%, rgba(90,31,35,0.88) 100%); } }
+.jw-entrance__fade { background: linear-gradient(180deg, rgba(26,24,22,0.5) 0%, rgba(26,24,22,0) 24%, rgba(26,24,22,0) 34%, rgba(26,24,22,0.3) 55%, rgba(26,24,22,0.62) 80%, rgba(26,24,22,0.78) 100%); }
+@media (min-width: 1024px) { .jw-entrance__fade { background: linear-gradient(180deg, rgba(26,24,22,0.45) 0%, rgba(26,24,22,0) 26%, rgba(26,24,22,0) 44%, rgba(26,24,22,0.28) 64%, rgba(26,24,22,0.58) 86%, rgba(26,24,22,0.74) 100%); } }
 .jw-entrance__title { font-size: clamp(3.5rem, 15vw, 10.5rem); line-height: 0.88; letter-spacing: -0.02em; text-wrap: balance; }
 .jw-entrance__cue { bottom: calc(var(--jw-foot) + 1.25rem); }
 .jw-entrance__rail { bottom: calc(var(--jw-foot, 0px) + 1.25rem); }

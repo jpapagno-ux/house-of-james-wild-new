@@ -81,7 +81,7 @@ if (!css.includes(`:root { --jw-action: ${C.fill}; --jw-action-deep: ${C.deep}; 
 if (H.graphite && !css.includes(`:root { --jw-accent: ${ch(H.graphite)}; --jw-accent-deep: ${H.ink && ch(H.ink)};`)) errs.push("app/globals.css: the general accent (--jw-accent) must be Graphite, deepening to Ink: crimson is kept for its few touches");
 if (H.mist && !css.includes(`--jw-ground: ${H.paper}; --jw-rule-fine: ${H.hairline}; --jw-rule: ${H.keyline}; --jw-band-rgb: ${ch(H.mist)}; --jw-band-alt-rgb: ${ch(H.paper)};`)) errs.push("app/globals.css: grounds must be Paper, hairline and keyline rules, Stone Mist bands with a Paper alternate (lib/palette.ts HOUSE)");
 const grad = pal.match(/stops: \[([^\]]*)\]/)?.[1].match(/#[0-9A-F]{6}/g) ?? [];
-if (grad.join() !== "#1A1816,#2E2B28,#3A1C1F,#5A1F23") errs.push("lib/palette.ts: GRADIENT must be Ink to Garnet (#1A1816, #2E2B28, #3A1C1F, #5A1F23)");
+if (grad.join() !== "#1A1816,#2E2B28") errs.push("lib/palette.ts: GRADIENT must be Ink to Graphite (#1A1816, #2E2B28): no colour tints (James, 9 Dec 2026)");
 if (!css.includes(`--jw-gradient: linear-gradient(90deg, ${grad.join(", ")})`)) errs.push("app/globals.css: --jw-gradient out of step with lib/palette.ts GRADIENT");
 // AA where used
 const need = [["stoneText", "paper"], ["stoneText", "mist"], ["graphite", "paper"], ["graphite", "mist"], ["paper", "graphite"], ["paper", "ink"]];

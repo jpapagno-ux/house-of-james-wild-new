@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-09",
+ "checkedOn": "2026-12-10",
  "rows": [
   {
    "stay_id": "6afcd60dd016b84dcfe94ea1",
@@ -995,6 +995,17 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade21473f",
+   "slug": "boath-house",
+   "name": "Boath House",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8db",
    "slug": "boluntiku-hotel",
    "name": "Bolontiku",
@@ -1669,6 +1680,17 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade214742",
+   "slug": "duisdale-house-hotel",
+   "name": "Duisdale House Hotel",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8f2",
    "slug": "dukes-camp-okavango",
    "name": "Duke's Camp Okavango",
@@ -2108,6 +2130,17 @@
    "released": false
   },
   {
+   "stay_id": "6b1901ad29ef5972049e18b3",
+   "slug": "fingal-edinburgh",
+   "name": "Fingal",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
    "stay_id": "6ae8ed8ba6295b5316ea6cda",
    "slug": "flower-island-resort",
    "name": "Flower Island Resort",
@@ -2278,6 +2311,28 @@
    "country": "Kenya",
    "missing": [],
    "released": true
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b7",
+   "slug": "glencoe-house",
+   "name": "Glencoe House",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b4",
+   "slug": "gleneagles-townhouse",
+   "name": "Gleneagles Townhouse",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff914",
@@ -2755,6 +2810,17 @@
    "released": true
   },
   {
+   "stay_id": "6b1901ad29ef5972049e18b8",
+   "slug": "inverlochy-castle-hotel",
+   "name": "Inverlochy Castle Hotel",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
    "stay_id": "6afd8623688531433515a3ce",
    "slug": "ion-adventure-hotel",
    "name": "ION Adventure Hotel",
@@ -3170,6 +3236,17 @@
     "coordinates"
    ],
    "released": true
+  },
+  {
+   "stay_id": "6b1901f612b5ba0ade214740",
+   "slug": "kinloch-lodge",
+   "name": "Kinloch Lodge",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
   },
   {
    "stay_id": "6ae86a86abf66f88c2c86510",
@@ -4142,6 +4219,17 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade21473e",
+   "slug": "ness-walk",
+   "name": "Ness Walk",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff967",
    "slug": "ngala-safari-lodge-by-beyond",
    "name": "Ngala Safari Lodge by &Beyond",
@@ -4293,7 +4381,7 @@
    "name": "Number 31",
    "country": "Ireland",
    "missing": [
-    "stay_copy"
+    "name_check"
    ],
    "released": false
   },
@@ -4687,6 +4775,17 @@
    "country": "Zambia",
    "missing": [],
    "released": true
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b6",
+   "slug": "prestonfield-house",
+   "name": "Prestonfield House",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff989",
@@ -5962,7 +6061,7 @@
    "name": "The Merrion",
    "country": "Ireland",
    "missing": [
-    "stay_copy"
+    "name_check"
    ],
    "released": false
   },
@@ -6124,12 +6223,34 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade214741",
+   "slug": "the-three-chimneys",
+   "name": "The Three Chimneys",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
    "stay_id": "6a899f04c0279147ba8fcae1",
    "slug": "the-wilder",
-   "name": "The Wilder",
+   "name": "The Wilder Townhouse",
    "country": "Ireland",
    "missing": [
-    "stay_copy"
+    "name_check"
+   ],
+   "released": false
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b5",
+   "slug": "the-witchery-by-the-castle",
+   "name": "The Witchery by the Castle",
+   "country": "Scotland",
+   "missing": [
+    "name_check",
+    "coordinates"
    ],
    "released": false
   },

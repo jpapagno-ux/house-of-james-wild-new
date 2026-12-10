@@ -70,7 +70,7 @@ export default function EntranceShort({ film, text }: { film: ShortFilm; text: s
         <div className="absolute right-[5vw] xl:right-[8vw] top-[132px] lg:top-[190px] bottom-[96px] aspect-[9/16] overflow-hidden shadow-[0_30px_80px_-20px_rgba(0,0,0,0.75)] ring-1 ring-white/25">
           <Image src={film.poster} alt="" fill quality={85} sizes="30vw" className="object-cover" />
           {on && tall === false && <Player film={film} run={run} className="inset-0 w-full h-full scale-[1.08]" />}
-          <p className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-[rgba(38,20,22,0.88)] to-transparent font-mono text-[9px] uppercase tracking-[0.2em] text-white/80">{film.credit}</p>
+          <p className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-[rgba(26,24,22,0.88)] to-transparent font-mono text-[9px] uppercase tracking-[0.2em] text-white/80">{film.credit}</p>
         </div>
       </div>
       <p className="sr-only">{text}</p>

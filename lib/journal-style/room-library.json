@@ -13415,5 +13415,893 @@
     "plungePool": false
    }
   ]
+ },
+ "the-wilder": {
+  "rooms": [
+   {
+    "name": "Shoe Box",
+    "sleeps": null,
+    "facts": [
+     "Single traveller"
+    ],
+    "lede": "The house's most compact room, for a solo stay in the city.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Small Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A small double for short city stays.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Popular Double",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The townhouse's classic double room.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Townhouse Deluxe",
+    "sleeps": null,
+    "facts": [],
+    "lede": "More space and Victorian detail.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Townhouse Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A suite with its own sitting area.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Lady Jane Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The house's signature suite.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "number-31": {
+  "rooms": [
+   {
+    "name": "Intimate Double Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The house's smallest double.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Plush Double Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Generous doubles in the Georgian townhouse.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Plush Twin Room",
+    "sleeps": null,
+    "facts": [
+     "Twin beds"
+    ],
+    "lede": "A twin room in the townhouse.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Fabulous Double Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The larger double room.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/number-31-dublin/rooms/fabulous-double-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "And All That Jazz Family Room",
+    "sleeps": null,
+    "facts": [
+     "Family room"
+    ],
+    "lede": "Room for a family in the house.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Sam's Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Named for Sam Stephenson, architect of the mews.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-merrion": {
+  "rooms": [
+   {
+    "name": "Merrion Queen Room",
+    "sleeps": null,
+    "facts": [
+     "30 m²",
+     "Garden Wing"
+    ],
+    "lede": "A queen room in the Garden Wing.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/merrion-queen-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Superior King Room",
+    "sleeps": null,
+    "facts": [
+     "34 m²",
+     "Garden Wing"
+    ],
+    "lede": "A king room in the Garden Wing.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/superior-king-room-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/superior-king-room-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe King Room",
+    "sleeps": null,
+    "facts": [
+     "40 m²",
+     "Main House"
+    ],
+    "lede": "A king room in the original Georgian townhouses.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/deluxe-king-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Junior Suite",
+    "sleeps": null,
+    "facts": [
+     "53 m²",
+     "Main House"
+    ],
+    "lede": "A junior suite in the Main House.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/junior-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Merrion Suite",
+    "sleeps": null,
+    "facts": [
+     "62 m²",
+     "Main House"
+    ],
+    "lede": "A suite in the Main House.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Speciality Suite",
+    "sleeps": null,
+    "facts": [
+     "73 m²",
+     "Main House"
+    ],
+    "lede": "A larger suite in the Main House.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/speciality-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Garden Wing Suite",
+    "sleeps": null,
+    "facts": [
+     "82 m²",
+     "Garden Wing"
+    ],
+    "lede": "A suite over the period gardens.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/garden-wing-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/garden-wing-suite-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Penthouse Suite",
+    "sleeps": null,
+    "facts": [
+     "204 m²",
+     "Garden Wing"
+    ],
+    "lede": "The hotel's largest suite.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/the-penthouse-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/the-penthouse-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-merrion-dublin/rooms/the-penthouse-suite-3"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "fingal-edinburgh": {
+  "rooms": [
+   {
+    "name": "Classic Cabin",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A cabin named after a Stevenson lighthouse.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury Cabin",
+    "sleeps": null,
+    "facts": [],
+    "lede": "More space aboard, with a larger bathroom.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/rooms/luxury-cabin-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/rooms/luxury-cabin-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Classic Duplex Suite",
+    "sleeps": null,
+    "facts": [
+     "Two levels"
+    ],
+    "lede": "A cabin set over two levels.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/rooms/classic-duplex-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury Duplex Suite",
+    "sleeps": null,
+    "facts": [
+     "Two levels"
+    ],
+    "lede": "The larger duplex suite.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Skerryvore Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The ship's finest suite.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/rooms/skerryvore-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fingal-edinburgh/rooms/skerryvore-suite-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "gleneagles-townhouse": {
+  "rooms": [
+   {
+    "name": "Nook Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The house's smallest room.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/gleneagles-townhouse/rooms/nook-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "House Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A generous double for city weekends.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/gleneagles-townhouse/rooms/house-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Town Room",
+    "sleeps": null,
+    "facts": [],
+    "lede": "More space, with views over the New Town.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Master Room",
+    "sleeps": null,
+    "facts": [
+     "39 to 40 m²",
+     "St Andrew Square views"
+    ],
+    "lede": "The largest rooms, looking over St Andrew Square.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/gleneagles-townhouse/rooms/master-room-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-witchery-by-the-castle": {
+  "rooms": [
+   {
+    "name": "The Old Rectory",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "The largest suite.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-old-rectory-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Vestry",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite of its own character.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-vestry-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Sempill",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite of its own character.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-sempill-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Library",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite lined with books.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-library-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Inner Sanctum",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite of its own character.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-inner-sanctum-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Heriot",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite of its own character.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-heriot-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Guardroom",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite of its own character.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-guardroom-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-guardroom-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Armoury",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite of its own character.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-armoury-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Turret",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A suite of its own character.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-witchery-by-the-castle/rooms/the-turret-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "prestonfield-house": {
+  "rooms": [
+   {
+    "name": "Luxury Bedrooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Opulent rooms in the main house.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Classic Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Larger rooms with period decoration.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/classic-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/classic-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Estate Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The house's most generous bedrooms.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "The Lord Provost Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A suite in the main house.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-lord-provost-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Winston Churchill Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A suite in the main house.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-winston-churchill-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-winston-churchill-suite-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Allan Ramsay Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "A suite in the main house.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-allan-ramsay-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-allan-ramsay-suite-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Benjamin Franklin Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Named for the house's most famous guest.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-benjamin-franklin-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-benjamin-franklin-suite-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Owners Suite",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The house's grandest suite.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-owners-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/prestonfield-house/rooms/the-owners-suite-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "glencoe-house": {
+  "rooms": [
+   {
+    "name": "Glencoe House Suites",
+    "sleeps": null,
+    "facts": [
+     "Eight suites",
+     "Suites 1 and 2: 120 and 127 m², private terrace and hot tub"
+    ],
+    "lede": "Suites in the 1896 mansion, looking to Loch Leven.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/rooms/glencoe-house-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/rooms/glencoe-house-suites-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/rooms/glencoe-house-suites-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Strathcona Lodges",
+    "sleeps": null,
+    "facts": [
+     "Six lodges",
+     "Walled garden and hot tub"
+    ],
+    "lede": "Lodges 50 metres from the house.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/rooms/strathcona-lodges-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/glencoe-house/rooms/strathcona-lodges-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "inverlochy-castle-hotel": {
+  "rooms": [
+   {
+    "name": "Single Room",
+    "sleeps": 1,
+    "facts": [
+     "£260 Apr to Oct 2027",
+     "£260 Nov 2027 to Mar 2028"
+    ],
+    "lede": "A single in the castle.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Small Double",
+    "sleeps": 2,
+    "facts": [
+     "£710 Apr to Oct 2027",
+     "£490 Nov 2027 to Mar 2028"
+    ],
+    "lede": "A double in the castle.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/rooms/small-double-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Large Double/Twin",
+    "sleeps": 2,
+    "facts": [
+     "£870 Apr to Oct 2027",
+     "£675 Nov 2027 to Mar 2028"
+    ],
+    "lede": "A larger double or twin.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Superior Double/Twin",
+    "sleeps": 2,
+    "facts": [
+     "£895 Apr to Oct 2027",
+     "£700 Nov 2027 to Mar 2028"
+    ],
+    "lede": "The castle's superior rooms.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Junior Suite & Gate Lodge",
+    "sleeps": 2,
+    "facts": [
+     "£1,100 Apr to Oct 2027",
+     "£820 Nov 2027 to Mar 2028"
+    ],
+    "lede": "A junior suite in the castle, or the Gate Lodge.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/rooms/gate-lodge-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/rooms/gate-lodge-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Suite",
+    "sleeps": 2,
+    "facts": [
+     "£1,400 Apr to Oct 2027",
+     "£910 Nov 2027 to Mar 2028"
+    ],
+    "lede": "The castle's suites.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/rooms/suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Small Walled Garden Room",
+    "sleeps": 2,
+    "facts": [
+     "£710 Apr to Oct 2027",
+     "£490 Nov 2027 to Mar 2028"
+    ],
+    "lede": "A room in the walled garden.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Walled Garden Junior Suite",
+    "sleeps": 2,
+    "facts": [
+     "£895 Apr to Oct 2027",
+     "£715 Nov 2027 to Mar 2028"
+    ],
+    "lede": "A junior suite in the walled garden.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Walled Garden Attic Suite",
+    "sleeps": 2,
+    "facts": [
+     "£1,100 Apr to Oct 2027",
+     "£880 Nov 2027 to Mar 2028"
+    ],
+    "lede": "A suite under the eaves of the walled garden.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/inverlochy-castle-hotel/rooms/walled-garden-attic-suite-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "ness-walk": {
+  "rooms": [
+   {
+    "name": "Laurel Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "The house's entry rooms, with full breakfast.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/rooms/laurel-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/rooms/laurel-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Oak Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Some look over the gardens.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/rooms/oak-rooms-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Cedar Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Larger rooms.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/rooms/cedar-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/rooms/cedar-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Suites",
+    "sleeps": null,
+    "facts": [
+     "Wellingtonia and Rowan",
+     "About 90 m²"
+    ],
+    "lede": "The hotel's two suites.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/rooms/suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ness-walk/rooms/suites-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Accessible Rooms",
+    "sleeps": null,
+    "facts": [],
+    "lede": "Rooms designed for guests with limited mobility.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-three-chimneys": {
+  "rooms": [
+   {
+    "name": "Suites",
+    "sleeps": 2,
+    "facts": [
+     "Five split-level suites",
+     "Breakfast included"
+    ],
+    "lede": "Split-level suites in The House Over-By, looking over Loch Dunvegan.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/rooms/suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/rooms/suites-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/the-three-chimneys/rooms/suites-3"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Family and Accessible Suite",
+    "sleeps": null,
+    "facts": [
+     "One suite"
+    ],
+    "lede": "A suite for a family or for guests with limited mobility.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "duisdale-house-hotel": {
+  "rooms": [
+   {
+    "name": "Cosy Single",
+    "sleeps": 1,
+    "facts": [],
+    "lede": "A single room in the main house.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Standard",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A double in the main house.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe",
+    "sleeps": 2,
+    "facts": [],
+    "lede": "A larger room in the main house.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Seaview Deluxe",
+    "sleeps": 2,
+    "facts": [
+     "Sound of Sleat views"
+    ],
+    "lede": "Looking over the water to Knoydart.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/seaview-deluxe-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/seaview-deluxe-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Master Suite",
+    "sleeps": 2,
+    "facts": [
+     "60 m²",
+     "Separate lounge"
+    ],
+    "lede": "The house's suite.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/master-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/master-suite-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Lodge",
+    "sleeps": 2,
+    "facts": [
+     "28 m²"
+    ],
+    "lede": "A lodge in the grounds.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/lodge-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/lodge-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms",
+     "Own lounge"
+    ],
+    "lede": "A two-bedroom cottage in the grounds.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/cottage-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/duisdale-house-hotel/rooms/cottage-2"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

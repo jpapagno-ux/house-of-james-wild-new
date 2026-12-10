@@ -105,8 +105,9 @@ export const VOLUMES: MegaMenu[] = [
     tone: volumeLeather("gatherings"),
     intro: "Family residences for the generations who travel together.",
     browse: [
-      { label: "Celebrations", href: "/gatherings?for=celebrations" },
-      { label: "Multigenerational", href: "/gatherings?for=multigenerational" },
+      { label: "Families and generations", href: "/gatherings#residences-h" },
+      { label: "Private safari houses", href: "/gatherings#reserve-houses-h" },
+      { label: "Plan a gathering", href: "/plan?volume=gatherings" },
     ],
     ledger: [],
   },
@@ -231,9 +232,10 @@ export const LEGAL_NAV: NavLink[] = [
   { label: "Privacy", href: "/legal/privacy" },
 ];
 
-/** The volumes the header, menus and footer link to. Gatherings is a house brand named in
- *  plain text, never linked from shared chrome (James, 2 Nov 2026). */
-export const LINKED_VOLUMES = VOLUMES.filter((v) => v.href !== "/gatherings");
+/** The volumes the header, menus and footer link to: all six, in house order. Gatherings joined the shared chrome on
+ *  9 Dec 2026 (James, sending the phone menu without Volume III: "we don't offer the gatherings on the site navigation
+ *  yet"); it was plain text only from 2 Nov 2026. */
+export const LINKED_VOLUMES = VOLUMES;
 /** The house's lines, as plain text for the footer ("Stays · Voyages · Safaris · Gatherings"). */
 export const HOUSE_LINE = ["Stays", "Voyages", "Safaris", "Gatherings"];
 

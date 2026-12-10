@@ -10,7 +10,8 @@
 // • Warm Stone is for numerals, keylines and large secondary words; small text uses Warm Stone text (AA).
 // • House Crimson is the single accent: the seal, the logo and its rule, Ledger IDs, key dates and the
 //   main action "Plan with James". One or two crimson touches per screen. No other accent on general pages.
-// • The one gradient, Ink to Garnet (from the warm ink), is only for hero photo fades, the ticker band and the opening.
+// • No colour tints or faded colour washes (James, 9 Dec 2026: "we did away with the faded colors and tints"): the one
+//   gradient is Ink to Graphite, neutral, for hero photo fades, the ticker band and the opening. Garnet is retired.
 // • Volumes (lib/volumes.ts, the Heritage set) show as a 5px tab, map pins and an occasional volume-mist panel;
 //   never sections, buttons or chips. Volume words use the volume's deep value.
 // • Warm mists are allowed as quiet panels: Stone Mist and the six volume mists, these exact tints only.
@@ -40,8 +41,8 @@ export const FOOTER = { ground: "#1A1816", groundEnd: "#241A19", body: "#E9E4DE"
 /** The single accent. */
 export const CRIMSON = { fill: "#8B2525", deep: "#6E1C1C" };
 
-/** The one gradient, Ink to Garnet: hero photo fades, the ticker band and the opening only. */
-export const GRADIENT = { stops: ["#1A1816", "#2E2B28", "#3A1C1F", "#5A1F23"], heroFade: "rgba(38,20,22,0.88)" };
+/** The one gradient, Ink to Graphite (neutral; Ink to Garnet retired 9 Dec 2026): hero photo fades, the ticker band and the opening only. */
+export const GRADIENT = { stops: ["#1A1816", "#2E2B28"], heroFade: "rgba(26,24,22,0.82)" };
 
 /** What's Coming (James approved on the design canvas, 2 Nov 2026): the only tints it adds to the house set, all on
  *  dark grounds (the Ink to Garnet hero, the ticker band). Blush: the hero eyebrow and the board's offer "%";

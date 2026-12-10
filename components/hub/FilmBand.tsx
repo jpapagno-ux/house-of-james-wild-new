@@ -24,7 +24,7 @@ export default function FilmBand({ poster, alt, eyebrow, title, credit, href, ct
   return (
     <figure className="relative mt-10 md:mt-14 aspect-[4/5] sm:aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-ink text-white">
       <Image src={poster} alt={alt} fill sizes="(min-width: 1152px) 1152px, 100vw" quality={85} className="object-cover" />
-      <span className="absolute inset-0 bg-gradient-to-t from-[rgba(38,20,22,0.88)] via-[rgba(38,20,22,0.10)] to-[rgba(26,24,22,0.20)]" aria-hidden="true" />
+      <span className="absolute inset-0 bg-gradient-to-t from-[rgba(26,24,22,0.88)] via-[rgba(26,24,22,0.10)] to-[rgba(26,24,22,0.20)]" aria-hidden="true" />
       <span className="pointer-events-none absolute inset-3 md:inset-5 border border-white/25" aria-hidden="true" />
       <figcaption className="absolute left-6 right-6 bottom-6 md:left-10 md:right-10 md:bottom-9 flex flex-wrap items-end justify-between gap-4">
         <span>

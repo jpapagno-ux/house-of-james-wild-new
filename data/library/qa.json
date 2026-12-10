@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-09",
+ "checkedOn": "2026-12-10",
  "rows": [
   {
    "stay_id": "6afcd60dd016b84dcfe94ea1",
@@ -1000,9 +1000,10 @@
    "name": "Boath House",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff8db",
@@ -1684,9 +1685,10 @@
    "name": "Duisdale House Hotel",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff8f2",
@@ -2133,9 +2135,10 @@
    "name": "Fingal",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6ae8ed8ba6295b5316ea6cda",
@@ -2315,9 +2318,10 @@
    "name": "Glencoe House",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6b1901ad29ef5972049e18b4",
@@ -2325,9 +2329,10 @@
    "name": "Gleneagles Townhouse",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff914",
@@ -2810,9 +2815,10 @@
    "name": "Inverlochy Castle Hotel",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6afd8623688531433515a3ce",
@@ -3237,9 +3243,10 @@
    "name": "Kinloch Lodge",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6ae86a86abf66f88c2c86510",
@@ -4217,9 +4224,10 @@
    "name": "Ness Walk",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff967",
@@ -4372,8 +4380,10 @@
    "slug": "number-31",
    "name": "Number 31",
    "country": "Ireland",
-   "missing": [],
-   "released": true
+   "missing": [
+    "name_check"
+   ],
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff974",
@@ -4772,9 +4782,10 @@
    "name": "Prestonfield House",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff989",
@@ -6049,8 +6060,10 @@
    "slug": "the-merrion",
    "name": "The Merrion",
    "country": "Ireland",
-   "missing": [],
-   "released": true
+   "missing": [
+    "name_check"
+   ],
+   "released": false
   },
   {
    "stay_id": "6afd86526715b3c005a96baf",
@@ -6215,17 +6228,20 @@
    "name": "The Three Chimneys",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6a899f04c0279147ba8fcae1",
    "slug": "the-wilder",
    "name": "The Wilder Townhouse",
    "country": "Ireland",
-   "missing": [],
-   "released": true
+   "missing": [
+    "name_check"
+   ],
+   "released": false
   },
   {
    "stay_id": "6b1901ad29ef5972049e18b5",
@@ -6233,9 +6249,10 @@
    "name": "The Witchery by the Castle",
    "country": "Scotland",
    "missing": [
+    "name_check",
     "coordinates"
    ],
-   "released": true
+   "released": false
   },
   {
    "stay_id": "6a89a1bfe69af346e5cd7251",

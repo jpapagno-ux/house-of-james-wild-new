@@ -1,3 +1,4 @@
+import { pathwaySlugOf } from "@/lib/content/gatherings";
 import Image from "next/image";
 import Link from "next/link";
 import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
@@ -141,7 +142,7 @@ export type StaysHead = { label: string; title: string; glanceLabel: string; gla
 export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar, footnote, stays, after }: { v: View; variant: Variant; rooms: SampleRoom[]; roomsFallback?: React.ReactNode; basis: string; promo: string | null; bar?: React.ReactNode; footnote?: string | null; stays?: StaysHead; /** under the cards: a lodge page lists the other lodges on its reserve */ after?: React.ReactNode }) {
   const { s } = v;
   const priced = rooms.map((r) => r.now ?? r.list).filter(Boolean) as string[];
-  const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === s.slug)?.primary.name ?? null : null;
+  const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === pathwaySlugOf(s.slug))?.primary.name ?? null : null;
   const ef = efEdition(s.ledgerId);
   // The Exceptional Few (James, 28 Nov 2026): the six signals sit in the at-a-glance grid, first, then the usual facts.
   const glance: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] = [
@@ -297,7 +298,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
 
 // What you can expect: what there is to do and what the stay gives you, in one place, told once.
 const ICONS: FieldIconName[] = ["sun", "frond", "tree-ring", "coral"];
-export function SampleExpect({ v, cards, children }: { v: View; cards: { title: string; image?: string; alt?: string }[]; children?: React.ReactNode }) {
+export function SampleExpect({ v, cards, children, labels }: { v: View; cards: { title: string; image?: string; alt?: string }[]; children?: React.ReactNode; /** Gatherings tells the same section for a group */ labels?: { label: string; title: string; rows: [string, string] } }) {
   const { s } = v;
   const list = (items: string[]) => <ul className="space-y-2">{items.map((x) => <li key={x}>{x}</li>)}</ul>;
   const shown = cards.filter((c) => c.image);
@@ -341,10 +342,10 @@ export function SampleExpect({ v, cards, children }: { v: View; cards: { title: 
     );
     return (
       <section id="expect" aria-label="What you can expect" className="bg-white scroll-mt-32">
-        <Head icon="mountain-sun" label="Experiences and the stay" title="What You Can Expect" />
+        <Head icon="mountain-sun" label={labels?.label ?? "Experiences and the stay"} title={labels?.title ?? "What You Can Expect"} />
         {lead && <p className={`${T.lead} mt-6 max-w-3xl text-graphite`}>{lead}</p>}
-        {row("Things to do", v.expect.experiences)}
-        {row("At the stay", v.expect.features)}
+        {row(labels?.rows[0] ?? "Things to do", v.expect.experiences)}
+        {row(labels?.rows[1] ?? "At the stay", v.expect.features)}
         {v.expect.also && <p className={`${T.body} mt-8 max-w-[62ch] text-graphite`}>{v.expect.also}</p>}
       </section>
     );

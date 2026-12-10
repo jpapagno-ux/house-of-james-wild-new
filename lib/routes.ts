@@ -165,6 +165,7 @@ export const BUILT: string[] = [
   "/safaris/tswalu-reserve/loapi",
   "/safaris/tswalu-reserve/tarkuni",
   "/gatherings",
+  "/gatherings/*",
   "/voyages",
   "/overland",
   "/destinations",

@@ -3,6 +3,7 @@
   "feeders": [
     { "id": "stays", "label": "Stays", "routes": ["/stays/[slug]"], "sections": ["stays", "gatherings", "europe", "the-exceptional-few"], "note": "Every stay with a published page. Gatherings residences, Other Europe houses and The Exceptional Few are stays on the Ledger, so they arrive here." },
     { "id": "reserves", "label": "Safari reserves and their camps", "routes": ["/safaris/[reserve]", "/safaris/[reserve]/[camp]"], "sections": ["safaris"] },
+    { "id": "gatherings", "label": "Gatherings residences", "routes": ["/gatherings/[slug]"], "sections": [], "note": "Volume III: each family and group residence with its own page (James, 9 Dec 2026). Exclusive use, sleeps filed." },
     { "id": "ships", "label": "Ships and yachts", "routes": ["/voyages/ships/[ship]"], "sections": ["voyages"] },
     { "id": "sailings", "label": "Dated sailings", "routes": ["/voyages/ships/[ship]/[voyage]"], "sections": [], "note": "One row per published sailing with its own page. Shown when the search gives dates or names the sailing; otherwise her ship stands for them." },
     { "id": "polar", "label": "Polar voyages", "routes": ["/voyages/polar/[voyage]"], "sections": [] },

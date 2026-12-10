@@ -10,7 +10,7 @@ import { stayBySlug, type StayData } from "@/lib/content/stays";
 // (scripts/gatherings/import-residences.py); the Wild Pathway, map pin and Ledger ID come from the parent stay.
 
 export type GatheringRoom = { name: string; count?: string; bedrooms?: string; sleeps?: string; inside: string; fit?: string; whole?: boolean };
-export type GatheringExperience = { name: string; category: string | null; ages: string[]; seasons: string[]; description: string | null; image: { url: string; alt: string } | null };
+export type GatheringExperience = { name: string; category: string | null; ages: string[]; seasons: string[]; description: string | null; image: { url: string; alt: string; ai?: boolean } | null };
 export type Gathering = {
   slug: string; entry: string; name: string; place: string | null; country: string | null; countrySlug: string | null; regionSlug: string | null;
   parent: string | null; ledgerId: string | null; status: string | null; setting: string | null;

@@ -8463,6 +8463,332 @@
    "credit": "Images courtesy of Blu Wakes and Baymahni",
    "seoTitle": "Blu Wakes Villas at Baymahni, Exuma: Family Beach Villas | Wild & Co Gatherings",
    "metaDescription": "Blu Wakes at Baymahni, Exuma: two beachfront villas on Hoopers Bay, each four en-suite bedrooms plus a bunk room, private pool, chef and captain. James stayed in 2023."
+  },
+  {
+   "slug": "foster-hill-exuma",
+   "entry": "G-035",
+   "name": "Foster Hill, Great Exuma",
+   "place": "Moriah Harbour, Great Exuma",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "parent": null,
+   "ledgerId": "STY-2026-800013",
+   "status": "founder_returned",
+   "setting": "coast",
+   "sleeps": 50,
+   "bedrooms": "5 houses · 25 bedrooms, every one en suite",
+   "units": 5,
+   "line": "Five houses on Moriah Harbour in Great Exuma, from a two-bedroom cottage to a seven-bedroom house with its own guest house, each with a pool on the water, sharing a private marina, a beach and a dock, so a family can take one house or all five.",
+   "verdict": [
+    "Foster Hill is one of my favourites in the Exumas, and the reason is simple: the water is the playground. Kayaks and paddleboards wait at the beach, the boats tie up at the marina, and the harbour's sandbars and bonefish flats are a short run away.",
+    "For a gathering I like that it grows with the family. Peeps Cottage holds the grandparents, Marina House or Foxy Lady takes the whole clan, and when everyone comes, all five houses sleep fifty around one harbour."
+   ],
+   "bestFor": "Large families and groups of friends who want houses side by side on the water, a pool at every door, and boat days from their own marina",
+   "notFor": "Not for a group that wants a resort with restaurants and a kids' club; these are private houses, and the chef, massage and boat days are arranged for you.",
+   "kids": {
+    "program": "Children welcome in every house; kayaks and paddleboards at the beach; hand-line fishing from the dock",
+    "ages": "All ages"
+   },
+   "water": "A pool at every house, hot tubs at four, a private beach, a dock and a private marina on Moriah Harbour",
+   "seasons": [
+    "Year-round"
+   ],
+   "bestSeason": null,
+   "airport": "Exuma International (GGT), about 15 to 20 minutes from George Town",
+   "coords": null,
+   "partner": "The Good Life Bahamas",
+   "vip": null,
+   "formula": [
+    {
+     "test": "Room to gather",
+     "note": "Five houses with 25 en-suite bedrooms between them: take one for a family, or all five for up to fifty.",
+     "pass": true
+    },
+    {
+     "test": "A day for every age",
+     "note": "Kayaks, paddleboards and hand-line fishing from the dock for the young; boat days, snorkelling and bonefishing for the rest.",
+     "pass": true
+    },
+    {
+     "test": "Water within reach",
+     "note": "A pool at every house, a private beach, a dock and the marina on Moriah Harbour.",
+     "pass": true
+    },
+    {
+     "test": "Country at the door",
+     "note": "Moriah Harbour, The Cut Beach and the bonefish flats past the Ferry bridge.",
+     "pass": true
+    },
+    {
+     "test": "A team behind you",
+     "note": "Cleaning and laundry at the houses; a private chef, massage and boat tours arranged by The Good Life's concierge.",
+     "pass": true
+    },
+    {
+     "test": "Worth returning to",
+     "note": "A founder favourite in the Exumas, sold at the partner's own rates.",
+     "pass": true
+    }
+   ],
+   "fieldNotes": [
+    "For the whole family, take Foxy Lady or Marina House as the main house and add Peeps Cottage for the grandparents.",
+    "Ask for the private chef for the first night, so no one cooks on arrival day.",
+    "Plan one boat day to the sandbars and one on the bonefish flats past the Ferry bridge.",
+    "Holiday weeks, 10 December to 9 January, are priced at the top of the year: book early."
+   ],
+   "rooms": [
+    {
+     "name": "All five houses at Foster Hill",
+     "count": "5",
+     "bedrooms": "25 en suite",
+     "sleeps": "50",
+     "inside": "Foxy Lady, Marina House, Ballymena, Casa Bella and Peeps Cottage on Moriah Harbour, each with its own pool, around the private marina and beach",
+     "fit": "A reunion or a wedding party, a house for each branch.",
+     "whole": true
+    },
+    {
+     "name": "Foxy Lady",
+     "count": "1",
+     "bedrooms": "7 · a main house of four en-suite bedrooms and a guest house",
+     "sleeps": "14",
+     "inside": "A heated pool and hot tub over the private marina, covered dining under a pergola, a sand volleyball court, a private gym, a boat slip and dock, kayaks and paddleboards",
+     "fit": "The largest house, for a whole family with the cousins in the guest house."
+    },
+    {
+     "name": "Marina House",
+     "count": "1",
+     "bedrooms": "6 en suite · two king suites in the house and two king rooms in the cottage",
+     "sleeps": "12",
+     "inside": "Half an acre over the private marina, a pool and outdoor Jacuzzi, a boat slip, kayak and paddleboards, pergola dining and a sandy beach a few steps away",
+     "fit": "A large family who want their own boat at the door."
+    },
+    {
+     "name": "Ballymena",
+     "count": "1",
+     "bedrooms": "5 en suite",
+     "sleeps": "10",
+     "inside": "An infinity-edge pool and an outdoor hot tub over the water, a private beach steps from the pool and gazebo, kayaks and paddleboards",
+     "fit": "Two families sharing a beach house."
+    },
+    {
+     "name": "Casa Bella",
+     "count": "1",
+     "bedrooms": "5 en suite",
+     "sleeps": "10",
+     "inside": "Beachfront, with an infinity-edge pool looking out to sea, an outdoor hot tub, a gazebo with panoramic ocean views, kayaks and paddleboards",
+     "fit": "Two families sharing a beach house."
+    },
+    {
+     "name": "Peeps Cottage",
+     "count": "1",
+     "bedrooms": "2 · two master bedrooms, each en suite",
+     "sleeps": "4",
+     "inside": "An infinity-edge pool, a heated jacuzzi, a private beach in a sheltered cove, a dock for hand-line fishing and a slip at the marina for a small boat",
+     "fit": "The grandparents, next door to the family."
+    }
+   ],
+   "experiences": [
+    {
+     "name": "Paddling from the beach",
+     "category": "On the water",
+     "ages": [
+      "All ages"
+     ],
+     "seasons": [
+      "Year-round"
+     ],
+     "description": "Kayaks and paddleboards at the houses, in the sheltered water of Moriah Harbour.",
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ballymena/ballymena-02",
+      "alt": "Kayaks drawn up on the private beach at Ballymena, Foster Hill, Great Exuma"
+     }
+    },
+    {
+     "name": "Boat days on the harbour",
+     "category": "On the water",
+     "ages": [
+      "All ages"
+     ],
+     "seasons": [
+      "Year-round"
+     ],
+     "description": "Guided boat tours to the sandbars and cays, arranged by the concierge.",
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ai/foster-hill-boat-day",
+      "alt": "A small boat anchored by a white sandbar in the Exuma cays",
+      "ai": true
+     }
+    },
+    {
+     "name": "Snorkelling the reefs",
+     "category": "On the water",
+     "ages": [
+      "Confident swimmers"
+     ],
+     "seasons": [
+      "Year-round"
+     ],
+     "description": "Coral heads and reef fish a short boat ride from the harbour.",
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ai/foster-hill-snorkel",
+      "alt": "Coral heads and reef fish in clear Exuma water",
+      "ai": true
+     }
+    },
+    {
+     "name": "Bonefishing the flats",
+     "category": "On the water",
+     "ages": [
+      "Teens and adults"
+     ],
+     "seasons": [
+      "Year-round"
+     ],
+     "description": "The bonefish flats past the Ferry bridge, with deep-sea fishing further out.",
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ai/foster-hill-bonefish",
+      "alt": "A fly rod on a flats skiff over the tidal flats of Great Exuma",
+      "ai": true
+     }
+    },
+    {
+     "name": "Hand-line fishing from the dock",
+     "category": "At the house",
+     "ages": [
+      "All ages"
+     ],
+     "seasons": [
+      "Year-round"
+     ],
+     "description": "The dock at the cove, for fishing and stargazing.",
+     "image": null
+    },
+    {
+     "name": "A private chef at the house",
+     "category": "At the house",
+     "ages": [
+      "All ages"
+     ],
+     "seasons": [
+      "Year-round"
+     ],
+     "description": "A chef for the family's dinners, arranged by the concierge, with massage at the house too.",
+     "image": null
+    }
+   ],
+   "faqs": [
+    {
+     "q": "What is Foster Hill?",
+     "a": "Foster Hill is a collection of five private houses on Moriah Harbour, Great Exuma, in the Bahamas: Foxy Lady, Marina House, Ballymena, Casa Bella and Peeps Cottage. Each has its own pool, and they share a private marina, a beach and a dock."
+    },
+    {
+     "q": "How many people can stay at Foster Hill?",
+     "a": "Up to fifty across all five houses: Foxy Lady sleeps 14, Marina House 12, Ballymena 10, Casa Bella 10 and Peeps Cottage 4. Every bedroom is en suite."
+    },
+    {
+     "q": "Is there a chef?",
+     "a": "Cleaning and laundry are offered at every house, and a private chef, massage and boat tours can be arranged through The Good Life's concierge."
+    },
+    {
+     "q": "What does Foster Hill cost?",
+     "a": "Each house is priced per night. In 2027 the low season, 13 August to 14 November, starts from $1,232 a night for Peeps Cottage, $1,760 for Marina House and $1,936 for Ballymena or Casa Bella. Foxy Lady is quoted on request. Holiday weeks are priced highest, and the house quotes your exact dates."
+    },
+    {
+     "q": "How far is Foster Hill from the airport?",
+     "a": "The houses are about 15 to 20 minutes south of George Town, Great Exuma, served by Exuma International (GGT)."
+    }
+   ],
+   "images": [
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/foster-hill-01",
+     "alt": "Aerial view of Foster Hill on Moriah Harbour, Great Exuma, with turquoise water and the houses along the shore"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ballymena/ballymena-01",
+     "alt": "Aerial view of Ballymena, its pools and beach on the harbour at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/marina-house/marina-house-01",
+     "alt": "Aerial view of Marina House and its pool over the private marina at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/foxy-lady/foxy-lady-01",
+     "alt": "Aerial view of Foxy Lady and its dock on the water at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/casa-bella/casa-bella-03",
+     "alt": "Casa Bella's beach with loungers on clear water at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/peeps-cottage/peeps-cottage-01",
+     "alt": "Aerial view of Peeps Cottage on its sheltered cove at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ballymena/ballymena-06",
+     "alt": "Pool loungers at Ballymena looking out to the ocean at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/casa-bella/casa-bella-02",
+     "alt": "Aerial view of Casa Bella over the turquoise lagoon at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/foxy-lady/foxy-lady-05",
+     "alt": "Foxy Lady's pool and lawn under palms at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/marina-house/marina-house-04",
+     "alt": "Marina House's pool and the house beyond at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/peeps-cottage/peeps-cottage-03",
+     "alt": "Aerial view of the beach below Peeps Cottage at Foster Hill"
+    },
+    {
+     "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ballymena/ballymena-03",
+     "alt": "A palm over the private beach at Ballymena, Foster Hill"
+    }
+   ],
+   "booking": {
+    "plan": "Private house rental; cleaning and laundry offered; chef, massage and boat tours arranged",
+    "wholeHouse": "Take one house, or all five for up to fifty",
+    "minStay": null,
+    "checkIn": null,
+    "checkOut": null,
+    "children": "Children welcome",
+    "rateBasis": "Per house, per night; 2027 low season from $1,232 (Peeps Cottage), $1,760 (Marina House), $1,936 (Ballymena, Casa Bella); Foxy Lady on request",
+    "included": [
+     "The whole house, with its pool and hot tub",
+     "Kayaks and paddleboards",
+     "Cleaning and laundry service",
+     "Concierge for activities and local tips"
+    ],
+    "excluded": [
+     "Private chef, massage and boat tours, arranged on request",
+     "Taxes and fees, quoted with your dates"
+    ],
+    "checked": "Dec 2026"
+   },
+   "rateFrom": null,
+   "rateUnit": "per house, per night",
+   "film": null,
+   "credit": "Images courtesy of The Good Life Bahamas",
+   "seoTitle": "Foster Hill, Great Exuma: Five Family Villas on Moriah Harbour | Wild & Co Gatherings",
+   "metaDescription": "Five private houses on Moriah Harbour, Great Exuma, sleeping up to 50: pools, a private marina, beach and dock, kayaks and boat days. Plan a family gathering with the house.",
+   "sources": [
+    "https://www.thegoodlifebahamasrentals.com/foster-hill/",
+    "https://www.thegoodlifebahamasrentals.com/property/foxy-lady/",
+    "https://www.thegoodlifebahamasrentals.com/property/marina-house/",
+    "https://www.thegoodlifebahamasrentals.com/property/ballymena/",
+    "https://www.thegoodlifebahamasrentals.com/property/casa-bella/",
+    "https://www.thegoodlifebahamasrentals.com/property/peeps-cottage/"
+   ],
+   "followUp": [
+    "Map pin: the brand site prints no coordinates; ask The Good Life for the Foster Hill pin",
+    "Foxy Lady: 2027 and 2028 rate sheet",
+    "Minimum stay, check-in and check-out times",
+    "Original photographs (current copies are stand-ins from the brand site)"
+   ]
   }
  ]
 }

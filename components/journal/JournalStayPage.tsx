@@ -347,7 +347,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
 // house's water, team and children's arrangements become the second row; the enquiry carries the house and the volume.
 function gatheringView(v: NonNullable<ReturnType<typeof journalStay>>, g: Gathering): NonNullable<ReturnType<typeof journalStay>> {
   const ages = (e: Gathering["experiences"][number]) => [e.description, e.ages.length ? `For ${e.ages.join(", ").toLowerCase()}.` : ""].filter(Boolean).join(" ");
-  const expect = { experiences: g.experiences.map((e) => ({ title: e.name, line: ages(e) || null, photo: e.image ? { url: e.image.url, alt: e.image.alt, described: true } : null })), features: [], also: g.notFor ? `A note from James: ${g.notFor}` : null };
+  const expect = { experiences: g.experiences.map((e) => ({ title: e.name, line: ages(e) || null, photo: e.image ? { url: e.image.url, alt: e.image.alt, described: true, ai: !!e.image.ai } : null })), features: [], also: g.notFor ? `A note from James: ${g.notFor}` : null };
   return { ...v, expect: expect as unknown as typeof v.expect, planHref: `/plan?volume=gatherings&trip=${encodeURIComponent(g.name)}`,
     answer: `${g.name} is a family and group residence${g.country ? ` in ${g.country}` : ""}, filed in Gatherings, Volume III of the James Wild & Co Ledger.${g.line ? ` ${g.line.replace(/\.$/, "")}.` : ""}${g.bestFor ? ` Best for: ${g.bestFor.replace(/\.$/, "")}.` : ""}` };
 }

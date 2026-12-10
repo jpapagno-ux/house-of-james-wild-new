@@ -1,0 +1,6 @@
+{
+ "note": "Preview overrides for a review branch: destinations shown live, reviewed copy and FAQs, for that build only. Empty on main. The Celtic Edition was approved and set live in the Library on 10 Dec 2026.",
+ "destinations_live": [],
+ "destination_fields": {},
+ "destination_faqs_prepend": {}
+}

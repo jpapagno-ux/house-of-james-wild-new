@@ -663,7 +663,7 @@ old path,new path,why,old title
 /property/nomade-temple-madrid,/stays/nomade-temple-madrid,stay page,Nomade Temple Madrid | Luxury Stays in Spain | Wild Earth Stays
 /property/nomade-tulum,/stays/nomade-tulum,stay page,Nomade Tulum | Luxury Stays in Mexico | Wild Earth Stays
 /property/north-island-okavango,/stays/north-island-okavango,stay page,North Island Okavango | Luxury Stays in Botswana | Wild Earth Stays
-/property/number-31,/destinations/europe/ireland,not on the new site yet; country page,Number 31 | Luxury Stays in Ireland | Wild Earth Stays
+/property/number-31,/stays/number-31,stay page,Number 31 | Luxury Stays in Ireland | Wild Earth Stays
 /property/ocean-nova-cruise,/destinations/polar-antarctica,not on the new site yet; region page (antarctica-cruises country page not built yet),Ocean Nova Cruise | Luxury Stays in Antarctica Cruises | Wild Earth Stays
 /property/ol-jogi-conservancy,/stays/ol-jogi-conservancy,stay page,Ol Jogi Conservancy | Luxury Stays in Kenya | Wild Earth Stays
 /property/ol-pejeta-bush-camp-asilia,/stays/ol-pejeta-bush-camp-asilia,stay page,Ol Pejeta Bush Camp by Asilia | Luxury Stays in Kenya | Wild Earth Stays
@@ -772,10 +772,10 @@ old path,new path,why,old title
 /property/the-beach-tulum,/stays/the-beach-tulum,stay page,The Beach Tulum | Luxury Stays in Mexico | Wild Earth Stays
 /property/the-brando-tetiaroa,/stays/the-brando-tetiaroa,stay page,The Brando Tetiaroa | Luxury Stays in Tahiti | Wild Earth Stays
 /property/the-highlands-by-asilia-highlands,/stays/the-highlands-by-asilia-highlands,stay page,The Highlands by Asilia | Luxury Stays in Tanzania | Wild Earth Stays
-/property/the-merrion,/destinations/europe/ireland,not on the new site yet; country page,The Merrion | Luxury Stays in Ireland | Wild Earth Stays
+/property/the-merrion,/stays/the-merrion,stay page,The Merrion | Luxury Stays in Ireland | Wild Earth Stays
 /property/the-original-camp-by-serian,/destinations/africa/kenya,not on the new site yet; country page,The Original Camp by Serian  | Luxury Stays in Kenya | Wild Earth Stays
 /property/the-retreat-at-blue-lagoon,/stays/the-retreat-at-blue-lagoon,stay page,The Retreat At Blue Lagoon | Luxury Stays in Iceland | Wild Earth Stays
-/property/the-wilder,/destinations/europe/ireland,not on the new site yet; country page,The Wilder | Luxury Stays in Ireland | Wild Earth Stays
+/property/the-wilder,/stays/the-wilder,stay page,The Wilder | Luxury Stays in Ireland | Wild Earth Stays
 /property/thornybush-reserve,/stays/thornybush-reserve,stay page,Thornybush Reserve | Luxury Stays in South Africa | Wild Earth Stays
 /property/tierra-patagonia,/stays/tierra-patagonia,stay page,Tierra Patagonia | Luxury Stays in Chile &amp; Easter Island | Wild Earth Stays
 /property/time-tide-chinzombo-2,/stays/time-tide-chinzombo-2,stay page,Time + Tide Chinzombo | Luxury Stays in Zambia | Wild Earth Stays
@@ -1457,10 +1457,10 @@ old path,new path,why,old title
 /stay/nomade-tulum-deluxe-ocean-view-room,/stays/nomade-tulum,room of nomade-tulum -> stay page,Deluxe Ocean View Room at Nomade Tulum | Wild Earth Stays
 /stay/nomade-tulum-deluxe-treehouse-room,/stays/nomade-tulum,room of nomade-tulum -> stay page,Deluxe Treehouse Room at Nomade Tulum | Wild Earth Stays
 /stay/nomade-tulum-superior-room,/stays/nomade-tulum,room of nomade-tulum -> stay page,Superior Room at Nomade Tulum | Wild Earth Stays
-/stay/number-31-and-all-that-jazz-family-room,/destinations/europe/ireland,room of number-31 -> not on the new site yet; country page,And All That Jazz Family Room at Number 31 | Wild Earth Stays
-/stay/number-31-intimate-double-room,/destinations/europe/ireland,room of number-31 -> not on the new site yet; country page,Intimate Double Room at Number 31 | Wild Earth Stays
-/stay/number-31-plush-double-room,/destinations/europe/ireland,room of number-31 -> not on the new site yet; country page,Plush Double Room at Number 31 | Wild Earth Stays
-/stay/number-31-sams-room,/destinations/europe/ireland,room of number-31 -> not on the new site yet; country page,Sam&#x27;s Room at Number 31 | Wild Earth Stays
+/stay/number-31-and-all-that-jazz-family-room,/stays/number-31,room of number-31 -> stay page,And All That Jazz Family Room at Number 31 | Wild Earth Stays
+/stay/number-31-intimate-double-room,/stays/number-31,room of number-31 -> stay page,Intimate Double Room at Number 31 | Wild Earth Stays
+/stay/number-31-plush-double-room,/stays/number-31,room of number-31 -> stay page,Plush Double Room at Number 31 | Wild Earth Stays
+/stay/number-31-sams-room,/stays/number-31,room of number-31 -> stay page,Sam&#x27;s Room at Number 31 | Wild Earth Stays
 /stay/ol-jogi-residence,/stays/ol-jogi-conservancy,room of ol-jogi-conservancy -> stay page,Ol Jogi Private Estate at Ol Jogi Conservancy | Wild Earth Stays
 /stay/ol-pejeta-bush-camp-by-asilia-classic-safari-tent,/stays/ol-pejeta-bush-camp-asilia,room of ol-pejeta-bush-camp-asilia -> stay page,Classic Safari Tent at Ol Pejeta Bush Camp by Asilia | Wild Earth Stays
 /stay/ol-pejeta-bush-camp-by-asilia-family-tent,/stays/ol-pejeta-bush-camp-asilia,room of ol-pejeta-bush-camp-asilia -> stay page,Family Tent at Ol Pejeta Bush Camp by Asilia | Wild Earth Stays
@@ -1818,13 +1818,13 @@ old path,new path,why,old title
 /stay/the-beach-tulum-deluxe-room,/stays/the-beach-tulum,room of the-beach-tulum -> stay page,Deluxe Room at The Beach Tulum | Wild Earth Stays
 /stay/the-beach-tulum-junior-suite,/stays/the-beach-tulum,room of the-beach-tulum -> stay page,Junior Suite at The Beach Tulum | Wild Earth Stays
 /stay/the-beach-tulum-rooftop,/stays/the-beach-tulum,room of the-beach-tulum -> stay page,Rooftop at The Beach Tulum | Wild Earth Stays
-/stay/the-merrion-deluxe-king-room,/destinations/europe/ireland,room of the-merrion -> not on the new site yet; country page,Deluxe King Room at The Merrion | Wild Earth Stays
-/stay/the-merrion-garden-wing-suite,/destinations/europe/ireland,room of the-merrion -> not on the new site yet; country page,Garden Wing Suite at The Merrion | Wild Earth Stays
-/stay/the-merrion-junior-suite,/destinations/europe/ireland,room of the-merrion -> not on the new site yet; country page,Junior Suite at The Merrion | Wild Earth Stays
-/stay/the-merrion-merrion-queen,/destinations/europe/ireland,room of the-merrion -> not on the new site yet; country page,Merrion Queen at The Merrion | Wild Earth Stays
-/stay/the-merrion-merrion-suite,/destinations/europe/ireland,room of the-merrion -> not on the new site yet; country page,Merrion Suite at The Merrion | Wild Earth Stays
-/stay/the-merrion-penthouse-suite,/destinations/europe/ireland,room of the-merrion -> not on the new site yet; country page,Penthouse Suite at The Merrion | Wild Earth Stays
-/stay/the-merrion-superior-king,/destinations/europe/ireland,room of the-merrion -> not on the new site yet; country page,Superior King at The Merrion | Wild Earth Stays
+/stay/the-merrion-deluxe-king-room,/stays/the-merrion,room of the-merrion -> stay page,Deluxe King Room at The Merrion | Wild Earth Stays
+/stay/the-merrion-garden-wing-suite,/stays/the-merrion,room of the-merrion -> stay page,Garden Wing Suite at The Merrion | Wild Earth Stays
+/stay/the-merrion-junior-suite,/stays/the-merrion,room of the-merrion -> stay page,Junior Suite at The Merrion | Wild Earth Stays
+/stay/the-merrion-merrion-queen,/stays/the-merrion,room of the-merrion -> stay page,Merrion Queen at The Merrion | Wild Earth Stays
+/stay/the-merrion-merrion-suite,/stays/the-merrion,room of the-merrion -> stay page,Merrion Suite at The Merrion | Wild Earth Stays
+/stay/the-merrion-penthouse-suite,/stays/the-merrion,room of the-merrion -> stay page,Penthouse Suite at The Merrion | Wild Earth Stays
+/stay/the-merrion-superior-king,/stays/the-merrion,room of the-merrion -> stay page,Superior King at The Merrion | Wild Earth Stays
 /stay/the-nami-project-akua-cabin,/stays/nami-project,room of nami-project -> stay page,Akua Cabin at The Nami Project | Wild Earth Stays
 /stay/the-nami-project-arashi-cabin,/stays/nami-project,room of nami-project -> stay page,Arashi Cabin at The Nami Project | Wild Earth Stays
 /stay/the-nami-project-hasumi-cabin,/stays/nami-project,room of nami-project -> stay page,Hasumi Cabin at The Nami Project | Wild Earth Stays
@@ -1837,12 +1837,12 @@ old path,new path,why,old title
 /stay/the-retreat-at-blue-lagoon-lava-suite,/stays/the-retreat-at-blue-lagoon,room of the-retreat-at-blue-lagoon -> stay page,Lava Suite at The Retreat At Blue Lagoon | Wild Earth Stays
 /stay/the-retreat-at-blue-lagoon-moss-suite,/stays/the-retreat-at-blue-lagoon,room of the-retreat-at-blue-lagoon -> stay page,Moss Suite at The Retreat At Blue Lagoon | Wild Earth Stays
 /stay/the-retreat-at-blue-lagoon-the-blue-lagoon-suite,/stays/the-retreat-at-blue-lagoon,room of the-retreat-at-blue-lagoon -> stay page,The Blue Lagoon Suite at The Retreat At Blue Lagoon | Wild Earth Stays
-/stay/the-wilder-lady-jane-suite,/destinations/europe/ireland,room of the-wilder -> not on the new site yet; country page,Lady Jane Suite at The Wilder | Wild Earth Stays
-/stay/the-wilder-popular,/destinations/europe/ireland,room of the-wilder -> not on the new site yet; country page,Popular at The Wilder | Wild Earth Stays
-/stay/the-wilder-shoe-box,/destinations/europe/ireland,room of the-wilder -> not on the new site yet; country page,Shoe Box at The Wilder | Wild Earth Stays
-/stay/the-wilder-small-double-room,/destinations/europe/ireland,room of the-wilder -> not on the new site yet; country page,Small Double Room at The Wilder | Wild Earth Stays
-/stay/the-wilder-townhouse-deluxe,/destinations/europe/ireland,room of the-wilder -> not on the new site yet; country page,Townhouse Deluxe at The Wilder | Wild Earth Stays
-/stay/the-wilder-townhouse-suite,/destinations/europe/ireland,room of the-wilder -> not on the new site yet; country page,Townhouse Suite at The Wilder | Wild Earth Stays
+/stay/the-wilder-lady-jane-suite,/stays/the-wilder,room of the-wilder -> stay page,Lady Jane Suite at The Wilder | Wild Earth Stays
+/stay/the-wilder-popular,/stays/the-wilder,room of the-wilder -> stay page,Popular at The Wilder | Wild Earth Stays
+/stay/the-wilder-shoe-box,/stays/the-wilder,room of the-wilder -> stay page,Shoe Box at The Wilder | Wild Earth Stays
+/stay/the-wilder-small-double-room,/stays/the-wilder,room of the-wilder -> stay page,Small Double Room at The Wilder | Wild Earth Stays
+/stay/the-wilder-townhouse-deluxe,/stays/the-wilder,room of the-wilder -> stay page,Townhouse Deluxe at The Wilder | Wild Earth Stays
+/stay/the-wilder-townhouse-suite,/stays/the-wilder,room of the-wilder -> stay page,Townhouse Suite at The Wilder | Wild Earth Stays
 /stay/tierra-patagonia-suite,/stays/tierra-patagonia,room of tierra-patagonia -> stay page,Suite at Tierra Patagonia | Wild Earth Stays
 /stay/tierra-patagonia-superior-room,/stays/tierra-patagonia,room of tierra-patagonia -> stay page,Superior Room at Tierra Patagonia | Wild Earth Stays
 /stay/time-tide-chongwe-classic-safari-tent,/stays/time-tide-chongwe-2,room of time-tide-chongwe-2 -> stay page,Classic Safari Tent at Time + Tide Chongwe | Wild Earth Stays

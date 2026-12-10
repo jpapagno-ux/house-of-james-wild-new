@@ -48,7 +48,7 @@
  "kind": "overland",
  "ctaline": "Tell Iggi your month and your crew, or text James on 561.479.6355. He'll call with a plan.",
  "ctabtn": "Plan This Journey",
- "copy_approved": false,
+ "copy_approved": true,
  "prices_final": false,
  "booking_live": false,
  "dayintro": "Each day as James would plan it. Driving times are indicative and exclude sightseeing unless stated.",

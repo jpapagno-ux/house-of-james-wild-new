@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-10",
+ "checkedOn": "2026-12-11",
  "rows": [
   {
    "stay_id": "6afcd60dd016b84dcfe94ea1",
@@ -3719,6 +3719,17 @@
    "country": "South Africa",
    "missing": [],
    "released": true
+  },
+  {
+   "stay_id": "6b1aaad225b216fcedc5a2d4",
+   "slug": "little-pipe-cay",
+   "name": "Little Pipe Cay",
+   "country": "Bahamas",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
   },
   {
    "stay_id": "6a85bfb37f6eb35689bffa06",

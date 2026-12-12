@@ -33,6 +33,7 @@ filed is not filed. It never takes a live offer down early.
 | House Sessions | `lib/content/workshops.ts` | the session's day; then only its recording shows |
 | What's Coming | `lib/content/whats-coming.ts` | the opening/reopening date ("reopened" entries stay) |
 | MORE rate-card years and offers | `components/booking/RateCardSection.tsx` | `validTo` |
+| Polar voyage sailings (Polar Voyages, `/voyages/polar`) | `lib/content/polar/commercial.ts` | 48 hours before the start date (see below) |
 
 "From" prices, counts and the Nile compare table read only what remains, because past departures
 are removed where the data is loaded. A ship or voyage with nothing left keeps its page and shows
@@ -49,3 +50,38 @@ secret `VERCEL_DEPLOY_HOOK`. Without the secret the step prints a notice and the
 rebuilds when something changes. To set it up: Vercel, Project, Settings, Git, Deploy Hooks,
 create a hook for `main`, then add its URL in GitHub as the repository secret
 `VERCEL_DEPLOY_HOOK`.
+
+## Polar sailings and fares: the Voyage Ledger rules (James, 30 Nov 2026)
+
+The polar voyages read the same Airtable base as polarcrossings.com, "Polar Crossings: Voyage Ledger", and a published
+fare is the same wherever it appears (James, 30 Nov 2026). So they follow the same rules, carried over from PC-00R on
+polarcrossings.com (approved 29 Nov 2026), in `lib/commercial/rules.ts`:
+
+1. A sailing leaves the site 48 hours before 00:00 UTC on its start date. Nothing is deleted from Airtable: sailed
+   departures stay in the Ledger as history. A Ledger row marked Cancelled hides its sailing at once.
+2. A fare shows only from the Ledger, and only when that departure is verified: Status Open or Limited and Last
+   Checked within 30 days. Everything else shows the date with "Fare on request". The fares typed into the voyage
+   files (`lib/content/polar/voyages/*.json`) are never shown, and neither are season announcements or month groups.
+3. A voyage's "From" is the lowest verified departure fare; failing that, the Ledger voyage row's From Fare USD, only
+   when the row is Verified with a Last Reviewed date inside 30 days.
+4. Internal Ledger states (To verify, Held for client, Booked) are never printed.
+5. schema.org Offers come only from verified fares, with availability only where the Ledger confirms it.
+
+**The selection stays the house's.** The site shows the few voyages and sailings filed in
+`lib/content/polar/voyages`; the Ledger never adds a sailing, it only prices, labels or cancels one the house filed.
+Each voyage maps to its Ledger number in `LEDGER_NO` (`lib/content/polar/commercial.ts`), and each sailing to the
+Departure Code Airtable builds (`PCS-A21-CLA-270114-ME`). A filed sailing with no Ledger row shows its date with
+"Fare on request".
+
+**Refreshing a date.** After checking with the operator, set the Departure's Status and Last Checked in Airtable. The
+fare appears on the polar pages within the hour (they revalidate hourly), on both sites.
+
+**Where it applies.** `/voyages/polar` and `/voyages/polar/<voyage>` read the Ledger hourly. Pages built once a day
+(voyage cards elsewhere, the Antarctica21 partner page, ship pages, search, the atlas) read no Ledger, so they show
+no polar fare, and they look a day ahead so no sailing is listed inside its last 48 hours between rebuilds.
+
+**Never change the Ledger schema from this site.** Both sites read it: renaming or deleting a field breaks both.
+
+**Environment.** `VOYAGE_LEDGER_TOKEN` in Vercel: James Wild & Co's own read-only Ledger token ("JWC: James Wild &
+Co Website (read)", created 22 Nov 2026 as "polar Crossings Website"). Never the PC2 token, never regenerated, never
+committed. Without it, every polar fare reads "Fare on request". Tests: `tests/commercial.test.ts`.

@@ -41,7 +41,7 @@ export default function MonthDepartures({ groups, priceName, planHref, note, sho
               <div className="min-w-0 text-[15px]">
                 {prices.length > 0 && <p className="flex flex-wrap gap-x-1">{prices.map(([k, v], j) => <span key={k} className="whitespace-nowrap">{priceName(k)} from <strong className="font-medium ledger-crimson">{usd(v)}</strong>{j < prices.length - 1 && <span className="ledger-muted"> ·</span>}</span>)}</p>}
                 {g.priceText && <p>{undash(g.priceText).replace(/\bpp\b/, "per person")}</p>}
-                {!prices.length && !g.priceText && <p className="ledger-muted">Fares: ask us</p>}
+                {!prices.length && !g.priceText && <p className="ledger-muted">Fare on request</p>}
                 {st && <span className={`mt-1.5 inline-block text-[12px] px-2 py-0.5 ${st.cls}`}>{st.label}</span>}
               </div>
               <a href={planHref(g)} className="ledger-btn-ghost inline-flex items-center min-h-[44px] justify-self-start md:justify-self-end whitespace-nowrap">{g.status === "sold-out" ? "Join the waitlist" : "Ask about dates"}</a>

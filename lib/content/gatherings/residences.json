@@ -487,7 +487,11 @@
       "Year-round"
      ],
      "description": "White water through the gorge below the Estate.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/como-shambhala-estate/ai/rafting-ayung",
+      "alt": "A raft beside white water in the Ayung River gorge, Bali",
+      "ai": true
+     }
     },
     {
      "name": "Rice-terrace walk",
@@ -499,7 +503,11 @@
       "Year-round"
      ],
      "description": "Through villages and paddies at an easy family pace.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/como-shambhala-estate/ai/rice-terrace-walk",
+      "alt": "Rice terraces and palms near Ubud, Bali",
+      "ai": true
+     }
     },
     {
      "name": "Making canang sari",
@@ -511,7 +519,11 @@
       "Year-round"
      ],
      "description": "Weave Balinese palm-leaf offerings, grandparents and grandchildren side by side.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/como-shambhala-estate/ai/canang-sari",
+      "alt": "Balinese canang sari offerings on a stone step",
+      "ai": true
+     }
     },
     {
      "name": "Water Garden picnic",
@@ -535,7 +547,11 @@
       "Year-round"
      ],
      "description": "A tour made around your family's interests.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/como-shambhala-estate/ai/temples-ubud",
+      "alt": "A Balinese temple gate among frangipani near Ubud",
+      "ai": true
+     }
     },
     {
      "name": "Yoga & wellness",
@@ -685,7 +701,11 @@
       "Year-round"
      ],
      "description": "Bali's west-coast breaks from the resort's doorstep.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/como-uma-canggu/ai/surf-lessons",
+      "alt": "Surfboards on the sand and waves at Canggu, Bali",
+      "ai": true
+     }
     },
     {
      "name": "Play by COMO Kids Club",
@@ -896,7 +916,11 @@
       "Year-round"
      ],
      "description": "A guided paddle into the island's mangrove, where turtles, herons and egrets live.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/como-parrot-cay/ai/mangrove-kayaking",
+      "alt": "A kayak in a mangrove channel with an egret, Turks and Caicos",
+      "ai": true
+     }
     },
     {
      "name": "Private boat days",
@@ -935,7 +959,11 @@
       "Year-round"
      ],
      "description": "The reefs around Turks and Caicos, with certification courses on request.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/como-parrot-cay/ai/diving",
+      "alt": "A coral reef wall in the Turks and Caicos",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -1137,7 +1165,11 @@
       "Seasonal"
      ],
      "description": "The lodge calls the Ahuriri among the top ten trout fisheries in the world, from a first lesson to a full day with a guide.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/the-lindis-ahuriri-valley/ai/fly-fishing",
+      "alt": "A fly rod beside a braided river in the Ahuriri Valley, New Zealand",
+      "ai": true
+     }
     },
     {
      "name": "Horse trekking",
@@ -1149,7 +1181,11 @@
       "Year-round"
      ],
      "description": "The lodge keeps twelve horses, with rides for every level across Ben Avon Station.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/the-lindis-ahuriri-valley/ai/horse-trekking",
+      "alt": "Saddled horses in tussock high country, New Zealand",
+      "ai": true
+     }
     },
     {
      "name": "Dark Sky stargazing",
@@ -1191,7 +1227,11 @@
       "Year-round"
      ],
      "description": "Up into the high country of Ben Avon Station, a working sheep station of more than 6,500 acres.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/the-lindis-ahuriri-valley/ai/4wd-valley",
+      "alt": "A high-country track into the mountains, New Zealand",
+      "ai": true
+     }
     },
     {
      "name": "Aoraki/Mount Cook by helicopter",
@@ -1432,7 +1472,11 @@
       "Ask us"
      ],
      "description": "A surf trip to Teahupo'o, the Paris 2024 Olympic surfing wave on Tahiti's southwest coast, by invitation of a surf legend and friend of James. The wave is often two to three metres over a reef as shallow as half a metre, for experienced surfers only.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/vahine-private-island-tahaa/ai/teahupoo",
+      "alt": "The reef wave at Teahupo'o, Tahiti",
+      "ai": true
+     }
     },
     {
      "name": "The pearl farms of Taha'a",
@@ -1444,7 +1488,11 @@
       "Year-round"
      ],
      "description": "Tahitian black pearls are farmed in the Taha'a lagoon. Visit a farm such as Iaorana Pearl Farm, which runs a free tour and a shop, and choose a pearl for each generation.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/vahine-private-island-tahaa/ai/pearl-farm",
+      "alt": "Tahitian black pearls in an oyster shell by the lagoon",
+      "ai": true
+     }
     },
     {
      "name": "The Taha'a coral garden",
@@ -1471,7 +1519,11 @@
       "Year-round"
      ],
      "description": "Taha'a grows about 80% of French Polynesia's vanilla, a morning among the vines on the main island.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/vahine-private-island-tahaa/ai/vanilla",
+      "alt": "Vanilla pods on the vine, Taha'a",
+      "ai": true
+     }
     },
     {
      "name": "Polynesian culture",
@@ -2042,7 +2094,11 @@
       "Summer"
      ],
      "description": "A climbing park of fixed cables and rungs on the rock.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/vermejo-ted-turner-reserve/ai/via-ferrata",
+      "alt": "Via ferrata cables and rungs on a rock face, New Mexico",
+      "ai": true
+     }
     },
     {
      "name": "Mountain biking & e-bikes",
@@ -2263,7 +2319,11 @@
       "Year-round"
      ],
      "description": "Learn how wolves are bred here for release into the wild.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/ladder-ted-turner-reserve/ai/mexican-wolf",
+      "alt": "A Mexican gray wolf in desert grassland, New Mexico",
+      "ai": true
+     }
     },
     {
      "name": "Bison & wildlife tour",
@@ -2290,7 +2350,11 @@
       "Summer"
      ],
      "description": "A lazy afternoon on the river.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/ladder-ted-turner-reserve/ai/rio-grande",
+      "alt": "Kayaks and a tube on the bank of the Rio Grande",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -2460,7 +2524,11 @@
       "Summer"
      ],
      "description": "A million Mexican free-tailed bats leave the cave at dusk, June to August.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/armendaris-ted-turner-reserve/ai/bat-flight",
+      "alt": "Bats streaming from a desert cave at dusk, New Mexico",
+      "ai": true
+     }
     },
     {
      "name": "UTV tour of the range",
@@ -2502,7 +2570,11 @@
       "Year-round"
      ],
      "description": "Dinosaur fossils, adobe homesites and historic trails.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/armendaris-ted-turner-reserve/ai/fossils-trails",
+      "alt": "A fossil in sandstone beside an old adobe wall, New Mexico",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -2672,7 +2744,11 @@
       "Year-round"
      ],
      "description": "Half or full day by UTV or enclosed vehicle.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/sierra-grande-ted-turner-reserve/ai/day-tour",
+      "alt": "A ranch road across desert grassland, New Mexico",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -2872,7 +2948,11 @@
       "Year-round"
      ],
      "description": "The southern sky over the Sabie, with a guide and a telescope.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/fish-eagle-villa-lion-sands/ai/astronomy",
+      "alt": "A telescope under the southern Milky Way in the bush",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -4042,7 +4122,11 @@
       "Year-round"
      ],
      "description": "Plant spekboom, the native thicket succulent the reserve uses to restore former farmland, on a drive or a walk, or visit the Mgcamabele Community Centre's crèche and pre-school on the reserve.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/kwandwe/ai/planting-spekboom",
+      "alt": "Young spekboom planted in Eastern Cape thicket",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -4324,7 +4408,11 @@
       "Year-round"
      ],
      "description": "Plant spekboom, the native thicket succulent the reserve uses to restore former farmland, on a drive or a walk, or visit the Mgcamabele Community Centre's crèche and pre-school on the reserve.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/kwandwe/ai/planting-spekboom",
+      "alt": "Young spekboom planted in Eastern Cape thicket",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -4614,7 +4702,11 @@
       "Year-round"
      ],
      "description": "Plant spekboom, the native thicket succulent the reserve uses to restore former farmland, on a drive or a walk, or visit the Mgcamabele Community Centre's crèche and pre-school on the reserve.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/kwandwe/ai/planting-spekboom",
+      "alt": "Young spekboom planted in Eastern Cape thicket",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -5072,7 +5164,11 @@
      "ages": [],
      "seasons": [],
      "description": "Dinners under the Milky Way at the Galaxy Boma. The camp also has a sunset river bar and a sunken cocktail lounge with a fire pit.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/private-granite-suites-londolozi/ai/galaxy-sky",
+      "alt": "The Milky Way over the bushveld, Sabi Sand",
+      "ai": true
+     }
     },
     {
      "name": "The Healing House",
@@ -6292,7 +6388,11 @@
       "Year-round"
      ],
      "description": "Guided catch-and-release fishing from the river below the houses.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/morukuru-river-house-madikwe/ai/fishing-marico",
+      "alt": "A rod on the rocks beside the Marico River, Madikwe",
+      "ai": true
+     }
     },
     {
      "name": "The kids' room",
@@ -7169,7 +7269,11 @@
       "Spring to autumn"
      ],
      "description": "Into the forest with a local forager, and a pottery class in the garden.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/villa-ardore-tuscany/ai/foraging",
+      "alt": "A basket of porcini in a Chianti forest",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -7420,7 +7524,11 @@
       "Spring to early autumn"
      ],
      "description": "A half-day on a family-friendly stretch of the Colorado River with a licensed outfitter, red cliffs on both sides.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/ulum-moab/ai/rafting-colorado",
+      "alt": "A raft on the Colorado River below red cliffs, Moab",
+      "ai": true
+     }
     },
     {
      "name": "Climb Looking Glass Rock",
@@ -7447,7 +7555,11 @@
       "Spring to autumn"
      ],
      "description": "Rent a UTV and explore Moab's open off-road trails on your own, or ride with a guide.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/ulum-moab/ai/utv-trails",
+      "alt": "A UTV on a slickrock trail near Moab",
+      "ai": true
+     }
     },
     {
      "name": "The massage cave",
@@ -7474,7 +7586,11 @@
       "Spring to autumn"
      ],
      "description": "Dark Sky-approved lodging: the Milky Way over the desert after the fire and the s'mores.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/ulum-moab/ai/dark-sky",
+      "alt": "The Milky Way and a campfire over red rock, Moab",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -7938,7 +8054,11 @@
       "Year-round"
      ],
      "description": "Rhino and elephant are why families come; the guides know the conservancy by heart.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/lewa-house-kenya/ai/game-drives",
+      "alt": "A black rhino and calf below Mount Kenya, Lewa",
+      "ai": true
+     }
     },
     {
      "name": "Bush breakfast",
@@ -7965,7 +8085,11 @@
       "Year-round"
      ],
      "description": "A guided walk with the owner, a qualified trails guide.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/lewa-house-kenya/ai/walking",
+      "alt": "A footpath through grass and acacias on Lewa",
+      "ai": true
+     }
     },
     {
      "name": "The farm",
@@ -7977,7 +8101,11 @@
       "Year-round"
      ],
      "description": "Lewa began as a farm and still keeps one: fruit, vegetables, milk, yoghurt and eggs for the table.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/lewa-house-kenya/ai/the-farm",
+      "alt": "A farm garden with fresh produce and eggs, northern Kenya",
+      "ai": true
+     }
     }
    ],
    "faqs": [
@@ -8662,7 +8790,11 @@
       "Year-round"
      ],
      "description": "The dock at the cove, for fishing and stargazing.",
-     "image": null
+     "image": {
+      "url": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/gatherings/foster-hill/ai/foster-hill-dock",
+      "alt": "A wooden dock on a sheltered cove at dusk, Exumas",
+      "ai": true
+     }
     },
     {
      "name": "A private chef at the house",

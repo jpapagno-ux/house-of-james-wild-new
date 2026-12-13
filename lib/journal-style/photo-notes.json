@@ -12014,7 +12014,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "wilderness-destinations/botswana/wilderness-dumatau/experience/wilderness-dumatau-fishing",
+    "alt": "Catch-and-release fishing on the Linyanti at DumaTau",
+    "section": "experiences"
+   },
+   {
+    "id": "wilderness-destinations/botswana/wilderness-dumatau/experience/wilderness-dumatau-barge-linyanti",
+    "alt": "The barge on the Linyanti channels at DumaTau",
+    "section": "experiences"
+   },
+   {
+    "id": "wilderness-destinations/botswana/wilderness-dumatau/camp/wilderness-dumatau-osprey-spa-and-retreat",
+    "alt": "The Osprey Retreat spa at DumaTau",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/wilderness-dumatau/rooms/tented-suite-2",
+    "alt": "The private plunge pool of a tented suite at DumaTau",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-dumatau/rooms/family-suite-1",
+    "alt": "The family room at DumaTau",
+    "section": "rooms"
+   }
+  ]
  },
  "linyanti-wilderness-camp": {
   "describe": {

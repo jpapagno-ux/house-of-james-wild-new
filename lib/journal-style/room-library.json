@@ -14303,5 +14303,45 @@
     "plungePool": false
    }
   ]
+ },
+ "wilderness-dumatau": {
+  "rooms": [
+   {
+    "name": "Tented Suite",
+    "sleeps": 2,
+    "facts": [
+     "Eight suites",
+     "Private plunge pool",
+     "Deck over Osprey Lagoon"
+    ],
+    "lede": "Eight ultra-spacious tented suites raised on wooden walkways above Osprey Lagoon, each with its own plunge pool, with interiors of hand-crafted mosaic tile, acacia wood and local textiles.",
+    "features": [
+     "Private plunge pool",
+     "Lagoon views",
+     "Hand-crafted mosaic tile and acacia wood"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-dumatau/rooms/tented-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-dumatau/rooms/tented-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-dumatau/rooms/tented-suite-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-dumatau/rooms/tented-suite-4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-dumatau/rooms/tented-suite-5"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Family Room",
+    "sleeps": null,
+    "facts": [
+     "Designed for families"
+    ],
+    "lede": "Wilderness keeps one room at DumaTau designed for families, so the children sleep close by.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-dumatau/rooms/family-suite-1"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

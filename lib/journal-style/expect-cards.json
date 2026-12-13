@@ -15757,60 +15757,68 @@
     "experiences": [
       {
         "title": "Game drives by day and night",
-        "line": null,
-        "photo": null
+        "line": "Morning, afternoon and after dark, looking for the Linyanti's lion and wild dog.",
+        "photo": "wilderness-dumatau-game-drive"
       },
       {
         "title": "Boating on the Linyanti channels",
-        "line": null,
-        "photo": null
+        "line": "Out on the channels among hippo and elephant.",
+        "photo": "wilderness-dumatau-boat-trip"
       },
       {
         "title": "Barge excursions and sundowners",
-        "line": null,
-        "photo": null
+        "line": "Breakfast on the water, and sundowners over the lagoon.",
+        "photo": "wilderness-dumatau-barge-linyanti"
       },
       {
         "title": "Catch-and-release fishing",
-        "line": null,
-        "photo": null
+        "line": "From the banks of the Linyanti, every fish back in the river.",
+        "photo": "wilderness-dumatau-fishing"
       },
       {
         "title": "Birding",
-        "line": null,
-        "photo": null
+        "line": "Osprey Lagoon and the channels draw fish eagles, kingfishers and herons.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/stays/wilderness-dumatau/ai/birding",
+          "alt": "A fish eagle above a reed-lined lagoon in the Linyanti"
+        }
       },
       {
         "title": "Conservation experiences",
-        "line": null,
-        "photo": null
+        "line": "DumaTau sits in the Kavango-Zambezi corridor, home to the continent's largest elephant population.",
+        "photo": "wilderness-dumatau-elephant"
       },
       {
         "title": "Helicopter safari",
-        "line": null,
-        "photo": null
+        "line": "The Linyanti's channels and herds from the air.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/stays/wilderness-dumatau/ai/helicopter",
+          "alt": "The Linyanti channels from the air, with elephants crossing"
+        }
       }
     ],
     "features": [
       {
         "title": "Private plunge pools",
-        "line": null,
-        "photo": null
+        "line": "One on the deck of every suite.",
+        "photo": "tented-suite-2"
       },
       {
         "title": "Osprey Retreat spa",
-        "line": null,
-        "photo": null
+        "line": "Treatments looking out over the bush, then the lagoon-side pool.",
+        "photo": "wilderness-dumatau-osprey-spa-and-retreat"
       },
       {
         "title": "Gym",
-        "line": null,
+        "line": "For keeping up a routine between drives.",
         "photo": null
       },
       {
         "title": "Family accommodation",
-        "line": null,
-        "photo": null
+        "line": "A room designed for families, so everyone sleeps close.",
+        "photo": "family-suite-1"
       }
     ],
     "also": "Also at the stay: Wi-Fi; Lagoon-side pool; Floating fire pit; Osprey Lagoon Deli; Al fresco barge dining."

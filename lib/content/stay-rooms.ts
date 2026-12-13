@@ -57,12 +57,13 @@ const ROOMS: Record<string, StayRooms> = {
         facts: ["Private plunge pool", "Deck over Osprey Lagoon"],
         features: ["Raised on wooden walkways above the lagoon", "Interiors of hand-crafted mosaic tile, acacia wood and local textiles", "A private plunge pool on the deck"],
         rates: [{ season: "g26", rate: 2285 }, { season: "f26", rate: 3678 }, { season: "g27", rate: 1914 }, { season: "a27", rate: 2422 }, { season: "m27", rate: 3177 }, { season: "p27", rate: 4587 }, { season: "n27", rate: 2422 }, { season: "f27", rate: 3899 }],
-        image: { id: "wilderness-destinations/botswana/wilderness-dumatau/camp/wilderness-dumatau-from-the-river", alt: "Wilderness DumaTau from the Linyanti channel, the suites along the lagoon" },
+        image: { id: "jwco/stays/wilderness-dumatau/rooms/tented-suite-1", alt: "A tented suite at Wilderness DumaTau" },
       },
       {
         name: "Family Room", count: 1,
         facts: ["Designed for families"],
         features: ["Wilderness lists a family room among the camp's facilities; the house confirms its layout with your quote"],
+        image: { id: "jwco/stays/wilderness-dumatau/rooms/family-suite-1", alt: "The family room at Wilderness DumaTau" },
         rates: [{ season: "g26", rate: 2285 }, { season: "f26", rate: 3678 }, { season: "g27", rate: 1914 }, { season: "a27", rate: 2422 }, { season: "m27", rate: 3177 }, { season: "p27", rate: 4587 }, { season: "n27", rate: 2422 }, { season: "f27", rate: 3899 }],
       },
     ],
@@ -71,7 +72,6 @@ const ROOMS: Record<string, StayRooms> = {
     notes: [
       "Rates are Wilderness's published rates in US dollars, per person a night, sharing, read from wildernessdestinations.com on 10 Nov 2026.",
       "Wilderness describes eight suites and a family room, and up to 18 guests across nine tents.",
-      "Wilderness has not published photographs of the suites themselves; the house will add them when it does.",
       "The house confirms the rate, what it includes and the deposit and cancellation terms with your quote, before anything is charged.",
     ],
     source: { label: "wildernessdestinations.com", url: "https://www.wildernessdestinations.com/africa/botswana/linyanti-region/dumatau-camp" },

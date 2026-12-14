@@ -197,6 +197,7 @@ function gcd(a,b){var A=toV(a[0],a[1]),B=toV(b[0],b[1]);return Math.acos(clamp(A
 function spanKm(l){var la=l.map(function(c){return c[0]}),lo=l.map(function(c){return c[1]});return gcd([Math.min.apply(0,la),Math.min.apply(0,lo)],[Math.max.apply(0,la),Math.max.apply(0,lo)])*D*6371}
 function spanCap(km){return km>800?1.2:km>200?1.6:km>50?2.5:4}
 function fitPad(fm,km){return CFG.fitPad!=null?CFG.fitPad:Math.max(km<50?0.006:0.02,fm*(km<200?0.14:0.22))}
+var PHONE=Math.min(window.innerWidth||1024,(window.screen&&screen.width)||1024)<700;
 var SEG=30;
 function legPts(a,b){var o=[];for(var j=0;j<=SEG;j++)o.push(slerp(a,b,j/SEG));return o}
 /* a routed sea lane as SEG+1 points like any leg (the boat samples legs by index): every turn kept, the SEG steps shared
@@ -235,7 +236,11 @@ KEYS.forEach(function(k){var m=J[k];m.n=m.wp.length-1;m.legs=[];m.pts=[];m.legR=
     keep exactly the frame they had. */
  var flown=function(md){return md==='a'||md==='h'},sails=function(i){return i>0&&i<=m.n&&!flown(m.wp[i].m)&&gcd(m.wp[i-1].c,m.wp[i].c)>.02},local=m.wp.filter(function(w,i){return !w.v&&(sails(i)||sails(i+1))}).map(function(w){return w.c});
  m.localKm=m.spanKm;if(local.length>1&&local.length<all.length){var lc=centroid(local),lm=0;local.forEach(function(p){lm=Math.max(lm,gcd(lc,p))});m.localKm=spanKm(local);var lR=clamp(215/((lm+fitPad(lm,m.localKm))*D),320,CFG.maxR||14000);m.capR=Math.max(m.capR,lR*(CFG.zoomCap||spanCap(m.localKm)))}
- m.legR=m.legR.map(function(r){return Math.min(r,m.capR)});
+ /* James, 14 Dec 2026, on a phone: "it's not zooming in at all ... you need to really zoom in more". A phone frame
+     is a third the size of a desktop one, so day views may come much closer there: each day fits its own stops instead
+     of stopping at the whole-route cap. Desktop is unchanged. */
+  if(PHONE)m.capR=Math.max(m.capR,m.fitR*(CFG.phoneCap||8));
+  m.legR=m.legR.map(function(r){return Math.min(r,m.capR)});
  m.dayC={};m.dayR={};m.days.forEach(function(d){var l=m.dayWp[d],c=centroid(l),md=0;l.forEach(function(p){md=Math.max(md,gcd(c,p))});m.dayC[d]=c;m.dayR[d]=Math.min(m.capR,clamp(215/((md+Math.min(CFG.dayPad||0.05,Math.max(0.004,m.localKm/111/12)))*D),320,CFG.maxR||14000))})});
 var HOLD=CFG.hold||1.2,HOLD_END=2.4,LNG=Math.log(270),START=CFG.start||[0,0];
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;

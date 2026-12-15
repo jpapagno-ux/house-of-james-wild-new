@@ -12288,6 +12288,31 @@
     "id": "jwco/stays/wilderness-mombo-luxury-camp/expect/card-private-plunge-pools-and-fine-dining",
     "alt": "A plunge pool on a Mombo suite deck above the floodplain",
     "section": "pool"
+   },
+   {
+    "id": "wilderness-destinations/botswana/wilderness-mombo/wildlife/mombo-lion-pride",
+    "alt": "A lion pride at Mombo, Moremi",
+    "section": "experiences"
+   },
+   {
+    "id": "wilderness-destinations/botswana/wilderness-mombo/wildlife/mombo-wattled-crane",
+    "alt": "A wattled crane on the floodplain at Mombo",
+    "section": "experiences"
+   },
+   {
+    "id": "wilderness-destinations/botswana/wilderness-mombo/camp/mombo-camp-walkway",
+    "alt": "The walkway into Wilderness Mombo under the trees",
+    "section": "exterior"
+   },
+   {
+    "id": "wilderness-destinations/botswana/wilderness-mombo/experience/mombo-helicopter",
+    "alt": "A helicopter safari over the Okavango from Mombo",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-2",
+    "alt": "The private plunge pool on a Mombo suite deck",
+    "section": "rooms"
    }
   ]
  },

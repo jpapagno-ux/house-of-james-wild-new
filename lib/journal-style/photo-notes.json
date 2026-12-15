@@ -17212,6 +17212,71 @@
     "id": "jwco/stays/monwana-thornybush/expect/card-private-guides-for-tailored-safaris",
     "alt": "A leopard beside the Monwana game vehicle in Thornybush",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/lodge-waterhole",
+    "alt": "Monwana Game Lodge above its waterhole in Thornybush",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/pool",
+    "alt": "The pool at Monwana over the bush",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/game-drive",
+    "alt": "A game drive with guide and tracker at Monwana, Thornybush",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/bush-walk",
+    "alt": "A bush walk from Monwana in Thornybush",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/stargazing",
+    "alt": "The night sky over Monwana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/helicopter",
+    "alt": "A helicopter flight at sunset over the bushveld from Monwana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/wine-tasting",
+    "alt": "Wine tasting in the cellar at Monwana",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/spa",
+    "alt": "The spa at Monwana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/dining",
+    "alt": "Dinner at Monwana",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/experiences/mosaba-rangers",
+    "alt": "The Mosaba Rangers programme for young guests at Monwana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/rooms/luxury-suite-1",
+    "alt": "A Luxury Suite at Monwana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/rooms/family-suite-1",
+    "alt": "A Family Suite at Monwana facing the waterhole",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/monwana-thornybush/rooms/monwana-villa-1",
+    "alt": "Monwana Villa over the waterhole",
+    "section": "rooms"
    }
   ]
  },

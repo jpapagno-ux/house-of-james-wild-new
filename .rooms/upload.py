@@ -5,7 +5,7 @@ def up(r):
     for a in range(3):
         try:
             res=cloudinary.uploader.upload(url,public_id=pid,overwrite=False,unique_filename=False,use_filename=False,resource_type='image',context={'source':src,'credit':'Photograph courtesy of the property'})
-            return f"{pid}\tOK\t{res.get('width')}x{res.get('height')}"
+            return f"{pid}\t{'EXISTING' if res.get('existing') else 'OK'}\t{res.get('width')}x{res.get('height')}"
         except Exception as e: err=str(e)[:80]
     return f"{pid}\tFAIL\t{err}"
 with cf.ThreadPoolExecutor(8) as ex: out=list(ex.map(up,rows))

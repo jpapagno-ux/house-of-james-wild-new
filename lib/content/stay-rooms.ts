@@ -37,6 +37,45 @@ export type StayRooms = {
 };
 
 const ROOMS: Record<string, StayRooms> = {
+  "wilderness-qorokwe": {
+    intro: "Eight tented suites with indoor showers and an extra-spacious family unit with its own splash pool, joined to the raised dining and lounge deck by walkways. Wilderness publishes one rate for every suite, per person sharing.",
+    currency: "USD",
+    basis: "per person a night, sharing",
+    seasons: [
+      { key: "f26", label: "Festive", dates: "20 Dec 2026 to 5 Jan 2027", to: "2027-01-05" },
+      { key: "g27", label: "Green season", dates: "6 Jan to 31 Mar 2027", to: "2027-03-31" },
+      { key: "a27", label: "April", dates: "1 to 30 Apr 2027", to: "2027-04-30" },
+      { key: "m27", label: "May", dates: "1 to 31 May 2027", to: "2027-05-31" },
+      { key: "p27", label: "Peak", dates: "1 Jun to 31 Oct 2027", to: "2027-10-31" },
+      { key: "n27", label: "Green season", dates: "1 Nov to 19 Dec 2027", to: "2027-12-19" },
+      { key: "f27", label: "Festive", dates: "20 Dec 2027 to 5 Jan 2028", to: "2028-01-05" },
+    ],
+    rooms: [
+      {
+        name: "Tented Suite", count: 8,
+        facts: ["Indoor shower", "On walkways to the main deck"],
+        features: ["A tented suite with an indoor shower", "Joined to the raised dining and lounge deck by walkways"],
+        rates: [{ season: "f26", rate: 2940 }, { season: "g27", rate: 1598 }, { season: "a27", rate: 1900 }, { season: "m27", rate: 2286 }, { season: "p27", rate: 3175 }, { season: "n27", rate: 1847 }, { season: "f27", rate: 3175 }],
+        image: { id: "jwco/stays/wilderness-qorokwe/rooms/tented-suite-1", alt: "A tented suite at Wilderness Qorokwe" },
+      },
+      {
+        name: "Family Unit", count: 1,
+        facts: ["Own splash pool", "Extra spacious"],
+        features: ["An extra-spacious family unit with its own splash pool"],
+        rates: [{ season: "f26", rate: 2940 }, { season: "g27", rate: 1598 }, { season: "a27", rate: 1900 }, { season: "m27", rate: 2286 }, { season: "p27", rate: 3175 }, { season: "n27", rate: 1847 }, { season: "f27", rate: 3175 }],
+        image: { id: "jwco/stays/wilderness-qorokwe/rooms/family-unit-1", alt: "The family unit at Wilderness Qorokwe" },
+      },
+    ],
+    included: ["Your suite", "All meals", "Twice-daily camp activities", "Park fees", "Laundry", "All local drinks"],
+    excluded: ["Premium imported drink brands and champagne", "Flights into the Okavango, which the house books with your stay"],
+    notes: [
+      "Rates are Wilderness's published rates in US dollars, per person a night, sharing, read from wildernessdestinations.com on 15 Dec 2026.",
+      "The house confirms the rate, what it includes and the deposit and cancellation terms with your quote, before anything is charged.",
+    ],
+    source: { label: "wildernessdestinations.com", url: "https://www.wildernessdestinations.com/africa/botswana/okavango-delta/qorokwe-camp" },
+    credit: "Photographs courtesy of Wilderness",
+  },
+
   "wilderness-mombo-luxury-camp": {
     intro: "Wood and canvas suites in a thicket of giant mangosteen and fig trees on Chief's Island, each with a private plunge pool and a view over the floodplain, and a family suite. Wilderness publishes one rate for every suite, per person sharing.",
     currency: "USD",

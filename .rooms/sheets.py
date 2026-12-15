@@ -2,7 +2,7 @@ import io, os, urllib.request, concurrent.futures as cf
 from PIL import Image, ImageDraw, ImageFont
 import pillow_avif  # noqa
 rows=[l.split('\t') for l in open('.rooms/list.tsv').read().splitlines() if l.strip()]
-os.makedirs('.rooms/out',exist_ok=True)
+os.makedirs('.rooms/sheets',exist_ok=True)
 def get(r):
     n,slug,room,url=r
     try:
@@ -10,7 +10,7 @@ def get(r):
         im=Image.open(io.BytesIO(data)).convert('RGB'); size=im.size; im.thumbnail((190,128)); return (r,im,size)
     except Exception as e: return (r,None,str(e)[:60])
 with cf.ThreadPoolExecutor(16) as ex: res=list(ex.map(get,rows))
-open('.rooms/out/sizes.tsv','w').write('\n'.join(f"{r[0]}\t{s[0]}x{s[1]}" if im else f"{r[0]}\tFAIL {s}" for r,im,s in res)+'\n')
+open('.rooms/sheets/sizes.tsv','w').write('\n'.join(f"{r[0]}\t{s[0]}x{s[1]}" if im else f"{r[0]}\tFAIL {s}" for r,im,s in res)+'\n')
 font=ImageFont.load_default(size=15); big=ImageFont.load_default(size=17)
 W,TW,TH,COLS=1600,196,150,8
 pages=[];cur=[];y=0;last=None
@@ -22,7 +22,7 @@ for r,im,s in res:
 page=Image.new('RGB',(W,1600),'white'); d=ImageDraw.Draw(page); x=0; y=0; p=0
 def flush():
     global page,d,p
-    page.crop((0,0,W,y+TH)).save(f'.rooms/out/sheet-{p:02d}.jpg',quality=72); p+=1
+    page.crop((0,0,W,y+TH)).save(f'.rooms/sheets/sheet-{p:02d}.jpg',quality=72); p+=1
     page=Image.new('RGB',(W,1600),'white'); d=ImageDraw.Draw(page)
 for kind,v in items:
     if kind=='H':

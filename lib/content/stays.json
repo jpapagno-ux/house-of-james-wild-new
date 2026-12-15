@@ -38629,14 +38629,14 @@
   },
   {
    "slug": "monwana-thornybush",
-   "name": "Monwana Thornybush",
+   "name": "Monwana Game Lodge",
    "ledgerId": "STY-2026-000171",
    "country": "South Africa",
    "countrySlug": "south-africa",
    "regionSlug": "africa",
    "misfiled": null,
    "category": "hotel",
-   "tagline": "Big Five luxury in wild Thornybush",
+   "tagline": "Six suites and one private villa above a waterhole in Thornybush, Greater Kruger",
    "quote": "Wake to sunrise over the bushveld, watch elephants at the waterhole, and dine under the stars. Monwana is Thornybush’s most soulful new safari stay",
    "hero": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/ceda73052_67149f1a3_6930486e36272055f8bc2739_monwana-thornybush-exterior.jpg",
    "gallery": [],
@@ -38654,12 +38654,14 @@
     "lat": -24.4475,
     "lng": 31.1692
    },
-   "airport": "Hoedspruit Eastgate Airport (HDS), Skukuza Airport (SZK), Kruger Mpumalanga International Airport (MQP)",
+   "airport": "Hoedspruit Eastgate Airport (HDS)",
    "airportDirections": "Fly to Hoedspruit (HDS), 40-minute road transfer to Monwana; transfers from Skukuza or KMIA available on request.",
    "founderNote": "Tucked away in the Thornybush, Monwana gets the safari trinity right: the wildlife, the guides, the service. Then there's the bar, the long kind you come home to after the evening drive. Stayed May 2026 with Mrs Wild, she loved it as much as I did. One for anyone's shortlist of Africa's best., JW",
    "rooms": {
     "paras": [
-     "Eight luxury suites including family and private pool suites, all with en suite bathrooms, indoor/outdoor showers, private decks, and bush or waterhole views. Main lodge with dining, bar, lounge, firepit, infinity pool, and gym."
+     "Luxury Suites For two, children ten and up: a king bed, floor to ceiling glass, a private deck with a plunge pool over the waterhole or the bush, a freestanding bath and indoor and outdoor showers. 74 square metres inside.",
+     "Family Suites Two adults and two children ten and up: a main bedroom and a second bedroom or lounge, a deck the width of the suite, a plunge pool and your own safari vehicle. 98 square metres inside.",
+     "Monwana Villa Up to six guests of any age, on exclusive use: two bedroom suites, three pools and a fire deck over an active waterhole, with your own chef, butler, guide, tracker and vehicle. 310 square metres inside."
     ],
     "items": []
    },
@@ -38681,7 +38683,7 @@
     ]
    },
    "onlyHere": [
-    "Monwana is perfect for couples, honeymooners, families, and solo travelers seeking the perfect balance of wilderness, comfort, privacy, and adventure in Greater Kruger."
+    "Monwana Game Lodge is an independent lodge of six suites and one private villa in the Thornybush Nature Reserve, one of the oldest private reserves in the Greater Kruger. Its guides and trackers know a land of prolific leopard and rhino, and the lodge runs almost entirely on the sun."
    ],
    "why": [
     {
@@ -38694,31 +38696,35 @@
     }
    ],
    "facts": {
-    "best_months": "May to September for the dry season and best sightings; October to April for lush bush, birds and baby animals.",
-    "how_to_get_there": "Fly to Hoedspruit Eastgate (HDS), then a 40-minute road transfer; transfers from Skukuza (SZK) or Kruger Mpumalanga International (MQP) are available on request.",
-    "who_its_for": "Couples, honeymooners, families and solo travellers who want a small, private lodge in Thornybush.",
-    "signature_experiences": "Big Five game drives, guided bush walks and wine tastings."
+    "best_months": "Any month: the wildlife does not migrate. June to August for thin bush and walking, September to November for calving and predators, December to February for green bush and photography, March to May for strong overall game viewing.",
+    "how_to_get_there": "Fly into Hoedspruit Eastgate (three flights a day from Johannesburg, about an hour; two from Cape Town, about 2.5 hours), then about 45 minutes by road. Charters land on the Thornybush airstrip, and helicopters at the lodge.",
+    "signature_experiences": "Twice-daily game drives with a guide and tracker, guided bush walks, stargazing, helicopter flights to the Blyde River Canyon, wine tasting in the hidden cellar, the Mosaba Rangers for young guests, and rhino and wild dog conservation work.",
+    "who_its_for": "Couples, honeymooners and families with children ten and up in the suites, and families of any age in Monwana Villa."
    },
    "faqs": [
     {
-     "q": "Where is Monwana?",
-     "a": "Monwana is in Thornybush Game Reserve, Greater Kruger, in Limpopo."
+     "q": "Where is Monwana Game Lodge?",
+     "a": "In the Thornybush Nature Reserve in the Greater Kruger, South Africa, about 45 minutes by road from Hoedspruit Eastgate Airport."
     },
     {
-     "q": "How do you get to Monwana Thornybush?",
-     "a": "Fly to Hoedspruit Eastgate (HDS), then a 40-minute road transfer. Transfers from Skukuza or Kruger Mpumalanga International are available on request."
-    },
-    {
-     "q": "When is the best time to visit Monwana?",
-     "a": "May to September for the dry season, the best sightings and mild weather. October to April brings lush bush, birds and baby animals."
+     "q": "Is Monwana part of the MORE Collection?",
+     "a": "No. Monwana Game Lodge now runs independently, with its own reservations team, and is no longer part of the MORE Collection."
     },
     {
      "q": "How many suites does Monwana have?",
-     "a": "Eight suites, including family and private pool suites, with bush or waterhole views."
+     "a": "Six suites, Luxury Suites and Family Suites, each with its own plunge pool, and Monwana Villa for up to six on exclusive use."
     },
     {
-     "q": "Who is Monwana best for?",
-     "a": "Couples, honeymooners, families and solo travellers who want close-up wildlife and quiet in Greater Kruger."
+     "q": "Can children stay at Monwana?",
+     "a": "Children ten and up are welcome in the Luxury Suites and Family Suites, and children of all ages in Monwana Villa. Young guests can join the Mosaba Rangers between drives."
+    },
+    {
+     "q": "What does a stay at Monwana include?",
+     "a": "All meals, selected premium drinks and cellar wines, two game drives a day with a guide and tracker, guided bush walks, laundry and Wi-Fi. Spa treatments, helicopter flights, private bush dinners, park and conservation levies, flights and gratuities are extra."
+    },
+    {
+     "q": "Is Monwana in a malaria area?",
+     "a": "Monwana is in a low-risk malaria area. Speak to your doctor about prophylaxis."
     }
    ],
    "reviewed": true,

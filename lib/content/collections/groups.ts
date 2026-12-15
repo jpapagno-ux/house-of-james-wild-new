@@ -72,8 +72,8 @@ export const GROUPS: SisterGroup[] = [
   {
     key: "more-collection",
     name: "MORE Collection",
-    line: "The More family's lodges and hotels in South Africa: Lion Sands in the Sabi Sand, Monwana in Thornybush, Marataba in the malaria-free Waterberg and Cape Cadogan in Cape Town.",
-    slugs: ["lion-sands", "monwana-thornybush", "marataba", "cape-cadogan-boutique-hotel"],
+    line: "The More family's lodges and hotels in South Africa: Lion Sands in the Sabi Sand, Marataba in the malaria-free Waterberg and Cape Cadogan in Cape Town. (Monwana left the collection in December 2026 and now runs on its own.)",
+    slugs: ["lion-sands", "marataba", "cape-cadogan-boutique-hotel"],
   },
   {
     key: "belmond",

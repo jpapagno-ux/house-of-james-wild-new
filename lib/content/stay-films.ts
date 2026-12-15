@@ -9,6 +9,8 @@ export type WideFilm =
   | { kind: "vimeo"; id: string; title: string; credit: string; hero?: boolean };
 
 export const STAY_FILMS: Record<string, WideFilm> = {
+  // Monwana's own welcome film (30 s, 1080p) from monwana.com (James, 15 Dec 2026: "use video"; Monwana now independent of MORE).
+  "monwana-thornybush": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/monwana-thornybush/film/monwana-welcome-home.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/monwana-thornybush/film/monwana-welcome-home.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg/jwco/stays/monwana-thornybush/film/monwana-welcome-home.jpg`, title: "Coming home to the wild at Monwana", credit: "Film courtesy of Monwana Game Lodge", hero: true },
   // The brands' own films, from anantara.com, kaabaluum.com and singita.com (James, 27 Nov 2026: "use images and videos").
   "anantara-ubud-bali": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/anantara-ubud-bali/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/anantara-ubud-bali/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg/jwco/stays/anantara-ubud-bali/film.jpg`, title: "Anantara Ubud in the Payangan rainforest", credit: "Film courtesy of Anantara Ubud Bali Resort", hero: true },
   "kaaba-luum-mexico": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/kaaba-luum-mexico/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/kaaba-luum-mexico/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg/jwco/stays/kaaba-luum-mexico/film.jpg`, title: "Kaaba Luum in the jungle near Tulum", credit: "Film courtesy of Kaaba Luum", hero: true },

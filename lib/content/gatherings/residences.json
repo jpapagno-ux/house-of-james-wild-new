@@ -3286,8 +3286,8 @@
     "lat": -24.42,
     "lng": 31.17
    },
-   "partner": "MORE Family Collection",
-   "vip": "The MORE Villas",
+   "partner": "Monwana Game Lodge",
+   "vip": null,
    "formula": [
     {
      "test": "Room to gather",
@@ -3322,8 +3322,7 @@
    ],
    "fieldNotes": [
     "Ask for coffee at the waterhole before the morning drive.",
-    "Book the rhino-monitoring outing if it's running.",
-    "Pair with Lion Sands for a Sabi Sand chapter."
+    "Book the rhino-monitoring outing if it's running."
    ],
    "rooms": [
     {
@@ -3494,7 +3493,7 @@
     "title": "Wild Together: My Wife's First Safari, Monwana Lodge, Thornybush, South Africa",
     "credit": "Film by Felix Studios and Monwana"
    },
-   "credit": "Photograph courtesy of MORE",
+   "credit": "Photograph courtesy of Monwana Game Lodge",
    "seoTitle": "Monwana Villa, Thornybush, Private Family Safari House | Wild & Co Gatherings",
    "metaDescription": "An off-grid, exclusive-use safari villa in Thornybush: two suites with plunge pools, a waterhole in view, private guide and vehicle, children of all ages. Vetted by James Wild and filmed for Wild Together."
   },

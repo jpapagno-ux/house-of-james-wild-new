@@ -4349,84 +4349,76 @@
   ]
  },
  "monwana-thornybush": {
-  "ratesNote": "Rates are MORE's published 2026 rates (valid to 19 December 2026), all inclusive of meals, house drinks and two game drives a day; park fees and the Impact Levy are extra.",
+  "ratesNote": "From rates are Monwana's own, published at monwana.com in South African rand including VAT, read 15 Dec 2026. Monwana does not print the year on the page, so the house confirms the rate for your dates. Park, reserve and conservation levies are extra.",
   "rooms": [
    {
-    "name": "Suite",
+    "name": "Luxury Suite",
     "sleeps": 2,
     "facts": [
      "Sleeps 2",
-     "Ages 10 and over",
-     "98 sq m (1,055 sq ft)"
+     "Ages 10 and up",
+     "74 sq m inside",
+     "From R36,405 per person sharing, per night"
     ],
-    "lede": "A suite for two with floor to ceiling windows, underfloor heating, an outdoor shower and a terrace with a temperature controlled plunge pool over the waterhole.",
+    "lede": "Your own corner of the bush: a suite standing on its own a short walk from the lodge, glass from floor to ceiling, and a private plunge pool at the edge of the deck over the waterhole or the bush.",
     "features": [
      "Private plunge pool",
-     "Outdoor shower",
-     "Private lounge",
-     "Two game drives a day"
+     "Freestanding bath, indoor and outdoor showers",
+     "Heated bathroom floor",
+     "Your own bar"
     ],
     "photos": [
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/monwana/suite-pool",
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/monwana/suite-view"
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/luxury-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/luxury-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/luxury-suite-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/luxury-suite-4"
     ],
-    "plungePool": true,
-    "from": {
-     "amount": 2189,
-     "basis": "per person, per night sharing"
-    }
+    "plungePool": true
    },
    {
     "name": "Family Suite",
     "sleeps": 4,
     "facts": [
-     "Sleeps 4 (2 adults, 2 children)",
-     "Two bedrooms",
-     "Ages 10 and over"
+     "Two adults and two children",
+     "Ages 10 and up",
+     "98 sq m inside",
+     "From R119,500 per suite, per night"
     ],
-    "lede": "Two bedrooms and a plunge pool of your own, with a private safari vehicle so game drives keep the family's pace.",
+    "lede": "Two rooms under one roof facing the waterhole, a deck the width of the suite and a plunge pool, with your own safari vehicle so the day runs at your family's pace.",
     "features": [
-     "Private safari vehicle",
+     "Second bedroom or a lounge",
      "Private plunge pool",
-     "Outdoor shower"
+     "Your own safari vehicle",
+     "The Mosaba Rangers for young guests"
     ],
     "photos": [
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/monwana/family-suite"
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/family-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/family-suite-2"
     ],
-    "plungePool": true,
-    "from": {
-     "amount": 7184,
-     "basis": "per suite, per night"
-    }
+    "plungePool": true
    },
    {
     "name": "Monwana Villa",
     "sleeps": 6,
     "facts": [
-     "Sleeps 6 (4 adults, 2 children)",
-     "Two en suite bedrooms",
+     "Up to six guests",
      "All ages",
-     "520 sq m (5,597 sq ft)"
-    ],
-    "lede": "The whole villa for one family: two bedrooms with their own plunge pools, three pools in all, a fire deck over an active waterhole and your own concierge, chef, butler, guide, tracker and vehicle.",
-    "features": [
      "Exclusive use",
-     "Three pools and a fire deck",
+     "From R229,150 per night"
+    ],
+    "lede": "A home of your own for up to six: two bedroom suites, three pools and a fire deck over an active waterhole, with your own chef, butler, guide, tracker and vehicle.",
+    "features": [
      "Private chef and butler",
-     "Private safari vehicle",
-     "Kids activities",
-     "Solar powered"
+     "Your own guide, tracker and vehicle",
+     "Three pools",
+     "Fire deck over the waterhole"
     ],
     "photos": [
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/monwana/villa-pool-family",
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/monwana/villa-lounge-waterhole",
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/monwana/villa-bedroom"
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/monwana-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/monwana-villa-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/monwana-thornybush/rooms/monwana-villa-3"
     ],
-    "plungePool": true,
-    "from": {
-     "amount": 13776,
-     "basis": "per night, the whole villa"
-    }
+    "plungePool": true
    }
   ]
  },

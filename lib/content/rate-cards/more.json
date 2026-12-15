@@ -24,21 +24,6 @@
         ] }
       }
     },
-    "monwana": {
-      "name": "Monwana Game Lodge",
-      "years": {
-        "2026": { "validFrom": "2026-01-01", "validTo": "2026-12-19", "rows": [
-          { "key": "suites", "name": "Suites", "units": "4 suites", "zar": 36405, "usd": 2188.63, "basis": "pps", "maxGuests": 2, "minAge": 10, "note": "Max 2 guests. Ages 10+." },
-          { "key": "family-suites", "name": "Family Suites", "units": "2 suites", "zar": 119500, "usd": 7184.22, "basis": "unit", "maxGuests": 4, "maxAdults": 2, "minAge": 10, "note": "Per suite per night. Up to 4 guests (2 adults, 2 children). Ages 10+." },
-          { "key": "monwana-villa", "name": "Monwana Villa", "units": "1 villa", "zar": 229150, "usd": 13776.27, "basis": "exclusive", "maxGuests": 6, "maxAdults": 4, "minAge": 0, "note": "Exclusive use. Up to 6 guests (4 adults, 2 children). All ages." }
-        ] },
-        "2027": { "validFrom": "2027-01-01", "validTo": "2027-05-31", "rows": [
-          { "key": "suites", "name": "Suites", "units": "4 suites", "zar": 36405, "usd": 2188.63, "basis": "pps", "maxGuests": 2, "minAge": 10, "note": "Max 2 guests. Ages 10+." },
-          { "key": "family-suites", "name": "Family Suites", "units": "2 suites", "zar": 119500, "usd": 7184.22, "basis": "unit", "maxGuests": 4, "maxAdults": 2, "minAge": 10, "note": "Per suite per night. Up to 4 guests (2 adults, 2 children). Ages 10+." },
-          { "key": "monwana-villa", "name": "Monwana Villa", "units": "1 villa", "zar": 229150, "usd": 13776.27, "basis": "exclusive", "maxGuests": 6, "maxAdults": 4, "minAge": 0, "note": "Exclusive use. Up to 6 guests (4 adults, 2 children). All ages." }
-        ] }
-      }
-    },
     "marataba": {
       "name": "Marataba Game Lodges",
       "years": {
@@ -85,7 +70,6 @@
     "camp:lion-sands/hinkwenu-residence": { "property": "lion-sands", "rows": ["hinkwenu-villa"] },
     "reserve:lion-sands": { "property": "lion-sands" },
     "stay:lion-sands": { "property": "lion-sands" },
-    "stay:monwana-thornybush": { "property": "monwana" },
     "stay:cape-cadogan-boutique-hotel": { "property": "cape-cadogan" },
     "stay:marataba": { "property": "marataba" }
   },

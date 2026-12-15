@@ -9495,30 +9495,71 @@
     "features": []
   },
   "monwana-thornybush": {
-    "experiences": [],
-    "features": [
+    "experiences": [
       {
-        "title": "Exclusive, intimate setting in a private reserve",
-        "line": null,
+        "title": "Game drives",
+        "line": "Twice a day in an open vehicle, never more than six guests, with your guide and tracker in leopard and rhino country.",
+        "photo": "game-drive"
+      },
+      {
+        "title": "Bush walks",
+        "line": "On foot with your guide and tracker, reading the tracks of the night before.",
+        "photo": "bush-walk"
+      },
+      {
+        "title": "Stargazing",
+        "line": "The Southern Cross and the Milky Way, and the stories told about them.",
+        "photo": "stargazing"
+      },
+      {
+        "title": "Helicopter flights",
+        "line": "Over the bushveld to the Blyde River Canyon and the edge of the escarpment.",
+        "photo": "helicopter"
+      },
+      {
+        "title": "Wine tasting",
+        "line": "In the hidden cellar with the sommelier, from established estates to boutique farms.",
+        "photo": "wine-tasting"
+      },
+      {
+        "title": "Mosaba Rangers",
+        "line": "Tracking, spoor casting and bush skills for young guests between the drives.",
+        "photo": "mosaba-rangers"
+      },
+      {
+        "title": "Conservation in the field",
+        "line": "Rhino monitoring flights and the K9 anti-poaching unit, booked in advance.",
         "photo": null
       },
       {
-        "title": "Modern suites with classic African style",
-        "line": null,
+        "title": "Wild dog collaring",
+        "line": "When a pack is due a new collar, join the vets and researchers in the field.",
         "photo": null
-      },
-      {
-        "title": "Infinity pool overlooking the bush",
-        "line": null,
-        "photo": null
-      },
-      {
-        "title": "Private guides for tailored safaris",
-        "line": null,
-        "photo": "card-private-guides-for-tailored-safaris"
       }
     ],
-    "also": "Also at the stay: Renowned cuisine and wine cellar; Eco-conscious design."
+    "features": [
+      {
+        "title": "Divine dining",
+        "line": "Breakfast as the giraffe come to drink, dinner by lantern over the dry riverbed.",
+        "photo": "dining"
+      },
+      {
+        "title": "The spa and gym",
+        "line": "Treatments with African botanicals, or a workout overlooking the bush.",
+        "photo": "spa"
+      },
+      {
+        "title": "Pool over the bush",
+        "line": "Lazy lunches by the pool while the animals come down to drink.",
+        "photo": "pool"
+      },
+      {
+        "title": "Living lightly",
+        "line": "A lodge that runs almost entirely on the sun, on filtered and recycled water.",
+        "photo": "lodge-waterhole"
+      }
+    ],
+    "also": "Also at the stay: a wine cellar, Wi-Fi throughout, laundry, and a helicopter landing area at the lodge."
   },
   "morukuru-farm-house": {
     "experiences": [

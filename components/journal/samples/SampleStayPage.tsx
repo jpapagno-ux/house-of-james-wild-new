@@ -2,6 +2,7 @@ import { pathwaySlugOf } from "@/lib/content/gatherings";
 import Image from "next/image";
 import Link from "next/link";
 import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
+import { JwcoSeal } from "@/components/ledger/Marks";
 import AccordionRow from "@/components/journal/AccordionRow";
 import IggiMark from "@/components/iggi/IggiMark";
 import { HOUSE_AI_LINE } from "@/lib/iggi/disclosure";
@@ -198,8 +199,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
           <li key={r.name} className="flex w-[78vw] max-w-[420px] shrink-0 snap-start flex-col bg-white">
             {r.photo
               ? <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={r.photo.url} alt={r.photo.alt} fill sizes="(min-width:768px) 420px, 78vw" className="object-cover" /></figure>
-              /* a room with no photograph filed says so, so the gap is seen (James, 28 Nov 2026: "for rooms add photo coming soon") */
-              : <div data-photo-missing={r.name} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Photo coming soon</p></div>}
+              /* a room with no photograph filed says so, so the gap is seen (James, 28 Nov 2026: "for rooms add photo coming soon"), on the house seal (James, 15 Dec 2026: "use our logo in the placeholder") */
+              : <div data-photo-missing={r.name} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><JwcoSeal size={64} className="opacity-80" /><p className={T.label}>Photo coming soon</p></div>}
             <div className="flex flex-1 flex-col p-5 md:p-6">
               <h3 className="font-display font-medium text-[24px] leading-tight text-graphite">{r.name}</h3>
               <p className={`${T.label} mt-3 text-stone-text`}>{r.facts?.length ? r.facts.join(" · ") : r.sleeps ? `Sleeps ${r.sleeps}` : ""}{r.flag ? ` · ${r.flag}` : ""}</p>
@@ -324,7 +325,7 @@ export function SampleExpect({ v, cards, children, labels }: { v: View; cards: {
                     {/* an AI picture says so on the picture: white lettering, no box (James, 28 Nov 2026) */}
                     {c.photo.ai && <figcaption data-ai-picture className={`${T.label} absolute bottom-3 left-3 right-3 text-white [text-shadow:0_1px_2px_rgba(0,0,0,.85),0_0_10px_rgba(0,0,0,.6)]`}>Image coming soon · AI generated</figcaption>}
                   </figure>
-                : <div data-image-missing={c.title} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Image coming soon</p></div>}
+                : <div data-image-missing={c.title} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><JwcoSeal size={64} className="opacity-80" /><p className={T.label}>Image coming soon</p></div>}
               {/* the description folds under the name (James, 28 Nov 2026); the words stay in the page source */}
               {c.line
                 ? <details className="group mt-4 border-b border-[color:var(--jw-border,#DCD7D0)] pb-3">

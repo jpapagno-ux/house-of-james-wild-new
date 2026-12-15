@@ -12465,26 +12465,40 @@
   "rooms": [
    {
     "name": "Tented Suite",
-    "sleeps": null,
+    "sleeps": 2,
     "facts": [
      "Eight suites",
-     "Twin beds"
+     "Indoor shower"
     ],
-    "lede": null,
-    "features": [],
-    "photos": [],
+    "lede": "Eight tented suites with indoor showers, joined by walkways to the raised dining and lounge deck.",
+    "features": [
+     "Indoor shower",
+     "Walkways to the main deck"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-qorokwe/rooms/tented-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-qorokwe/rooms/tented-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-qorokwe/rooms/tented-suite-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-qorokwe/rooms/tented-suite-4"
+    ],
     "plungePool": false
    },
    {
     "name": "Family Unit",
     "sleeps": null,
     "facts": [
-     "Own plunge pool",
-     "Own deck"
+     "Own splash pool",
+     "Extra spacious"
     ],
-    "lede": null,
-    "features": [],
-    "photos": [],
+    "lede": "An extra-spacious family unit with its own splash pool.",
+    "features": [
+     "Own splash pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-qorokwe/rooms/family-unit-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-qorokwe/rooms/family-unit-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-qorokwe/rooms/family-unit-3"
+    ],
     "plungePool": true
    }
   ]

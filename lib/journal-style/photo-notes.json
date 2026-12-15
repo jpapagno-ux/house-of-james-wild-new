@@ -23115,7 +23115,18 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-qorokwe/rooms/tented-suite-1",
+    "alt": "A tented suite at Wilderness Qorokwe",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-qorokwe/rooms/family-unit-1",
+    "alt": "The family unit at Wilderness Qorokwe",
+    "section": "rooms"
+   }
+  ]
  },
  "zannier-sonop": {
   "describe": {

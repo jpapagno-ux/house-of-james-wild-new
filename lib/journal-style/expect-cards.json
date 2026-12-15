@@ -19560,17 +19560,17 @@
     "experiences": [
       {
         "title": "Day and Night Game Drives",
-        "line": null,
+        "line": "On a private concession bordering the Moremi, between two permanent rivers.",
         "photo": "qorokwe-lions-game-drive"
       },
       {
         "title": "Sundowners",
-        "line": null,
+        "line": "Drinks as the sun drops over the Delta floodplains.",
         "photo": "qorokwe-sundowner-elephants"
       },
       {
         "title": "Mokoro and Boating",
-        "line": "Water levels permitting.",
+        "line": "By mokoro and boat on the channels, water levels permitting.",
         "photo": null,
         "ai": {
           "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
@@ -19579,7 +19579,7 @@
       },
       {
         "title": "Guided Walks",
-        "line": null,
+        "line": "On foot with a guide, reading the tracks of the night before.",
         "photo": null,
         "ai": {
           "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
@@ -19588,7 +19588,7 @@
       },
       {
         "title": "Helicopter Flights",
-        "line": null,
+        "line": "The channels and palm islands of the Okavango from the air.",
         "photo": null,
         "ai": {
           "id": "jwco/illustrations/stay-cards/okavango-from-the-air",

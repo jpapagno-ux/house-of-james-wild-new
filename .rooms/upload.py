@@ -1,3 +1,8 @@
+import os, re
+raw=os.environ.get('CLOUDINARY_URL','').strip()
+raw=re.sub(r'^export\s+','',raw,flags=re.I); raw=re.sub(r'^CLOUDINARY_URL\s*=\s*','',raw,flags=re.I).strip().strip('"').strip("'").strip()
+print('secret length',len(raw),'starts',raw[:13])
+os.environ['CLOUDINARY_URL']=raw
 import cloudinary, cloudinary.uploader, concurrent.futures as cf
 rows=[l.split('\t') for l in open('.rooms/upload.tsv').read().splitlines() if l.strip()]
 def up(r):

@@ -15959,59 +15959,63 @@
     "experiences": [
       {
         "title": "Morning and afternoon game drives",
-        "line": null,
+        "line": "Day and night drives on Chief's Island, with private traversing rights in the Moremi Game Reserve.",
         "photo": "card-morning-and-afternoon-game-drives"
       },
       {
         "title": "Photographic safaris",
-        "line": null,
+        "line": "Lion, leopard and wild dog hunting across the floodplains, in an area of unusually high wildlife density.",
         "photo": "card-photographic-safaris"
       },
       {
         "title": "Private vehicles",
-        "line": null,
+        "line": "Your own vehicle and guide, for long sightings and your own pace.",
         "photo": "card-private-vehicles"
       },
       {
         "title": "Walking safaris (seasonal)",
-        "line": null,
-        "photo": null
+        "line": "When the season allows, on foot with an armed guide.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Wellness spa and gym",
-        "line": null,
+        "line": "The Sanctuary: a lap pool, spa treatments and a gym over the floodplain.",
         "photo": "card-wellness-spa-and-gym"
       },
       {
         "title": "Birding and stargazing",
-        "line": null,
-        "photo": null
+        "line": "Wattled cranes and red lechwe on the plains by day, and the hide; a starlit sky by night.",
+        "photo": "mombo-wattled-crane"
       },
       {
         "title": "Cultural visits by request",
-        "line": null,
+        "line": "An evening of song and dance in a traditional boma, by request.",
         "photo": null
       }
     ],
     "features": [
       {
         "title": "Unrivaled big game viewing",
-        "line": null,
+        "line": "Wilderness calls Mombo the Place of Plenty, where the Simbira Channel holds the wildlife close.",
         "photo": "card-unrivaled-big-game-viewing"
       },
       {
         "title": "Renowned for lions, leopards, elephants, and wild dogs",
-        "line": null,
-        "photo": null
+        "line": "Mombo is known for predator and prey on the open floodplains.",
+        "photo": "mombo-lion-pride"
       },
       {
         "title": "Award-winning eco-luxury",
-        "line": null,
-        "photo": null
+        "line": "A traditional safari camp with conservation at the heart of every meal.",
+        "photo": "mombo-camp-walkway"
       },
       {
         "title": "Private plunge pools and fine dining",
-        "line": null,
+        "line": "A plunge pool on every suite's veranda, and private dining in the wine cellar.",
         "photo": "card-private-plunge-pools-and-fine-dining"
       }
     ],

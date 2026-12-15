@@ -14343,5 +14343,42 @@
     "plungePool": false
    }
   ]
+ },
+ "wilderness-mombo-luxury-camp": {
+  "rooms": [
+   {
+    "name": "Suite",
+    "sleeps": 2,
+    "facts": [
+     "Private plunge pool",
+     "Floodplain views"
+    ],
+    "lede": "Expansive wood and canvas suites in a thicket of giant mangosteen and fig trees, with sweeping views over an Okavango floodplain and a private plunge pool on the veranda.",
+    "features": [
+     "Private plunge pool",
+     "Day bed on the veranda",
+     "Floodplain views"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-5"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Family Suite",
+    "sleeps": null,
+    "facts": [
+     "Designed for families"
+    ],
+    "lede": "A generously appointed family suite, so the whole family stays together.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

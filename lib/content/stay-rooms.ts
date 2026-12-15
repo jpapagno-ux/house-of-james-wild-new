@@ -37,6 +37,45 @@ export type StayRooms = {
 };
 
 const ROOMS: Record<string, StayRooms> = {
+  "wilderness-mombo-luxury-camp": {
+    intro: "Wood and canvas suites in a thicket of giant mangosteen and fig trees on Chief's Island, each with a private plunge pool and a view over the floodplain, and a family suite. Wilderness publishes one rate for every suite, per person sharing.",
+    currency: "USD",
+    basis: "per person a night, sharing",
+    seasons: [
+      { key: "f26", label: "Festive", dates: "20 Dec 2026 to 5 Jan 2027", to: "2027-01-05" },
+      { key: "g27", label: "Green season", dates: "6 Jan to 31 Mar 2027", to: "2027-03-31" },
+      { key: "a27", label: "April", dates: "1 to 30 Apr 2027", to: "2027-04-30" },
+      { key: "m27", label: "May", dates: "1 to 31 May 2027", to: "2027-05-31" },
+      { key: "p27", label: "Peak", dates: "1 Jun to 31 Oct 2027", to: "2027-10-31" },
+      { key: "n27", label: "Green season", dates: "1 Nov to 19 Dec 2027", to: "2027-12-19" },
+      { key: "f27", label: "Festive", dates: "20 Dec 2027 to 5 Jan 2028", to: "2028-01-05" },
+    ],
+    rooms: [
+      {
+        name: "Suite", count: 8,
+        facts: ["Private plunge pool", "Floodplain views"],
+        features: ["Wood and canvas, in a thicket of mangosteen and fig trees", "Sweeping views over an Okavango floodplain", "A private plunge pool and day bed on the veranda"],
+        rates: [{ season: "f26", rate: 5043 }, { season: "g27", rate: 3062 }, { season: "a27", rate: 3482 }, { season: "m27", rate: 4177 }, { season: "p27", rate: 5345 }, { season: "n27", rate: 3482 }, { season: "f27", rate: 5345 }],
+        image: { id: "jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-1", alt: "A suite at Wilderness Mombo" },
+      },
+      {
+        name: "Family Suite", count: 1,
+        facts: ["Designed for families"],
+        features: ["Wilderness describes a generously appointed family suite; the house confirms its layout with your quote"],
+        rates: [{ season: "f26", rate: 5043 }, { season: "g27", rate: 3062 }, { season: "a27", rate: 3482 }, { season: "m27", rate: 4177 }, { season: "p27", rate: 5345 }, { season: "n27", rate: 3482 }, { season: "f27", rate: 5345 }],
+      },
+    ],
+    included: ["Your suite", "All meals", "Twice-daily camp activities", "Park fees", "Laundry", "All local drinks"],
+    excluded: ["Premium imported drink brands and champagne", "Flights into the Okavango, which the house books with your stay"],
+    notes: [
+      "Rates are Wilderness's published rates in US dollars, per person a night, sharing, read from wildernessdestinations.com on 15 Dec 2026.",
+      "Wilderness does not publish a photograph of the family suite; the house will add one when it does.",
+      "The house confirms the rate, what it includes and the deposit and cancellation terms with your quote, before anything is charged.",
+    ],
+    source: { label: "wildernessdestinations.com", url: "https://www.wildernessdestinations.com/africa/botswana/okavango-delta/mombo-camp" },
+    credit: "Photographs courtesy of Wilderness",
+  },
+
   "wilderness-dumatau": {
     intro: "Eight tented suites on raised walkways above Osprey Lagoon, each with its own plunge pool, and a family room. Wilderness publishes one rate for every suite, per person sharing.",
     currency: "USD",

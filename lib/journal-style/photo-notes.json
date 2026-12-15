@@ -3779,7 +3779,128 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-one-bedroom-1",
+    "alt": "The Vice Regal Villa One Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-one-bedroom-2",
+    "alt": "Inside the Vice Regal Villa One Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-one-bedroom-3",
+    "alt": "Inside the Vice Regal Villa One Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-one-bedroom-4",
+    "alt": "Inside the Vice Regal Villa One Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/pool-suite-1",
+    "alt": "The Pool Suite at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/pool-suite-2",
+    "alt": "Inside the Pool Suite at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/pool-suite-3",
+    "alt": "Inside the Pool Suite at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/terrace-villa-1",
+    "alt": "The Terrace Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/terrace-villa-2",
+    "alt": "Inside the Terrace Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/terrace-villa-3",
+    "alt": "Inside the Terrace Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/terrace-villa-4",
+    "alt": "Inside the Terrace Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-two-bedroom-1",
+    "alt": "The Vice Regal Villa Two Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-two-bedroom-2",
+    "alt": "Inside the Vice Regal Villa Two Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-two-bedroom-3",
+    "alt": "Inside the Vice Regal Villa Two Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-two-bedroom-4",
+    "alt": "Inside the Vice Regal Villa Two Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/vice-regal-villa-two-bedroom-5",
+    "alt": "Inside the Vice Regal Villa Two Bedroom at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/garden-pool-villa-1",
+    "alt": "The Garden Pool Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/garden-pool-villa-2",
+    "alt": "Inside the Garden Pool Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/garden-pool-villa-3",
+    "alt": "Inside the Garden Pool Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/elephant-pool-villa-1",
+    "alt": "The Elephant Pool Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/elephant-pool-villa-2",
+    "alt": "Inside the Elephant Pool Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/elephant-pool-villa-3",
+    "alt": "Inside the Elephant Pool Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/deluxe-terrace-villa-1",
+    "alt": "The Deluxe Terrace Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/viceroy-bali/rooms/deluxe-terrace-villa-2",
+    "alt": "Inside the Deluxe Terrace Villa at Viceroy Bali\nUbud's Sanctuary",
+    "section": "rooms"
+   }
+  ]
  },
  "aliikai-voyage": {
   "describe": {
@@ -3828,7 +3949,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/aliikai-voyage/rooms/savu-cabin-1",
+    "alt": "The Savu Cabin at Aliikai Voyage",
+    "section": "rooms"
+   }
+  ]
  },
  "cap-karoso": {
   "describe": {
@@ -3877,7 +4004,178 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/cap-karoso/rooms/studio-1",
+    "alt": "The Studio at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/studio-2",
+    "alt": "Inside the Studio at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/studio-3",
+    "alt": "Inside the Studio at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/terrace-studio-1",
+    "alt": "The Terrace Studio at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/terrace-studio-2",
+    "alt": "Inside the Terrace Studio at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/terrace-studio-3",
+    "alt": "Inside the Terrace Studio at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/terrace-studio-4",
+    "alt": "Inside the Terrace Studio at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-garden-suite-1",
+    "alt": "The Two-Bedroom Garden Suite at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-garden-suite-2",
+    "alt": "Inside the Two-Bedroom Garden Suite at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-garden-suite-3",
+    "alt": "Inside the Two-Bedroom Garden Suite at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-garden-suite-4",
+    "alt": "Inside the Two-Bedroom Garden Suite at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/three-bedroom-villa-1",
+    "alt": "The Three-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/three-bedroom-villa-2",
+    "alt": "Inside the Three-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/three-bedroom-villa-3",
+    "alt": "Inside the Three-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/three-bedroom-villa-4",
+    "alt": "Inside the Three-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/three-bedroom-villa-5",
+    "alt": "Inside the Three-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-villa-1",
+    "alt": "The Two-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-villa-2",
+    "alt": "Inside the Two-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-villa-3",
+    "alt": "Inside the Two-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/two-bedroom-villa-4",
+    "alt": "Inside the Two-Bedroom Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/duplex-villa-1",
+    "alt": "The Duplex Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/duplex-villa-2",
+    "alt": "Inside the Duplex Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/duplex-villa-3",
+    "alt": "Inside the Duplex Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/duplex-villa-4",
+    "alt": "Inside the Duplex Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/duplex-villa-5",
+    "alt": "Inside the Duplex Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beachfront-villa-1",
+    "alt": "The Beachfront Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beachfront-villa-2",
+    "alt": "Inside the Beachfront Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beachfront-villa-3",
+    "alt": "Inside the Beachfront Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beachfront-villa-4",
+    "alt": "Inside the Beachfront Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beachfront-villa-5",
+    "alt": "Inside the Beachfront Villa at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beach-suite-1",
+    "alt": "The Beach Suite at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beach-suite-2",
+    "alt": "Inside the Beach Suite at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beach-suite-3",
+    "alt": "Inside the Beach Suite at Cap Karoso",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/rooms/beach-suite-4",
+    "alt": "Inside the Beach Suite at Cap Karoso",
+    "section": "rooms"
+   }
+  ]
  },
  "celestia-yacht": {
   "describe": {
@@ -4201,7 +4499,183 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-house-with-private-pool-1",
+    "alt": "The Beach House With Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-house-with-private-pool-2",
+    "alt": "Inside the Beach House With Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-house-with-private-pool-3",
+    "alt": "Inside the Beach House With Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-house-with-private-pool-4",
+    "alt": "Inside the Beach House With Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-residence-with-private-pool-1",
+    "alt": "The Ocean Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-residence-with-private-pool-2",
+    "alt": "Inside the Ocean Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-residence-with-private-pool-3",
+    "alt": "Inside the Ocean Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-residence-with-private-pool-4",
+    "alt": "Inside the Ocean Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-residence-with-private-pool-5",
+    "alt": "Inside the Ocean Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-house-with-private-pool-1",
+    "alt": "The Ocean House with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-house-with-private-pool-2",
+    "alt": "Inside the Ocean House with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-house-with-private-pool-3",
+    "alt": "Inside the Ocean House with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/ocean-house-with-private-pool-4",
+    "alt": "Inside the Ocean House with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-residence-with-private-pool-1",
+    "alt": "The Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-residence-with-private-pool-2",
+    "alt": "Inside the Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-residence-with-private-pool-3",
+    "alt": "Inside the Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-residence-with-private-pool-4",
+    "alt": "Inside the Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-residence-with-private-pool-5",
+    "alt": "Inside the Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/beach-residence-with-private-pool-6",
+    "alt": "Inside the Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/two-bedroom-beach-residence-with-private-pool-1",
+    "alt": "The Two-Bedroom Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/two-bedroom-beach-residence-with-private-pool-2",
+    "alt": "Inside the Two-Bedroom Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/two-bedroom-beach-residence-with-private-pool-3",
+    "alt": "Inside the Two-Bedroom Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/two-bedroom-beach-residence-with-private-pool-4",
+    "alt": "Inside the Two-Bedroom Beach Residence with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-retreat-with-private-pool-1",
+    "alt": "The The Nautilus Retreat with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-retreat-with-private-pool-2",
+    "alt": "Inside the The Nautilus Retreat with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-retreat-with-private-pool-3",
+    "alt": "Inside the The Nautilus Retreat with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-retreat-with-private-pool-4",
+    "alt": "Inside the The Nautilus Retreat with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-retreat-with-private-pool-5",
+    "alt": "Inside the The Nautilus Retreat with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-retreat-with-private-pool-6",
+    "alt": "Inside the The Nautilus Retreat with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-retreat-with-private-pool-7",
+    "alt": "Inside the The Nautilus Retreat with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-mansion-with-private-pool-1",
+    "alt": "The The Nautilus Mansion with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-mansion-with-private-pool-2",
+    "alt": "Inside the The Nautilus Mansion with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-mansion-with-private-pool-3",
+    "alt": "Inside the The Nautilus Mansion with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-mansion-with-private-pool-4",
+    "alt": "Inside the The Nautilus Mansion with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nautilus-maldives/rooms/the-nautilus-mansion-with-private-pool-5",
+    "alt": "Inside the The Nautilus Mansion with Private Pool at The Nautilus Maldives",
+    "section": "rooms"
+   }
+  ]
  },
  "nihi": {
   "describe": {
@@ -4250,7 +4724,538 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-dete-one-bedroom-villa-1",
+    "alt": "The Puncak Dete One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/hillrise-one-bedroom-villa-1",
+    "alt": "The Hillrise One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-one-bedroom-villa-1",
+    "alt": "The Lulu Amahu One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-one-bedroom-villa-2",
+    "alt": "Inside the Lulu Amahu One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-one-bedroom-villa-3",
+    "alt": "Inside the Lulu Amahu One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-one-bedroom-villa-4",
+    "alt": "Inside the Lulu Amahu One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/raja-mandaka-two-bedroom-1",
+    "alt": "The Raja Mandaka Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/raja-mandaka-two-bedroom-2",
+    "alt": "Inside the Raja Mandaka Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/raja-mandaka-two-bedroom-3",
+    "alt": "Inside the Raja Mandaka Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/raja-mandaka-two-bedroom-4",
+    "alt": "Inside the Raja Mandaka Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/raja-mandaka-two-bedroom-5",
+    "alt": "Inside the Raja Mandaka Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/raja-mandaka-two-bedroom-6",
+    "alt": "Inside the Raja Mandaka Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-sumba-two-bedroom-house-1",
+    "alt": "The Mandaka Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-sumba-two-bedroom-house-2",
+    "alt": "Inside the Mandaka Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-sumba-two-bedroom-house-3",
+    "alt": "Inside the Mandaka Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-sumba-two-bedroom-house-4",
+    "alt": "Inside the Mandaka Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-sumba-two-bedroom-house-5",
+    "alt": "Inside the Mandaka Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/villa-rahasia-one-bedroom-1",
+    "alt": "The Villa Rahasia One Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/villa-rahasia-one-bedroom-2",
+    "alt": "Inside the Villa Rahasia One Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/villa-rahasia-one-bedroom-3",
+    "alt": "Inside the Villa Rahasia One Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/villa-rahasia-one-bedroom-4",
+    "alt": "Inside the Villa Rahasia One Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-lantoro-two-bedroom-villa-1",
+    "alt": "The Putri Lantoro Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-lantoro-two-bedroom-villa-2",
+    "alt": "Inside the Putri Lantoro Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-lantoro-two-bedroom-villa-3",
+    "alt": "Inside the Putri Lantoro Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-lantoro-two-bedroom-villa-4",
+    "alt": "Inside the Putri Lantoro Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-one-bedroom-villa-1",
+    "alt": "The Marangga One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-one-bedroom-villa-2",
+    "alt": "Inside the Marangga One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-one-bedroom-villa-3",
+    "alt": "Inside the Marangga One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-one-bedroom-villa-4",
+    "alt": "Inside the Marangga One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-surf-one-bedroom-cottage-1",
+    "alt": "The Mandaka Surf One Bedroom Cottage at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-surf-one-bedroom-cottage-2",
+    "alt": "Inside the Mandaka Surf One Bedroom Cottage at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-surf-one-bedroom-cottage-3",
+    "alt": "Inside the Mandaka Surf One Bedroom Cottage at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-surf-one-bedroom-cottage-4",
+    "alt": "Inside the Mandaka Surf One Bedroom Cottage at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-occy-s-one-bedroom-cabana-1",
+    "alt": "The Marangga Occy’s One Bedroom Cabana at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-occy-s-one-bedroom-cabana-2",
+    "alt": "Inside the Marangga Occy’s One Bedroom Cabana at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-occy-s-one-bedroom-cabana-3",
+    "alt": "Inside the Marangga Occy’s One Bedroom Cabana at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-occy-s-one-bedroom-cabana-4",
+    "alt": "Inside the Marangga Occy’s One Bedroom Cabana at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/marangga-occy-s-one-bedroom-cabana-5",
+    "alt": "Inside the Marangga Occy’s One Bedroom Cabana at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-kasambi-two-bedroom-villa-1",
+    "alt": "The Putri Kasambi Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-kasambi-two-bedroom-villa-2",
+    "alt": "Inside the Putri Kasambi Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-kasambi-two-bedroom-villa-3",
+    "alt": "Inside the Putri Kasambi Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-kasambi-two-bedroom-villa-4",
+    "alt": "Inside the Putri Kasambi Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-kasambi-two-bedroom-villa-5",
+    "alt": "Inside the Putri Kasambi Two Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-sumba-two-bedroom-house-1",
+    "alt": "The Puncak Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-sumba-two-bedroom-house-2",
+    "alt": "Inside the Puncak Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-sumba-two-bedroom-house-3",
+    "alt": "Inside the Puncak Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-sumba-two-bedroom-house-4",
+    "alt": "Inside the Puncak Sumba Two Bedroom House at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-saudara-two-bedroom-1",
+    "alt": "The Lulu Amahu Saudara Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-saudara-two-bedroom-2",
+    "alt": "Inside the Lulu Amahu Saudara Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-saudara-two-bedroom-3",
+    "alt": "Inside the Lulu Amahu Saudara Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-saudara-two-bedroom-4",
+    "alt": "Inside the Lulu Amahu Saudara Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-saudara-two-bedroom-5",
+    "alt": "Inside the Lulu Amahu Saudara Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lulu-amahu-saudara-two-bedroom-6",
+    "alt": "Inside the Lulu Amahu Saudara Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-beach-two-bedroom-1",
+    "alt": "The Putri Wamoro Beach Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-beach-two-bedroom-2",
+    "alt": "Inside the Putri Wamoro Beach Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-beach-two-bedroom-3",
+    "alt": "Inside the Putri Wamoro Beach Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-beach-two-bedroom-4",
+    "alt": "Inside the Putri Wamoro Beach Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-beach-two-bedroom-5",
+    "alt": "Inside the Putri Wamoro Beach Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-jungle-two-bedroom-1",
+    "alt": "The Putri Wamoro Jungle Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-jungle-two-bedroom-2",
+    "alt": "Inside the Putri Wamoro Jungle Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-jungle-two-bedroom-3",
+    "alt": "Inside the Putri Wamoro Jungle Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-jungle-two-bedroom-4",
+    "alt": "Inside the Putri Wamoro Jungle Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/putri-wamoro-jungle-two-bedroom-5",
+    "alt": "Inside the Putri Wamoro Jungle Two Bedroom at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mamole-three-bedroom-treehouse-1",
+    "alt": "The Mamole Three Bedroom Treehouse at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mamole-three-bedroom-treehouse-2",
+    "alt": "Inside the Mamole Three Bedroom Treehouse at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mamole-three-bedroom-treehouse-3",
+    "alt": "Inside the Mamole Three Bedroom Treehouse at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mamole-three-bedroom-treehouse-4",
+    "alt": "Inside the Mamole Three Bedroom Treehouse at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mamole-three-bedroom-treehouse-5",
+    "alt": "Inside the Mamole Three Bedroom Treehouse at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mamole-three-bedroom-treehouse-6",
+    "alt": "Inside the Mamole Three Bedroom Treehouse at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-1",
+    "alt": "The Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-2",
+    "alt": "Inside the Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-3",
+    "alt": "Inside the Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-4",
+    "alt": "Inside the Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-5",
+    "alt": "Inside the Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-6",
+    "alt": "Inside the Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-7",
+    "alt": "Inside the Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/mandaka-owner-s-nine-bedroom-estate-8",
+    "alt": "Inside the Mandaka Owner’s Nine Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/wamoro-four-bedroom-estate-1",
+    "alt": "The Wamoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/wamoro-four-bedroom-estate-2",
+    "alt": "Inside the Wamoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/wamoro-four-bedroom-estate-3",
+    "alt": "Inside the Wamoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/wamoro-four-bedroom-estate-4",
+    "alt": "Inside the Wamoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-indian-ocean-four-bedroom-estate-1",
+    "alt": "The Puncak Indian Ocean Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-indian-ocean-four-bedroom-estate-2",
+    "alt": "Inside the Puncak Indian Ocean Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-indian-ocean-four-bedroom-estate-3",
+    "alt": "Inside the Puncak Indian Ocean Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/puncak-indian-ocean-four-bedroom-estate-4",
+    "alt": "Inside the Puncak Indian Ocean Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lantoro-one-bedroom-villa-1",
+    "alt": "The Lantoro One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lantoro-one-bedroom-villa-2",
+    "alt": "Inside the Lantoro One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lantoro-one-bedroom-villa-3",
+    "alt": "Inside the Lantoro One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lantoro-four-bedroom-estate-1",
+    "alt": "The Lantoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lantoro-four-bedroom-estate-2",
+    "alt": "Inside the Lantoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lantoro-four-bedroom-estate-3",
+    "alt": "Inside the Lantoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/lantoro-four-bedroom-estate-4",
+    "alt": "Inside the Lantoro Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-one-bedroom-villa-1",
+    "alt": "The Kasambi One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-one-bedroom-villa-2",
+    "alt": "Inside the Kasambi One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-one-bedroom-villa-3",
+    "alt": "Inside the Kasambi One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-one-bedroom-villa-4",
+    "alt": "Inside the Kasambi One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-four-bedroom-estate-1",
+    "alt": "The Kasambi Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-four-bedroom-estate-2",
+    "alt": "Inside the Kasambi Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-four-bedroom-estate-3",
+    "alt": "Inside the Kasambi Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-four-bedroom-estate-4",
+    "alt": "Inside the Kasambi Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-four-bedroom-estate-5",
+    "alt": "Inside the Kasambi Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-four-bedroom-estate-6",
+    "alt": "Inside the Kasambi Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kasambi-four-bedroom-estate-7",
+    "alt": "Inside the Kasambi Four Bedroom Estate at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kanatar-one-bedroom-villa-1",
+    "alt": "The Kanatar One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kanatar-one-bedroom-villa-2",
+    "alt": "Inside the Kanatar One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nihi/rooms/kanatar-one-bedroom-villa-3",
+    "alt": "Inside the Kanatar One Bedroom Villa at NIHI Sumba \n The Edge of Wildness",
+    "section": "rooms"
+   }
+  ]
  },
  "silolona-sojourns": {
   "describe": {
@@ -4729,7 +5734,143 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/three-country-view-suite-1",
+    "alt": "The Three Country View Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/three-country-view-suite-2",
+    "alt": "Inside the Three Country View Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/three-country-view-suite-3",
+    "alt": "Inside the Three Country View Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/three-country-view-suite-4",
+    "alt": "Inside the Three Country View Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/three-country-view-suite-5",
+    "alt": "Inside the Three Country View Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/three-country-view-suite-6",
+    "alt": "Inside the Three Country View Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-family-suite-1",
+    "alt": "The Mekong Explorer Family Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-family-suite-2",
+    "alt": "Inside the Mekong Explorer Family Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-family-suite-3",
+    "alt": "Inside the Mekong Explorer Family Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-family-suite-4",
+    "alt": "Inside the Mekong Explorer Family Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-family-suite-5",
+    "alt": "Inside the Mekong Explorer Family Suite at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-tent-1",
+    "alt": "The Mekong Explorer Tent at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-tent-2",
+    "alt": "Inside the Mekong Explorer Tent at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-tent-3",
+    "alt": "Inside the Mekong Explorer Tent at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-tent-4",
+    "alt": "Inside the Mekong Explorer Tent at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-tent-5",
+    "alt": "Inside the Mekong Explorer Tent at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/mekong-explorer-tent-6",
+    "alt": "Inside the Mekong Explorer Tent at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-1",
+    "alt": "The Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-2",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-3",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-4",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-5",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-6",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-7",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-8",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-9",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-10",
+    "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
+    "section": "rooms"
+   }
+  ]
  },
  "kayumanis-ubud": {
   "describe": {
@@ -4831,7 +5972,38 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kudadoo-private-island/rooms/one-bedroom-ocean-private-pool-residence-1",
+    "alt": "The One-Bedroom Ocean Private Pool Residence at Kudadoo Maldives Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/rooms/one-bedroom-ocean-private-pool-residence-2",
+    "alt": "Inside the One-Bedroom Ocean Private Pool Residence at Kudadoo Maldives Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/rooms/one-bedroom-ocean-private-pool-residence-3",
+    "alt": "Inside the One-Bedroom Ocean Private Pool Residence at Kudadoo Maldives Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/rooms/two-bedroom-ocean-private-pool-residence-1",
+    "alt": "The Two-Bedroom Ocean Private Pool Residence at Kudadoo Maldives Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/rooms/two-bedroom-ocean-private-pool-residence-2",
+    "alt": "Inside the Two-Bedroom Ocean Private Pool Residence at Kudadoo Maldives Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/rooms/two-bedroom-ocean-private-pool-residence-3",
+    "alt": "Inside the Two-Bedroom Ocean Private Pool Residence at Kudadoo Maldives Private Island",
+    "section": "rooms"
+   }
+  ]
  },
  "velaa-private-island": {
   "describe": {
@@ -4868,7 +6040,153 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/ocean-pool-house-1",
+    "alt": "The Ocean Pool House at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/ocean-pool-house-2",
+    "alt": "Inside the Ocean Pool House at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/ocean-pool-house-3",
+    "alt": "Inside the Ocean Pool House at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/ocean-pool-house-4",
+    "alt": "Inside the Ocean Pool House at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/sunset-deluxe-water-pool-villa-1",
+    "alt": "The Sunset Deluxe Water Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/sunset-deluxe-water-pool-villa-2",
+    "alt": "Inside the Sunset Deluxe Water Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/romantic-pool-residence-1",
+    "alt": "The Romantic Pool Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/romantic-pool-residence-2",
+    "alt": "Inside the Romantic Pool Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/romantic-pool-residence-3",
+    "alt": "Inside the Romantic Pool Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/romantic-pool-residence-4",
+    "alt": "Inside the Romantic Pool Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/sunrise-water-pool-villa-1",
+    "alt": "The Sunrise Water Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/sunrise-water-pool-villa-2",
+    "alt": "Inside the Sunrise Water Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/sunrise-water-pool-villa-3",
+    "alt": "Inside the Sunrise Water Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/velaa-private-residence-1",
+    "alt": "The Velaa Private Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/velaa-private-residence-2",
+    "alt": "Inside the Velaa Private Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/velaa-private-residence-3",
+    "alt": "Inside the Velaa Private Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/velaa-private-residence-4",
+    "alt": "Inside the Velaa Private Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/velaa-private-residence-5",
+    "alt": "Inside the Velaa Private Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/nika-residence-1",
+    "alt": "The Nika Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/nika-residence-2",
+    "alt": "Inside the Nika Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/nika-residence-3",
+    "alt": "Inside the Nika Residence at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/deluxe-beach-pool-villa-1",
+    "alt": "The Deluxe Beach Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/deluxe-beach-pool-villa-2",
+    "alt": "Inside the Deluxe Beach Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/deluxe-beach-pool-villa-3",
+    "alt": "Inside the Deluxe Beach Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/beach-pool-villa-1",
+    "alt": "The Beach Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/beach-pool-villa-2",
+    "alt": "Inside the Beach Pool Villa at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/beach-pool-house-1",
+    "alt": "The Beach Pool House at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/beach-pool-house-2",
+    "alt": "Inside the Beach Pool House at Velaa Private Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/velaa-private-island/rooms/beach-pool-house-3",
+    "alt": "Inside the Beach Pool House at Velaa Private Island",
+    "section": "rooms"
+   }
+  ]
  },
  "the-bayleaf-intramuros": {
   "describe": {
@@ -4966,7 +6284,113 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/the-hadiprana-estate-1",
+    "alt": "The The Hadiprana Estate at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/the-hadiprana-estate-2",
+    "alt": "Inside the The Hadiprana Estate at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/the-hadiprana-estate-3",
+    "alt": "Inside the The Hadiprana Estate at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/the-hadiprana-estate-4",
+    "alt": "Inside the The Hadiprana Estate at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/premier-one-bedroom-club-pool-villa-1",
+    "alt": "The Premier One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/premier-one-bedroom-club-pool-villa-2",
+    "alt": "Inside the Premier One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/premier-one-bedroom-club-pool-villa-3",
+    "alt": "Inside the Premier One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/premier-one-bedroom-club-pool-villa-4",
+    "alt": "Inside the Premier One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/premier-one-bedroom-club-pool-villa-5",
+    "alt": "Inside the Premier One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/two-bedroom-club-family-pool-villa-1",
+    "alt": "The Two Bedroom Club Family Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/two-bedroom-club-family-pool-villa-2",
+    "alt": "Inside the Two Bedroom Club Family Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/two-bedroom-club-family-pool-villa-3",
+    "alt": "Inside the Two Bedroom Club Family Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/two-bedroom-club-family-pool-villa-4",
+    "alt": "Inside the Two Bedroom Club Family Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/two-bedroom-club-family-pool-villa-5",
+    "alt": "Inside the Two Bedroom Club Family Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-pool-villa-1",
+    "alt": "The One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-pool-villa-2",
+    "alt": "Inside the One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-pool-villa-3",
+    "alt": "Inside the One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-pool-villa-4",
+    "alt": "Inside the One Bedroom Club Pool Villa at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-suite-1",
+    "alt": "The One Bedroom Club Suite at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-suite-2",
+    "alt": "Inside the One Bedroom Club Suite at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-suite-3",
+    "alt": "Inside the One Bedroom Club Suite at Tanah Gajah \n by Hadiprana",
+    "section": "rooms"
+   }
+  ]
  },
  "amun-ini-beach-resort-and-spa": {
   "describe": {
@@ -5309,7 +6733,28 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/como-shambhala-estate/rooms/terrace-suite-1",
+    "alt": "The Terrace Suite at Como\nShambhala\nEstate",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/como-shambhala-estate/rooms/terrace-suite-2",
+    "alt": "Inside the Terrace Suite at Como\nShambhala\nEstate",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/como-shambhala-estate/rooms/terrace-suite-3",
+    "alt": "Inside the Terrace Suite at Como\nShambhala\nEstate",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/como-shambhala-estate/rooms/terrace-suite-4",
+    "alt": "Inside the Terrace Suite at Como\nShambhala\nEstate",
+    "section": "rooms"
+   }
+  ]
  },
  "discovery-coron": {
   "describe": {
@@ -5799,7 +7244,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kamalaya-koh-samui/rooms/pool-villa-1",
+    "alt": "The Pool Villa at Kamalaya Koh Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kamalaya-koh-samui/rooms/pool-villa-2",
+    "alt": "Inside the Pool Villa at Kamalaya Koh Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kamalaya-koh-samui/rooms/pool-villa-3",
+    "alt": "Inside the Pool Villa at Kamalaya Koh Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kamalaya-koh-samui/rooms/villa-1",
+    "alt": "The Villa at Kamalaya Koh Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kamalaya-koh-samui/rooms/hillside-room-1",
+    "alt": "The Hillside Room at Kamalaya Koh Samui",
+    "section": "rooms"
+   }
+  ]
  },
  "kayumanis-sanur": {
   "describe": {
@@ -5946,7 +7417,18 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/nay-palad-hideaway/rooms/ocean-villa-1",
+    "alt": "The Ocean Villa at Nay Palad Hideaway",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nay-palad-hideaway/rooms/two-bedroom-garden-villa-1",
+    "alt": "The Two-Bedroom Garden Villa at Nay Palad Hideaway",
+    "section": "rooms"
+   }
+  ]
  },
  "nikoi-island": {
   "describe": {
@@ -5995,7 +7477,23 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/nikoi-island/rooms/three-bedroom-beach-house-1",
+    "alt": "The Three-Bedroom Beach House at Nikoi Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nikoi-island/rooms/two-bedroom-beach-house-1",
+    "alt": "The Two-Bedroom Beach House at Nikoi Island",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nikoi-island/rooms/one-bedroom-beach-house-1",
+    "alt": "The One-Bedroom Beach House at Nikoi Island",
+    "section": "rooms"
+   }
+  ]
  },
  "rayavadee": {
   "describe": {
@@ -6142,7 +7640,108 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/oceanfront-pool-villa-suites-1",
+    "alt": "The Oceanfront Pool Villa Suites at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/oceanfront-pool-villa-suites-2",
+    "alt": "Inside the Oceanfront Pool Villa Suites at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/oceanfront-pool-villa-suites-3",
+    "alt": "Inside the Oceanfront Pool Villa Suites at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/oceanfront-pool-villa-suites-4",
+    "alt": "Inside the Oceanfront Pool Villa Suites at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/oceanfront-pool-villa-suites-5",
+    "alt": "Inside the Oceanfront Pool Villa Suites at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/the-beach-reserve-1",
+    "alt": "The The Beach Reserve at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/the-beach-reserve-2",
+    "alt": "Inside the The Beach Reserve at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/the-beach-reserve-3",
+    "alt": "Inside the The Beach Reserve at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/the-beach-reserve-4",
+    "alt": "Inside the The Beach Reserve at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/the-beach-reserve-5",
+    "alt": "Inside the The Beach Reserve at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/the-beach-reserve-6",
+    "alt": "Inside the The Beach Reserve at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/the-beach-reserve-7",
+    "alt": "Inside the The Beach Reserve at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/ocean-retreat-1",
+    "alt": "The Ocean Retreat at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/ocean-retreat-2",
+    "alt": "Inside the Ocean Retreat at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/ocean-retreat-3",
+    "alt": "Inside the Ocean Retreat at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/ocean-villa-1",
+    "alt": "The Ocean Villa at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/hideaway-pool-villa-1",
+    "alt": "The Hideaway Pool Villa at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/hideaway-pool-villa-2",
+    "alt": "Inside the Hideaway Pool Villa at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/hideaway-villa-1",
+    "alt": "The Hideaway Villa at Six Senses \n Samui",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/rooms/hideaway-villa-2",
+    "alt": "Inside the Hideaway Villa at Six Senses \n Samui",
+    "section": "rooms"
+   }
+  ]
  },
  "six-senses-yao-noi": {
   "describe": {
@@ -6191,7 +7790,128 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-pool-villa-1",
+    "alt": "The Ocean Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-two-bedroom-pool-villa-1",
+    "alt": "The Ocean Two-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-two-bedroom-pool-villa-2",
+    "alt": "Inside the Ocean Two-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-two-bedroom-pool-villa-3",
+    "alt": "Inside the Ocean Two-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-deluxe-pool-villa-1",
+    "alt": "The Ocean Deluxe Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-deluxe-pool-villa-2",
+    "alt": "Inside the Ocean Deluxe Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-deluxe-pool-villa-3",
+    "alt": "Inside the Ocean Deluxe Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/the-view-1",
+    "alt": "The The View at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/the-view-2",
+    "alt": "Inside the The View at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-panorama-pool-villa-1",
+    "alt": "The Ocean Panorama Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/ocean-panorama-pool-villa-2",
+    "alt": "Inside the Ocean Panorama Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/the-ocean-retreat-1",
+    "alt": "The The Ocean Retreat at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/the-ocean-retreat-2",
+    "alt": "Inside the The Ocean Retreat at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/the-ocean-retreat-3",
+    "alt": "Inside the The Ocean Retreat at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/beachfront-pool-villa-suite-1",
+    "alt": "The Beachfront Pool Villa Suite at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/beachfront-pool-villa-suite-2",
+    "alt": "Inside the Beachfront Pool Villa Suite at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/beachfront-pool-villa-suite-3",
+    "alt": "Inside the Beachfront Pool Villa Suite at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/beachfront-pool-villa-suite-4",
+    "alt": "Inside the Beachfront Pool Villa Suite at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/beachfront-pool-villa-suite-5",
+    "alt": "Inside the Beachfront Pool Villa Suite at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/hideaway-two-bedroom-pool-villa-1",
+    "alt": "The Hideaway Two-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/hideaway-two-bedroom-pool-villa-2",
+    "alt": "Inside the Hideaway Two-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/hideaway-two-bedroom-pool-villa-3",
+    "alt": "Inside the Hideaway Two-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/hideaway-four-bedroom-pool-villa-1",
+    "alt": "The Hideaway Four-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/rooms/hideaway-four-bedroom-pool-villa-2",
+    "alt": "Inside the Hideaway Four-Bedroom Pool Villa at Six Senses \n Yao Noi",
+    "section": "rooms"
+   }
+  ]
  },
  "soori-bali": {
   "describe": {
@@ -6240,7 +7960,163 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/soori-bali/rooms/soori-residence-1",
+    "alt": "The Soori Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/soori-residence-2",
+    "alt": "Inside the Soori Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/soori-residence-3",
+    "alt": "Inside the Soori Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/soori-residence-4",
+    "alt": "Inside the Soori Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/soori-estate-1",
+    "alt": "The Soori Estate at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/soori-estate-2",
+    "alt": "Inside the Soori Estate at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/soori-estate-3",
+    "alt": "Inside the Soori Estate at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/four-bedroom-residence-1",
+    "alt": "The Four-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/four-bedroom-residence-2",
+    "alt": "Inside the Four-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/four-bedroom-residence-3",
+    "alt": "Inside the Four-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/four-bedroom-residence-4",
+    "alt": "Inside the Four-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/four-bedroom-residence-5",
+    "alt": "Inside the Four-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/three-bedroom-residence-1",
+    "alt": "The Three-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/three-bedroom-residence-2",
+    "alt": "Inside the Three-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/three-bedroom-residence-3",
+    "alt": "Inside the Three-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/three-bedroom-residence-4",
+    "alt": "Inside the Three-Bedroom Residence at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/ocean-pool-villa-1",
+    "alt": "The Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/ocean-pool-villa-2",
+    "alt": "Inside the Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/ocean-pool-villa-3",
+    "alt": "Inside the Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/ocean-pool-villa-4",
+    "alt": "Inside the Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/mountain-rice-paddies-pool-villa-1",
+    "alt": "The Mountain / Rice Paddies Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/mountain-rice-paddies-pool-villa-2",
+    "alt": "Inside the Mountain / Rice Paddies Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/mountain-rice-paddies-pool-villa-3",
+    "alt": "Inside the Mountain / Rice Paddies Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/deluxe-ocean-pool-villa-1",
+    "alt": "The Deluxe Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/deluxe-ocean-pool-villa-2",
+    "alt": "Inside the Deluxe Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/deluxe-ocean-pool-villa-3",
+    "alt": "Inside the Deluxe Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/deluxe-ocean-pool-villa-4",
+    "alt": "Inside the Deluxe Ocean Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/beach-pool-villa-1",
+    "alt": "The Beach Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/beach-pool-villa-2",
+    "alt": "Inside the Beach Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/beach-pool-villa-3",
+    "alt": "Inside the Beach Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/rooms/beach-pool-villa-4",
+    "alt": "Inside the Beach Pool Villa at Soori \n Bali",
+    "section": "rooms"
+   }
+  ]
  },
  "the-sarojin": {
   "describe": {
@@ -10091,7 +11967,18 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/jao-camp/rooms/safari-suite-1",
+    "alt": "The Safari Suite at Jao Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/jao-camp/rooms/private-villa-1",
+    "alt": "The Private Villa at Jao Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "jacana-camp": {
   "describe": {
@@ -10153,7 +12040,23 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kwetsani-camp/rooms/treehouse-suite-1",
+    "alt": "The Treehouse Suite at Kwetsani Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kwetsani-camp/rooms/treehouse-suite-2",
+    "alt": "Inside the Treehouse Suite at Kwetsani Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kwetsani-camp/rooms/treehouse-suite-3",
+    "alt": "Inside the Treehouse Suite at Kwetsani Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "tubu-tree-camp": {
   "describe": {
@@ -10215,7 +12118,23 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/little-tubu-camp/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Little Tubu Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/little-tubu-camp/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Little Tubu Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/little-tubu-camp/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at Little Tubu Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "pelo-camp": {
   "describe": {
@@ -10248,7 +12167,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/pelo-camp/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Pelo Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/pelo-camp/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Pelo Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/pelo-camp/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at Pelo Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/pelo-camp/rooms/tented-suite-4",
+    "alt": "Inside the Tented Suite at Pelo Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/pelo-camp/rooms/tented-suite-5",
+    "alt": "Inside the Tented Suite at Pelo Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "jao-reserve": {
   "describe": {},
@@ -10317,7 +12262,28 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/chobe-under-canvas-by-and-beyond/rooms/safari-tent-1",
+    "alt": "The Safari Tent at & Beyond Chobe Under Canvas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/chobe-under-canvas-by-and-beyond/rooms/safari-tent-2",
+    "alt": "Inside the Safari Tent at & Beyond Chobe Under Canvas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/chobe-under-canvas-by-and-beyond/rooms/safari-tent-3",
+    "alt": "Inside the Safari Tent at & Beyond Chobe Under Canvas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/chobe-under-canvas-by-and-beyond/rooms/safari-tent-4",
+    "alt": "Inside the Safari Tent at & Beyond Chobe Under Canvas",
+    "section": "rooms"
+   }
+  ]
  },
  "atzaro-okavango-camp": {
   "describe": {
@@ -10387,7 +12353,28 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/baines-lodge/rooms/private-lodge-1",
+    "alt": "The Private Lodge at Baine's Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/baines-lodge/rooms/luxury-suite-1",
+    "alt": "The Luxury Suite at Baine's Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/baines-lodge/rooms/luxury-suite-2",
+    "alt": "Inside the Luxury Suite at Baine's Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/baines-lodge/rooms/luxury-suite-3",
+    "alt": "Inside the Luxury Suite at Baine's Lodge",
+    "section": "rooms"
+   }
+  ]
  },
  "cape-cadogan-boutique-hotel": {
   "describe": {
@@ -10447,6 +12434,111 @@
     "id": "jwco/stays/cape-cadogan-boutique-hotel/expect/card-table-mountain-views",
     "alt": "A sunrise breakfast on Lion's Head above Cape Town",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/luxury-room-1",
+    "alt": "The Luxury Room at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/superior-luxury-room-1",
+    "alt": "The Superior Luxury Room at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/superior-luxury-room-2",
+    "alt": "Inside the Superior Luxury Room at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/superior-luxury-room-3",
+    "alt": "Inside the Superior Luxury Room at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/stable-suite-1",
+    "alt": "The Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/stable-suite-2",
+    "alt": "Inside the Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/stable-suite-3",
+    "alt": "Inside the Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/stable-suite-4",
+    "alt": "Inside the Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/stable-suite-5",
+    "alt": "Inside the Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/classic-room-1",
+    "alt": "The Classic Room at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/cape-cadogan-residence-1",
+    "alt": "The Cape Cadogan Residence at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/cape-cadogan-residence-2",
+    "alt": "Inside the Cape Cadogan Residence at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/cape-cadogan-residence-3",
+    "alt": "Inside the Cape Cadogan Residence at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/cape-cadogan-residence-4",
+    "alt": "Inside the Cape Cadogan Residence at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/cape-cadogan-residence-5",
+    "alt": "Inside the Cape Cadogan Residence at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/cape-cadogan-residence-6",
+    "alt": "Inside the Cape Cadogan Residence at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/2-bedroom-stable-suite-1",
+    "alt": "The 2-Bedroom Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/2-bedroom-stable-suite-2",
+    "alt": "Inside the 2-Bedroom Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/2-bedroom-stable-suite-3",
+    "alt": "Inside the 2-Bedroom Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/2-bedroom-stable-suite-4",
+    "alt": "Inside the 2-Bedroom Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cape-cadogan-boutique-hotel/rooms/2-bedroom-stable-suite-5",
+    "alt": "Inside the 2-Bedroom Stable Suite at Cape Cadogan Boutique Hotel",
+    "section": "rooms"
    }
   ]
  },
@@ -10497,7 +12589,73 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mapogo-villa-1",
+    "alt": "The Mapogo Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mapogo-villa-2",
+    "alt": "Inside the Mapogo Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mapogo-villa-3",
+    "alt": "Inside the Mapogo Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mapogo-villa-4",
+    "alt": "Inside the Mapogo Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mapogo-villa-5",
+    "alt": "Inside the Mapogo Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mvula-villa-1",
+    "alt": "The Mvula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mvula-villa-2",
+    "alt": "Inside the Mvula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mvula-villa-3",
+    "alt": "Inside the Mvula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/mvula-villa-4",
+    "alt": "Inside the Mvula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/karula-villa-1",
+    "alt": "The Karula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/karula-villa-2",
+    "alt": "Inside the Karula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/karula-villa-3",
+    "alt": "Inside the Karula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cheetah-plains/rooms/karula-villa-4",
+    "alt": "Inside the Karula Villa at Cheetah Plains Eco‑Luxury Private Villas",
+    "section": "rooms"
+   }
+  ]
  },
  "coot-club": {
   "describe": {
@@ -10551,7 +12709,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/dukes-camp-okavango/rooms/classic-safari-tent-1",
+    "alt": "The Classic Safari Tent at Duke's Camp Okavango",
+    "section": "rooms"
+   }
+  ]
  },
  "dulini-leadwood-lodge": {
   "describe": {
@@ -10576,7 +12740,13 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/dulini-leadwood-lodge/rooms/luxury-leadwood-suites-1",
+    "alt": "The Luxury Leadwood Suites at Dulini Leadwood Lodge",
+    "section": "rooms"
+   }
+  ]
  },
  "ellerman-house": {
   "describe": {
@@ -10680,7 +12850,48 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/pool-suite-1",
+    "alt": "The Pool Suite at Feline Fields Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/pool-suite-2",
+    "alt": "Inside the Pool Suite at Feline Fields Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/pool-suite-3",
+    "alt": "Inside the Pool Suite at Feline Fields Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/family-villa-1",
+    "alt": "The Family Villa at Feline Fields Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/family-villa-2",
+    "alt": "Inside the Family Villa at Feline Fields Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/family-villa-3",
+    "alt": "Inside the Family Villa at Feline Fields Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/bush-tented-suite-1",
+    "alt": "The Bush Tented Suite at Feline Fields Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-lodge/rooms/bush-tented-suite-2",
+    "alt": "Inside the Bush Tented Suite at Feline Fields Lodge",
+    "section": "rooms"
+   }
+  ]
  },
  "feline-fields-vintage-camp": {
   "describe": {
@@ -10738,6 +12949,31 @@
     "id": "jwco/stays/feline-fields-vintage-camp/expect/card-wellness-tent-wooden-hot-tub-love-puddle",
     "alt": "The wellness tent with its massage table and wooden hot tub",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/rooms/luxury-bell-tent-1",
+    "alt": "The Luxury Bell Tent at Feline\nFields\nVintage\nCamp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/rooms/luxury-bell-tent-2",
+    "alt": "Inside the Luxury Bell Tent at Feline\nFields\nVintage\nCamp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/rooms/luxury-bell-tent-3",
+    "alt": "Inside the Luxury Bell Tent at Feline\nFields\nVintage\nCamp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/rooms/family-tent-1",
+    "alt": "The Family Tent at Feline\nFields\nVintage\nCamp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/feline-fields-vintage-camp/rooms/family-tent-2",
+    "alt": "Inside the Family Tent at Feline\nFields\nVintage\nCamp",
+    "section": "rooms"
    }
   ]
  },
@@ -10788,6 +13024,76 @@
     "id": "jwco/stays/grootbos-private-nature-reserve/expect/card-guided-nature-walks",
     "alt": "A guided walk through the milkwood forest at Grootbos",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/sunbird-villa-1",
+    "alt": "The Sunbird Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/sunbird-villa-2",
+    "alt": "Inside the Sunbird Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/sunbird-villa-3",
+    "alt": "Inside the Sunbird Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/sunbird-villa-4",
+    "alt": "Inside the Sunbird Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/garden-lodge-suite-1",
+    "alt": "The Garden Lodge Suite at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/garden-lodge-suite-2",
+    "alt": "Inside the Garden Lodge Suite at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/garden-lodge-suite-3",
+    "alt": "Inside the Garden Lodge Suite at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/garden-lodge-suite-4",
+    "alt": "Inside the Garden Lodge Suite at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/forest-lodge-suite-1",
+    "alt": "The Forest Lodge Suite at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/forest-lodge-suite-2",
+    "alt": "Inside the Forest Lodge Suite at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/fynbos-villa-1",
+    "alt": "The Fynbos Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/fynbos-villa-2",
+    "alt": "Inside the Fynbos Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/fynbos-villa-3",
+    "alt": "Inside the Fynbos Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/rooms/fynbos-villa-4",
+    "alt": "Inside the Fynbos Villa at Grootbos Private Nature Reserve",
+    "section": "rooms"
    }
   ]
  },
@@ -10906,6 +13212,81 @@
     "id": "jwco/stays/la-cle/expect/card-e-bike-and-cycling-tours",
     "alt": "A guest with a bicycle on the La Clé veranda",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/galerie-villa-1",
+    "alt": "The Galerie Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/galerie-villa-2",
+    "alt": "Inside the Galerie Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/galerie-villa-3",
+    "alt": "Inside the Galerie Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/galerie-villa-4",
+    "alt": "Inside the Galerie Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/galerie-villa-5",
+    "alt": "Inside the Galerie Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/galerie-villa-6",
+    "alt": "Inside the Galerie Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/village-rooms-and-suites-1",
+    "alt": "The Village Rooms and Suites at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/village-rooms-and-suites-2",
+    "alt": "Inside the Village Rooms and Suites at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/village-rooms-and-suites-3",
+    "alt": "Inside the Village Rooms and Suites at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/village-rooms-and-suites-4",
+    "alt": "Inside the Village Rooms and Suites at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/grange-villa-1",
+    "alt": "The Grange Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/grange-villa-2",
+    "alt": "Inside the Grange Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/grange-villa-3",
+    "alt": "Inside the Grange Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/grange-villa-4",
+    "alt": "Inside the Grange Villa at La Cle \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/rooms/grange-villa-5",
+    "alt": "Inside the Grange Villa at La Cle \n South Africa",
+    "section": "rooms"
    }
   ]
  },
@@ -10977,7 +13358,53 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-1",
+    "alt": "The Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-2",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-3",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-4",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-5",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-6",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-7",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-8",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/rooms/luxury-suite-9",
+    "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
+    "section": "rooms"
+   }
+  ]
  },
  "linyanti-expedition-camp": {
   "describe": {
@@ -11092,6 +13519,26 @@
     "id": "jwco/stays/monachira-camp/expect/card-pool-and-fire-pit",
     "alt": "The Monachira fire pit on the sand at dusk",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/rooms/luxury-safari-tent-1",
+    "alt": "The Luxury Safari Tent at Monachira Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/rooms/luxury-safari-tent-2",
+    "alt": "Inside the Luxury Safari Tent at Monachira Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/rooms/luxury-safari-tent-3",
+    "alt": "Inside the Luxury Safari Tent at Monachira Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/rooms/luxury-safari-tent-4",
+    "alt": "Inside the Luxury Safari Tent at Monachira Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -11276,6 +13723,36 @@
     "id": "jwco/stays/samara-karoo-reserve/expect/card-wellness-treatments",
     "alt": "A massage outdoors in the Karoo",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/rooms/manor-house-1",
+    "alt": "The Manor House at Samara Karoo Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/rooms/manor-house-2",
+    "alt": "Inside the Manor House at Samara Karoo Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/rooms/manor-house-3",
+    "alt": "Inside the Manor House at Samara Karoo Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/rooms/karoo-lodge-suite-1",
+    "alt": "The Karoo Lodge Suite at Samara Karoo Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/rooms/karoo-lodge-suite-2",
+    "alt": "Inside the Karoo Lodge Suite at Samara Karoo Reserve",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/rooms/karoo-lodge-suite-3",
+    "alt": "Inside the Karoo Lodge Suite at Samara Karoo Reserve",
+    "section": "rooms"
    }
   ]
  },
@@ -11397,6 +13874,76 @@
     "id": "jwco/stays/singita-boulders/expect/card-bold-stone-and-glass-architecture",
     "alt": "A Singita Boulders suite of stone and thatch among the trees",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/suite-1",
+    "alt": "The Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/suite-2",
+    "alt": "Inside the Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/suite-3",
+    "alt": "Inside the Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/suite-4",
+    "alt": "Inside the Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/suite-5",
+    "alt": "Inside the Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-1",
+    "alt": "The Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-2",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-3",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-4",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-5",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-6",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-7",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-8",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/rooms/family-suite-9",
+    "alt": "Inside the Family Suite at Singita Boulders Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -11465,6 +14012,16 @@
     "id": "jwco/stays/singita-castleton/expect/card-kids-activities",
     "alt": "Children making pizzas with a Singita chef in the farmhouse kitchen",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/rooms/exclusive-use-villa-1",
+    "alt": "The Exclusive Use Villa at Singita Castleton",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/rooms/exclusive-use-villa-2",
+    "alt": "Inside the Exclusive Use Villa at Singita Castleton",
+    "section": "rooms"
    }
   ]
  },
@@ -11522,6 +14079,31 @@
     "id": "jwco/stays/singita-ebony/expect/card-spa-treatments-and-wellness-programs",
     "alt": "A foot treatment on the riverbank",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-ebony/rooms/river-suites-1",
+    "alt": "The River Suites at Singita Ebony Lodge \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-ebony/rooms/river-suites-2",
+    "alt": "Inside the River Suites at Singita Ebony Lodge \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-ebony/rooms/suite-1",
+    "alt": "The Suite at Singita Ebony Lodge \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-ebony/rooms/family-suite-1",
+    "alt": "The Family Suite at Singita Ebony Lodge \n South Africa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-ebony/rooms/bush-suites-1",
+    "alt": "The Bush Suites at Singita Ebony Lodge \n South Africa",
+    "section": "rooms"
    }
   ]
  },
@@ -11651,6 +14233,56 @@
     "id": "jwco/stays/singita-lebombo/expect/card-private-plunge-pools",
     "alt": "A private deck and plunge pool above the Lebombo bush",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/private-pool-suite-1",
+    "alt": "The Private Pool Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/private-pool-suite-2",
+    "alt": "Inside the Private Pool Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/private-pool-suite-3",
+    "alt": "Inside the Private Pool Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/private-pool-suite-4",
+    "alt": "Inside the Private Pool Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/private-pool-suite-5",
+    "alt": "Inside the Private Pool Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/glass-suite-1",
+    "alt": "The Glass Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/glass-suite-2",
+    "alt": "Inside the Glass Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/glass-suite-3",
+    "alt": "Inside the Glass Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/glass-suite-4",
+    "alt": "Inside the Glass Suite at Singita Lebombo Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/rooms/glass-suite-5",
+    "alt": "Inside the Glass Suite at Singita Lebombo Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -11711,6 +14343,41 @@
     "id": "jwco/stays/singita-lebombo-villa/expect/card-contemporary-glass-and-wood-design",
     "alt": "The glass and timber suites of Singita Lebombo in the tree canopy",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-1",
+    "alt": "The Exclusive Use Villa at Singita Lebombo Villa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-2",
+    "alt": "Inside the Exclusive Use Villa at Singita Lebombo Villa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-3",
+    "alt": "Inside the Exclusive Use Villa at Singita Lebombo Villa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-4",
+    "alt": "Inside the Exclusive Use Villa at Singita Lebombo Villa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-5",
+    "alt": "Inside the Exclusive Use Villa at Singita Lebombo Villa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-6",
+    "alt": "Inside the Exclusive Use Villa at Singita Lebombo Villa",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-7",
+    "alt": "Inside the Exclusive Use Villa at Singita Lebombo Villa",
+    "section": "rooms"
    }
   ]
  },
@@ -11797,6 +14464,41 @@
     "id": "jwco/stays/singita-sweni/expect/card-gourmet-dining-and-private-wine-studio",
     "alt": "A plated lunch and white wine at Singita Sweni",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/rooms/riverside-suite-1",
+    "alt": "The Riverside Suite at Singita Sweni Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/rooms/riverside-suite-2",
+    "alt": "Inside the Riverside Suite at Singita Sweni Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/rooms/riverside-suite-3",
+    "alt": "Inside the Riverside Suite at Singita Sweni Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/rooms/riverside-suite-4",
+    "alt": "Inside the Riverside Suite at Singita Sweni Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/rooms/riverside-suite-5",
+    "alt": "Inside the Riverside Suite at Singita Sweni Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/rooms/riverside-suite-6",
+    "alt": "Inside the Riverside Suite at Singita Sweni Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/rooms/riverside-suite-7",
+    "alt": "Inside the Riverside Suite at Singita Sweni Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -11935,6 +14637,26 @@
     "id": "jwco/stays/tanda-tula/expect/card-guided-walks-and-conservation-safaris",
     "alt": "Guides showing guests tracks on a conservation walk",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/rooms/luxury-safari-tent-1",
+    "alt": "The Luxury Safari Tent at Tanda Tula",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/rooms/luxury-safari-tent-2",
+    "alt": "Inside the Luxury Safari Tent at Tanda Tula",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/rooms/luxury-safari-tent-3",
+    "alt": "Inside the Luxury Safari Tent at Tanda Tula",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/rooms/luxury-safari-tent-4",
+    "alt": "Inside the Luxury Safari Tent at Tanda Tula",
+    "section": "rooms"
    }
   ]
  },
@@ -12061,7 +14783,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/linyanti-wilderness-camp/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Linyanti \n Wilderness Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/linyanti-wilderness-camp/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Linyanti \n Wilderness Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/linyanti-wilderness-camp/rooms/family-tented-suite-1",
+    "alt": "The Family Tented Suite at Linyanti \n Wilderness Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-little-duma-tau": {
   "describe": {
@@ -12121,6 +14859,21 @@
     "id": "jwco/stays/wilderness-little-duma-tau/expect/card-guided-walks-and-night-drives-in-the-pri",
     "alt": "Two guides and a guest walking the Linyanti grass at sunset",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/rooms/lagoon-facing-tented-suite-1",
+    "alt": "The Lagoon-Facing Tented Suite at Wilderness \n Little Duma Tau",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/rooms/lagoon-facing-tented-suite-2",
+    "alt": "Inside the Lagoon-Facing Tented Suite at Wilderness \n Little Duma Tau",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-duma-tau/rooms/lagoon-facing-tented-suite-3",
+    "alt": "Inside the Lagoon-Facing Tented Suite at Wilderness \n Little Duma Tau",
+    "section": "rooms"
    }
   ]
  },
@@ -12151,7 +14904,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-little-mombo/rooms/luxury-tented-suite-1",
+    "alt": "The Luxury Tented Suite at Wilderness \n Little Mombo Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-mombo/rooms/luxury-tented-suite-2",
+    "alt": "Inside the Luxury Tented Suite at Wilderness \n Little Mombo Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-mombo/rooms/luxury-tented-suite-3",
+    "alt": "Inside the Luxury Tented Suite at Wilderness \n Little Mombo Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-mokete": {
   "describe": {
@@ -12220,6 +14989,41 @@
     "id": "jwco/stays/wilderness-mokete/expect/card-small-and-exclusive-with-personal-servic",
     "alt": "Coffee round the fire with a Wilderness guide at Mokete",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Wilderness \n Mokete",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Wilderness \n Mokete",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at Wilderness \n Mokete",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/rooms/family-tented-suite-1",
+    "alt": "The Family Tented Suite at Wilderness \n Mokete",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/rooms/family-tented-suite-2",
+    "alt": "Inside the Family Tented Suite at Wilderness \n Mokete",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/rooms/family-tented-suite-3",
+    "alt": "Inside the Family Tented Suite at Wilderness \n Mokete",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/rooms/family-tented-suite-4",
+    "alt": "Inside the Family Tented Suite at Wilderness \n Mokete",
+    "section": "rooms"
    }
   ]
  },
@@ -12376,6 +15180,16 @@
     "id": "jwco/stays/wilderness-savuti/expect/card-sundowners-by-the-channel",
     "alt": "Sundowners set on the deck above the Savuti Channel",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Wilderness \n Savuti",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-savuti/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Wilderness \n Savuti",
+    "section": "rooms"
    }
   ]
  },
@@ -12436,6 +15250,46 @@
     "id": "jwco/stays/wilderness-vumbura-plains/expect/card-award-winning-guiding",
     "alt": "A Wilderness game vehicle crossing water in the Okavango",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/luxury-suite-1",
+    "alt": "The Luxury Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/luxury-suite-2",
+    "alt": "Inside the Luxury Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/luxury-suite-3",
+    "alt": "Inside the Luxury Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/luxury-suite-4",
+    "alt": "Inside the Luxury Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/family-suite-1",
+    "alt": "The Family Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/family-suite-2",
+    "alt": "Inside the Family Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/family-suite-3",
+    "alt": "Inside the Family Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/rooms/family-suite-4",
+    "alt": "Inside the Family Suite at Wilderness \n Vumbura Plains",
+    "section": "rooms"
    }
   ]
  },
@@ -12835,7 +15689,38 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/bateleur-camp-by-and-beyond/rooms/luxury-tent-1",
+    "alt": "The Luxury Tent at Bateleur Camp \n By & Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bateleur-camp-by-and-beyond/rooms/luxury-tent-2",
+    "alt": "Inside the Luxury Tent at Bateleur Camp \n By & Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bateleur-camp-by-and-beyond/rooms/luxury-tent-3",
+    "alt": "Inside the Luxury Tent at Bateleur Camp \n By & Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bateleur-camp-by-and-beyond/rooms/luxury-family-tent-1",
+    "alt": "The Luxury Family Tent at Bateleur Camp \n By & Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bateleur-camp-by-and-beyond/rooms/luxury-family-tent-2",
+    "alt": "Inside the Luxury Family Tent at Bateleur Camp \n By & Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bateleur-camp-by-and-beyond/rooms/luxury-family-tent-3",
+    "alt": "Inside the Luxury Family Tent at Bateleur Camp \n By & Beyond",
+    "section": "rooms"
+   }
+  ]
  },
  "borana": {
   "describe": {
@@ -12877,6 +15762,16 @@
     "id": "jwco/stays/borana/expect/card-infinity-pool",
     "alt": "The Borana Lodge pool above the Laikipia hills",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/borana/rooms/family-cottage-1",
+    "alt": "The Family Cottage at Borana Lodge \n Laikipia Kenya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/borana/rooms/cottage-suite-1",
+    "alt": "The Cottage Suite at Borana Lodge \n Laikipia Kenya",
+    "section": "rooms"
    }
   ]
  },
@@ -12911,7 +15806,13 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/chumbe-island-zanzibar/rooms/eco-bungalow-1",
+    "alt": "The Eco-Bungalow at Chumbe Island, Zanzibar",
+    "section": "rooms"
+   }
+  ]
  },
  "cottars-1920-camp": {
   "describe": {
@@ -12960,7 +15861,88 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/bush-villa-1",
+    "alt": "The Bush Villa at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/bush-villa-2",
+    "alt": "Inside the Bush Villa at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/bush-villa-3",
+    "alt": "Inside the Bush Villa at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/bush-villa-4",
+    "alt": "Inside the Bush Villa at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/bush-villa-5",
+    "alt": "Inside the Bush Villa at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/bush-villa-6",
+    "alt": "Inside the Bush Villa at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/bush-villa-7",
+    "alt": "Inside the Bush Villa at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/family-suite-1",
+    "alt": "The Family Suite at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/family-suite-2",
+    "alt": "Inside the Family Suite at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/family-suite-3",
+    "alt": "Inside the Family Suite at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/family-suite-4",
+    "alt": "Inside the Family Suite at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/double-canvas-tent-1",
+    "alt": "The Double Canvas Tent at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/double-canvas-tent-2",
+    "alt": "Inside the Double Canvas Tent at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/deluxe-honeymoon-suites-1",
+    "alt": "The Deluxe Honeymoon Suites at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/deluxe-honeymoon-suites-2",
+    "alt": "Inside the Deluxe Honeymoon Suites at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cottars-1920-camp/rooms/deluxe-honeymoon-suites-3",
+    "alt": "Inside the Deluxe Honeymoon Suites at Cottar’s 1920’s \n Safari Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "asilia-dunia-camp": {
   "describe": {
@@ -13014,6 +15996,11 @@
     "id": "jwco/stays/asilia-dunia-camp/expect/card-all-female-team",
     "alt": "The all-female team of Dunia Camp in front of the tents",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-dunia-camp/rooms/classic-safari-tent-1",
+    "alt": "The Classic Safari Tent at Dunia Camp by Asilia",
+    "section": "rooms"
    }
   ]
  },
@@ -13194,7 +16181,53 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-1",
+    "alt": "The A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-2",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-3",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-4",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-5",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-6",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-7",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-8",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/greystoke-mahale-by-nomad/rooms/a-frame-bandas-9",
+    "alt": "Inside the A Frame Bandas at Greystoke Mahale",
+    "section": "rooms"
+   }
+  ]
  },
  "hemingways-nairobi": {
   "describe": {
@@ -13281,7 +16314,18 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/house-in-the-wild-masai-mara/rooms/river-cottage-1",
+    "alt": "The River Cottage at House in the Wild \n Masai Mara Kenya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/house-in-the-wild-masai-mara/rooms/river-cottage-2",
+    "alt": "Inside the River Cottage at House in the Wild \n Masai Mara Kenya",
+    "section": "rooms"
+   }
+  ]
  },
  "kicheche-mara-north": {
   "describe": {
@@ -13346,6 +16390,31 @@
     "id": "jwco/stays/kokoko-camp-by-asilia/expect/card-private-bush-setting",
     "alt": "A Kokoko tent in the Ruaha bush at sunrise",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/rooms/classic-safari-tent-1",
+    "alt": "The Classic Safari Tent at Kokoko Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/rooms/classic-safari-tent-2",
+    "alt": "Inside the Classic Safari Tent at Kokoko Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/rooms/classic-safari-tent-3",
+    "alt": "Inside the Classic Safari Tent at Kokoko Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/rooms/classic-safari-tent-4",
+    "alt": "Inside the Classic Safari Tent at Kokoko Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kokoko-camp-by-asilia/rooms/classic-safari-tent-5",
+    "alt": "Inside the Classic Safari Tent at Kokoko Camp by Asilia",
+    "section": "rooms"
    }
   ]
  },
@@ -13499,6 +16568,86 @@
     "id": "jwco/stays/lewa-wilderness-lodge/expect/card-swimming-hiking-and-tennis",
     "alt": "The Lewa tennis court and pool among the trees, from the air",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-garden-cottage-1",
+    "alt": "The Two-Bedroom Garden Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-garden-cottage-2",
+    "alt": "Inside the Two-Bedroom Garden Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-garden-cottage-3",
+    "alt": "Inside the Two-Bedroom Garden Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-garden-cottage-4",
+    "alt": "Inside the Two-Bedroom Garden Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-hillside-cottage-1",
+    "alt": "The One-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-hillside-cottage-2",
+    "alt": "Inside the One-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-hillside-cottage-3",
+    "alt": "Inside the One-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-hillside-cottage-4",
+    "alt": "Inside the One-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-hillside-cottage-5",
+    "alt": "Inside the One-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-garden-cottage-1",
+    "alt": "The One-bedroom Garden Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-garden-cottage-2",
+    "alt": "Inside the One-bedroom Garden Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/one-bedroom-garden-cottage-3",
+    "alt": "Inside the One-bedroom Garden Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-hillside-cottage-1",
+    "alt": "The Two-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-hillside-cottage-2",
+    "alt": "Inside the Two-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-hillside-cottage-3",
+    "alt": "Inside the Two-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-hillside-cottage-4",
+    "alt": "Inside the Two-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -13809,6 +16958,31 @@
     "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-sleek-modern-suites",
     "alt": "A Namiri Plains suite open to the plains",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/rooms/contemporary-suite-1",
+    "alt": "The Contemporary Suite at Namiri Plains Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/rooms/contemporary-suite-2",
+    "alt": "Inside the Contemporary Suite at Namiri Plains Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/rooms/contemporary-suite-3",
+    "alt": "Inside the Contemporary Suite at Namiri Plains Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/rooms/contemporary-suite-4",
+    "alt": "Inside the Contemporary Suite at Namiri Plains Camp by Asilia",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/rooms/contemporary-suite-5",
+    "alt": "Inside the Contemporary Suite at Namiri Plains Camp by Asilia",
+    "section": "rooms"
    }
   ]
  },
@@ -14143,6 +17317,36 @@
     "id": "jwco/stays/saruni-wild-lodge/expect/card-ultra-intimate-camp-with-only-three-tents",
     "alt": "A Saruni Wild tent under the moon",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/rooms/family-tented-suite-1",
+    "alt": "The Family Tented Suite at Saruni Wild Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/rooms/family-tented-suite-2",
+    "alt": "Inside the Family Tented Suite at Saruni Wild Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/rooms/family-tented-suite-3",
+    "alt": "Inside the Family Tented Suite at Saruni Wild Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/rooms/double-tented-suite-1",
+    "alt": "The Double Tented Suite at Saruni Wild Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/rooms/double-tented-suite-2",
+    "alt": "Inside the Double Tented Suite at Saruni Wild Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/rooms/double-tented-suite-3",
+    "alt": "Inside the Double Tented Suite at Saruni Wild Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -14197,6 +17401,16 @@
     "id": "jwco/stays/sasaab/expect/card-swimming-pool",
     "alt": "A Sasaab room with its own pool",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/sasaab/rooms/riverside-suite-1",
+    "alt": "The Riverside Suite at Sasaab Lodge \n Northern Kenya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sasaab/rooms/family-suite-1",
+    "alt": "The Family Suite at Sasaab Lodge \n Northern Kenya",
+    "section": "rooms"
    }
   ]
  },
@@ -14227,7 +17441,28 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/segera-retreat/rooms/segera-house-1",
+    "alt": "The Segera House at Segera Retreat",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/segera-retreat/rooms/garden-villa-1",
+    "alt": "The Garden Villa at Segera Retreat",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/segera-retreat/rooms/garden-villa-2",
+    "alt": "Inside the Garden Villa at Segera Retreat",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/segera-retreat/rooms/garden-villa-3",
+    "alt": "Inside the Garden Villa at Segera Retreat",
+    "section": "rooms"
+   }
+  ]
  },
  "singita-explore": {
   "describe": {
@@ -14356,6 +17591,41 @@
     "id": "jwco/stays/singita-faru-faru-lodge/expect/card-community-visits",
     "alt": "Dancers in beadwork and feathers on a community visit",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/rooms/suite-1",
+    "alt": "The Suite at Singita Faru Faru Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/rooms/suite-2",
+    "alt": "Inside the Suite at Singita Faru Faru Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/rooms/suite-3",
+    "alt": "Inside the Suite at Singita Faru Faru Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/rooms/family-suite-1",
+    "alt": "The Family Suite at Singita Faru Faru Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/rooms/family-suite-2",
+    "alt": "Inside the Family Suite at Singita Faru Faru Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/rooms/family-suite-3",
+    "alt": "Inside the Family Suite at Singita Faru Faru Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/rooms/family-suite-4",
+    "alt": "Inside the Family Suite at Singita Faru Faru Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -14431,6 +17701,51 @@
     "id": "jwco/stays/singita-kilima/expect/card-contemporary-architecture-and-d-cor",
     "alt": "The stone and wood lounge at Singita Kilima",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/suite-1",
+    "alt": "The Suite at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/suite-2",
+    "alt": "Inside the Suite at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/suite-3",
+    "alt": "Inside the Suite at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/suite-4",
+    "alt": "Inside the Suite at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/exclusive-use-villa-1",
+    "alt": "The Exclusive Use Villa at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/exclusive-use-villa-2",
+    "alt": "Inside the Exclusive Use Villa at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/exclusive-use-villa-3",
+    "alt": "Inside the Exclusive Use Villa at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/exclusive-use-villa-4",
+    "alt": "Inside the Exclusive Use Villa at Singita Kilima",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/rooms/exclusive-use-villa-5",
+    "alt": "Inside the Exclusive Use Villa at Singita Kilima",
+    "section": "rooms"
    }
   ]
  },
@@ -14501,6 +17816,51 @@
     "id": "jwco/stays/singita-mara-river/expect/card-riverfront-tents-with-private-decks",
     "alt": "A tent deck with a plunge pool over the Mara River",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/riverfront-tent-1",
+    "alt": "The Riverfront Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/riverfront-tent-2",
+    "alt": "Inside the Riverfront Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/riverfront-tent-3",
+    "alt": "Inside the Riverfront Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/riverfront-tent-4",
+    "alt": "Inside the Riverfront Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/family-tent-1",
+    "alt": "The Family Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/family-tent-2",
+    "alt": "Inside the Family Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/family-tent-3",
+    "alt": "Inside the Family Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/family-tent-4",
+    "alt": "Inside the Family Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/rooms/family-tent-5",
+    "alt": "Inside the Family Tent at Singita Mara River Tented Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -14568,6 +17928,41 @@
     "id": "jwco/stays/singita-milele/expect/card-poolside-relaxation",
     "alt": "The plunge pool and sun loungers on the Milele terrace above the plains",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-1",
+    "alt": "The Exclusive Use Villa at Singita Milele",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-2",
+    "alt": "Inside the Exclusive Use Villa at Singita Milele",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-3",
+    "alt": "Inside the Exclusive Use Villa at Singita Milele",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-4",
+    "alt": "Inside the Exclusive Use Villa at Singita Milele",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-5",
+    "alt": "Inside the Exclusive Use Villa at Singita Milele",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-6",
+    "alt": "Inside the Exclusive Use Villa at Singita Milele",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-7",
+    "alt": "Inside the Exclusive Use Villa at Singita Milele",
+    "section": "rooms"
    }
   ]
  },
@@ -14627,6 +18022,36 @@
     "id": "jwco/stays/singita-sabora/expect/card-hot-air-balloon-safaris",
     "alt": "A hot air balloon over the Serengeti woodland",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/rooms/luxury-tent-1",
+    "alt": "The Luxury Tent at Singita Sabora Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/rooms/luxury-tent-2",
+    "alt": "Inside the Luxury Tent at Singita Sabora Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/rooms/luxury-tent-3",
+    "alt": "Inside the Luxury Tent at Singita Sabora Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/rooms/luxury-tent-4",
+    "alt": "Inside the Luxury Tent at Singita Sabora Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/rooms/luxury-tent-5",
+    "alt": "Inside the Luxury Tent at Singita Sabora Tented Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sabora/rooms/luxury-tent-6",
+    "alt": "Inside the Luxury Tent at Singita Sabora Tented Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -14699,6 +18124,51 @@
     "id": "jwco/stays/singita-sasakwa/expect/card-hot-air-balloon-safaris",
     "alt": "A hot air balloon over a wooded Grumeti hill",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/hillside-suite-1",
+    "alt": "The Hillside Suite at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/hillside-suite-2",
+    "alt": "Inside the Hillside Suite at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/hillside-suite-3",
+    "alt": "Inside the Hillside Suite at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/family-cottage-1",
+    "alt": "The Family Cottage at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/family-cottage-2",
+    "alt": "Inside the Family Cottage at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/family-cottage-3",
+    "alt": "Inside the Family Cottage at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/cottage-1",
+    "alt": "The Cottage at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/cottage-2",
+    "alt": "Inside the Cottage at Singita Sasakwa Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sasakwa/rooms/cottage-3",
+    "alt": "Inside the Cottage at Singita Sasakwa Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -14813,7 +18283,88 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/sirikoi-house-1",
+    "alt": "The Sirikoi House at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/sirikoi-house-2",
+    "alt": "Inside the Sirikoi House at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/sirikoi-house-3",
+    "alt": "Inside the Sirikoi House at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/sirikoi-house-4",
+    "alt": "Inside the Sirikoi House at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/sirikoi-house-5",
+    "alt": "Inside the Sirikoi House at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/sirikoi-house-6",
+    "alt": "Inside the Sirikoi House at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/luxury-tent-1",
+    "alt": "The Luxury Tent at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/luxury-tent-2",
+    "alt": "Inside the Luxury Tent at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/luxury-tent-3",
+    "alt": "Inside the Luxury Tent at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/luxury-tent-4",
+    "alt": "Inside the Luxury Tent at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/luxury-tent-5",
+    "alt": "Inside the Luxury Tent at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/luxury-tent-6",
+    "alt": "Inside the Luxury Tent at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/luxury-tent-7",
+    "alt": "Inside the Luxury Tent at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/cottage-1",
+    "alt": "The Cottage at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/cottage-2",
+    "alt": "Inside the Cottage at Sirikoi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sirikoi-lodge/rooms/cottage-3",
+    "alt": "Inside the Cottage at Sirikoi Lodge",
+    "section": "rooms"
+   }
+  ]
  },
  "suyian-lodge-by-and-beyond": {
   "describe": {
@@ -14858,7 +18409,33 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/suyian-lodge-by-and-beyond/rooms/wilderness-cottage-1",
+    "alt": "The Wilderness Cottage at Suyian Lodge by &Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/suyian-lodge-by-and-beyond/rooms/wilderness-cottage-2",
+    "alt": "Inside the Wilderness Cottage at Suyian Lodge by &Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/suyian-lodge-by-and-beyond/rooms/wilderness-cottage-3",
+    "alt": "Inside the Wilderness Cottage at Suyian Lodge by &Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/suyian-lodge-by-and-beyond/rooms/wilderness-cottage-4",
+    "alt": "Inside the Wilderness Cottage at Suyian Lodge by &Beyond",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/suyian-lodge-by-and-beyond/rooms/wilderness-cottage-5",
+    "alt": "Inside the Wilderness Cottage at Suyian Lodge by &Beyond",
+    "section": "rooms"
+   }
+  ]
  },
  "swale-camp": {
   "describe": {
@@ -15058,6 +18635,36 @@
     "id": "jwco/stays/wilderness-usawa/expect/card-moves-with-the-great-migration-for-best-wildlife",
     "alt": "Wildebeest of the Great Migration, close together",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-usawa/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Wilderness \n Usawa Mobile Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-usawa/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Wilderness \n Usawa Mobile Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-usawa/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at Wilderness \n Usawa Mobile Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-usawa/rooms/tented-suite-4",
+    "alt": "Inside the Tented Suite at Wilderness \n Usawa Mobile Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-usawa/rooms/family-tented-suite-1",
+    "alt": "The Family Tented Suite at Wilderness \n Usawa Mobile Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-usawa/rooms/family-tented-suite-2",
+    "alt": "Inside the Family Tented Suite at Wilderness \n Usawa Mobile Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -15096,7 +18703,53 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/star-dune-suite-1",
+    "alt": "The Star Dune Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/star-dune-suite-2",
+    "alt": "Inside the Star Dune Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/star-dune-suite-3",
+    "alt": "Inside the Star Dune Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/star-dune-suite-4",
+    "alt": "Inside the Star Dune Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/star-dune-suite-5",
+    "alt": "Inside the Star Dune Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/suite-1",
+    "alt": "The Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/suite-2",
+    "alt": "Inside the Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/suite-3",
+    "alt": "Inside the Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/beyond-sussuvlei-desert-lodge/rooms/suite-4",
+    "alt": "Inside the Suite at &Beyond Sossusvlei Desert Lodge",
+    "section": "rooms"
+   }
+  ]
  },
  "benguerra-island-by-and-beyond": {
   "describe": {
@@ -15766,6 +19419,61 @@
     "id": "jwco/stays/royal-zambezi-lodge/expect/card-dedicated-safari-guides",
     "alt": "A Royal Zambezi guide leading a walk by the river",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/presidential-suite-1",
+    "alt": "The Presidential Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/presidential-suite-2",
+    "alt": "Inside the Presidential Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/presidential-suite-3",
+    "alt": "Inside the Presidential Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/presidential-suite-4",
+    "alt": "Inside the Presidential Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/presidential-suite-5",
+    "alt": "Inside the Presidential Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/family-suite-1",
+    "alt": "The Family Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/family-suite-2",
+    "alt": "Inside the Family Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/family-suite-3",
+    "alt": "Inside the Family Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/deluxe-suite-1",
+    "alt": "The Deluxe Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/deluxe-suite-2",
+    "alt": "Inside the Deluxe Suite at Royal Zambezi Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/rooms/deluxe-suite-3",
+    "alt": "Inside the Deluxe Suite at Royal Zambezi Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -15804,7 +19512,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/singita-katanza-house/rooms/exclusive-use-villa-1",
+    "alt": "The Exclusive Use Villa at Singita Kataza House",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-katanza-house/rooms/exclusive-use-villa-2",
+    "alt": "Inside the Exclusive Use Villa at Singita Kataza House",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-katanza-house/rooms/exclusive-use-villa-3",
+    "alt": "Inside the Exclusive Use Villa at Singita Kataza House",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-katanza-house/rooms/exclusive-use-villa-4",
+    "alt": "Inside the Exclusive Use Villa at Singita Kataza House",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-katanza-house/rooms/exclusive-use-villa-5",
+    "alt": "Inside the Exclusive Use Villa at Singita Kataza House",
+    "section": "rooms"
+   }
+  ]
  },
  "singita-malilangwe-house": {
   "describe": {
@@ -15923,6 +19657,31 @@
     "id": "jwco/stays/singita-pamushana/expect/card-birding",
     "alt": "A woodland kingfisher in the fig trees at Malilangwe",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/rooms/suite-1",
+    "alt": "The Suite at Singita Pamushana Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/rooms/suite-2",
+    "alt": "Inside the Suite at Singita Pamushana Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/rooms/exclusive-use-villa-1",
+    "alt": "The Exclusive Use Villa at Singita Pamushana Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/rooms/exclusive-use-villa-2",
+    "alt": "Inside the Exclusive Use Villa at Singita Pamushana Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-pamushana/rooms/exclusive-use-villa-3",
+    "alt": "Inside the Exclusive Use Villa at Singita Pamushana Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -16072,7 +19831,23 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/the-hide-safari-camp/rooms/tom-s-little-hide-1",
+    "alt": "The Tom’s Little Hide at The Hide Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/the-hide-safari-camp/rooms/private-hide-suite-1",
+    "alt": "The Private Hide Suite at The Hide Safari Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/the-hide-safari-camp/rooms/private-hide-suite-2",
+    "alt": "Inside the Private Hide Suite at The Hide Safari Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "time-tide-chinzombo-2": {
   "describe": {
@@ -16126,6 +19901,51 @@
     "id": "jwco/stays/time-tide-chinzombo-2/expect/card-sundowners",
     "alt": "Two guests on the Chinzombo deck above the Luangwa",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-1",
+    "alt": "The Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-2",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-3",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-4",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-5",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-6",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-7",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-8",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-chinzombo-2/rooms/luxury-villa-9",
+    "alt": "Inside the Luxury Villa at Time + Tide Chinzombo",
+    "section": "rooms"
    }
   ]
  },
@@ -16181,6 +20001,36 @@
     "id": "jwco/stays/time-tide-mchenja/expect/card-morning-and-afternoon-game-drives",
     "alt": "Guests walking out to the game vehicle by the Luangwa River",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/rooms/river-suite-1",
+    "alt": "The River Suite at Time + Tide Mchenja",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/rooms/river-suite-2",
+    "alt": "Inside the River Suite at Time + Tide Mchenja",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/rooms/river-suite-3",
+    "alt": "Inside the River Suite at Time + Tide Mchenja",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/rooms/river-suite-4",
+    "alt": "Inside the River Suite at Time + Tide Mchenja",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/rooms/river-suite-5",
+    "alt": "Inside the River Suite at Time + Tide Mchenja",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/rooms/river-suite-6",
+    "alt": "Inside the River Suite at Time + Tide Mchenja",
+    "section": "rooms"
    }
   ]
  },
@@ -16326,6 +20176,21 @@
     "id": "jwco/stays/wilderness-bisate-lodge/expect/card-guided-nursery-visit-and-tree-planting",
     "alt": "A guide carrying seedlings on a forest path at Bisate",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/rooms/forest-villa-1",
+    "alt": "The Forest Villa at Wilderness Bisate Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/rooms/forest-villa-2",
+    "alt": "Inside the Forest Villa at Wilderness Bisate Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-lodge/rooms/forest-villa-3",
+    "alt": "Inside the Forest Villa at Wilderness Bisate Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -16412,6 +20277,26 @@
     "id": "jwco/stays/wilderness-busanga/expect/card-morning-and-afternoon-game-drives",
     "alt": "Lions on the Busanga Plains seen from the game vehicle",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-busanga/rooms/safari-tent-1",
+    "alt": "The Safari Tent at Wilderness Busanga Bush Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-busanga/rooms/safari-tent-2",
+    "alt": "Inside the Safari Tent at Wilderness Busanga Bush Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-busanga/rooms/safari-tent-3",
+    "alt": "Inside the Safari Tent at Wilderness Busanga Bush Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-busanga/rooms/safari-tent-4",
+    "alt": "Inside the Safari Tent at Wilderness Busanga Bush Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -16456,6 +20341,36 @@
     "id": "jwco/stays/wilderness-desert-rhino-camp/expect/card-nature-trails-for-smaller-fauna-and-flor",
     "alt": "Guests and a guide watching quietly from the rocky hills of Damaraland",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Wilderness Desert Rhino Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Wilderness Desert Rhino Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at Wilderness Desert Rhino Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/rooms/tented-suite-4",
+    "alt": "Inside the Tented Suite at Wilderness Desert Rhino Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/rooms/tented-suite-5",
+    "alt": "Inside the Tented Suite at Wilderness Desert Rhino Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-desert-rhino-camp/rooms/tented-suite-6",
+    "alt": "Inside the Tented Suite at Wilderness Desert Rhino Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -16498,7 +20413,23 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-damaraland/rooms/desert-room-1",
+    "alt": "The Desert Room at Wilderness Doro Nawas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-damaraland/rooms/desert-room-2",
+    "alt": "Inside the Desert Room at Wilderness Doro Nawas",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-damaraland/rooms/desert-room-3",
+    "alt": "Inside the Desert Room at Wilderness Doro Nawas",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-hoanib-skeleton-camp": {
   "describe": {
@@ -16527,7 +20458,43 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-hoanib-skeleton-camp/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Wilderness Hoanib Skeleton Coast Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-hoanib-skeleton-camp/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Wilderness Hoanib Skeleton Coast Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-hoanib-skeleton-camp/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at Wilderness Hoanib Skeleton Coast Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-hoanib-skeleton-camp/rooms/tented-suite-4",
+    "alt": "Inside the Tented Suite at Wilderness Hoanib Skeleton Coast Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-hoanib-skeleton-camp/rooms/tented-suite-5",
+    "alt": "Inside the Tented Suite at Wilderness Hoanib Skeleton Coast Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-hoanib-skeleton-camp/rooms/tented-suite-6",
+    "alt": "Inside the Tented Suite at Wilderness Hoanib Skeleton Coast Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-hoanib-skeleton-camp/rooms/family-tented-suite-1",
+    "alt": "The Family Tented Suite at Wilderness Hoanib Skeleton Coast Camp",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-kulala-desert-camp": {
   "describe": {
@@ -16564,7 +20531,43 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-kulala-desert-camp/rooms/kulala-chalet-1",
+    "alt": "The Kulala Chalet at Wilderness Kulala Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-kulala-desert-camp/rooms/kulala-chalet-2",
+    "alt": "Inside the Kulala Chalet at Wilderness Kulala Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-kulala-desert-camp/rooms/kulala-chalet-3",
+    "alt": "Inside the Kulala Chalet at Wilderness Kulala Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-kulala-desert-camp/rooms/kulala-chalet-4",
+    "alt": "Inside the Kulala Chalet at Wilderness Kulala Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-kulala-desert-camp/rooms/family-kulala-chalet-1",
+    "alt": "The Family Kulala Chalet at Wilderness Kulala Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-kulala-desert-camp/rooms/family-kulala-chalet-2",
+    "alt": "Inside the Family Kulala Chalet at Wilderness Kulala Desert Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-kulala-desert-camp/rooms/family-kulala-chalet-3",
+    "alt": "Inside the Family Kulala Chalet at Wilderness Kulala Desert Lodge",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-little-kulala": {
   "describe": {
@@ -16593,7 +20596,38 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-little-kulala/rooms/suite-1",
+    "alt": "The Suite at Wilderness Little Kulala",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-kulala/rooms/suite-2",
+    "alt": "Inside the Suite at Wilderness Little Kulala",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-kulala/rooms/suite-3",
+    "alt": "Inside the Suite at Wilderness Little Kulala",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-kulala/rooms/suite-4",
+    "alt": "Inside the Suite at Wilderness Little Kulala",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-kulala/rooms/family-suite-1",
+    "alt": "The Family Suite at Wilderness Little Kulala",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-little-kulala/rooms/family-suite-2",
+    "alt": "Inside the Family Suite at Wilderness Little Kulala",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-magashi-peninsula": {
   "describe": {
@@ -16618,7 +20652,33 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/rooms/private-villa-1",
+    "alt": "The Private Villa at Wilderness Magashi Peninsula",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/rooms/private-villa-2",
+    "alt": "Inside the Private Villa at Wilderness Magashi Peninsula",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/rooms/twin-suites-1",
+    "alt": "The Twin Suites at Wilderness Magashi Peninsula",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/rooms/twin-suites-2",
+    "alt": "Inside the Twin Suites at Wilderness Magashi Peninsula",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/rooms/twin-suites-3",
+    "alt": "Inside the Twin Suites at Wilderness Magashi Peninsula",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-ruckomechi": {
   "describe": {
@@ -16721,6 +20781,51 @@
     "id": "jwco/stays/wilderness-sabyinyo/expect/card-massage-and-wellness",
     "alt": "A massage by the garden windows at Sabyinyo",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/luxury-suite-1",
+    "alt": "The Luxury Suite at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/luxury-suite-2",
+    "alt": "Inside the Luxury Suite at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/luxury-suite-3",
+    "alt": "Inside the Luxury Suite at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/stone-cottages-1",
+    "alt": "The Stone Cottages at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/stone-cottages-2",
+    "alt": "Inside the Stone Cottages at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/stone-cottages-3",
+    "alt": "Inside the Stone Cottages at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/family-cottage-1",
+    "alt": "The Family Cottage at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/family-cottage-2",
+    "alt": "Inside the Family Cottage at Wilderness Sabyinyo",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/rooms/family-cottage-3",
+    "alt": "Inside the Family Cottage at Wilderness Sabyinyo",
+    "section": "rooms"
    }
   ]
  },
@@ -16755,7 +20860,38 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/wilderness-serra-cafema/rooms/riverfront-villa-1",
+    "alt": "The Riverfront Villa at Wilderness Serra Cafema",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-serra-cafema/rooms/riverfront-villa-2",
+    "alt": "Inside the Riverfront Villa at Wilderness Serra Cafema",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-serra-cafema/rooms/family-riverfront-villa-1",
+    "alt": "The Family Riverfront Villa at Wilderness Serra Cafema",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-serra-cafema/rooms/family-riverfront-villa-2",
+    "alt": "Inside the Family Riverfront Villa at Wilderness Serra Cafema",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-serra-cafema/rooms/family-riverfront-villa-3",
+    "alt": "Inside the Family Riverfront Villa at Wilderness Serra Cafema",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-serra-cafema/rooms/family-riverfront-villa-4",
+    "alt": "Inside the Family Riverfront Villa at Wilderness Serra Cafema",
+    "section": "rooms"
+   }
+  ]
  },
  "wilderness-shumba": {
   "describe": {
@@ -16802,6 +20938,36 @@
     "id": "jwco/stays/wilderness-shumba/expect/card-night-game-drives",
     "alt": "A guide with a red spotlight on a night drive under the moon",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/rooms/luxury-tented-suite-1",
+    "alt": "The Luxury Tented Suite at Wilderness\nShumba",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/rooms/luxury-tented-suite-2",
+    "alt": "Inside the Luxury Tented Suite at Wilderness\nShumba",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/rooms/luxury-tented-suite-3",
+    "alt": "Inside the Luxury Tented Suite at Wilderness\nShumba",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/rooms/luxury-tented-suite-4",
+    "alt": "Inside the Luxury Tented Suite at Wilderness\nShumba",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/rooms/luxury-tented-suite-5",
+    "alt": "Inside the Luxury Tented Suite at Wilderness\nShumba",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-shumba/rooms/luxury-tented-suite-6",
+    "alt": "Inside the Luxury Tented Suite at Wilderness\nShumba",
+    "section": "rooms"
    }
   ]
  },
@@ -16860,6 +21026,36 @@
     "id": "jwco/stays/wilderness-toka-leya/expect/card-birding-and-catch-and-release-tiger-fish",
     "alt": "An African skimmer on a Zambezi sandbank",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Wilderness \n Toka Leya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Wilderness \n Toka Leya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/rooms/family-tented-suite-1",
+    "alt": "The Family Tented Suite at Wilderness \n Toka Leya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/rooms/family-tented-suite-2",
+    "alt": "Inside the Family Tented Suite at Wilderness \n Toka Leya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/rooms/family-tented-suite-3",
+    "alt": "Inside the Family Tented Suite at Wilderness \n Toka Leya",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-toka-leya/rooms/family-tented-suite-4",
+    "alt": "Inside the Family Tented Suite at Wilderness \n Toka Leya",
+    "section": "rooms"
    }
   ]
  },
@@ -16914,6 +21110,41 @@
     "id": "jwco/stays/wolwedans-dune-camp/expect/card-hot-air-ballooning-and-horse-riding-at-extra-cost",
     "alt": "A balloon's shadow over fairy circles in the NamibRand",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/rooms/tented-suite-1",
+    "alt": "The Tented Suite at Wolwedans Dune Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at Wolwedans Dune Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at Wolwedans Dune Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/rooms/tented-suite-4",
+    "alt": "Inside the Tented Suite at Wolwedans Dune Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/rooms/tented-suite-5",
+    "alt": "Inside the Tented Suite at Wolwedans Dune Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/rooms/tented-suite-6",
+    "alt": "Inside the Tented Suite at Wolwedans Dune Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wolwedans-dune-camp/rooms/tented-suite-7",
+    "alt": "Inside the Tented Suite at Wolwedans Dune Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -20032,6 +24263,21 @@
     "id": "jwco/stays/six-senses-kanuhura/b3-4",
     "alt": "A residence living room facing the beach",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/rooms/beach-villas-1",
+    "alt": "The Beach Villas at Six Senses Kanuhura",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/rooms/beach-villas-2",
+    "alt": "Inside the Beach Villas at Six Senses Kanuhura",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/rooms/beach-villas-3",
+    "alt": "Inside the Beach Villas at Six Senses Kanuhura",
+    "section": "rooms"
    }
   ]
  },
@@ -20062,6 +24308,26 @@
     "id": "jwco/stays/six-senses-ninh-van-bay/b3-4",
     "alt": "A pool villa in the forest from above",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/six-senses-ninh-van-bay/rooms/the-rock-retreat-1",
+    "alt": "The The Rock Retreat at Six Senses \n Ninh Van Bay",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-ninh-van-bay/rooms/the-rock-retreat-2",
+    "alt": "Inside the The Rock Retreat at Six Senses \n Ninh Van Bay",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-ninh-van-bay/rooms/the-rock-retreat-3",
+    "alt": "Inside the The Rock Retreat at Six Senses \n Ninh Van Bay",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-ninh-van-bay/rooms/the-rock-retreat-4",
+    "alt": "Inside the The Rock Retreat at Six Senses \n Ninh Van Bay",
+    "section": "rooms"
    }
   ]
  },
@@ -22466,6 +26732,26 @@
     "id": "jwco/stays/bumi-hills-safari-lodge/expect/card-fishing",
     "alt": "A Bumi Hills guide holding a catch on Lake Kariba",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/bumi-hills-safari-lodge/rooms/lake-view-suite-1",
+    "alt": "The Lake-View Suite at Bumi Hills Safari Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bumi-hills-safari-lodge/rooms/baobab-villa-1",
+    "alt": "The Baobab Villa at Bumi Hills Safari Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bumi-hills-safari-lodge/rooms/baobab-villa-2",
+    "alt": "Inside the Baobab Villa at Bumi Hills Safari Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bumi-hills-safari-lodge/rooms/baobab-villa-3",
+    "alt": "Inside the Baobab Villa at Bumi Hills Safari Lodge",
+    "section": "rooms"
    }
   ]
  },
@@ -22641,6 +26927,26 @@
     "id": "jwco/stays/gibbs-farm/expect/card-coffee-processing",
     "alt": "Roasting coffee over the fire at Gibbs Farm",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/gibbs-farm/rooms/farm-cottage-1",
+    "alt": "The Farm Cottage at Gibb's Farm",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/gibbs-farm/rooms/farm-cottage-2",
+    "alt": "Inside the Farm Cottage at Gibb's Farm",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/gibbs-farm/rooms/farm-cottage-3",
+    "alt": "Inside the Farm Cottage at Gibb's Farm",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/gibbs-farm/rooms/farm-cottage-4",
+    "alt": "Inside the Farm Cottage at Gibb's Farm",
+    "section": "rooms"
    }
   ]
  },
@@ -22783,6 +27089,21 @@
     "id": "jwco/stays/khwai-leadwood-camp/expect/card-walking-safaris",
     "alt": "A guided walk with an elephant in the Khwai woodland",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/khwai-leadwood-camp/rooms/luxury-tent-1",
+    "alt": "The Luxury Tent at Khwai Leadwood Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/khwai-leadwood-camp/rooms/luxury-tent-2",
+    "alt": "Inside the Luxury Tent at Khwai Leadwood Camp",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/khwai-leadwood-camp/rooms/luxury-tent-3",
+    "alt": "Inside the Luxury Tent at Khwai Leadwood Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -22894,6 +27215,11 @@
     "id": "jwco/stays/meno-a-kwena-camp/expect/card-guided-bush-walks",
     "alt": "Zu/'hoasi guides leading a bush walk near Meno a Kwena",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/meno-a-kwena-camp/rooms/classic-safari-tent-1",
+    "alt": "The Classic Safari Tent at Meno A Kwena Camp",
+    "section": "rooms"
    }
   ]
  },
@@ -22934,6 +27260,21 @@
     "id": "jwco/stays/north-island-okavango/expect/card-guided-island-walks",
     "alt": "A guided walk with zebras on an Okavango island",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/north-island-okavango/rooms/tented-suite-1",
+    "alt": "The Tented Suite at North Island Okavango",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/north-island-okavango/rooms/tented-suite-2",
+    "alt": "Inside the Tented Suite at North Island Okavango",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/north-island-okavango/rooms/tented-suite-3",
+    "alt": "Inside the Tented Suite at North Island Okavango",
+    "section": "rooms"
    }
   ]
  },
@@ -23166,6 +27507,11 @@
     "id": "jwco/stays/wilderness-mara/expect/card-maasai-village-visits",
     "alt": "Maasai hosts showing children fire-making",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mara/rooms/family-tented-suite-1",
+    "alt": "The Family Tented Suite at Wilderness \n Mara",
+    "section": "rooms"
    }
   ]
  },

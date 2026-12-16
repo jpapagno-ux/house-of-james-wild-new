@@ -7121,12 +7121,20 @@
       {
         "title": "Boat safaris and mokoro canoe rides",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
+          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
+        }
       },
       {
         "title": "Land game drives day and night",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
       },
       {
         "title": "Sleep outs in a raised hide",
@@ -7136,17 +7144,25 @@
       {
         "title": "Seasonal catch and release fishing",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
       },
       {
         "title": "Birding and nature walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
+          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
+        }
       },
       {
         "title": "Spa treatments overlooking the Delta",
         "line": null,
-        "photo": null
+        "photo": "g1"
       }
     ],
     "features": []
@@ -7156,27 +7172,47 @@
       {
         "title": "Game drives by day and night",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
       },
       {
         "title": "Mokoro and boat safaris in the flood season",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
+          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
+        }
       },
       {
         "title": "Guided walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Seasonal catch-and-release fishing",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
+          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
+        }
       },
       {
         "title": "Spa at Jao Camp",
@@ -8034,44 +8070,64 @@
       {
         "title": "Seasonal mokoro and boat safaris",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
+          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
+        }
       },
       {
         "title": "Morning and afternoon game drives",
         "line": null,
-        "photo": null
+        "photo": "g2"
       },
       {
         "title": "Night drives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-night-drive",
+          "alt": "A lioness resting in dry grass, lit by a spotlight at night (AI generated picture)"
+        }
       },
       {
         "title": "Birding walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
+          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
+        }
       },
       {
         "title": "Photographic safaris",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-photographic-elephants",
+          "alt": "A herd of elephants crossing a floodplain channel in late light (AI generated picture)"
+        }
       },
       {
         "title": "Sundowners on the floodplain",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
-        "title": "Built in the canopy for immersive Delta views",
+        "title": "Built in the canopy, with views over the Delta",
         "line": null,
-        "photo": null
+        "photo": "hero"
       },
       {
         "title": "Water and land safari experiences",
         "line": null,
-        "photo": null
+        "photo": "g4"
       },
       {
         "title": "Solar-powered, eco-conscious",
@@ -8778,39 +8834,59 @@
       {
         "title": "Mokoro excursions",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
+          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
+        }
       },
       {
         "title": "Game drives",
         "line": null,
-        "photo": null
+        "photo": "g5"
       },
       {
         "title": "Night drives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-night-drive",
+          "alt": "A lioness resting in dry grass, lit by a spotlight at night (AI generated picture)"
+        }
       },
       {
         "title": "Birdwatching",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
+          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
+        }
       },
       {
         "title": "Guided walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Seasonal boating",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "Private decks overlooking the floodplains",
         "line": null,
-        "photo": null
+        "photo": "g1"
       },
       {
         "title": "Outdoor showers",
@@ -8820,7 +8896,7 @@
       {
         "title": "Plunge pool",
         "line": null,
-        "photo": null
+        "photo": "g2"
       },
       {
         "title": "Treehouse hide",
@@ -10939,37 +11015,61 @@
       {
         "title": "Year-round mokoro safaris",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
+          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
+        }
       },
       {
         "title": "Guided boat trips",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
       },
       {
         "title": "Island nature walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
+          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
+        }
       },
       {
         "title": "Fishing (seasonal)",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/river-fishing-rod",
+          "alt": "A fishing rod on the bow of a small boat on a river at dawn (AI generated picture)"
+        }
       },
       {
         "title": "Photography safaris",
         "line": null,
-        "photo": null
+        "photo": "g5"
       },
       {
         "title": "Sundowners on the lagoon",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
       }
     ],
     "features": []
@@ -13932,54 +14032,66 @@
       {
         "title": "Big Five Safari Drives",
         "line": null,
-        "photo": null
+        "photo": "card-big-five-safari-drives"
       },
       {
         "title": "Wildlife Photography",
         "line": null,
-        "photo": null
+        "photo": "card-wildlife-photography"
       },
       {
         "title": "Bird Watching",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
+          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
+        }
       },
       {
         "title": "Bush Walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Stargazing",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
       },
       {
         "title": "Heritage Safari Experiences",
         "line": null,
-        "photo": null
+        "photo": "card-heritage"
       }
     ],
     "features": [
       {
         "title": "Historic 1920s homestead setting",
         "line": null,
-        "photo": null
+        "photo": "card-homestead"
       },
       {
         "title": "Sand River views",
         "line": null,
-        "photo": null
+        "photo": "kirkmans-kamp-sand-river-air"
       },
       {
         "title": "Twelve cottages, including a family unit",
         "line": null,
-        "photo": null
+        "photo": "card-cottages"
       },
       {
-        "title": "Infinity swimming pool",
+        "title": "Rim-flow pool with a river view",
         "line": null,
-        "photo": null
+        "photo": "card-pool"
       }
     ],
     "also": "Also at the stay: Traditional safari verandah; Family-friendly atmosphere; Wildlife viewing opportunities; Classic safari hospitality."
@@ -14877,22 +14989,38 @@
       {
         "title": "Morning and afternoon game drives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
       },
       {
         "title": "Night drives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-night-drive",
+          "alt": "A lioness resting in dry grass, lit by a spotlight at night (AI generated picture)"
+        }
       },
       {
         "title": "Guided walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Seasonal boating and mokoro when the flood arrives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
+          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
+        }
       }
     ],
     "features": []
@@ -15874,7 +16002,11 @@
       {
         "title": "Boat and barge trips on Osprey Lagoon",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
       },
       {
         "title": "Catch and release fishing in the channels",
@@ -15889,12 +16021,20 @@
       {
         "title": "Bird watching in one of Africa’s richest habitats",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/stays/wilderness-dumatau/ai/birding",
+          "alt": "A fish eagle above a reed-lined lagoon in the Linyanti"
+        }
       },
       {
         "title": "Optional helicopter scenic flights",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/stays/wilderness-dumatau/ai/helicopter",
+          "alt": "The Linyanti channels from the air, with elephants crossing"
+        }
       }
     ],
     "features": []
@@ -15944,22 +16084,38 @@
       {
         "title": "Guided bush walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Night drives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-night-drive",
+          "alt": "A lioness resting in dry grass, lit by a spotlight at night (AI generated picture)"
+        }
       },
       {
         "title": "Birding safaris",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
+          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
+        }
       },
       {
         "title": "Seasonal boat excursions",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
+          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
+        }
       },
       {
         "title": "Photographic safaris",
@@ -15969,7 +16125,11 @@
       {
         "title": "Sundowners on the savannah",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
       }
     ],
     "features": [
@@ -15981,7 +16141,11 @@
       {
         "title": "Year-round water and big game viewing",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/mababe-grasslands",
+          "alt": "Zebra and wildebeest on the green Mababe grasslands after rain (AI generated picture)"
+        }
       },
       {
         "title": "Solar-powered eco camp",
@@ -16152,7 +16316,11 @@
       {
         "title": "Night drives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-night-drive",
+          "alt": "A lioness resting in dry grass, lit by a spotlight at night (AI generated picture)"
+        }
       },
       {
         "title": "Birding safaris",
@@ -16167,7 +16335,11 @@
       {
         "title": "Photographic safaris",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-photographic-elephants",
+          "alt": "A herd of elephants crossing a floodplain channel in late light (AI generated picture)"
+        }
       },
       {
         "title": "Guided walks",
@@ -16182,19 +16354,23 @@
     ],
     "features": [
       {
-        "title": "Prime spot on the legendary Savuti Channel",
+        "title": "On the Savuti Channel",
+        "line": null,
+        "photo": "6e412a2dc_9f77a4db8_686ef8be5623166e15b4d772_Savuti_2008-19_20-45"
+      },
+      {
+        "title": "A small camp with personal service",
         "line": null,
         "photo": null
       },
       {
-        "title": "Small, intimate camp with personal service",
+        "title": "Known for lions, elephants and wild dogs",
         "line": null,
-        "photo": null
-      },
-      {
-        "title": "Renowned for lions, elephants, and wild dog sightings",
-        "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/african-wild-dogs",
+          "alt": "A pack of African wild dogs on a sandy track in mopane woodland (AI generated picture)"
+        }
       },
       {
         "title": "Solar-powered eco camp",
@@ -16310,12 +16486,20 @@
       {
         "title": "Night drives",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-night-drive",
+          "alt": "A lioness resting in dry grass, lit by a spotlight at night (AI generated picture)"
+        }
       },
       {
         "title": "Guided walks",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
       },
       {
         "title": "Hot air ballooning (seasonal)",
@@ -16325,19 +16509,27 @@
       {
         "title": "Birding and photographic safaris",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
+          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
+        }
       },
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
+          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
+        }
       }
     ],
     "features": [
       {
         "title": "Prime spot for land and water safari",
         "line": null,
-        "photo": null
+        "photo": "7f6d30d1b_ecc21f780_6961080bc6fb8f07077108f9_Dining_Vumbura_TCunniffe_044"
       },
       {
         "title": "Open, contemporary design",
@@ -20035,5 +20227,60 @@
       }
     ],
     "also": "Thornybush Wellness, kids' activities, a community tour and the K9 unit."
+  },
+  "lion-sands-ivory-lodge": {
+    "experiences": [
+      {
+        "title": "Game drives by day and night",
+        "line": "Two drives a day with a field guide and tracker, on the Sabie River.",
+        "photo": "hinkwenu-game-drive-leopard"
+      },
+      {
+        "title": "Morning bush walks",
+        "line": "Bush walks with your guide are part of the stay.",
+        "photo": "b4-5"
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
+          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
+        }
+      },
+      {
+        "title": "Treehouse nights",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Community experience",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Kosher dining",
+        "line": "Kosher dining on safari, by arrangement.",
+        "photo": null
+      }
+    ],
+    "features": [
+      {
+        "title": "On the Sabie River",
+        "line": "Ivory Lodge sits directly on the Sabie River, with eight suites.",
+        "photo": "ivory-lodge-deck-sunset"
+      },
+      {
+        "title": "A plunge pool for every suite",
+        "line": "Each suite has its own terrace, plunge pool and lounge.",
+        "photo": "luxury-suite-3"
+      },
+      {
+        "title": "All inclusive",
+        "line": "Meals, the maxi-bar and premium drinks, laundry and Skukuza Airport transfers are included.",
+        "photo": null
+      }
+    ]
   }
 }

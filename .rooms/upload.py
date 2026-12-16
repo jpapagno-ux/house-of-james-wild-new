@@ -23,7 +23,7 @@ def up(r):
         try:
             data=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=90).read()
             ext=url.split('?')[0].rsplit('.',1)[-1].lower(); ext=ext if ext in('jpg','jpeg','png','webp','avif') else 'jpg'
-            f={'api_key':KEY,'signature':sig,'colors':0,'folder':f'jwco/stays/{slug}/rooms','timestamp':ts,'unique_filename':0,'use_filename':1,'upload_preset':'default_media_library_upload_preset_9721e3a10172','overwrite':'true','audit_context':AUDIT}
+            f={'api_key':KEY,'signature':sig,'colors':0,'folder':'/'.join(parts[:-1]),'timestamp':ts,'unique_filename':0,'use_filename':1,'upload_preset':'default_media_library_upload_preset_9721e3a10172','overwrite':'true','audit_context':AUDIT}
             res=post(f,f"{name}.{ext}",data)
             got=res.get('public_id')
             return f"{pid}\t{'OK' if got==pid else 'MISMATCH '+str(got)}\t{res.get('width')}x{res.get('height')}"

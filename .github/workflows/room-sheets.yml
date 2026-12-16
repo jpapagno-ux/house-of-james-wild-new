@@ -1,8 +1,8 @@
 name: Room sheets and upload (temporary)
 on:
   push:
-    branches: [tmp/room-sheets-1215]
-    paths: [".rooms/upload.py", ".rooms/sigs.tsv", ".rooms/upload.tsv", ".github/workflows/room-sheets.yml"]
+    branches: [tmp/room-sheets-1215, tmp/room-sheets-2]
+    paths: [".rooms/list.tsv", ".rooms/upload.py", ".rooms/sigs.tsv", ".rooms/upload.tsv", ".github/workflows/room-sheets.yml"]
 permissions:
   contents: write
 jobs:

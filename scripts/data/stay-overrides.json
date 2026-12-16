@@ -173,6 +173,22 @@
   "the-original-camp-by-serian": {
    "hide": true,
    "note": "James, 2026-12-02: \"delete the duplicate Serian\". Duplicate of Ngare Serian (STY-2026-000185); page retired, /stays/the-original-camp-by-serian redirects to /stays/ngare-camp-by-serian."
+  },
+  "ambiente-tm-sedona": {
+   "name": "Ambiente Sedona",
+   "note": "James, 2026-12-16: the old record name carried another site's label; the stay's own name only."
+  },
+  "fogo-island-inn": {
+   "name": "Fogo Island Inn",
+   "note": "James, 2026-12-16: the old record name carried another site's label; the stay's own name only."
+  },
+  "post-ranch-inn": {
+   "name": "Post Ranch Inn",
+   "note": "James, 2026-12-16: the old record name carried another site's label; the stay's own name only."
+  },
+  "nami-project": {
+   "name": "The Nami Project",
+   "note": "James, 2026-12-16: the old record name carried another site's label; the stay's own name only."
   }
  }
 }

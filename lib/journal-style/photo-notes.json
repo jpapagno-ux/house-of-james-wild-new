@@ -77,6 +77,11 @@
     "id": "jwco/stays/aguas-claras/hero-cahuita-beach",
     "alt": "The beach at Cahuita National Park, near Aguas Claras, Costa Rica",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/aguas-claras/expect/card-dalime-beach-club",
+    "alt": "DaLime Beach Club at Aguas Claras",
+    "section": "features"
    }
   ]
  },
@@ -139,7 +144,13 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/amor-arenal/expect/card-rainforest-spa-rituals",
+    "alt": "Rainforest Spa Rituals at Amor Arenal",
+    "section": "experiences"
+   }
+  ]
  },
  "arenas-del-mar-resort": {
   "describe": {
@@ -204,7 +215,18 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/arenas-del-mar-resort/expect/card-mangrove-kayaking",
+    "alt": "Mangrove Kayaking at Arenas del Mar",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/arenas-del-mar-resort/expect/card-private-manuel-antonio-national-park-tours",
+    "alt": "Private Manuel Antonio National Park Tours at Arenas del Mar",
+    "section": "experiences"
+   }
+  ]
  },
  "coco-costa-rica": {
   "describe": {
@@ -326,7 +348,18 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kura-boutique-resort/expect/card-nauyaca-waterfalls-hike",
+    "alt": "Nauyaca Waterfalls Hike at Kura Boutique Hotel",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kura-boutique-resort/expect/card-whale-watching",
+    "alt": "Whale Watching at Kura Boutique Hotel",
+    "section": "experiences"
+   }
+  ]
  },
  "the-art-villa": {
   "describe": {
@@ -1203,7 +1236,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/lapa-rios-lodge/expect/card-wild-waterfalls-hike",
+    "alt": "Wild Waterfalls Hike at Lapa Rios Lodge",
+    "section": "experiences"
+   }
+  ]
  },
  "nayara-gardens": {
   "describe": {
@@ -1390,7 +1429,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/nayara-tented-camp/expect/card-arenal-volcano-views",
+    "alt": "Arenal Volcano views at Nayara Tented Camp",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/nayara-tented-camp/expect/card-natural-hot-springs",
+    "alt": "Natural hot springs at Nayara Tented Camp",
+    "section": "experiences"
+   }
+  ]
  },
  "pacuare-lodge": {
   "describe": {
@@ -1463,7 +1513,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/pacuare-lodge/expect/card-whitewater-rafting",
+    "alt": "Whitewater Rafting at Pacuare Lodge",
+    "section": "experiences"
+   }
+  ]
  },
  "senda-monteverde-lodge": {
   "describe": {
@@ -1532,7 +1588,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/senda-monteverde-lodge/expect/card-coffee-experiences",
+    "alt": "Coffee Experiences at Senda Monteverde",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/senda-monteverde-lodge/expect/card-cloud-forest-hiking",
+    "alt": "Cloud Forest Hiking at Senda Monteverde",
+    "section": "experiences"
+   }
+  ]
  },
  "tabacon-thermal-resort-spa": {
   "describe": {
@@ -1601,7 +1668,23 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/tabacon-thermal-resort-spa/expect/card-tabac-n-nature-history-trail",
+    "alt": "Tabacón Nature & History Trail at Tabacón Thermal Resort & Spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tabacon-thermal-resort-spa/expect/card-shangri-la-gardens",
+    "alt": "Shangri-La Gardens at Tabacón Thermal Resort & Spa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tabacon-thermal-resort-spa/expect/card-open-air-rainforest-spa-rituals",
+    "alt": "Open-Air Rainforest Spa Rituals at Tabacón Thermal Resort & Spa",
+    "section": "experiences"
+   }
+  ]
  },
  "isla-palenque-resort": {
   "describe": {
@@ -1669,7 +1752,19 @@
     "alt": "A guest in a hammock among the palms at Isla Palenque Resort, Panama",
     "section": "exterior"
    }
-  }
+  },
+  "extra": [
+   {
+    "id": "jwco/stays/isla-palenque-resort/expect/card-seven-secluded-beaches",
+    "alt": "Seven secluded beaches at Isla Palenque Resort",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/isla-palenque-resort/expect/card-whale-watching",
+    "alt": "Whale watching at Isla Palenque Resort",
+    "section": "experiences"
+   }
+  ]
  },
  "isla-secas-panama": {
   "describe": {
@@ -1717,7 +1812,14 @@
     "alt": "Thatched casitas in the forest, from above at Islas Secas Private Island, Panama",
     "section": "exterior"
    }
-  }
+  },
+  "extra": [
+   {
+    "id": "jwco/stays/isla-secas-panama/expect/card-whale-watching-for-breeding-humpbacks",
+    "alt": "Whale watching for breeding humpbacks at Islas Secas Private Island",
+    "section": "experiences"
+   }
+  ]
  },
  "nayara-bocas-del-toro": {
   "describe": {
@@ -1765,7 +1867,19 @@
     "alt": "The overwater villas and a pool on the reef flat, from above at Nayara Bocas del Toro, Panama",
     "section": "exterior"
    }
-  }
+  },
+  "extra": [
+   {
+    "id": "jwco/stays/nayara-bocas-del-toro/expect/card-snorkeling-on-coral-reefs",
+    "alt": "Snorkeling on coral reefs at Nayara Bocas del Toro",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nayara-bocas-del-toro/expect/card-private-overwater-villas",
+    "alt": "Private overwater villas at Nayara Bocas del Toro",
+    "section": "features"
+   }
+  ]
  },
  "bamurru-plains": {
   "describe": {
@@ -2200,6 +2314,26 @@
     "id": "jwco/stays/nayara-hangaroa/rooms/maunga-4",
     "alt": "Inside the Ma'unga at Nayara Hangaroa",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nayara-hangaroa/expect/card-cultural-immersion-experiences",
+    "alt": "Cultural immersion experiences at Nayara Hangaroa",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/nayara-hangaroa/expect/card-polynesian-cultural-immersion",
+    "alt": "Polynesian Cultural Immersion at Nayara Hangaroa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nayara-hangaroa/expect/card-volcanic-landscape-discovery",
+    "alt": "Volcanic Landscape Discovery at Nayara Hangaroa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nayara-hangaroa/expect/card-sacred-site-excursions",
+    "alt": "Sacred Site Excursions at Nayara Hangaroa",
+    "section": "experiences"
    }
   ]
  },
@@ -2812,6 +2946,36 @@
     "id": "jwco/stays/awasi-atacama/pool",
     "alt": "The pool with loungers and thatched umbrellas under trees at Awasi Atacama, Chile",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/expect/card-chaxa-lagoon",
+    "alt": "Chaxa Lagoon at Awasi Atacama",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/expect/card-tatio-geysers",
+    "alt": "Tatio Geysers at Awasi Atacama",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/expect/card-horseback-riding",
+    "alt": "Horseback Riding at Awasi Atacama",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/expect/card-rainbow-valley",
+    "alt": "Rainbow Valley at Awasi Atacama",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/expect/card-astronomical-observation",
+    "alt": "Astronomical Observation at Awasi Atacama",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-atacama/expect/card-licancabur-sunrise",
+    "alt": "Licancabur Sunrise at Awasi Atacama",
+    "section": "experiences"
    }
   ]
  },
@@ -2862,7 +3026,43 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/awasi-patagonia/expect/card-french-valley-trek",
+    "alt": "French Valley Trek at Awasi Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/expect/card-sierra-baguales-fossil-adventure",
+    "alt": "Sierra Baguales Fossil Adventure at Awasi Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/expect/card-horseback-riding-with-gauchos",
+    "alt": "Horseback Riding With Gauchos at Awasi Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/expect/card-grey-glacier-expedition",
+    "alt": "Grey Glacier Expedition at Awasi Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/expect/card-puma-spotting-safari",
+    "alt": "Puma Spotting Safari at Awasi Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/expect/card-base-torres-trek",
+    "alt": "Base Torres Trek at Awasi Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-patagonia/expect/card-exceptional-wildlife-encounters",
+    "alt": "Exceptional wildlife encounters at Awasi Patagonia",
+    "section": "features"
+   }
+  ]
  },
  "iguazu": {
   "describe": {
@@ -2895,7 +3095,33 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/iguazu/expect/card-cultural-yerba-mate-experiences",
+    "alt": "Cultural & Yerba Mate Experiences at Awasi Iguazú",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/expect/card-birdwatching-adventures",
+    "alt": "Birdwatching Adventures at Awasi Iguazú",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/expect/card-atlantic-rainforest-wildlife-safaris",
+    "alt": "Atlantic Rainforest Wildlife Safaris at Awasi Iguazú",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/expect/card-private-iguaz-falls-exploration",
+    "alt": "Private Iguazú Falls Exploration at Awasi Iguazú",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/iguazu/expect/card-jungle-wellness-experiences",
+    "alt": "Jungle Wellness Experiences at Awasi Iguazú",
+    "section": "experiences"
+   }
+  ]
  },
  "ecocamp-patagonia": {
   "describe": {
@@ -3024,6 +3250,11 @@
     "id": "jwco/stays/explora-rapa-nui/rooms/varua-room-1",
     "alt": "The Varúa Room at Explora Rapa Nui",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/explora-rapa-nui/expect/card-immersive-moai-and-archaeological-explorations",
+    "alt": "Immersive Moai and archaeological explorations at Explora Rapa Nui",
+    "section": "features"
    }
   ]
  },
@@ -3086,6 +3317,11 @@
     "id": "jwco/stays/explora-sacred-valley/rooms/suite-1",
     "alt": "The Suite at Explora Sacred Valley",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/explora-sacred-valley/expect/card-machu-picchu-exploration-experiences",
+    "alt": "Machu Picchu exploration experiences at Explora Sacred Valley",
+    "section": "features"
    }
   ]
  },
@@ -3125,7 +3361,18 @@
     "alt": "The lounge interior with a round table at Explora Torres del Paine, Chile & Easter Island"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/explora-torres-del-paine/expect/card-torres-del-paine-trekking",
+    "alt": "Torres del Paine trekking at Explora Torres del Paine",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/explora-torres-del-paine/expect/card-grey-glacier-expeditions",
+    "alt": "Grey Glacier expeditions at Explora Torres del Paine",
+    "section": "experiences"
+   }
+  ]
  },
  "inkaterra-cabo-blanco": {
   "describe": {
@@ -3167,6 +3414,11 @@
     "id": "jwco/stays/inkaterra-cabo-blanco/rooms/amura-1",
     "alt": "The Amura at Inkaterra Cabo Blanco",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/inkaterra-cabo-blanco/expect/card-fishing-heritage-excursions",
+    "alt": "Fishing heritage excursions at Inkaterra Cabo Blanco",
+    "section": "experiences"
    }
   ]
  },
@@ -3201,7 +3453,18 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/inkaterra-hacienda-concepcion/expect/card-amazon-river-excursions",
+    "alt": "Amazon river excursions at Inkaterra Hacienda Concepcion",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-hacienda-concepcion/expect/card-conservation-immersion",
+    "alt": "Conservation immersion at Inkaterra Hacienda Concepcion",
+    "section": "experiences"
+   }
+  ]
  },
  "inkaterra-hacienda-urubamba": {
   "describe": {
@@ -3285,6 +3548,31 @@
     "id": "jwco/stays/inkaterra-hacienda-urubamba/rooms/urubamba-casitas-3",
     "alt": "Inside the Urubamba Casitas at Inkaterra Hacienda Urubamba",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/inkaterra-hacienda-urubamba/expect/card-standalone-luxury-casitas",
+    "alt": "Standalone luxury casitas at Inkaterra Hacienda Urubamba",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/inkaterra-hacienda-urubamba/expect/card-peruvian-culinary-discovery",
+    "alt": "Peruvian culinary discovery at Inkaterra Hacienda Urubamba",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-hacienda-urubamba/expect/card-organic-farming-immersion",
+    "alt": "Organic farming immersion at Inkaterra Hacienda Urubamba",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-hacienda-urubamba/expect/card-organic-plantation-and-gardens",
+    "alt": "Organic plantation and gardens at Inkaterra Hacienda Urubamba",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/inkaterra-hacienda-urubamba/expect/card-traditional-hacienda-architecture",
+    "alt": "Traditional hacienda architecture at Inkaterra Hacienda Urubamba",
+    "section": "features"
    }
   ]
  },
@@ -3340,6 +3628,11 @@
     "id": "jwco/stays/inkaterra-la-casona/rooms/balcon-suite-2",
     "alt": "Inside the Balcon Suite at Inkaterra La Casona",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/inkaterra-la-casona/expect/card-luxury-wellness-rituals",
+    "alt": "Luxury Wellness Rituals at Inkaterra La Casona",
+    "section": "experiences"
    }
   ]
  },
@@ -3424,6 +3717,16 @@
     "id": "jwco/stays/inkaterra-machu-picchu-pueblo-hotel/rooms/junior-suite-deluxe-1",
     "alt": "The Junior Suite Deluxe at Inkaterra Machu Picchu Pueblo Hotel",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/inkaterra-machu-picchu-pueblo-hotel/expect/card-private-cloud-forest-reserve",
+    "alt": "Private cloud forest reserve at Inkaterra Machu Picchu Pueblo Hotel",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/inkaterra-machu-picchu-pueblo-hotel/expect/card-andean-wellness-rituals",
+    "alt": "Andean Wellness Rituals at Inkaterra Machu Picchu Pueblo Hotel",
+    "section": "experiences"
    }
   ]
  },
@@ -3454,7 +3757,28 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/amazon-field-station-byinkaterra/expect/card-conservation-workshops",
+    "alt": "Conservation Workshops at Amazon Field Station by Inkaterra",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/amazon-field-station-byinkaterra/expect/card-rainforest-expeditions",
+    "alt": "Rainforest Expeditions at Amazon Field Station by Inkaterra",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/amazon-field-station-byinkaterra/expect/card-river-canoe-navigation",
+    "alt": "River Canoe Navigation at Amazon Field Station by Inkaterra",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/amazon-field-station-byinkaterra/expect/card-wildlife-observation-trails",
+    "alt": "Wildlife Observation Trails at Amazon Field Station by Inkaterra",
+    "section": "experiences"
+   }
+  ]
  },
  "el-mapi-byinkaterra": {
   "describe": {
@@ -3518,6 +3842,11 @@
     "id": "jwco/stays/el-mapi-byinkaterra/rooms/triple-rooms-3",
     "alt": "Inside the Triple rooms at El MaPi byInkaterra",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/el-mapi-byinkaterra/expect/card-andean-wellness-rituals",
+    "alt": "Andean wellness rituals at El MaPi byInkaterra",
+    "section": "experiences"
    }
   ]
  },
@@ -3707,6 +4036,26 @@
     "id": "jwco/stays/tierra-patagonia/rooms/suite-1",
     "alt": "The Suite at Tierra Patagonia",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tierra-patagonia/expect/card-glacier-excursions",
+    "alt": "Glacier excursions at Tierra Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tierra-patagonia/expect/card-wildlife-tracking",
+    "alt": "Wildlife tracking at Tierra Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tierra-patagonia/expect/card-spa-rituals",
+    "alt": "Spa rituals at Tierra Patagonia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tierra-patagonia/expect/card-horseback-riding",
+    "alt": "Horseback riding at Tierra Patagonia",
+    "section": "experiences"
    }
   ]
  },
@@ -3772,6 +4121,31 @@
     "id": "jwco/stays/awasi-mendoza/wine-tour",
     "alt": "A wine tour at Awasi Mendoza, Argentina",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/expect/card-andes-mountain-exploration",
+    "alt": "Andes Mountain Exploration at Awasi Mendoza",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/expect/card-tailor-made-wine-country-excursions",
+    "alt": "Tailor-Made Wine Country Excursions at Awasi Mendoza",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/expect/card-vineyard-wellness-experiences",
+    "alt": "Vineyard Wellness Experiences at Awasi Mendoza",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/expect/card-argentine-culinary-journeys",
+    "alt": "Argentine Culinary Journeys at Awasi Mendoza",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-mendoza/expect/card-private-winery-experiences",
+    "alt": "Private Winery Experiences at Awasi Mendoza",
+    "section": "experiences"
    }
   ]
  },
@@ -3803,6 +4177,36 @@
     "id": "jwco/stays/awasi-santa-catarina/secluded-beach",
     "alt": "A secluded beach with turquoise water, a rocky shore and forest at Awasi Santa Catarina, Brazil",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/expect/card-oceanfront-wellness-experiences",
+    "alt": "Oceanfront Wellness Experiences at Awasi Santa Catarina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/expect/card-wildlife-observation",
+    "alt": "Wildlife Observation at Awasi Santa Catarina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/expect/card-tailor-made-itineraries",
+    "alt": "Tailor-made itineraries at Awasi Santa Catarina",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/expect/card-local-culinary-journeys",
+    "alt": "Local Culinary Journeys at Awasi Santa Catarina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/expect/card-coastal-hiking",
+    "alt": "Coastal Hiking at Awasi Santa Catarina",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/awasi-santa-catarina/expect/card-atlantic-forest-exploration",
+    "alt": "Atlantic Forest Exploration at Awasi Santa Catarina",
+    "section": "experiences"
    }
   ]
  },
@@ -4575,6 +4979,16 @@
     "id": "jwco/stays/cap-karoso/rooms/beach-suite-4",
     "alt": "Inside the Beach Suite at Cap Karoso",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/expect/card-shamanic-healing-journey",
+    "alt": "Shamanic Healing Journey at Cap Karoso",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/cap-karoso/expect/card-sandalwood-horse-riding",
+    "alt": "Sandalwood horse riding at Cap Karoso",
+    "section": "experiences"
    }
   ]
  },
@@ -6270,6 +6684,21 @@
     "id": "jwco/stays/anantara-golden-triangle-chiang-rai/rooms/jungle-bubbles-10",
     "alt": "Inside the Jungle Bubbles at Anantara Golden Triangle Elephant \n Camp & Resort",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/expect/card-spa-journeys",
+    "alt": "Spa Journeys at Anantara Golden Triangle Elephant Camp & Resort",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/expect/card-mekong-river-excursions",
+    "alt": "Mekong River Excursions at Anantara Golden Triangle Elephant Camp & Resort",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/anantara-golden-triangle-chiang-rai/expect/card-thai-cooking-classes",
+    "alt": "Thai Cooking Classes at Anantara Golden Triangle Elephant Camp & Resort",
+    "section": "experiences"
    }
   ]
  },
@@ -6403,6 +6832,21 @@
     "id": "jwco/stays/kudadoo-private-island/rooms/two-bedroom-ocean-private-pool-residence-3",
     "alt": "Inside the Two-Bedroom Ocean Private Pool Residence at Kudadoo Maldives Private Island",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/expect/card-solar-powered-island-running",
+    "alt": "Solar-powered island running at Kudadoo Maldives Private Island",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/expect/card-wellness-spa",
+    "alt": "Wellness & spa at Kudadoo Maldives Private Island",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/kudadoo-private-island/expect/card-yacht-excursions-island-hopping",
+    "alt": "Yacht excursions & island hopping at Kudadoo Maldives Private Island",
+    "section": "experiences"
    }
   ]
  },
@@ -6790,6 +7234,31 @@
     "id": "jwco/stays/tanah-gajah/rooms/one-bedroom-club-suite-3",
     "alt": "Inside the One Bedroom Club Suite at Tanah Gajah \n by Hadiprana",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/expect/card-romantic-picnic-boat",
+    "alt": "Romantic picnic boat at Tanah Gajah by Hadiprana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/expect/card-private-dining-experiences",
+    "alt": "Private dining experiences at Tanah Gajah by Hadiprana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/expect/card-kecak-dance-and-royal-balinese-dinner",
+    "alt": "Kecak dance and royal Balinese dinner at Tanah Gajah by Hadiprana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/expect/card-elephant-gate-romance-dinner",
+    "alt": "Elephant Gate Romance dinner at Tanah Gajah by Hadiprana",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanah-gajah/expect/card-balinese-kitchen-culture-cooking-workshop",
+    "alt": "Balinese Kitchen Culture cooking workshop at Tanah Gajah by Hadiprana",
+    "section": "experiences"
    }
   ]
  },
@@ -7670,6 +8139,16 @@
     "id": "jwco/stays/kamalaya-koh-samui/rooms/hillside-room-1",
     "alt": "The Hillside Room at Kamalaya Koh Samui",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/kamalaya-koh-samui/expect/card-yoga-meditation",
+    "alt": "Yoga & Meditation at Kamalaya Koh Samui",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kamalaya-koh-samui/expect/card-detox-programs",
+    "alt": "Detox Programs at Kamalaya Koh Samui",
+    "section": "experiences"
    }
   ]
  },
@@ -7943,7 +8422,33 @@
     "section": "dining"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/rayavadee/expect/card-guided-nature-walks",
+    "alt": "Guided Nature Walks at Rayavadee",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rayavadee/expect/card-thai-cooking-class",
+    "alt": "Thai Cooking Class at Rayavadee",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rayavadee/expect/card-rock-climbing",
+    "alt": "Rock Climbing at Rayavadee",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rayavadee/expect/card-sea-kayaking",
+    "alt": "Sea Kayaking at Rayavadee",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rayavadee/expect/card-island-hopping",
+    "alt": "Island Hopping at Rayavadee",
+    "section": "experiences"
+   }
+  ]
  },
  "rosewood-phuket": {
   "describe": {
@@ -8141,6 +8646,26 @@
     "id": "jwco/stays/six-senses-samui/rooms/hideaway-villa-2",
     "alt": "Inside the Hideaway Villa at Six Senses \n Samui",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/expect/card-six-senses-spa",
+    "alt": "Six Senses Spa at Six Senses Samui",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/expect/card-private-pool-villas",
+    "alt": "Private pool villas at Six Senses Samui",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/expect/card-infinity-edge-pool",
+    "alt": "Infinity-edge pool at Six Senses Samui",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-samui/expect/card-thai-wellness-rituals",
+    "alt": "Thai Wellness Rituals at Six Senses Samui",
+    "section": "experiences"
    }
   ]
  },
@@ -8311,6 +8836,31 @@
     "id": "jwco/stays/six-senses-yao-noi/rooms/hideaway-four-bedroom-pool-villa-2",
     "alt": "Inside the Hideaway Four-Bedroom Pool Villa at Six Senses \n Yao Noi",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/expect/card-six-senses-spa",
+    "alt": "Six Senses Spa at Six Senses Yao Noi",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/expect/card-private-infinity-pool-villas",
+    "alt": "Private infinity pool villas at Six Senses Yao Noi",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/expect/card-cooking-classes",
+    "alt": "Cooking Classes at Six Senses Yao Noi",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/expect/card-thai-wellness",
+    "alt": "Thai Wellness at Six Senses Yao Noi",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-yao-noi/expect/card-island-hopping",
+    "alt": "Island Hopping at Six Senses Yao Noi",
+    "section": "experiences"
    }
   ]
  },
@@ -8516,6 +9066,16 @@
     "id": "jwco/stays/soori-bali/rooms/beach-pool-villa-4",
     "alt": "Inside the Beach Pool Villa at Soori \n Bali",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/soori-bali/expect/card-signature-spiritual-journey-to-tanah-lot",
+    "alt": "Signature spiritual journey to Tanah Lot at Soori Bali",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/soori-bali/expect/card-soori-spa-treatments",
+    "alt": "Soori Spa treatments at Soori Bali",
+    "section": "experiences"
    }
   ]
  },
@@ -8715,6 +9275,21 @@
     "id": "jwco/stays/alila-ventana-big-sur/rooms/big-sur-villa-3",
     "alt": "Inside the Big Sur Villa at Alila Ventana Big Sur",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/alila-ventana-big-sur/expect/card-forest-bathing-morning-meditation",
+    "alt": "Forest bathing & morning meditation at Alila Ventana Big Sur",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/alila-ventana-big-sur/expect/card-japanese-style-baths-hot-springs",
+    "alt": "Japanese-style baths & hot springs at Alila Ventana Big Sur",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/alila-ventana-big-sur/expect/card-picnic-explorations-via-the-excursion-outpost",
+    "alt": "Picnic explorations via the Excursion Outpost at Alila Ventana Big Sur",
+    "section": "experiences"
    }
   ]
  },
@@ -9208,6 +9783,11 @@
     "id": "jwco/stays/nomade-holbox/rooms/beachfront-treehouse-1",
     "alt": "The Beachfront Treehouse at Nômade Temple Holbox",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nomade-holbox/expect/card-lucid-dreaming-sound-journey",
+    "alt": "Lucid Dreaming Sound Journey at Nômade Temple Holbox",
+    "section": "experiences"
    }
   ]
  },
@@ -9982,6 +10562,21 @@
     "id": "jwco/stays/six-senses-fiji/rooms/beachfront-pool-villa-1",
     "alt": "The Beachfront Pool Villa at Six Senses Fiji",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-fiji/expect/card-six-senses-spa",
+    "alt": "Six Senses Spa at Six Senses Fiji",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-fiji/expect/card-a-private-pool-at-every-villa",
+    "alt": "A private pool at every villa at Six Senses Fiji",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-fiji/expect/card-surfing-with-six-senses-with-boat-transfers-to-the-breaks",
+    "alt": "Surfing with Six Senses, with boat transfers to the breaks at Six Senses Fiji",
+    "section": "experiences"
    }
   ]
  },
@@ -10169,6 +10764,21 @@
     "id": "jwco/stays/the-retreat-at-blue-lagoon/rooms/lagoon-suite-3",
     "alt": "Inside the Lagoon Suite at The Retreat at Blue Lagoon",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/the-retreat-at-blue-lagoon/expect/card-michelin-starred-dining-moss-restaurant",
+    "alt": "Michelin-starred dining (Moss Restaurant) at The Retreat at Blue Lagoon",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/the-retreat-at-blue-lagoon/expect/card-subterranean-spa-built-into-an-800-year-lava-flow",
+    "alt": "Subterranean spa built into an 800-year lava flow at The Retreat at Blue Lagoon",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/the-retreat-at-blue-lagoon/expect/card-guided-lava-field-walks-geology-tours",
+    "alt": "Guided lava-field walks & geology tours at The Retreat at Blue Lagoon",
+    "section": "experiences"
    }
   ]
  },
@@ -11558,6 +12168,11 @@
     "id": "jwco/stays/chable-yucatan/rooms/casita-2",
     "alt": "Inside the Casita at Chablé Yucatán",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/chable-yucatan/expect/card-private-pool-with-every-casita-and-villa",
+    "alt": "Private pool with every casita and villa at Chablé Yucatán",
+    "section": "features"
    }
   ]
  },
@@ -13070,6 +13685,16 @@
     "id": "jwco/stays/lion-sands/b4-9",
     "alt": "The fire pit lounge at night",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/lion-sands/expect/card-game-drives",
+    "alt": "Game Drives at Lion Sands Reserve",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lion-sands/expect/card-bush-dining-cuisine",
+    "alt": "Bush Dining + Cuisine at Lion Sands Reserve",
+    "section": "features"
    }
   ]
  },
@@ -14332,7 +14957,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/morukuru-farm-house/expect/card-bush-walks",
+    "alt": "Bush walks at Morukuru Farm House",
+    "section": "experiences"
+   }
+  ]
  },
  "jao-camp": {
   "describe": {
@@ -14531,6 +15162,16 @@
     "id": "jwco/stays/little-tubu-camp/rooms/tented-suite-3",
     "alt": "Inside the Tented Suite at Little Tubu Camp",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/little-tubu-camp/expect/card-treehouse-hide",
+    "alt": "Treehouse hide at Little Tubu Camp",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/little-tubu-camp/expect/card-mokoro-excursions",
+    "alt": "Mokoro excursions at Little Tubu Camp",
+    "section": "experiences"
    }
   ]
  },
@@ -14590,6 +15231,11 @@
     "id": "jwco/stays/pelo-camp/rooms/tented-suite-5",
     "alt": "Inside the Tented Suite at Pelo Camp",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/pelo-camp/expect/card-year-round-mokoro-safaris",
+    "alt": "Year-round mokoro safaris at Pelo Camp",
+    "section": "experiences"
    }
   ]
  },
@@ -14680,6 +15326,11 @@
     "id": "jwco/stays/chobe-under-canvas-by-and-beyond/rooms/safari-tent-4",
     "alt": "Inside the Safari Tent at & Beyond Chobe Under Canvas",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/chobe-under-canvas-by-and-beyond/expect/card-parkboat-safaris-on-the-chobe-river",
+    "alt": "ParkBoat safaris on the Chobe River at & Beyond Chobe Under Canvas",
+    "section": "experiences"
    }
   ]
  },
@@ -15210,6 +15861,11 @@
     "id": "jwco/stays/ellerman-house/expect/card-private-villa-exclusivity",
     "alt": "The Ellerman House villas and pools from the air above Bantry Bay",
     "section": "pool"
+   },
+   {
+    "id": "jwco/stays/ellerman-house/expect/card-fine-dining-cuisine",
+    "alt": "Fine Dining & Cuisine at Ellerman House Cape Town",
+    "section": "features"
    }
   ]
  },
@@ -15492,6 +16148,11 @@
     "id": "jwco/stays/grootbos-private-nature-reserve/rooms/fynbos-villa-4",
     "alt": "Inside the Fynbos Villa at Grootbos Private Nature Reserve",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/grootbos-private-nature-reserve/expect/card-birdwatching",
+    "alt": "Birdwatching at Grootbos Private Nature Reserve",
+    "section": "experiences"
    }
   ]
  },
@@ -15539,6 +16200,26 @@
    {
     "id": "jwco/stays/kwande-private-game-reserve/expect/card-conservation-activities",
     "alt": "The Kwandwe team at work with a rhino on a conservation operation",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kwande-private-game-reserve/expect/card-kids-on-safari-program",
+    "alt": "Kids on Safari program at Kwandwe Private Game Reserve",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/kwande-private-game-reserve/expect/card-big-five-game-drives",
+    "alt": "Big Five game drives at Kwandwe Private Game Reserve",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kwande-private-game-reserve/expect/card-renowned-for-conservation-and-rewilding",
+    "alt": "Renowned for conservation and rewilding at Kwandwe Private Game Reserve",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/kwande-private-game-reserve/expect/card-rhino-and-cheetah-tracking",
+    "alt": "Rhino and cheetah tracking at Kwandwe Private Game Reserve",
     "section": "experiences"
    }
   ]
@@ -15685,6 +16366,16 @@
     "id": "jwco/stays/la-cle/rooms/grange-villa-5",
     "alt": "Inside the Grange Villa at La Cle \n South Africa",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/la-cle/expect/card-art-and-culinary-workshops",
+    "alt": "Art and culinary workshops at La Cle South Africa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/la-cle/expect/card-cooking-classes",
+    "alt": "Cooking classes at La Cle South Africa",
+    "section": "experiences"
    }
   ]
  },
@@ -15801,6 +16492,26 @@
     "id": "jwco/stays/leopard-hills/rooms/luxury-suite-9",
     "alt": "Inside the Luxury Suite at Leopard Hills Private Game Reserve",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/expect/card-spa-treatments",
+    "alt": "Spa treatments at Leopard Hills Private Game Reserve",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/expect/card-bush-dining",
+    "alt": "Bush dining at Leopard Hills Private Game Reserve",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/expect/card-walking-safaris",
+    "alt": "Walking safaris at Leopard Hills Private Game Reserve",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/leopard-hills/expect/card-photography",
+    "alt": "Photography at Leopard Hills Private Game Reserve",
+    "section": "experiences"
    }
   ]
  },
@@ -15937,6 +16648,16 @@
     "id": "jwco/stays/monachira-camp/rooms/luxury-safari-tent-4",
     "alt": "Inside the Luxury Safari Tent at Monachira Camp",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/expect/card-mokoro-canoe-safaris-seasonal",
+    "alt": "Mokoro canoe safaris (seasonal) at Monachira Camp",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/monachira-camp/expect/card-birding",
+    "alt": "Birding at Monachira Camp",
+    "section": "experiences"
    }
   ]
  },
@@ -16041,6 +16762,16 @@
     "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-personal-chef-butler-guide-and-tracker",
     "alt": "A private boma dinner set in a ring of timber at Phinda",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-bush-dining-and-sundowners",
+    "alt": "Bush dining and sundowners at Phinda Homestead by &Beyond",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/phinda-homestead-by-and-beyond/expect/card-river-cruises-seasonal",
+    "alt": "River cruises (seasonal) at Phinda Homestead by &Beyond",
+    "section": "experiences"
    }
   ]
  },
@@ -16151,6 +16882,11 @@
     "id": "jwco/stays/samara-karoo-reserve/rooms/karoo-lodge-suite-3",
     "alt": "Inside the Karoo Lodge Suite at Samara Karoo Reserve",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/samara-karoo-reserve/expect/card-kids-activities",
+    "alt": "Kids’ Activities at Samara Karoo Reserve",
+    "section": "experiences"
    }
   ]
  },
@@ -16342,6 +17078,11 @@
     "id": "jwco/stays/singita-boulders/rooms/family-suite-9",
     "alt": "Inside the Family Suite at Singita Boulders Lodge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-boulders/expect/card-private-plunge-pools",
+    "alt": "Private plunge pools at Singita Boulders Lodge",
+    "section": "features"
    }
   ]
  },
@@ -16420,6 +17161,11 @@
     "id": "jwco/stays/singita-castleton/rooms/exclusive-use-villa-2",
     "alt": "Inside the Exclusive Use Villa at Singita Castleton",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-castleton/expect/card-dedicated-chef-butler-and-staff",
+    "alt": "Dedicated chef, butler, and staff at Singita Castleton",
+    "section": "features"
    }
   ]
  },
@@ -16556,6 +17302,26 @@
     "id": "jwco/stays/singita-ebony-villa/expect/card-dedicated-chef-and-staff",
     "alt": "A chef laying a table for lunch",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-private-pool-and-sundeck",
+    "alt": "Private pool and sundeck at Singita Ebony Villa",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-boma-dinners",
+    "alt": "Boma dinners at Singita Ebony Villa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-wellness-and-spa-treatments",
+    "alt": "Wellness and spa treatments at Singita Ebony Villa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-ebony-villa/expect/card-indoor-and-outdoor-dining",
+    "alt": "Indoor and outdoor dining at Singita Ebony Villa",
+    "section": "features"
    }
   ]
  },
@@ -16681,6 +17447,26 @@
     "id": "jwco/stays/singita-lebombo/rooms/glass-suite-5",
     "alt": "Inside the Glass Suite at Singita Lebombo Lodge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-star-gazing",
+    "alt": "Star gazing at Singita Lebombo Lodge",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-bush-dinners",
+    "alt": "Bush dinners at Singita Lebombo Lodge",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-wine-tastings",
+    "alt": "Wine tastings at Singita Lebombo Lodge",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo/expect/card-twice-daily-game-drives",
+    "alt": "Twice daily game drives at Singita Lebombo Lodge",
+    "section": "experiences"
    }
   ]
  },
@@ -16776,6 +17562,16 @@
     "id": "jwco/stays/singita-lebombo-villa/rooms/exclusive-use-villa-7",
     "alt": "Inside the Exclusive Use Villa at Singita Lebombo Villa",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-stargazing",
+    "alt": "Stargazing at Singita Lebombo Villa",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/singita-lebombo-villa/expect/card-private-pool-and-game-viewing-deck",
+    "alt": "Private pool and game viewing deck at Singita Lebombo Villa",
+    "section": "features"
    }
   ]
  },
@@ -16897,6 +17693,16 @@
     "id": "jwco/stays/singita-sweni/rooms/riverside-suite-7",
     "alt": "Inside the Riverside Suite at Singita Sweni Lodge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-plunge-pool-and-spa",
+    "alt": "Plunge pool and spa at Singita Sweni Lodge",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/singita-sweni/expect/card-stargazing",
+    "alt": "Stargazing at Singita Sweni Lodge",
+    "section": "experiences"
    }
   ]
  },
@@ -17055,6 +17861,26 @@
     "id": "jwco/stays/tanda-tula/rooms/luxury-safari-tent-4",
     "alt": "Inside the Luxury Safari Tent at Tanda Tula",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-bush-breakfasts-and-sundowners",
+    "alt": "Bush breakfasts and sundowners at Tanda Tula",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-conservation-experiences",
+    "alt": "Conservation experiences at Tanda Tula",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-family-tents-and-interleading-suites",
+    "alt": "Family tents and interleading suites at Tanda Tula",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/tanda-tula/expect/card-family-safaris",
+    "alt": "Family safaris at Tanda Tula",
+    "section": "experiences"
    }
   ]
  },
@@ -17422,6 +18248,21 @@
     "id": "jwco/stays/wilderness-mokete/rooms/family-tented-suite-4",
     "alt": "Inside the Family Tented Suite at Wilderness \n Mokete",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-seasonal-boat-excursions",
+    "alt": "Seasonal boat excursions at Wilderness Mokete",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-birding-safaris",
+    "alt": "Birding safaris at Wilderness Mokete",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mokete/expect/card-year-round-water-and-big-game-viewing",
+    "alt": "Year-round water and big game viewing at Wilderness Mokete",
+    "section": "features"
    }
   ]
  },
@@ -17688,6 +18529,11 @@
     "id": "jwco/stays/wilderness-vumbura-plains/rooms/family-suite-4",
     "alt": "Inside the Family Suite at Wilderness \n Vumbura Plains",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-vumbura-plains/expect/card-guided-walks",
+    "alt": "Guided walks at Wilderness Vumbura Plains",
+    "section": "experiences"
    }
   ]
  },
@@ -18025,7 +18871,13 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/arijiju-laikipia/expect/card-18-meter-heated-pool",
+    "alt": "18-meter heated pool at Arijiju Private",
+    "section": "features"
+   }
+  ]
  },
  "asilia-rekero-camp": {
   "describe": {
@@ -18062,7 +18914,38 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/asilia-rekero-camp/expect/card-family-friendly",
+    "alt": "Family friendly at Rekero Camp by Asilia",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/asilia-rekero-camp/expect/card-sundowners",
+    "alt": "Sundowners at Rekero Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-rekero-camp/expect/card-birding-safaris",
+    "alt": "Birding safaris at Rekero Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-rekero-camp/expect/card-migration-river-crossing-viewing",
+    "alt": "Migration river crossing viewing at Rekero Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-rekero-camp/expect/card-game-drives",
+    "alt": "Game drives at Rekero Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-rekero-camp/expect/card-cultural-visits",
+    "alt": "Cultural visits at Rekero Camp by Asilia",
+    "section": "experiences"
+   }
+  ]
  },
  "bateleur-camp-by-and-beyond": {
   "describe": {
@@ -18117,6 +19000,11 @@
     "id": "jwco/stays/bateleur-camp-by-and-beyond/rooms/luxury-family-tent-3",
     "alt": "Inside the Luxury Family Tent at Bateleur Camp \n By & Beyond",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/bateleur-camp-by-and-beyond/expect/card-hot-air-balloon-safaris-above-the-plains",
+    "alt": "Hot air balloon safaris above the plains at Bateleur Camp By & Beyond",
+    "section": "experiences"
    }
   ]
  },
@@ -18170,6 +19058,21 @@
     "id": "jwco/stays/borana/rooms/cottage-suite-1",
     "alt": "The Cottage Suite at Borana Lodge \n Laikipia Kenya",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/borana/expect/card-mountain-biking",
+    "alt": "Mountain biking at Borana Lodge Laikipia Kenya",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/borana/expect/card-horseback-safari",
+    "alt": "Horseback safari at Borana Lodge Laikipia Kenya",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/borana/expect/card-rhino-tracking",
+    "alt": "Rhino tracking at Borana Lodge Laikipia Kenya",
+    "section": "experiences"
    }
   ]
  },
@@ -18399,6 +19302,16 @@
     "id": "jwco/stays/asilia-dunia-camp/rooms/classic-safari-tent-1",
     "alt": "The Classic Safari Tent at Dunia Camp by Asilia",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/asilia-dunia-camp/expect/card-prime-migration-location",
+    "alt": "Prime migration location at Dunia Camp by Asilia",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/asilia-dunia-camp/expect/card-sundowners",
+    "alt": "Sundowners at Dunia Camp by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -18431,6 +19344,26 @@
     "id": "jwco/stays/encounter-mara-camp-by-asilia/expect/card-sundowners",
     "alt": "Sundowners by the fire on the Encounter Mara deck",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/encounter-mara-camp-by-asilia/expect/card-community-visits",
+    "alt": "Community visits at Encounter Mara Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/encounter-mara-camp-by-asilia/expect/card-walking-and-night-safaris",
+    "alt": "Walking and night safaris at Encounter Mara Camp by Asilia",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/encounter-mara-camp-by-asilia/expect/card-game-drives-including-off-road-and-night-drives",
+    "alt": "Game drives (including off-road and night drives) at Encounter Mara Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/encounter-mara-camp-by-asilia/expect/card-birding",
+    "alt": "Birding at Encounter Mara Camp by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -18744,7 +19677,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/kicheche-mara-north/expect/card-bush-breakfasts",
+    "alt": "Bush Breakfasts at Kicheche Mara North",
+    "section": "experiences"
+   }
+  ]
  },
  "kokoko-camp-by-asilia": {
   "describe": {
@@ -19046,6 +19985,11 @@
     "id": "jwco/stays/lewa-wilderness-lodge/rooms/two-bedroom-hillside-cottage-4",
     "alt": "Inside the Two-Bedroom Hillside Cottage at Lewa \n Wilderness Lodge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lewa-wilderness-lodge/expect/card-scenic-flights-in-vintage-biplane",
+    "alt": "Scenic flights in vintage biplane at Lewa Wilderness Lodge",
+    "section": "experiences"
    }
   ]
  },
@@ -19290,6 +20234,26 @@
     "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-walking-and-night-safaris",
     "alt": "An Asilia vehicle with its red night light on the plains at dusk",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-hot-air-ballooning",
+    "alt": "Hot air ballooning at Naboisho Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-walking-safaris",
+    "alt": "Walking safaris at Naboisho Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-game-drives-including-off-road-and-night-drives",
+    "alt": "Game drives (including off-road and night drives) at Naboisho Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-naboisho-camp-by-asilia/expect/card-birding",
+    "alt": "Birding at Naboisho Camp by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -19381,6 +20345,26 @@
     "id": "jwco/stays/namiri-plains-camp-by-asilia/rooms/contemporary-suite-5",
     "alt": "Inside the Contemporary Suite at Namiri Plains Camp by Asilia",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-expert-guiding",
+    "alt": "Expert guiding at Namiri Plains Camp by Asilia",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-pool-and-spa",
+    "alt": "Pool and spa at Namiri Plains Camp by Asilia",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-wellness-and-spa",
+    "alt": "Wellness and spa at Namiri Plains Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/namiri-plains-camp-by-asilia/expect/card-game-drives",
+    "alt": "Game drives at Namiri Plains Camp by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -19576,6 +20560,31 @@
     "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-family-friendly",
     "alt": "An Asilia guide showing two children tracks in the grass",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-chimpanzee-sanctuary",
+    "alt": "Chimpanzee sanctuary at Ol Pejeta Bush Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-community-visits",
+    "alt": "Community visits at Ol Pejeta Bush Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-walking-safaris",
+    "alt": "Walking safaris at Ol Pejeta Bush Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-night-drives",
+    "alt": "Night drives at Ol Pejeta Bush Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ol-pejeta-bush-camp-asilia/expect/card-game-drives",
+    "alt": "Game drives at Ol Pejeta Bush Camp by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -19621,6 +20630,21 @@
    {
     "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-birding-paradise",
     "alt": "A grey-headed kingfisher on Rubondo Island",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-forest-walks",
+    "alt": "Forest walks at Rubondo Island Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-boating-and-fishing-on-lake-victoria",
+    "alt": "Boating and fishing on Lake Victoria at Rubondo Island Camp by Asilia",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/rubondo-island-camp-asilia/expect/card-boating",
+    "alt": "Boating at Rubondo Island Camp by Asilia",
     "section": "experiences"
    }
   ]
@@ -19745,6 +20769,11 @@
     "id": "jwco/stays/saruni-wild-lodge/rooms/double-tented-suite-3",
     "alt": "Inside the Double Tented Suite at Saruni Wild Lodge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/saruni-wild-lodge/expect/card-walking-safaris",
+    "alt": "Walking safaris at Saruni Wild Lodge",
+    "section": "experiences"
    }
   ]
  },
@@ -19809,6 +20838,11 @@
     "id": "jwco/stays/sasaab/rooms/family-suite-1",
     "alt": "The Family Suite at Sasaab Lodge \n Northern Kenya",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/sasaab/expect/card-wellness-spa",
+    "alt": "Wellness Spa at Sasaab Lodge Northern Kenya",
+    "section": "experiences"
    }
   ]
  },
@@ -20024,6 +21058,11 @@
     "id": "jwco/stays/singita-faru-faru-lodge/rooms/family-suite-4",
     "alt": "Inside the Family Suite at Singita Faru Faru Lodge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-faru-faru-lodge/expect/card-spa-and-wellness",
+    "alt": "Spa and wellness at Singita Faru Faru Lodge",
+    "section": "experiences"
    }
   ]
  },
@@ -20144,6 +21183,11 @@
     "id": "jwco/stays/singita-kilima/rooms/exclusive-use-villa-5",
     "alt": "Inside the Exclusive Use Villa at Singita Kilima",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-kilima/expect/card-spa-and-wellness",
+    "alt": "Spa and wellness at Singita Kilima",
+    "section": "experiences"
    }
   ]
  },
@@ -20259,6 +21303,11 @@
     "id": "jwco/stays/singita-mara-river/rooms/family-tent-5",
     "alt": "Inside the Family Tent at Singita Mara River Tented Camp",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-mara-river/expect/card-gourmet-bush-dining",
+    "alt": "Gourmet bush dining at Singita Mara River Tented Camp",
+    "section": "features"
    }
   ]
  },
@@ -20361,6 +21410,11 @@
     "id": "jwco/stays/singita-milele/rooms/exclusive-use-villa-7",
     "alt": "Inside the Exclusive Use Villa at Singita Milele",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/singita-milele/expect/card-bush-walks",
+    "alt": "Bush walks at Singita Milele",
+    "section": "experiences"
    }
   ]
  },
@@ -20832,6 +21886,11 @@
     "id": "jwco/stays/suyian-lodge-by-and-beyond/rooms/wilderness-cottage-5",
     "alt": "Inside the Wilderness Cottage at Suyian Lodge by &Beyond",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/suyian-lodge-by-and-beyond/expect/card-private-waterhole-and-hide-for-wildlife-viewing",
+    "alt": "Private waterhole and hide for wildlife viewing at Suyian Lodge by &Beyond",
+    "section": "features"
    }
   ]
  },
@@ -20930,6 +21989,16 @@
     "id": "jwco/stays/the-highlands-by-asilia-highlands/expect/card-wood-burning-stoves-and-panoramic-views",
     "alt": "A guest by the fire beside the hot tub at The Highlands",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/the-highlands-by-asilia-highlands/expect/card-cultural-maasai-visits",
+    "alt": "Cultural Maasai visits at The Highlands by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/the-highlands-by-asilia-highlands/expect/card-stargazing",
+    "alt": "Stargazing at The Highlands by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -20989,6 +22058,16 @@
     "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-mobile-camp-follows-the-migration",
     "alt": "Ubuntu Migration Camp tents beneath the acacias",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-photographic-safaris",
+    "alt": "Photographic safaris at Ubuntu Migration Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ubuntu-migration-camp-asilia/expect/card-birding-safaris",
+    "alt": "Birding safaris at Ubuntu Migration Camp by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -21872,6 +22951,11 @@
     "id": "jwco/stays/royal-zambezi-lodge/rooms/deluxe-suite-3",
     "alt": "Inside the Deluxe Suite at Royal Zambezi Lodge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/royal-zambezi-lodge/expect/card-royal-bush-spa",
+    "alt": "Royal Bush Spa at Royal Zambezi Lodge",
+    "section": "features"
    }
   ]
  },
@@ -22429,6 +23513,16 @@
     "id": "jwco/stays/time-tide-mchenja/rooms/river-suite-6",
     "alt": "Inside the River Suite at Time + Tide Mchenja",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/expect/card-walking-safaris",
+    "alt": "Walking safaris at Time + Tide Mchenja",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/time-tide-mchenja/expect/card-walking-safaris-2",
+    "alt": "Walking safaris at Time + Tide Mchenja",
+    "section": "experiences"
    }
   ]
  },
@@ -22640,6 +23734,11 @@
     "id": "jwco/stays/wilderness-bisate-reserve/expect/card-community-visits",
     "alt": "A guest with children from the village near Bisate",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-bisate-reserve/expect/card-massage",
+    "alt": "Massage at Wilderness Bisate Reserve",
+    "section": "experiences"
    }
   ]
  },
@@ -22695,6 +23794,16 @@
     "id": "jwco/stays/wilderness-busanga/rooms/safari-tent-4",
     "alt": "Inside the Safari Tent at Wilderness Busanga Bush Camp",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-busanga/expect/card-birding",
+    "alt": "Birding at Wilderness Busanga Bush Camp",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-busanga/expect/card-night-game-drives",
+    "alt": "Night game drives at Wilderness Busanga Bush Camp",
+    "section": "experiences"
    }
   ]
  },
@@ -23075,6 +24184,21 @@
     "id": "jwco/stays/wilderness-magashi-peninsula/rooms/twin-suites-3",
     "alt": "Inside the Twin Suites at Wilderness Magashi Peninsula",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/expect/card-boat-safaris-on-lake-rwanyakazinga",
+    "alt": "Boat safaris on Lake Rwanyakazinga at Wilderness Magashi Peninsula",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/expect/card-star-bed-sleep-out-on-your-rooftop",
+    "alt": "Star Bed sleep-out on your rooftop at Wilderness Magashi Peninsula",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-magashi-peninsula/expect/card-guided-nature-walks-and-birding",
+    "alt": "Guided nature walks and birding at Wilderness Magashi Peninsula",
+    "section": "experiences"
    }
   ]
  },
@@ -23119,6 +24243,21 @@
    {
     "id": "jwco/stays/wilderness-ruckomechi/expect/card-star-bed-sleep-outs",
     "alt": "The Star Bed under its net above the Zambezi floodplain",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-catch-and-release-tigerfish-fishing",
+    "alt": "Catch-and-release tigerfish fishing at Wilderness Ruckomechi",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-guided-walking-safaris",
+    "alt": "Guided walking safaris at Wilderness Ruckomechi",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-ruckomechi/expect/card-birding",
+    "alt": "Birding at Wilderness Ruckomechi",
     "section": "experiences"
    }
   ]
@@ -23224,6 +24363,11 @@
     "id": "jwco/stays/wilderness-sabyinyo/rooms/family-cottage-3",
     "alt": "Inside the Family Cottage at Wilderness Sabyinyo",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-sabyinyo/expect/card-village-walks-and-cultural-tours",
+    "alt": "Village walks and cultural tours at Wilderness Sabyinyo",
+    "section": "experiences"
    }
   ]
  },
@@ -23711,6 +24855,16 @@
     "id": "jwco/stays/tengile-malamala/tengile-suite",
     "alt": "A Tengile River Lodge suite bedroom with glass walls onto the bush",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tengile-river-lodge-by-mala-mala/expect/card-private-plunge-pools-spa-and-wellness-center",
+    "alt": "Private plunge pools, spa and wellness center at Tengile River Lodge by Tengile Mala Mala",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/tengile-river-lodge-by-mala-mala/expect/card-modern-eco-luxury-design-with-panoramic-river-views",
+    "alt": "Modern eco-luxury design with panoramic river views at Tengile River Lodge by Tengile Mala Mala",
+    "section": "features"
    }
   ]
  },
@@ -25766,6 +26920,11 @@
     "id": "jwco/stays/nomade-temple-madrid/suite",
     "alt": "A suite seen from its lounge",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nomade-temple-madrid/expect/card-urban-wellness-rituals-spa",
+    "alt": "Urban wellness rituals & spa at Nômade Temple Madrid",
+    "section": "experiences"
    }
   ]
  },
@@ -26011,6 +27170,21 @@
     "id": "jwco/stays/anantara-hua-hin/b3-6",
     "alt": "Breakfast on a terrace facing the sea",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/anantara-hua-hin/expect/card-spa-journeys",
+    "alt": "Spa Journeys at Anantara Hua Hin Resort",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/anantara-hua-hin/expect/card-beach-yoga",
+    "alt": "Beach Yoga at Anantara Hua Hin Resort",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/anantara-hua-hin/expect/card-thai-boxing",
+    "alt": "Thai Boxing at Anantara Hua Hin Resort",
+    "section": "experiences"
    }
   ]
  },
@@ -26171,6 +27345,16 @@
     "id": "jwco/stays/cardamom-tented-camp/b3-4",
     "alt": "The boardwalk to the tents beneath the forest",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/cardamom-tented-camp/expect/card-ranger-patrols",
+    "alt": "Ranger Patrols at Cardamom Tented Camp",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/cardamom-tented-camp/expect/card-kayaking",
+    "alt": "Kayaking at Cardamom Tented Camp",
+    "section": "experiences"
    }
   ]
  },
@@ -26446,6 +27630,21 @@
     "id": "jwco/stays/nayara-alto-atacama/rooms/tilo-villas-3",
     "alt": "Inside the Tilo Villas at Nayara Alto Atacama",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/nayara-alto-atacama/expect/card-andean-highland-excursions",
+    "alt": "Andean highland excursions at Nayara Alto Atacama",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nayara-alto-atacama/expect/card-spa-rituals-inspired-by-the-desert",
+    "alt": "Spa rituals inspired by the desert at Nayara Alto Atacama",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/nayara-alto-atacama/expect/card-stargazing-observatory-sessions",
+    "alt": "Stargazing observatory sessions at Nayara Alto Atacama",
+    "section": "experiences"
    }
   ]
  },
@@ -26571,6 +27770,11 @@
     "id": "jwco/stays/paws-up-resort/b3-6",
     "alt": "The ranch's meadows and forest from the air",
     "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/paws-up-resort/expect/card-fly-fishing-river-excursions-on-the-blackfoot",
+    "alt": "Fly fishing & river excursions on the Blackfoot at Paws Up Resort",
+    "section": "experiences"
    }
   ]
  },
@@ -26716,6 +27920,11 @@
     "id": "jwco/stays/pu-u-hoko-ranch/rooms/cottage-4",
     "alt": "Inside the Cottage at Pu'u O Hoku Ranch",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/pu-u-hoko-ranch/expect/card-organic-farm-tours",
+    "alt": "Organic Farm Tours at Pu'u O Hoku Ranch",
+    "section": "experiences"
    }
   ]
  },
@@ -26746,6 +27955,26 @@
     "id": "jwco/stays/six-senses-con-dao/b3-4",
     "alt": "A villa bedroom open to the beach",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-con-dao/expect/card-sea-turtle-conservation-programs",
+    "alt": "Sea turtle conservation programs at Six Senses Con Dao",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-con-dao/expect/card-six-senses-spa",
+    "alt": "Six Senses Spa at Six Senses Con Dao",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-con-dao/expect/card-private-beachfront-pool-villas",
+    "alt": "Private beachfront pool villas at Six Senses Con Dao",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-con-dao/expect/card-sea-turtle-conservation",
+    "alt": "Sea Turtle Conservation at Six Senses Con Dao",
+    "section": "experiences"
    }
   ]
  },
@@ -26786,6 +28015,31 @@
     "id": "jwco/stays/six-senses-kanuhura/rooms/beach-villas-3",
     "alt": "Inside the Beach Villas at Six Senses Kanuhura",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/expect/card-overwater-villas",
+    "alt": "Overwater villas at Six Senses Kanuhura",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/expect/card-three-private-islands",
+    "alt": "Three private islands at Six Senses Kanuhura",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/expect/card-private-island-escapes",
+    "alt": "Private Island Escapes at Six Senses Kanuhura",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/expect/card-wellness-journeys",
+    "alt": "Wellness Journeys at Six Senses Kanuhura",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kanuhura/expect/card-marine-discovery",
+    "alt": "Marine Discovery at Six Senses Kanuhura",
+    "section": "experiences"
    }
   ]
  },
@@ -26836,6 +28090,21 @@
     "id": "jwco/stays/six-senses-ninh-van-bay/rooms/the-rock-retreat-4",
     "alt": "Inside the The Rock Retreat at Six Senses \n Ninh Van Bay",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/six-senses-ninh-van-bay/expect/card-six-senses-spa",
+    "alt": "Six Senses Spa at Six Senses Ninh Van Bay",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-ninh-van-bay/expect/card-private-pool-villas",
+    "alt": "Private pool villas at Six Senses Ninh Van Bay",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/six-senses-ninh-van-bay/expect/card-marine-exploration",
+    "alt": "Marine Exploration at Six Senses Ninh Van Bay",
+    "section": "experiences"
    }
   ]
  },
@@ -26911,6 +28180,26 @@
     "id": "jwco/stays/ulum-moab/rooms/suites-3",
     "alt": "Inside the Suites at Ulum Moab",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/ulum-moab/expect/card-arches-national-park",
+    "alt": "Arches National Park at Ulum Moab",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ulum-moab/expect/card-canyonlands-national-park",
+    "alt": "Canyonlands National Park at Ulum Moab",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ulum-moab/expect/card-outdoor-dining",
+    "alt": "Outdoor Dining at Ulum Moab",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/ulum-moab/expect/card-wellness-experiences",
+    "alt": "Wellness Experiences at Ulum Moab",
+    "section": "experiences"
    }
   ]
  },
@@ -27001,6 +28290,26 @@
     "id": "jwco/stays/baymanhi-exuma/brand-34",
     "alt": "A bungalow bedroom open to the sea",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/baymanhi-exuma/expect/card-beachfront-and-lagoon-bungalows",
+    "alt": "Beachfront and lagoon bungalows at Baymahni Island Escape",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/baymanhi-exuma/expect/card-beach-club-days",
+    "alt": "Beach Club Days at Baymahni Island Escape",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/baymanhi-exuma/expect/card-kayaking-paddleboarding",
+    "alt": "Kayaking & Paddleboarding at Baymahni Island Escape",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/baymanhi-exuma/expect/card-snorkeling-reef-exploration",
+    "alt": "Snorkeling & Reef Exploration at Baymahni Island Escape",
+    "section": "experiences"
    }
   ]
  },
@@ -27361,6 +28670,11 @@
     "id": "jwco/stays/shinta-mani-wild/brand-15",
     "alt": "The bar deck in the trees",
     "section": "dining"
+   },
+   {
+    "id": "jwco/stays/shinta-mani-wild/expect/card-conservation-tours",
+    "alt": "Conservation Tours at Shinta Mani Wild",
+    "section": "experiences"
    }
   ]
  },
@@ -27951,6 +29265,41 @@
     "id": "jwco/stays/inkaterra-reserva-amazonica/brand-29",
     "alt": "A boardwalk through the rainforest",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-reserva-amazonica/expect/card-rainforest-wellness-rituals",
+    "alt": "Rainforest wellness rituals at Inkaterra Reserva Amazonica",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-reserva-amazonica/expect/card-amazon-river-excursions",
+    "alt": "Amazon river excursions at Inkaterra Reserva Amazonica",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-reserva-amazonica/expect/card-wildlife-observation",
+    "alt": "Wildlife observation at Inkaterra Reserva Amazonica",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-reserva-amazonica/expect/card-conservation-immersion",
+    "alt": "Conservation immersion at Inkaterra Reserva Amazonica",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/inkaterra-reserva-amazonica/expect/card-thatched-eco-luxury-cabanas",
+    "alt": "Thatched eco-luxury cabanas at Inkaterra Reserva Amazonica",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/inkaterra-reserva-amazonica/expect/card-remote-rainforest-location",
+    "alt": "Remote rainforest location at Inkaterra Reserva Amazonica",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/inkaterra-reserva-amazonica/expect/card-canopy-walkway-exploration",
+    "alt": "Canopy walkway exploration at Inkaterra Reserva Amazonica",
+    "section": "experiences"
    }
   ]
  },
@@ -28081,6 +29430,11 @@
     "id": "jwco/stays/castle-leslie/rooms/lodge-rooms-4",
     "alt": "Inside the Lodge Rooms at Castle Leslie Estate",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/castle-leslie/expect/card-horseback-riding",
+    "alt": "Horseback Riding at Castle Leslie Estate",
+    "section": "experiences"
    }
   ]
  },
@@ -28998,6 +30352,11 @@
     "id": "jwco/stays/six-senses-kyoto/expect/landmarks",
     "alt": "A temple gate among the cedars near Six Senses Kyoto",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/six-senses-kyoto/expect/card-earth-lab-sustainability-center",
+    "alt": "Earth Lab sustainability center at Six Senses Kyoto",
+    "section": "features"
    }
   ]
  },
@@ -29398,7 +30757,18 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/chem-chem/expect/card-bush-breakfasts-and-sundowners",
+    "alt": "Bush Breakfasts and Sundowners at Chem Chem Safari Lodge",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/chem-chem/expect/card-private-game-drives",
+    "alt": "Private Game Drives at Chem Chem Safari Lodge",
+    "section": "experiences"
+   }
+  ]
  },
  "chiawa-safaris": {
   "describe": {
@@ -29407,7 +30777,13 @@
     "section": "experiences"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/chiawa-safaris/expect/card-walking-safaris",
+    "alt": "Walking Safaris at Chiawa Camp",
+    "section": "experiences"
+   }
+  ]
  },
  "chindeni-lodge": {
   "describe": {
@@ -29692,6 +31068,16 @@
     "id": "jwco/stays/jacks-private-camp/expect/card-private-game-drives",
     "alt": "A private game vehicle beside the Jack's Private Camp tents",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/jacks-private-camp/expect/card-stargazing",
+    "alt": "Stargazing at Jack's Private Camp",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/jacks-private-camp/expect/card-bushman-walks",
+    "alt": "Bushman Walks at Jack's Private Camp",
+    "section": "experiences"
    }
   ]
  },
@@ -29722,6 +31108,16 @@
     "id": "jwco/stays/khwai-leadwood-camp/rooms/luxury-tent-3",
     "alt": "Inside the Luxury Tent at Khwai Leadwood Camp",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/khwai-leadwood-camp/expect/card-bush-dining-and-sundowners",
+    "alt": "Bush Dining and Sundowners at Khwai Leadwood Camp",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/khwai-leadwood-camp/expect/card-mokoro-excursions",
+    "alt": "Mokoro Excursions at Khwai Leadwood Camp",
+    "section": "experiences"
    }
   ]
  },
@@ -29792,6 +31188,11 @@
    {
     "id": "jwco/stays/lolebezi-lodge/expect/card-catch-and-release-fishing",
     "alt": "A Lolebezi guide holding a tigerfish on the Zambezi",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lolebezi-lodge/expect/card-walking-safaris",
+    "alt": "Walking Safaris at Lolebezi Lodge",
     "section": "experiences"
    }
   ]
@@ -29930,6 +31331,26 @@
     "id": "jwco/stays/asilia-olivers-camp/expect/card-sundowners",
     "alt": "Beanbags on the Oliver's Camp deck above the Tarangire bush at sunset",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-olivers-camp/expect/card-hot-air-ballooning",
+    "alt": "Hot Air Ballooning at Oliver’s Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-olivers-camp/expect/card-night-drives",
+    "alt": "Night Drives at Oliver’s Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-olivers-camp/expect/card-game-drives",
+    "alt": "Game Drives at Oliver’s Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/asilia-olivers-camp/expect/card-birding",
+    "alt": "Birding at Oliver’s Camp by Asilia",
+    "section": "experiences"
    }
   ]
  },
@@ -29949,7 +31370,13 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/pods-camp-bay/expect/card-cape-town-food-and-wine-tours",
+    "alt": "Cape Town Food and Wine Tours at Pods Camp Bay",
+    "section": "experiences"
+   }
+  ]
  },
  "potato-bush-camp": {
   "describe": {
@@ -30043,7 +31470,28 @@
     "section": "exterior"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/sayari-camp-asilia/expect/card-sundowners",
+    "alt": "Sundowners at Sayari Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sayari-camp-asilia/expect/card-walking-safaris",
+    "alt": "Walking Safaris at Sayari Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sayari-camp-asilia/expect/card-birding",
+    "alt": "Birding at Sayari Camp by Asilia",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/sayari-camp-asilia/expect/card-game-drives",
+    "alt": "Game Drives at Sayari Camp by Asilia",
+    "section": "experiences"
+   }
+  ]
  },
  "serengeti-lamai-camp-by-serian": {
   "describe": {
@@ -30056,7 +31504,13 @@
     "section": "rooms"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/serengeti-lamai-camp-by-serian/expect/card-the-great-migration-river-crossings",
+    "alt": "The Great Migration River Crossings at Serengeti Lamai Camp By Serian",
+    "section": "experiences"
+   }
+  ]
  },
  "shawa-luangwa-camp": {
   "describe": {
@@ -30098,6 +31552,11 @@
     "id": "jwco/stays/time-tide-chongwe-2/expect/card-tiger-fishing",
     "alt": "Tiger fishing on the Zambezi at Chongwe",
     "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/time-tide-chongwe-2/expect/card-sundowners",
+    "alt": "Sundowners at Time + Tide Chongwe",
+    "section": "experiences"
    }
   ]
  },
@@ -30130,6 +31589,21 @@
     "id": "jwco/stays/wilderness-mara/rooms/family-tented-suite-1",
     "alt": "The Family Tented Suite at Wilderness \n Mara",
     "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/wilderness-mara/expect/card-birding-and-photography",
+    "alt": "Birding and Photography at Wilderness Mara",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mara/expect/card-hot-air-balloon-safaris",
+    "alt": "Hot Air Balloon Safaris at Wilderness Mara",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wilderness-mara/expect/card-sundowners-over-the-plains",
+    "alt": "Sundowners over the Plains at Wilderness Mara",
+    "section": "experiences"
    }
   ]
  },
@@ -32674,6 +34148,86 @@
     "id": "jwco/stays/under-canvas-zion/rooms/deluxe-with-kids-tent-3",
     "alt": "Inside the Deluxe with Kids Tent at Under Canvas Sky Zion",
     "section": "rooms"
+   }
+  ]
+ },
+ "kualoa-ranch": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/kualoa-ranch/expect/card-on-site-farm-to-table-restaurant",
+    "alt": "On-site farm-to-table restaurant at Kualoa Ranch",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/kualoa-ranch/expect/card-horseback-riding",
+    "alt": "Horseback Riding at Kualoa Ranch",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/kualoa-ranch/expect/card-atv-utv-tours",
+    "alt": "ATV & UTV Tours at Kualoa Ranch",
+    "section": "experiences"
+   }
+  ]
+ },
+ "no-1-pery-square-limerick": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/no-1-pery-square-limerick/expect/card-weddings-celebrations",
+    "alt": "Weddings & Celebrations at No.1 Pery Square Limerick",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/no-1-pery-square-limerick/expect/card-georgian-quarter-discovery",
+    "alt": "Georgian Quarter Discovery at No.1 Pery Square Limerick",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/no-1-pery-square-limerick/expect/card-farm-to-fork-dining",
+    "alt": "Farm to Fork Dining at No.1 Pery Square Limerick",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/no-1-pery-square-limerick/expect/card-organic-heritage-spa",
+    "alt": "Organic Heritage Spa at No.1 Pery Square Limerick",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/no-1-pery-square-limerick/expect/card-people-s-park-outlook",
+    "alt": "People's Park Outlook at No.1 Pery Square Limerick",
+    "section": "features"
+   },
+   {
+    "id": "jwco/stays/no-1-pery-square-limerick/expect/card-wine-cocktails",
+    "alt": "Wine & Cocktails at No.1 Pery Square Limerick",
+    "section": "experiences"
+   }
+  ]
+ },
+ "wren-urban-nest": {
+  "describe": {},
+  "extra": [
+   {
+    "id": "jwco/stays/wren-urban-nest/expect/card-dublin-museums-galleries",
+    "alt": "Dublin Museums & Galleries at Wren Urban Nest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wren-urban-nest/expect/card-dublin-creative-quarter",
+    "alt": "Dublin Creative Quarter at Wren Urban Nest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wren-urban-nest/expect/card-temple-bar",
+    "alt": "Temple Bar at Wren Urban Nest",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/wren-urban-nest/expect/card-trinity-college",
+    "alt": "Trinity College at Wren Urban Nest",
+    "section": "experiences"
    }
   ]
  }

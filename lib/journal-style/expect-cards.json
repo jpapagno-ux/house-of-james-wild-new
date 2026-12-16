@@ -59,7 +59,7 @@
       {
         "title": "DaLime Beach Club",
         "line": "On Playa Chiquita.",
-        "photo": null
+        "photo": "card-dalime-beach-club"
       },
       {
         "title": "The Pool",
@@ -348,29 +348,17 @@
       {
         "title": "Rainforest Expeditions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-waterfall-temperate",
-          "alt": "A waterfall in the forest (AI generated picture)"
-        }
+        "photo": "card-rainforest-expeditions"
       },
       {
         "title": "Wildlife Observation Trails",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-andes",
-          "alt": "Guanacos on the Patagonian steppe below mountains (AI generated picture)"
-        }
+        "photo": "card-wildlife-observation-trails"
       },
       {
         "title": "River Canoe Navigation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-kayak-temperate",
-          "alt": "A kayak on the shore (AI generated picture)"
-        }
+        "photo": "card-river-canoe-navigation"
       },
       {
         "title": "Canopy Ecology LearningNight Jungle Walks",
@@ -380,7 +368,7 @@
       {
         "title": "Conservation Workshops",
         "line": null,
-        "photo": null
+        "photo": "card-conservation-workshops"
       }
     ],
     "features": [
@@ -410,56 +398,32 @@
       {
         "title": "Astronomical Observation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-night-sky",
-          "alt": "The Milky Way over the Atacama Desert at night (AI generated picture)"
-        }
+        "photo": "card-astronomical-observation"
       },
       {
         "title": "Rainbow Valley",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-rainbow-valley",
-          "alt": "Striped red, green and white mineral hills in the Atacama Desert (AI generated picture)"
-        }
+        "photo": "card-rainbow-valley"
       },
       {
         "title": "Horseback Riding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-horses-in-the-canyon",
-          "alt": "Saddled horses in a dry canyon of dunes and red rock, Atacama (AI generated picture)"
-        }
+        "photo": "card-horseback-riding"
       },
       {
         "title": "Tatio Geysers",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-geysers-at-dawn",
-          "alt": "Steam rising from a high altitude geyser field at dawn in the Andes (AI generated picture)"
-        }
+        "photo": "card-tatio-geysers"
       },
       {
         "title": "Chaxa Lagoon",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-flamingo-lagoon",
-          "alt": "Flamingos wading in a salt lagoon below volcanoes at sunset, Atacama (AI generated picture)"
-        }
+        "photo": "card-chaxa-lagoon"
       },
       {
         "title": "Licancabur Sunrise",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/atacama-volcano-sunrise",
-          "alt": "A conical volcano at sunrise above the Atacama Desert (AI generated picture)"
-        }
+        "photo": "card-licancabur-sunrise"
       }
     ],
     "features": [
@@ -499,20 +463,12 @@
       {
         "title": "Private Winery Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-wine-barrels",
-          "alt": "Oak barrels in a stone wine cellar (AI generated picture)"
-        }
+        "photo": "card-private-winery-experiences"
       },
       {
         "title": "Andes Mountain Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-andes-valley",
-          "alt": "A gravel road in a high Andean valley below a snow-covered peak (AI generated picture)"
-        }
+        "photo": "card-andes-mountain-exploration"
       },
       {
         "title": "Horseback Riding Adventures",
@@ -526,29 +482,17 @@
       {
         "title": "Argentine Culinary Journeys",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-asado-table",
-          "alt": "An Argentine asado with empanadas and red wine on a wooden table (AI generated picture)"
-        }
+        "photo": "card-argentine-culinary-journeys"
       },
       {
         "title": "Vineyard Wellness Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-vineyard-sunrise",
-          "alt": "Vineyard rows at sunrise below the snow-capped Andes (AI generated picture)"
-        }
+        "photo": "card-vineyard-wellness-experiences"
       },
       {
         "title": "Tailor-Made Wine Country Excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mendoza-poplar-road",
-          "alt": "A country road lined with golden poplars in Argentine wine country (AI generated picture)"
-        }
+        "photo": "card-tailor-made-wine-country-excursions"
       }
     ],
     "features": [
@@ -584,56 +528,32 @@
       {
         "title": "Base Torres Trek",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-base-torres-trek",
-          "alt": "Granite towers above a turquoise glacial lake at sunrise in Patagonia (AI generated picture)"
-        }
+        "photo": "card-base-torres-trek"
       },
       {
         "title": "Puma Spotting Safari",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-puma-tracking",
-          "alt": "A puma walking a grass ridge below snowy Patagonian peaks (AI generated picture)"
-        }
+        "photo": "card-puma-spotting-safari"
       },
       {
         "title": "Grey Glacier Expedition",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
-          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
-        }
+        "photo": "card-grey-glacier-expedition"
       },
       {
         "title": "Horseback Riding With Gauchos",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
-          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
-        }
+        "photo": "card-horseback-riding-with-gauchos"
       },
       {
         "title": "Sierra Baguales Fossil Adventure",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-fossil-valley",
-          "alt": "A dry valley of layered rock with a fossil shell in the foreground, southern Patagonia (AI generated picture)"
-        }
+        "photo": "card-sierra-baguales-fossil-adventure"
       },
       {
         "title": "French Valley Trek",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-forest-valley-trek",
-          "alt": "A forested Patagonian valley below a hanging glacier and granite walls (AI generated picture)"
-        }
+        "photo": "card-french-valley-trek"
       }
     ],
     "features": [
@@ -677,11 +597,7 @@
       {
         "title": "Exceptional wildlife encounters",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-guanacos",
-          "alt": "Guanacos on a grass ridge below snowy Patagonian peaks (AI generated picture)"
-        }
+        "photo": "card-exceptional-wildlife-encounters"
       }
     ],
     "also": "Also at the stay: Only 14 stand-alone luxury villas; Tailor-made private itineraries."
@@ -700,47 +616,27 @@
       {
         "title": "Atlantic Forest Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-forest-trail",
-          "alt": "A trail through Atlantic forest with bromeliads on the trunks (AI generated picture)"
-        }
+        "photo": "card-atlantic-forest-exploration"
       },
       {
         "title": "Wildlife Observation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-seabirds",
-          "alt": "Seabirds wheeling above a forested headland (AI generated picture)"
-        }
+        "photo": "card-wildlife-observation"
       },
       {
         "title": "Coastal Hiking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-headland-trail",
-          "alt": "A footpath along a forested headland above emerald coves (AI generated picture)"
-        }
+        "photo": "card-coastal-hiking"
       },
       {
         "title": "Local Culinary Journeys",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-seafood-table",
-          "alt": "Fresh oysters and grilled fish on a table beside the sea (AI generated picture)"
-        }
+        "photo": "card-local-culinary-journeys"
       },
       {
         "title": "Oceanfront Wellness Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-ocean-sunrise",
-          "alt": "Sunrise over a calm ocean through palm leaves (AI generated picture)"
-        }
+        "photo": "card-oceanfront-wellness-experiences"
       }
     ],
     "features": [
@@ -752,11 +648,7 @@
       {
         "title": "Tailor-made itineraries",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/santa-catarina-coast-road",
-          "alt": "A coastal road winding above emerald bays (AI generated picture)"
-        }
+        "photo": "card-tailor-made-itineraries"
       },
       {
         "title": "Atlantic rainforest surroundings",
@@ -1064,11 +956,7 @@
       {
         "title": "Andean wellness rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-andean-wellness-rituals"
       },
       {
         "title": "Cultural immersion",
@@ -1163,11 +1051,7 @@
       {
         "title": "Immersive Moai and archaeological explorations",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-pacific-island",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-immersive-moai-and-archaeological-explorations"
       },
       {
         "title": "Pacific Ocean panoramic views",
@@ -1193,7 +1077,7 @@
       {
         "title": "Machu Picchu exploration experiences",
         "line": null,
-        "photo": null
+        "photo": "card-machu-picchu-exploration-experiences"
       },
       {
         "title": "Immersive archaeological expeditions",
@@ -1217,20 +1101,12 @@
       {
         "title": "Torres del Paine trekking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-base-torres-trek",
-          "alt": "Granite towers above a turquoise glacial lake at sunrise in Patagonia (AI generated picture)"
-        }
+        "photo": "card-torres-del-paine-trekking"
       },
       {
         "title": "Grey Glacier expeditions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
-          "alt": "The blue ice face of a glacier meeting a grey lake in Patagonia (AI generated picture)"
-        }
+        "photo": "card-grey-glacier-expeditions"
       },
       {
         "title": "Horseback riding",
@@ -1465,38 +1341,22 @@
       {
         "title": "Private Iguazú Falls Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-waterfalls",
-          "alt": "A wide curtain of waterfalls in subtropical rainforest (AI generated picture)"
-        }
+        "photo": "card-private-iguaz-falls-exploration"
       },
       {
         "title": "Atlantic Rainforest Wildlife Safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-coati",
-          "alt": "A coati on a mossy branch in the Atlantic rainforest (AI generated picture)"
-        }
+        "photo": "card-atlantic-rainforest-wildlife-safaris"
       },
       {
         "title": "Birdwatching Adventures",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-toucan",
-          "alt": "A toco toucan on a rainforest branch (AI generated picture)"
-        }
+        "photo": "card-birdwatching-adventures"
       },
       {
         "title": "Cultural & Yerba Mate Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-yerba-mate",
-          "alt": "A yerba mate gourd on a wooden table beside rows of yerba bushes (AI generated picture)"
-        }
+        "photo": "card-cultural-yerba-mate-experiences"
       },
       {
         "title": "Kayaking & River Exploration",
@@ -1510,11 +1370,7 @@
       {
         "title": "Jungle Wellness Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/iguazu-forest-stream",
-          "alt": "A sunlit stream over stones in the rainforest (AI generated picture)"
-        }
+        "photo": "card-jungle-wellness-experiences"
       }
     ],
     "features": [
@@ -1563,11 +1419,7 @@
       {
         "title": "Fishing heritage excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-fish-temperate",
-          "alt": "A fishing rod on a boat at dawn (AI generated picture)"
-        }
+        "photo": "card-fishing-heritage-excursions"
       },
       {
         "title": "Ocean-view yoga",
@@ -1649,7 +1501,7 @@
       {
         "title": "Amazon river excursions",
         "line": null,
-        "photo": null
+        "photo": "card-amazon-river-excursions"
       },
       {
         "title": "Night jungle safaris",
@@ -1672,7 +1524,7 @@
       {
         "title": "Conservation immersion",
         "line": null,
-        "photo": null
+        "photo": "card-conservation-immersion"
       }
     ],
     "features": [
@@ -1709,7 +1561,7 @@
       {
         "title": "Organic farming immersion",
         "line": null,
-        "photo": null
+        "photo": "card-organic-farming-immersion"
       },
       {
         "title": "Andean wellness rituals",
@@ -1741,11 +1593,7 @@
       {
         "title": "Peruvian culinary discovery",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-peruvian-culinary-discovery"
       }
     ],
     "features": [
@@ -1757,17 +1605,17 @@
       {
         "title": "Organic plantation and gardens",
         "line": null,
-        "photo": null
+        "photo": "card-organic-plantation-and-gardens"
       },
       {
         "title": "Standalone luxury casitas",
         "line": null,
-        "photo": null
+        "photo": "card-standalone-luxury-casitas"
       },
       {
         "title": "Traditional hacienda architecture",
         "line": null,
-        "photo": null
+        "photo": "card-traditional-hacienda-architecture"
       }
     ],
     "also": "Also at the stay: Wellness and relaxation spaces; Immersive Sacred Valley location."
@@ -1805,11 +1653,7 @@
       {
         "title": "Luxury Wellness Rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-luxury-wellness-rituals"
       },
       {
         "title": "Peruvian Culinary Discovery",
@@ -1882,11 +1726,7 @@
       {
         "title": "Andean Wellness Rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-andean-wellness-rituals"
       },
       {
         "title": "Sacred Valley Cultural Experiences",
@@ -1902,7 +1742,7 @@
       {
         "title": "Private cloud forest reserve",
         "line": null,
-        "photo": null
+        "photo": "card-private-cloud-forest-reserve"
       },
       {
         "title": "Orchid conservation sanctuary",
@@ -1935,25 +1775,17 @@
       {
         "title": "Canopy walkway exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-andes",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-canopy-walkway-exploration"
       },
       {
         "title": "Wildlife observation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-andes",
-          "alt": "Guanacos on the Patagonian steppe below mountains (AI generated picture)"
-        }
+        "photo": "card-wildlife-observation"
       },
       {
         "title": "Amazon river excursions",
         "line": null,
-        "photo": null
+        "photo": "card-amazon-river-excursions"
       },
       {
         "title": "Night jungle safaris",
@@ -1967,23 +1799,19 @@
       {
         "title": "Rainforest wellness rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-rainforest-wellness-rituals"
       },
       {
         "title": "Conservation immersion",
         "line": null,
-        "photo": null
+        "photo": "card-conservation-immersion"
       }
     ],
     "features": [
       {
         "title": "Remote rainforest location",
         "line": null,
-        "photo": null
+        "photo": "card-remote-rainforest-location"
       },
       {
         "title": "Suspension canopy bridge system",
@@ -1998,7 +1826,7 @@
       {
         "title": "Thatched eco-luxury cabanas",
         "line": null,
-        "photo": null
+        "photo": "card-thatched-eco-luxury-cabanas"
       }
     ],
     "also": "Also at the stay: Tambopata National Reserve access; Nature-integrated wellness experiences."
@@ -2225,11 +2053,7 @@
       {
         "title": "Stargazing observatory sessions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-stars-desert",
-          "alt": "The Milky Way at night (AI generated picture)"
-        }
+        "photo": "card-stargazing-observatory-sessions"
       },
       {
         "title": "Salt flats & canyon expeditions",
@@ -2239,16 +2063,12 @@
       {
         "title": "Andean highland excursions",
         "line": null,
-        "photo": null
+        "photo": "card-andean-highland-excursions"
       },
       {
         "title": "Spa rituals inspired by the desert",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-spa-rituals-inspired-by-the-desert"
       },
       {
         "title": "Llama encounters & cultural walks",
@@ -2298,7 +2118,7 @@
       {
         "title": "Sacred Site Excursions",
         "line": null,
-        "photo": null
+        "photo": "card-sacred-site-excursions"
       },
       {
         "title": "Pacific Ocean Adventures",
@@ -2312,11 +2132,7 @@
       {
         "title": "Polynesian Cultural Immersion",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-pacific-island",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-polynesian-cultural-immersion"
       },
       {
         "title": "Island Wellness Rituals",
@@ -2330,7 +2146,7 @@
       {
         "title": "Volcanic Landscape Discovery",
         "line": null,
-        "photo": null
+        "photo": "card-volcanic-landscape-discovery"
       }
     ],
     "features": [
@@ -2352,11 +2168,7 @@
       {
         "title": "Cultural immersion experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-pacific-island",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-cultural-immersion-experiences"
       }
     ],
     "also": "Also at the stay: Spa and wellness sanctuary; Locally inspired gastronomy; Sustainable island hospitality; Guided archaeological adventures."
@@ -2502,34 +2314,22 @@
       {
         "title": "Horseback riding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-horse-temperate",
-          "alt": "Horses grazing in open country (AI generated picture)"
-        }
+        "photo": "card-horseback-riding"
       },
       {
         "title": "Wildlife tracking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-andes",
-          "alt": "Guanacos on the Patagonian steppe below mountains (AI generated picture)"
-        }
+        "photo": "card-wildlife-tracking"
       },
       {
         "title": "Glacier excursions",
         "line": null,
-        "photo": null
+        "photo": "card-glacier-excursions"
       },
       {
         "title": "Spa rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-spa-rituals"
       },
       {
         "title": "Scenic drives",
@@ -2712,29 +2512,17 @@
       {
         "title": "Forest bathing & morning meditation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-yoga",
-          "alt": "A yoga mat on a deck at sunrise (AI generated picture)"
-        }
+        "photo": "card-forest-bathing-morning-meditation"
       },
       {
         "title": "Picnic explorations via the Excursion Outpost",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-sunset-temperate",
-          "alt": "A table set for sundowners at sunset (AI generated picture)"
-        }
+        "photo": "card-picnic-explorations-via-the-excursion-outpost"
       },
       {
         "title": "Japanese-style baths & hot springs",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-japanese-style-baths-hot-springs"
       },
       {
         "title": "Culinary foraging & seasonal dinners",
@@ -3189,11 +2977,7 @@
       {
         "title": "Rainforest Spa Rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-rainforest-spa-rituals"
       },
       {
         "title": "Cultural Food Journeys",
@@ -3401,25 +3185,17 @@
       {
         "title": "Thai Cooking Classes",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-thai-cooking-classes"
       },
       {
         "title": "Mekong River Excursions",
         "line": null,
-        "photo": null
+        "photo": "card-mekong-river-excursions"
       },
       {
         "title": "Spa Journeys",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-spa-journeys"
       },
       {
         "title": "Temple Visits",
@@ -3447,7 +3223,7 @@
       {
         "title": "Thai Boxing",
         "line": null,
-        "photo": null
+        "photo": "card-thai-boxing"
       },
       {
         "title": "Lagoon Canoeing",
@@ -3461,11 +3237,7 @@
       {
         "title": "Spa Journeys",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-spa-journeys"
       },
       {
         "title": "Garden Tours",
@@ -3475,11 +3247,7 @@
       {
         "title": "Beach Yoga",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-yoga",
-          "alt": "A yoga mat on a deck at sunrise (AI generated picture)"
-        }
+        "photo": "card-beach-yoga"
       },
       {
         "title": "Market Visits",
@@ -3726,7 +3494,7 @@
       {
         "title": "Private Manuel Antonio National Park Tours",
         "line": null,
-        "photo": null
+        "photo": "card-private-manuel-antonio-national-park-tours"
       },
       {
         "title": "Wildlife Watching",
@@ -3749,11 +3517,7 @@
       {
         "title": "Mangrove Kayaking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-kayak-tropical",
-          "alt": "A kayak on the shore (AI generated picture)"
-        }
+        "photo": "card-mangrove-kayaking"
       },
       {
         "title": "Humpback Whale Watching (in season)",
@@ -3919,7 +3683,7 @@
       {
         "title": "18-meter heated pool",
         "line": null,
-        "photo": null
+        "photo": "card-18-meter-heated-pool"
       },
       {
         "title": "Hammam and spa",
@@ -4001,11 +3765,7 @@
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-sunset-savanna",
-          "alt": "A table set for sundowners at sunset (AI generated picture)"
-        }
+        "photo": "card-sundowners"
       },
       {
         "title": "Birding safaris",
@@ -4032,11 +3792,7 @@
       {
         "title": "Prime migration location",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-prime-migration-location"
       },
       {
         "title": "Highly trained guides",
@@ -4051,38 +3807,22 @@
       {
         "title": "Game drives (including off-road and night drives)",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-game-drives-including-off-road-and-night-drives"
       },
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-east-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-east-africa",
-          "alt": "A superb starling on an acacia (AI generated picture)"
-        }
+        "photo": "card-birding"
       },
       {
         "title": "Hot air ballooning",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-balloon-east-africa",
-          "alt": "Hot air balloons at dawn (AI generated picture)"
-        }
+        "photo": "card-hot-air-ballooning"
       },
       {
         "title": "Photographic safaris",
@@ -4146,20 +3886,12 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-game-drives"
       },
       {
         "title": "Migration river crossing viewing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-migration-river-crossing-viewing"
       },
       {
         "title": "Guided walks (outside the reserve)",
@@ -4173,20 +3905,12 @@
       {
         "title": "Birding safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-east-africa",
-          "alt": "A superb starling on an acacia (AI generated picture)"
-        }
+        "photo": "card-birding-safaris"
       },
       {
         "title": "Cultural visits",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-east-africa",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-cultural-visits"
       },
       {
         "title": "Photographic safaris",
@@ -4200,11 +3924,7 @@
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-sunset-savanna",
-          "alt": "A table set for sundowners at sunset (AI generated picture)"
-        }
+        "photo": "card-sundowners"
       }
     ],
     "features": [
@@ -4230,7 +3950,7 @@
       {
         "title": "Family friendly",
         "line": null,
-        "photo": null
+        "photo": "card-family-friendly"
       }
     ],
     "also": "Also at the stay: Eco friendly and intimate; Dining with river wildlife."
@@ -4513,11 +4233,7 @@
       {
         "title": "Hot air balloon safaris above the plains",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-balloon-east-africa",
-          "alt": "Hot air balloons at dawn (AI generated picture)"
-        }
+        "photo": "card-hot-air-balloon-safaris-above-the-plains"
       },
       {
         "title": "Guided bush walks and birdwatching",
@@ -4662,20 +4378,12 @@
       {
         "title": "Snorkeling & Reef Exploration",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-dive-tropical",
-          "alt": "A reef under clear water (AI generated picture)"
-        }
+        "photo": "card-snorkeling-reef-exploration"
       },
       {
         "title": "Kayaking & Paddleboarding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-kayak-tropical",
-          "alt": "A kayak on the shore (AI generated picture)"
-        }
+        "photo": "card-kayaking-paddleboarding"
       },
       {
         "title": "Swimming Pig Excursions",
@@ -4712,7 +4420,7 @@
       {
         "title": "Beach Club Days",
         "line": null,
-        "photo": null
+        "photo": "card-beach-club-days"
       }
     ],
     "features": [
@@ -4724,11 +4432,7 @@
       {
         "title": "Beachfront and lagoon bungalows",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-beach-caribbean",
-          "alt": "An empty beach (AI generated picture)"
-        }
+        "photo": "card-beachfront-and-lagoon-bungalows"
       },
       {
         "title": "Oceanfront infinity pool",
@@ -5584,20 +5288,12 @@
       {
         "title": "Rhino tracking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-rhino",
-          "alt": "A white rhino grazing in the bush (AI generated picture)"
-        }
+        "photo": "card-rhino-tracking"
       },
       {
         "title": "Horseback safari",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-horse-savanna",
-          "alt": "Horses grazing in open country (AI generated picture)"
-        }
+        "photo": "card-horseback-safari"
       },
       {
         "title": "Walking safaris",
@@ -5620,11 +5316,7 @@
       {
         "title": "Mountain biking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bike-savanna",
-          "alt": "A bicycle by a country road (AI generated picture)"
-        }
+        "photo": "card-mountain-biking"
       }
     ],
     "features": [
@@ -5800,16 +5492,12 @@
       {
         "title": "Sandalwood horse riding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-horse-tropical",
-          "alt": "Horses grazing in open country (AI generated picture)"
-        }
+        "photo": "card-sandalwood-horse-riding"
       },
       {
         "title": "Shamanic Healing Journey",
         "line": null,
-        "photo": null
+        "photo": "card-shamanic-healing-journey"
       },
       {
         "title": "Surfing, snorkelling, hiking and paddleboarding",
@@ -5993,11 +5681,7 @@
       {
         "title": "Kayaking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-kayak-tropical",
-          "alt": "A kayak on the shore (AI generated picture)"
-        }
+        "photo": "card-kayaking"
       },
       {
         "title": "Wildlife & Birdwatching",
@@ -6011,7 +5695,7 @@
       {
         "title": "Ranger Patrols",
         "line": null,
-        "photo": null
+        "photo": "card-ranger-patrols"
       },
       {
         "title": "Conservation Activities",
@@ -6276,11 +5960,7 @@
       {
         "title": "Horseback Riding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-horse-temperate",
-          "alt": "Horses grazing in open country (AI generated picture)"
-        }
+        "photo": "card-horseback-riding"
       },
       {
         "title": "Spa Treatments",
@@ -6560,7 +6240,7 @@
       {
         "title": "Private pool with every casita and villa",
         "line": null,
-        "photo": null
+        "photo": "card-private-pool-with-every-casita-and-villa"
       },
       {
         "title": "Spa built around a natural cenote",
@@ -6602,11 +6282,7 @@
       {
         "title": "ParkBoat safaris on the Chobe River",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southern-africa",
-          "alt": "Elephants drinking at a waterhole in the bush (AI generated picture)"
-        }
+        "photo": "card-parkboat-safaris-on-the-chobe-river"
       },
       {
         "title": "Relaxed afternoons in camp watching wildlife",
@@ -7913,7 +7589,7 @@
       {
         "title": "Fine Dining & Cuisine",
         "line": null,
-        "photo": null
+        "photo": "card-fine-dining-cuisine"
       }
     ],
     "also": "Also at the stay: Oceanfront Gardens & Spa; Champagne & Cocktails at BAR ROC; Tailored Concierge Access to Cape Town."
@@ -7923,11 +7599,7 @@
       {
         "title": "Game drives (including off-road and night drives)",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-game-drives-including-off-road-and-night-drives"
       },
       {
         "title": "Walking safaris",
@@ -7937,11 +7609,7 @@
       {
         "title": "Birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-east-africa",
-          "alt": "A superb starling on an acacia (AI generated picture)"
-        }
+        "photo": "card-birding"
       },
       {
         "title": "Photographic safaris",
@@ -7955,11 +7623,7 @@
       {
         "title": "Community visits",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-east-africa",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-community-visits"
       },
       {
         "title": "Sundowners",
@@ -7999,11 +7663,7 @@
       {
         "title": "Walking and night safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-east-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-walking-and-night-safaris"
       },
       {
         "title": "Eco friendly, solar powered",
@@ -8405,11 +8065,7 @@
       {
         "title": "Birdwatching",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-southern-africa",
-          "alt": "A lilac-breasted roller on a branch (AI generated picture)"
-        }
+        "photo": "card-birdwatching"
       },
       {
         "title": "Guided Nature Walks",
@@ -9043,11 +8699,7 @@
       {
         "title": "Whale watching",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-whale-tropical",
-          "alt": "A humpback whale tail above the sea (AI generated picture)"
-        }
+        "photo": "card-whale-watching"
       },
       {
         "title": "Kayaking and paddleboarding",
@@ -9091,11 +8743,7 @@
       {
         "title": "Seven secluded beaches",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-beach-central-america",
-          "alt": "An empty beach (AI generated picture)"
-        }
+        "photo": "card-seven-secluded-beaches"
       },
       {
         "title": "Primary forest and 10+ nature trails",
@@ -9128,11 +8776,7 @@
       {
         "title": "Whale watching for breeding humpbacks",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-whale-tropical",
-          "alt": "A humpback whale tail above the sea (AI generated picture)"
-        }
+        "photo": "card-whale-watching-for-breeding-humpbacks"
       },
       {
         "title": "Surfing, kayaking, SUP and e-foiling",
@@ -9809,11 +9453,7 @@
       {
         "title": "Yoga & Meditation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-yoga",
-          "alt": "A yoga mat on a deck at sunrise (AI generated picture)"
-        }
+        "photo": "card-yoga-meditation"
       },
       {
         "title": "Holistic Healing",
@@ -9823,7 +9463,7 @@
       {
         "title": "Detox Programs",
         "line": null,
-        "photo": null
+        "photo": "card-detox-programs"
       },
       {
         "title": "Wellness Consultations",
@@ -10196,7 +9836,7 @@
       {
         "title": "Bush Breakfasts",
         "line": null,
-        "photo": null
+        "photo": "card-bush-breakfasts"
       },
       {
         "title": "Maasai Village Visits",
@@ -10390,11 +10030,7 @@
       {
         "title": "Yacht excursions & island hopping",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-boat-tropical",
-          "alt": "A small boat on calm water (AI generated picture)"
-        }
+        "photo": "card-yacht-excursions-island-hopping"
       },
       {
         "title": "Tailor-made spa & wellness journeys",
@@ -10439,16 +10075,12 @@
       {
         "title": "Solar-powered island running",
         "line": null,
-        "photo": null
+        "photo": "card-solar-powered-island-running"
       },
       {
         "title": "Wellness & spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-wellness-spa"
       }
     ],
     "also": "Also at the stay: Seamless “anything, anytime, anywhere” style service; Intimate, low-density island environment."
@@ -10458,20 +10090,12 @@
       {
         "title": "Whale Watching",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-whale-tropical",
-          "alt": "A humpback whale tail above the sea (AI generated picture)"
-        }
+        "photo": "card-whale-watching"
       },
       {
         "title": "Nauyaca Waterfalls Hike",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-waterfall-tropical",
-          "alt": "A waterfall in the forest (AI generated picture)"
-        }
+        "photo": "card-nauyaca-waterfalls-hike"
       },
       {
         "title": "Waterfall Rappelling",
@@ -10557,11 +10181,7 @@
       {
         "title": "Big Five game drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southern-africa",
-          "alt": "Elephants drinking at a waterhole in the bush (AI generated picture)"
-        }
+        "photo": "card-big-five-game-drives"
       },
       {
         "title": "Guided bush walks",
@@ -10575,11 +10195,7 @@
       {
         "title": "Rhino and cheetah tracking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-rhino",
-          "alt": "A white rhino grazing in the bush (AI generated picture)"
-        }
+        "photo": "card-rhino-and-cheetah-tracking"
       },
       {
         "title": "Family safaris",
@@ -10643,16 +10259,12 @@
       {
         "title": "Renowned for conservation and rewilding",
         "line": null,
-        "photo": null
+        "photo": "card-renowned-for-conservation-and-rewilding"
       },
       {
         "title": "Kids on Safari program",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southern-africa",
-          "alt": "Elephants drinking at a waterhole in the bush (AI generated picture)"
-        }
+        "photo": "card-kids-on-safari-program"
       }
     ],
     "also": "Also at the stay: Malaria free; Eco-friendly and community driven; Pools, lounges, and river views."
@@ -10749,11 +10361,7 @@
       {
         "title": "Cooking classes",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-cooking-classes"
       },
       {
         "title": "Vineyard picnics",
@@ -10777,11 +10385,7 @@
       {
         "title": "Art and culinary workshops",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-art-and-culinary-workshops"
       },
       {
         "title": "Village tours",
@@ -11027,11 +10631,7 @@
       {
         "title": "Wild Waterfalls Hike",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-waterfall-tropical",
-          "alt": "A waterfall in the forest (AI generated picture)"
-        }
+        "photo": "card-wild-waterfalls-hike"
       },
       {
         "title": "Waterfall Rappelling",
@@ -11398,11 +10998,7 @@
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-southern-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Wildlife tracking",
@@ -11416,21 +11012,17 @@
       {
         "title": "Photography",
         "line": null,
-        "photo": null
+        "photo": "card-photography"
       },
       {
         "title": "Bush dining",
         "line": null,
-        "photo": null
+        "photo": "card-bush-dining"
       },
       {
         "title": "Spa treatments",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-spa-treatments"
       }
     ],
     "features": []
@@ -11455,11 +11047,7 @@
       {
         "title": "Scenic flights in vintage biplane",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-heli-savanna",
-          "alt": "The landscape from the air (AI generated picture)"
-        }
+        "photo": "card-scenic-flights-in-vintage-biplane"
       },
       {
         "title": "Farm and community visits",
@@ -11561,11 +11149,7 @@
       {
         "title": "Game Drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southern-africa",
-          "alt": "Elephants drinking at a waterhole in the bush (AI generated picture)"
-        }
+        "photo": "card-game-drives"
       },
       {
         "title": "Tree Houses",
@@ -11591,7 +11175,7 @@
       {
         "title": "Bush Dining + Cuisine",
         "line": null,
-        "photo": null
+        "photo": "card-bush-dining-cuisine"
       },
       {
         "title": "Family Owned",
@@ -11610,11 +11194,7 @@
       {
         "title": "Mokoro excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
-          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
-        }
+        "photo": "card-mokoro-excursions"
       },
       {
         "title": "Game drives",
@@ -11677,7 +11257,7 @@
       {
         "title": "Treehouse hide",
         "line": null,
-        "photo": null
+        "photo": "card-treehouse-hide"
       }
     ],
     "also": "Also at the stay: Expert guides; Family-friendly atmosphere."
@@ -12508,20 +12088,12 @@
       {
         "title": "Mokoro canoe safaris (seasonal)",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-kayak-savanna",
-          "alt": "A kayak on the shore (AI generated picture)"
-        }
+        "photo": "card-mokoro-canoe-safaris-seasonal"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-southern-africa",
-          "alt": "A lilac-breasted roller on a branch (AI generated picture)"
-        }
+        "photo": "card-birding"
       },
       {
         "title": "Photographic safaris",
@@ -12707,11 +12279,7 @@
       {
         "title": "Bush walks",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-southern-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-bush-walks"
       },
       {
         "title": "Hide sleep-out",
@@ -12852,11 +12420,7 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-game-drives"
       },
       {
         "title": "Walking safaris",
@@ -12890,11 +12454,7 @@
       {
         "title": "Wellness and spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-wellness-and-spa"
       }
     ],
     "features": [
@@ -12911,16 +12471,12 @@
       {
         "title": "Pool and spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-pool-and-spa"
       },
       {
         "title": "Expert guiding",
         "line": null,
-        "photo": null
+        "photo": "card-expert-guiding"
       }
     ],
     "also": "Also at the stay: Secluded and solar powered; Walking safaris and exclusive game viewing."
@@ -13079,11 +12635,7 @@
       {
         "title": "Snorkeling on coral reefs",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-dive-tropical",
-          "alt": "A reef under clear water (AI generated picture)"
-        }
+        "photo": "card-snorkeling-on-coral-reefs"
       },
       {
         "title": "Mangrove kayaking and paddleboarding",
@@ -13122,7 +12674,7 @@
       {
         "title": "Private overwater villas",
         "line": null,
-        "photo": null
+        "photo": "card-private-overwater-villas"
       },
       {
         "title": "Glass floor inlays above the sea",
@@ -13255,11 +12807,7 @@
       {
         "title": "Natural hot springs",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-hot-tropical",
-          "alt": "A natural hot spring (AI generated picture)"
-        }
+        "photo": "card-natural-hot-springs"
       },
       {
         "title": "Coffee and cacao visits",
@@ -13290,7 +12838,7 @@
       {
         "title": "Arenal Volcano views",
         "line": null,
-        "photo": null
+        "photo": "card-arenal-volcano-views"
       },
       {
         "title": "Air-conditioned, weatherproof tents",
@@ -13645,7 +13193,7 @@
       {
         "title": "Lucid Dreaming Sound Journey",
         "line": null,
-        "photo": null
+        "photo": "card-lucid-dreaming-sound-journey"
       },
       {
         "title": "Oriental and fusion massage",
@@ -13737,11 +13285,7 @@
       {
         "title": "Urban wellness rituals & spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-urban-wellness-rituals-spa"
       },
       {
         "title": "Cultural performances & local gatherings",
@@ -13968,11 +13512,7 @@
       {
         "title": "Game drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-game-drives"
       },
       {
         "title": "Rhino tracking",
@@ -13982,16 +13522,12 @@
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-east-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Night drives",
         "line": null,
-        "photo": null
+        "photo": "card-night-drives"
       },
       {
         "title": "Birding",
@@ -14005,11 +13541,7 @@
       {
         "title": "Community visits",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-east-africa",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-community-visits"
       },
       {
         "title": "Photographic safaris",
@@ -14023,11 +13555,7 @@
       {
         "title": "Chimpanzee sanctuary",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-chimp",
-          "alt": "A chimpanzee in a forest tree (AI generated picture)"
-        }
+        "photo": "card-chimpanzee-sanctuary"
       },
       {
         "title": "Sundowners",
@@ -14259,7 +13787,7 @@
       {
         "title": "Whitewater Rafting",
         "line": null,
-        "photo": null
+        "photo": "card-whitewater-rafting"
       },
       {
         "title": "Canopy Tour",
@@ -14362,11 +13890,7 @@
       {
         "title": "Fly fishing & river excursions on the Blackfoot",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-fish-temperate",
-          "alt": "A fishing rod on a boat at dawn (AI generated picture)"
-        }
+        "photo": "card-fly-fishing-river-excursions-on-the-blackfoot"
       },
       {
         "title": "Guided hikes, wildlife tracking, mountain biking",
@@ -14587,11 +14111,7 @@
       {
         "title": "Year-round mokoro safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/okavango-mokoro-canoe",
-          "alt": "A wooden mokoro resting among papyrus and water lilies in the Okavango Delta (AI generated picture)"
-        }
+        "photo": "card-year-round-mokoro-safaris"
       },
       {
         "title": "Guided boat trips",
@@ -14730,11 +14250,7 @@
       {
         "title": "River cruises (seasonal)",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-boat-savanna",
-          "alt": "A small boat on calm water (AI generated picture)"
-        }
+        "photo": "card-river-cruises-seasonal"
       },
       {
         "title": "Kids activities",
@@ -14744,7 +14260,7 @@
       {
         "title": "Bush dining and sundowners",
         "line": null,
-        "photo": null
+        "photo": "card-bush-dining-and-sundowners"
       },
       {
         "title": "Wellness treatments",
@@ -14781,11 +14297,7 @@
       {
         "title": "Organic Farm Tours",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-organic-farm-tours"
       },
       {
         "title": "Forest & Ridge Hiking",
@@ -15010,38 +14522,22 @@
       {
         "title": "Island Hopping",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-boat-tropical",
-          "alt": "A small boat on calm water (AI generated picture)"
-        }
+        "photo": "card-island-hopping"
       },
       {
         "title": "Sea Kayaking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-kayak-tropical",
-          "alt": "A kayak on the shore (AI generated picture)"
-        }
+        "photo": "card-sea-kayaking"
       },
       {
         "title": "Rock Climbing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-southeast-asia",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-rock-climbing"
       },
       {
         "title": "Thai Cooking Class",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-thai-cooking-class"
       },
       {
         "title": "Spa Journeys",
@@ -15078,11 +14574,7 @@
       {
         "title": "Guided Nature Walks",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-southeast-asia",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-guided-nature-walks"
       }
     ],
     "features": []
@@ -15253,11 +14745,7 @@
       {
         "title": "Royal Bush Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-royal-bush-spa"
       },
       {
         "title": "Award-winning cuisine",
@@ -15282,20 +14770,12 @@
       {
         "title": "Forest walks",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-waterfall-savanna",
-          "alt": "A waterfall in the forest (AI generated picture)"
-        }
+        "photo": "card-forest-walks"
       },
       {
         "title": "Boating",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-boat-savanna",
-          "alt": "A small boat on calm water (AI generated picture)"
-        }
+        "photo": "card-boating"
       },
       {
         "title": "Birding safaris",
@@ -15349,11 +14829,7 @@
       {
         "title": "Boating and fishing on Lake Victoria",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-fish-savanna",
-          "alt": "A fishing rod on a boat at dawn (AI generated picture)"
-        }
+        "photo": "card-boating-and-fishing-on-lake-victoria"
       },
       {
         "title": "Birding",
@@ -15474,7 +14950,7 @@
       {
         "title": "Kids’ Activities",
         "line": null,
-        "photo": null
+        "photo": "card-kids-activities"
       },
       {
         "title": "Wellness Treatments",
@@ -15618,11 +15094,7 @@
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-east-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Night drives",
@@ -15716,11 +15188,7 @@
       {
         "title": "Wellness Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-wellness-spa"
       },
       {
         "title": "Sundowners",
@@ -15844,11 +15312,7 @@
       {
         "title": "Cloud Forest Hiking",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-waterfall-tropical",
-          "alt": "A waterfall in the forest (AI generated picture)"
-        }
+        "photo": "card-cloud-forest-hiking"
       },
       {
         "title": "Wildlife Watching",
@@ -15880,7 +15344,7 @@
       {
         "title": "Coffee Experiences",
         "line": null,
-        "photo": null
+        "photo": "card-coffee-experiences"
       },
       {
         "title": "Canopy Zipline",
@@ -16013,7 +15477,7 @@
       {
         "title": "Conservation Tours",
         "line": null,
-        "photo": null
+        "photo": "card-conservation-tours"
       }
     ],
     "features": []
@@ -16176,7 +15640,7 @@
       {
         "title": "Private plunge pools",
         "line": null,
-        "photo": null
+        "photo": "card-private-plunge-pools"
       },
       {
         "title": "Award-winning cuisine and wine cellar",
@@ -16260,7 +15724,7 @@
       {
         "title": "Dedicated chef, butler, and staff",
         "line": null,
-        "photo": null
+        "photo": "card-dedicated-chef-butler-and-staff"
       },
       {
         "title": "Private pool, tennis, gym, and spa",
@@ -16345,11 +15809,7 @@
       {
         "title": "Wellness and spa treatments",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-wellness-and-spa-treatments"
       },
       {
         "title": "Kids activities",
@@ -16359,7 +15819,7 @@
       {
         "title": "Boma dinners",
         "line": null,
-        "photo": null
+        "photo": "card-boma-dinners"
       }
     ],
     "features": [
@@ -16371,12 +15831,12 @@
       {
         "title": "Private pool and sundeck",
         "line": null,
-        "photo": null
+        "photo": "card-private-pool-and-sundeck"
       },
       {
         "title": "Indoor and outdoor dining",
         "line": null,
-        "photo": null
+        "photo": "card-indoor-and-outdoor-dining"
       },
       {
         "title": "Dedicated chef and staff",
@@ -16461,11 +15921,7 @@
       {
         "title": "Spa and wellness",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-spa-and-wellness"
       },
       {
         "title": "Wine tastings",
@@ -16545,11 +16001,7 @@
       {
         "title": "Spa and wellness",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-spa-and-wellness"
       },
       {
         "title": "Community visits",
@@ -16608,11 +16060,7 @@
       {
         "title": "Twice daily game drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southern-africa",
-          "alt": "Elephants drinking at a waterhole in the bush (AI generated picture)"
-        }
+        "photo": "card-twice-daily-game-drives"
       },
       {
         "title": "Guided bush walks",
@@ -16622,11 +16070,7 @@
       {
         "title": "Wine tastings",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wine",
-          "alt": "Vines in late light and a glass of wine (AI generated picture)"
-        }
+        "photo": "card-wine-tastings"
       },
       {
         "title": "Birding",
@@ -16636,16 +16080,12 @@
       {
         "title": "Bush dinners",
         "line": null,
-        "photo": null
+        "photo": "card-bush-dinners"
       },
       {
         "title": "Star gazing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-stars-savanna",
-          "alt": "The Milky Way at night (AI generated picture)"
-        }
+        "photo": "card-star-gazing"
       },
       {
         "title": "Wellness and spa treatments",
@@ -16721,11 +16161,7 @@
       {
         "title": "Stargazing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-stars-savanna",
-          "alt": "The Milky Way at night (AI generated picture)"
-        }
+        "photo": "card-stargazing"
       },
       {
         "title": "Kids activities",
@@ -16742,7 +16178,7 @@
       {
         "title": "Private pool and game viewing deck",
         "line": null,
-        "photo": null
+        "photo": "card-private-pool-and-game-viewing-deck"
       },
       {
         "title": "Dedicated chef, butler, and team",
@@ -16874,7 +16310,7 @@
       {
         "title": "Gourmet bush dining",
         "line": null,
-        "photo": null
+        "photo": "card-gourmet-bush-dining"
       },
       {
         "title": "Close access to migration",
@@ -16903,11 +16339,7 @@
       {
         "title": "Bush walks",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-east-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-bush-walks"
       },
       {
         "title": "Wine tastings",
@@ -17244,11 +16676,7 @@
       {
         "title": "Stargazing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-stars-savanna",
-          "alt": "The Milky Way at night (AI generated picture)"
-        }
+        "photo": "card-stargazing"
       },
       {
         "title": "Spa and wellness",
@@ -17275,11 +16703,7 @@
       {
         "title": "Plunge pool and spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-plunge-pool-and-spa"
       }
     ],
     "also": "Also at the stay: Personalized service; Community and conservation focus."
@@ -17440,11 +16864,7 @@
       {
         "title": "Sea Turtle Conservation",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-turtle",
-          "alt": "A sea turtle swimming over a reef (AI generated picture)"
-        }
+        "photo": "card-sea-turtle-conservation"
       },
       {
         "title": "Marine Exploration",
@@ -17484,7 +16904,7 @@
       {
         "title": "Private beachfront pool villas",
         "line": null,
-        "photo": null
+        "photo": "card-private-beachfront-pool-villas"
       },
       {
         "title": "Protected national park setting",
@@ -17494,20 +16914,12 @@
       {
         "title": "Six Senses Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-six-senses-spa"
       },
       {
         "title": "Sea turtle conservation programs",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-turtle",
-          "alt": "A sea turtle swimming over a reef (AI generated picture)"
-        }
+        "photo": "card-sea-turtle-conservation-programs"
       }
     ],
     "also": "Also at the stay: Earth Lab sustainability center; Private beach access; Oceanfront dining experiences; Marine biodiversity initiatives; Personalized wellness journeys; Untouched island surroundings."
@@ -17517,20 +16929,12 @@
       {
         "title": "Surfing with Six Senses, with boat transfers to the breaks",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-surf-tropical",
-          "alt": "A wave breaking over a reef (AI generated picture)"
-        }
+        "photo": "card-surfing-with-six-senses-with-boat-transfers-to-the-breaks"
       },
       {
         "title": "Six Senses Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-six-senses-spa"
       },
       {
         "title": "RaRa and Tovolea restaurants",
@@ -17552,7 +16956,7 @@
       {
         "title": "A private pool at every villa",
         "line": null,
-        "photo": null
+        "photo": "card-a-private-pool-at-every-villa"
       },
       {
         "title": "Residences of three to six bedrooms",
@@ -17581,21 +16985,17 @@
       {
         "title": "Marine Discovery",
         "line": null,
-        "photo": null
+        "photo": "card-marine-discovery"
       },
       {
         "title": "Private Island Escapes",
         "line": null,
-        "photo": null
+        "photo": "card-private-island-escapes"
       },
       {
         "title": "Wellness Journeys",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-wellness-journeys"
       },
       {
         "title": "Dolphin Cruises",
@@ -17616,7 +17016,7 @@
       {
         "title": "Three private islands",
         "line": null,
-        "photo": null
+        "photo": "card-three-private-islands"
       },
       {
         "title": "Pristine white-sand beaches",
@@ -17630,7 +17030,7 @@
       {
         "title": "Overwater villas",
         "line": null,
-        "photo": null
+        "photo": "card-overwater-villas"
       },
       {
         "title": "Beachfront villas",
@@ -17727,7 +17127,7 @@
       {
         "title": "Marine Exploration",
         "line": null,
-        "photo": null
+        "photo": "card-marine-exploration"
       },
       {
         "title": "Vietnamese Wellness Rituals",
@@ -17766,7 +17166,7 @@
       {
         "title": "Private pool villas",
         "line": null,
-        "photo": null
+        "photo": "card-private-pool-villas"
       },
       {
         "title": "Accessible by boat",
@@ -17785,11 +17185,7 @@
       {
         "title": "Six Senses Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-six-senses-spa"
       }
     ],
     "also": "Also at the stay: Earth Lab sustainability center; Mountain and ocean views; Private beaches; Outdoor cinema experiences; Personalized wellness journeys; Marine conservation initiatives."
@@ -17799,11 +17195,7 @@
       {
         "title": "Thai Wellness Rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-thai-wellness-rituals"
       },
       {
         "title": "Island Exploration",
@@ -17843,7 +17235,7 @@
       {
         "title": "Private pool villas",
         "line": null,
-        "photo": null
+        "photo": "card-private-pool-villas"
       },
       {
         "title": "Panoramic Gulf of Thailand views",
@@ -17853,16 +17245,12 @@
       {
         "title": "Six Senses Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-six-senses-spa"
       },
       {
         "title": "Infinity-edge pool",
         "line": null,
-        "photo": null
+        "photo": "card-infinity-edge-pool"
       }
     ],
     "also": "Also at the stay: Organic gardens; Earth Lab sustainability center; Private dining experiences; Signature dining venues; Guest Experience Maker service; Wellness screening and programs."
@@ -17872,11 +17260,7 @@
       {
         "title": "Island Hopping",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-boat-tropical",
-          "alt": "A small boat on calm water (AI generated picture)"
-        }
+        "photo": "card-island-hopping"
       },
       {
         "title": "Rock Climbing",
@@ -17890,11 +17274,7 @@
       {
         "title": "Thai Wellness",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-thai-wellness"
       },
       {
         "title": "Private Boat Adventures",
@@ -17904,11 +17284,7 @@
       {
         "title": "Cooking Classes",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-cooking-classes"
       },
       {
         "title": "Sustainability Experiences",
@@ -17920,7 +17296,7 @@
       {
         "title": "Private infinity pool villas",
         "line": null,
-        "photo": null
+        "photo": "card-private-infinity-pool-villas"
       },
       {
         "title": "Panoramic Phang Nga Bay views",
@@ -17930,11 +17306,7 @@
       {
         "title": "Six Senses Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-six-senses-spa"
       },
       {
         "title": "Organic gardens",
@@ -18124,11 +17496,7 @@
       {
         "title": "Signature spiritual journey to Tanah Lot",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-signature-spiritual-journey-to-tanah-lot"
       },
       {
         "title": "Cultural, community and wellness journeys",
@@ -18156,11 +17524,7 @@
       {
         "title": "Soori Spa treatments",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-soori-spa-treatments"
       },
       {
         "title": "Snorkelling and diving arranged by the Leisure Concierge",
@@ -18251,11 +17615,7 @@
       {
         "title": "Private waterhole and hide for wildlife viewing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-private-waterhole-and-hide-for-wildlife-viewing"
       },
       {
         "title": "Community partnership",
@@ -18283,25 +17643,17 @@
       {
         "title": "Shangri-La Gardens",
         "line": null,
-        "photo": null
+        "photo": "card-shangri-la-gardens"
       },
       {
         "title": "Open-Air Rainforest Spa Rituals",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-open-air-rainforest-spa-rituals"
       },
       {
         "title": "Tabacón Nature & History Trail",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-central-america",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-tabac-n-nature-history-trail"
       },
       {
         "title": "Rainforest Yoga",
@@ -18390,39 +17742,27 @@
       {
         "title": "Elephant Gate Romance dinner",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southeast-asia",
-          "alt": "A hornbill on a branch in the jungle (AI generated picture)"
-        }
+        "photo": "card-elephant-gate-romance-dinner"
       },
       {
         "title": "Balinese Kitchen Culture cooking workshop",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-balinese-kitchen-culture-cooking-workshop"
       },
       {
         "title": "Kecak dance and royal Balinese dinner",
         "line": null,
-        "photo": null
+        "photo": "card-kecak-dance-and-royal-balinese-dinner"
       },
       {
         "title": "Private dining experiences",
         "line": null,
-        "photo": null
+        "photo": "card-private-dining-experiences"
       },
       {
         "title": "Romantic picnic boat",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-boat-tropical",
-          "alt": "A small boat on calm water (AI generated picture)"
-        }
+        "photo": "card-romantic-picnic-boat"
       }
     ],
     "features": []
@@ -18451,12 +17791,12 @@
       {
         "title": "Conservation experiences",
         "line": null,
-        "photo": null
+        "photo": "card-conservation-experiences"
       },
       {
         "title": "Bush breakfasts and sundowners",
         "line": null,
-        "photo": null
+        "photo": "card-bush-breakfasts-and-sundowners"
       },
       {
         "title": "Photography",
@@ -18466,11 +17806,7 @@
       {
         "title": "Family safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southern-africa",
-          "alt": "Elephants drinking at a waterhole in the bush (AI generated picture)"
-        }
+        "photo": "card-family-safaris"
       },
       {
         "title": "Wellness treatments",
@@ -18487,7 +17823,7 @@
       {
         "title": "Family tents and interleading suites",
         "line": null,
-        "photo": null
+        "photo": "card-family-tents-and-interleading-suites"
       },
       {
         "title": "Open-air dining and boma fires",
@@ -18824,16 +18160,12 @@
       {
         "title": "Modern eco-luxury design with panoramic river views",
         "line": null,
-        "photo": null
+        "photo": "card-modern-eco-luxury-design-with-panoramic-river-views"
       },
       {
         "title": "Private plunge pools, spa and wellness center",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-private-plunge-pools-spa-and-wellness-center"
       },
       {
         "title": "Exclusive Big Five sightings",
@@ -19401,11 +18733,7 @@
       {
         "title": "Cultural Maasai visits",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-east-africa",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-cultural-maasai-visits"
       },
       {
         "title": "Birding",
@@ -19433,11 +18761,7 @@
       {
         "title": "Stargazing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-stars-savanna",
-          "alt": "The Milky Way at night (AI generated picture)"
-        }
+        "photo": "card-stargazing"
       }
     ],
     "features": [
@@ -19561,11 +18885,7 @@
       {
         "title": "Guided lava-field walks & geology tours",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-northern-europe",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-guided-lava-field-walks-geology-tours"
       },
       {
         "title": "Northern lights lookout from your balcony",
@@ -19604,16 +18924,12 @@
       {
         "title": "Subterranean spa built into an 800-year lava flow",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-subterranean-spa-built-into-an-800-year-lava-flow"
       },
       {
         "title": "Michelin-starred dining (Moss Restaurant)",
         "line": null,
-        "photo": null
+        "photo": "card-michelin-starred-dining-moss-restaurant"
       },
       {
         "title": "Phone-free bathing environment for full immersion",
@@ -19784,11 +19100,7 @@
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-southern-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-walking-safaris-2"
       },
       {
         "title": "Sleepout under the stars",
@@ -19827,11 +19139,7 @@
       {
         "title": "Walking safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-southern-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Pool overlooking the Luangwa River",
@@ -20219,20 +19527,12 @@
       {
         "title": "Birding safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-east-africa",
-          "alt": "A superb starling on an acacia (AI generated picture)"
-        }
+        "photo": "card-birding-safaris"
       },
       {
         "title": "Photographic safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
-          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
-        }
+        "photo": "card-photographic-safaris"
       }
     ],
     "features": [
@@ -20264,12 +19564,12 @@
       {
         "title": "Arches National Park",
         "line": null,
-        "photo": null
+        "photo": "card-arches-national-park"
       },
       {
         "title": "Canyonlands National Park",
         "line": null,
-        "photo": null
+        "photo": "card-canyonlands-national-park"
       },
       {
         "title": "Adventure Excursions",
@@ -20279,11 +19579,7 @@
       {
         "title": "Wellness Experiences",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-wellness-experiences"
       },
       {
         "title": "Desert Stargazing",
@@ -20297,7 +19593,7 @@
       {
         "title": "Outdoor Dining",
         "line": null,
-        "photo": null
+        "photo": "card-outdoor-dining"
       },
       {
         "title": "Guided Hiking",
@@ -21005,11 +20301,7 @@
       {
         "title": "Massage",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-massage"
       }
     ],
     "features": []
@@ -21033,20 +20325,12 @@
       {
         "title": "Night game drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wildlife-southern-africa",
-          "alt": "Elephants drinking at a waterhole in the bush (AI generated picture)"
-        }
+        "photo": "card-night-game-drives"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-southern-africa",
-          "alt": "A lilac-breasted roller on a branch (AI generated picture)"
-        }
+        "photo": "card-birding"
       },
       {
         "title": "Stargazing",
@@ -21230,20 +20514,12 @@
       {
         "title": "Boat safaris on Lake Rwanyakazinga",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-boat-savanna",
-          "alt": "A small boat on calm water (AI generated picture)"
-        }
+        "photo": "card-boat-safaris-on-lake-rwanyakazinga"
       },
       {
         "title": "Guided nature walks and birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-east-africa",
-          "alt": "A superb starling on an acacia (AI generated picture)"
-        }
+        "photo": "card-guided-nature-walks-and-birding"
       },
       {
         "title": "Catch-and-release fishing",
@@ -21257,11 +20533,7 @@
       {
         "title": "Star Bed sleep-out on your rooftop",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-stars-savanna",
-          "alt": "The Milky Way at night (AI generated picture)"
-        }
+        "photo": "card-star-bed-sleep-out-on-your-rooftop"
       }
     ],
     "features": []
@@ -21294,20 +20566,12 @@
       {
         "title": "Birding safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/okavango-birding-kingfisher",
-          "alt": "A malachite kingfisher on a papyrus stem above still water (AI generated picture)"
-        }
+        "photo": "card-birding-safaris"
       },
       {
         "title": "Seasonal boat excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
-          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
-        }
+        "photo": "card-seasonal-boat-excursions"
       },
       {
         "title": "Photographic safaris",
@@ -21333,11 +20597,7 @@
       {
         "title": "Year-round water and big game viewing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/mababe-grasslands",
-          "alt": "Zebra and wildebeest on the green Mababe grasslands after rain (AI generated picture)"
-        }
+        "photo": "card-year-round-water-and-big-game-viewing"
       },
       {
         "title": "Solar-powered eco camp",
@@ -21437,29 +20697,17 @@
       {
         "title": "Catch-and-release tigerfish fishing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-fish-savanna",
-          "alt": "A fishing rod on a boat at dawn (AI generated picture)"
-        }
+        "photo": "card-catch-and-release-tigerfish-fishing"
       },
       {
         "title": "Guided walking safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-walk-southern-africa",
-          "alt": "A walking trail (AI generated picture)"
-        }
+        "photo": "card-guided-walking-safaris"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-bird-southern-africa",
-          "alt": "A lilac-breasted roller on a branch (AI generated picture)"
-        }
+        "photo": "card-birding"
       },
       {
         "title": "Stargazing",
@@ -21503,7 +20751,7 @@
       {
         "title": "Village walks and cultural tours",
         "line": null,
-        "photo": null
+        "photo": "card-village-walks-and-cultural-tours"
       },
       {
         "title": "Birding in the gardens",
@@ -21731,11 +20979,7 @@
       {
         "title": "Guided walks",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
-          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
-        }
+        "photo": "card-guided-walks"
       },
       {
         "title": "Hot air ballooning (seasonal)",
@@ -22457,7 +21701,7 @@
       {
         "title": "Earth Lab sustainability center",
         "line": null,
-        "photo": null
+        "photo": "card-earth-lab-sustainability-center"
       }
     ],
     "also": null
@@ -22978,11 +22222,7 @@
       {
         "title": "Private Game Drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
-          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
-        }
+        "photo": "card-private-game-drives"
       },
       {
         "title": "Walking Safaris",
@@ -22996,11 +22236,7 @@
       {
         "title": "Bush Breakfasts and Sundowners",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
-          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
-        }
+        "photo": "card-bush-breakfasts-and-sundowners"
       },
       {
         "title": "Wild Dining",
@@ -23044,11 +22280,7 @@
       {
         "title": "Walking Safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
-          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Day and Night Game Drives",
@@ -23877,11 +23109,7 @@
       {
         "title": "Bushman Walks",
         "line": "With San guides.",
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
-          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
-        }
+        "photo": "card-bushman-walks"
       },
       {
         "title": "Horseback Safaris",
@@ -23904,11 +23132,7 @@
       {
         "title": "Stargazing",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-stargazing",
-          "alt": "The Milky Way over the savanna and a lone acacia (AI generated picture)"
-        }
+        "photo": "card-stargazing"
       }
     ],
     "features": [
@@ -23939,11 +23163,7 @@
       {
         "title": "Mokoro Excursions",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/okavango-channel-boat",
-          "alt": "A small boat on a channel of papyrus and water lilies (AI generated picture)"
-        }
+        "photo": "card-mokoro-excursions"
       },
       {
         "title": "Birdwatching",
@@ -23966,11 +23186,7 @@
       {
         "title": "Bush Dining and Sundowners",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
-          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
-        }
+        "photo": "card-bush-dining-and-sundowners"
       }
     ],
     "features": [
@@ -24189,11 +23405,7 @@
       {
         "title": "Walking Safaris",
         "line": "Ages 16 and older.",
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
-          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Canoeing",
@@ -24486,29 +23698,17 @@
       {
         "title": "Game Drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/elephants-at-waterhole",
-          "alt": "A herd of elephants drinking at a waterhole in dry woodland (AI generated picture)"
-        }
+        "photo": "card-game-drives"
       },
       {
         "title": "Night Drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/east-africa-night-drive-leopard",
-          "alt": "A leopard in long grass at night, lit by a spotlight (AI generated picture)"
-        }
+        "photo": "card-night-drives"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
-          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
-        }
+        "photo": "card-birding"
       },
       {
         "title": "Sundowners",
@@ -24522,11 +23722,7 @@
       {
         "title": "Hot Air Ballooning",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/savanna-hot-air-balloon",
-          "alt": "A hot air balloon over the savanna at sunrise (AI generated picture)"
-        }
+        "photo": "card-hot-air-ballooning"
       }
     ],
     "features": [
@@ -24582,11 +23778,7 @@
       {
         "title": "Cape Town Food and Wine Tours",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/cape-winelands-vines",
-          "alt": "Rows of vines below the mountains of the Cape Winelands (AI generated picture)"
-        }
+        "photo": "card-cape-town-food-and-wine-tours"
       },
       {
         "title": "Mountain Hikes and the Table Mountain Cable Car",
@@ -24945,20 +24137,12 @@
       {
         "title": "Game Drives",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
-          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
-        }
+        "photo": "card-game-drives"
       },
       {
         "title": "Walking Safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
-          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
-        }
+        "photo": "card-walking-safaris"
       },
       {
         "title": "Balloon Safaris",
@@ -24972,20 +24156,12 @@
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
-          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
-        }
+        "photo": "card-sundowners"
       },
       {
         "title": "Birding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
-          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
-        }
+        "photo": "card-birding"
       }
     ],
     "features": [
@@ -25002,11 +24178,7 @@
       {
         "title": "The Great Migration River Crossings",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/serengeti-migration-crossing",
-          "alt": "Wildebeest crossing a river in the Serengeti (AI generated picture)"
-        }
+        "photo": "card-the-great-migration-river-crossings"
       },
       {
         "title": "Open-Top Game Drives",
@@ -25128,11 +24300,7 @@
       {
         "title": "Sundowners",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
-          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
-        }
+        "photo": "card-sundowners"
       }
     ],
     "features": [
@@ -25173,29 +24341,17 @@
       {
         "title": "Hot Air Balloon Safaris",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/savanna-hot-air-balloon",
-          "alt": "A hot air balloon over the savanna at sunrise (AI generated picture)"
-        }
+        "photo": "card-hot-air-balloon-safaris"
       },
       {
         "title": "Sundowners over the Plains",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/savanna-sundowner-table",
-          "alt": "A table set with glasses on the savanna at sunset (AI generated picture)"
-        }
+        "photo": "card-sundowners-over-the-plains"
       },
       {
         "title": "Birding and Photography",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/east-africa-birding-roller",
-          "alt": "A lilac-breasted roller on a thorn branch in the savanna (AI generated picture)"
-        }
+        "photo": "card-birding-and-photography"
       }
     ],
     "features": [
@@ -27865,16 +27021,12 @@
       {
         "title": "ATV & UTV Tours",
         "line": null,
-        "photo": null
+        "photo": "card-atv-utv-tours"
       },
       {
         "title": "Horseback Riding",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-horse-tropical",
-          "alt": "Horses grazing in open country (AI generated picture)"
-        }
+        "photo": "card-horseback-riding"
       },
       {
         "title": "Movie Site Tours",
@@ -27919,11 +27071,7 @@
       {
         "title": "On-site farm-to-table restaurant",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-on-site-farm-to-table-restaurant"
       },
       {
         "title": "Event and wedding venues",
@@ -28162,11 +27310,7 @@
       {
         "title": "Farm to Fork Dining",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-cook",
-          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
-        }
+        "photo": "card-farm-to-fork-dining"
       },
       {
         "title": "The No. 1 Heritage Spa",
@@ -28185,21 +27329,17 @@
       {
         "title": "Wine & Cocktails",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-wine",
-          "alt": "Vines in late light and a glass of wine (AI generated picture)"
-        }
+        "photo": "card-wine-cocktails"
       },
       {
         "title": "Georgian Quarter Discovery",
         "line": null,
-        "photo": null
+        "photo": "card-georgian-quarter-discovery"
       },
       {
         "title": "Weddings & Celebrations",
         "line": null,
-        "photo": null
+        "photo": "card-weddings-celebrations"
       }
     ],
     "features": [
@@ -28216,16 +27356,12 @@
       {
         "title": "People's Park Outlook",
         "line": null,
-        "photo": null
+        "photo": "card-people-s-park-outlook"
       },
       {
         "title": "Organic Heritage Spa",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-spa",
-          "alt": "Spa stones, towels and oils (AI generated picture)"
-        }
+        "photo": "card-organic-heritage-spa"
       }
     ]
   },
@@ -29793,7 +28929,7 @@
       {
         "title": "Trinity College",
         "line": null,
-        "photo": null
+        "photo": "card-trinity-college"
       },
       {
         "title": "Grafton Street",
@@ -29803,21 +28939,17 @@
       {
         "title": "Temple Bar",
         "line": null,
-        "photo": null
+        "photo": "card-temple-bar"
       },
       {
         "title": "Dublin Creative Quarter",
         "line": null,
-        "photo": null
+        "photo": "card-dublin-creative-quarter"
       },
       {
         "title": "Dublin Museums & Galleries",
         "line": null,
-        "photo": null,
-        "ai": {
-          "id": "jwco/illustrations/stay-cards/ai-culture-northern-europe",
-          "alt": "An old village lane (AI generated picture)"
-        }
+        "photo": "card-dublin-museums-galleries"
       },
       {
         "title": "Dublin Food & Pub Culture",

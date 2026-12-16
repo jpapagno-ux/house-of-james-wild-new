@@ -10748,7 +10748,53 @@
     "section": "pool"
    }
   },
-  "extra": []
+  "extra": [
+   {
+    "id": "jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-1",
+    "alt": "A Luxury Suite at Ivory Lodge from outside, on the Sabie River",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-2",
+    "alt": "A Luxury Suite bedroom at Ivory Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-3",
+    "alt": "A Luxury Suite plunge pool at Ivory Lodge",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-4",
+    "alt": "The private lounge of a Luxury Suite at Ivory Lodge",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-5",
+    "alt": "A Luxury Suite bedroom at Ivory Lodge, a second view",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-6",
+    "alt": "A Luxury Suite plunge pool above the bush at Ivory Lodge",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/lion-sands/hinkwenu-game-drive-leopard",
+    "alt": "A leopard walking the road ahead of a game drive vehicle, Lion Sands",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lion-sands/b4-5",
+    "alt": "Walking the Sabie River bank, Lion Sands",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/lion-sands/ivory-lodge-deck-sunset",
+    "alt": "The deck at Ivory Lodge at sunset above the Sabie River",
+    "section": "exterior"
+   }
+  ]
  },
  "lion-sands-river-lodge": {
   "describe": {
@@ -21237,6 +21283,51 @@
    {
     "id": "jwco/stays/tengile-malamala/kirkmans-kamp-cottage",
     "alt": "A Kirkman's Kamp cottage bedroom opening to its veranda and the bush",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tengile-mala-mala-kirkmans-kamp/expect/card-big-five-safari-drives",
+    "alt": "Guests on a Kirkman's Kamp game drive watching an elephant",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tengile-mala-mala-kirkmans-kamp/expect/card-wildlife-photography",
+    "alt": "A leopard snarling from the grass, Tengile Game Reserve",
+    "section": "experiences"
+   },
+   {
+    "id": "jwco/stays/tengile-mala-mala-kirkmans-kamp/expect/card-heritage",
+    "alt": "The vintage sitting room at Kirkman's Kamp",
+    "section": "dining"
+   },
+   {
+    "id": "jwco/stays/tengile-mala-mala-kirkmans-kamp/expect/card-homestead",
+    "alt": "The Kirkman's Kamp homestead under its red roof on the ridge",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/tengile-mala-mala-kirkmans-kamp/expect/card-pool",
+    "alt": "The Kirkman's Kamp rim-flow pool above the river bush",
+    "section": "pool"
+   },
+   {
+    "id": "jwco/stays/tengile-mala-mala-kirkmans-kamp/expect/card-cottages",
+    "alt": "A Kirkman's Kamp cottage veranda above the Sand River bush",
+    "section": "exterior"
+   },
+   {
+    "id": "jwco/stays/tengile-malamala/kirkmans-kamp-cottage-bedroom",
+    "alt": "A Kirkman's Kamp cottage bedroom with its old safari prints",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tengile-malamala/kirkmans-kamp-cottage-room",
+    "alt": "A Kirkman's Kamp cottage room opening to its veranda",
+    "section": "rooms"
+   },
+   {
+    "id": "jwco/stays/tengile-malamala/kirkmans-kamp-cottage-veranda-chair",
+    "alt": "A chair on a Kirkman's Kamp cottage veranda facing the bush",
     "section": "rooms"
    }
   ]

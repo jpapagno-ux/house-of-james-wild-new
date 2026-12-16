@@ -4239,7 +4239,10 @@
      "Antique charm with modern conveniences"
     ],
     "photos": [
-     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/tengile-malamala/kirkmans-kamp-cottage"
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/tengile-malamala/kirkmans-kamp-cottage",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/tengile-malamala/kirkmans-kamp-cottage-bedroom",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/tengile-malamala/kirkmans-kamp-cottage-room",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/tengile-malamala/kirkmans-kamp-cottage-veranda-chair"
     ],
     "plungePool": false
    }
@@ -17903,5 +17906,38 @@
     "plungePool": false
    }
   ]
+ },
+ "lion-sands-ivory-lodge": {
+  "rooms": [
+   {
+    "name": "Luxury Suite",
+    "sleeps": 2,
+    "facts": [
+     "Sleeps 2",
+     "8 suites",
+     "1,561 sq ft"
+    ],
+    "lede": "Each of the eight suites sits along the Sabie River with a private terrace, a plunge pool and floor-to-ceiling windows onto the water.",
+    "features": [
+     "Private terrace",
+     "Private plunge pool",
+     "Private lounge",
+     "Outdoor shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-3",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-5",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/lion-sands-ivory-lodge/rooms/luxury-suite-6"
+    ],
+    "plungePool": true
+   }
+  ],
+  "aliases": {
+   "Ivory Lodge": "Luxury Suite",
+   "Ivory Suite": "Luxury Suite"
+  }
  }
 }

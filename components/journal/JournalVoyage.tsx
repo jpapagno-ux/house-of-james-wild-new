@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import HoldSailing from "./HoldSailing";
+import { checkoutHref, checkoutReady } from "@/lib/voyages/checkout";
 import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
 import MapBoot from "@/components/journey/MapBoot";
 import RouteViews from "@/components/maps/terrain/RouteViews";
@@ -161,6 +162,8 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
   const nameOf = (d: (typeof ctx.departures)[number]) => undash(d.itinerary.replace(/,\s*\d+ nights?$/i, ""));
   const key = voyageKey(ctx);
   const solo = VOYAGE_SOLO[ctx.slug];
+  // a ship that can be paid for online books straight into checkout with the sailing chosen (James, 16 Dec 2026)
+  const book = checkoutReady(ctx.ship.slug);
   const row = (d: (typeof ctx.departures)[number], same: boolean) => {
     const lo = lowest(d);
     const fares = Object.entries(d.prices ?? {}).filter((e): e is [string, number] => typeof e[1] === "number" && e[1] > 0);
@@ -180,7 +183,7 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
             {lo ? <p className="font-display text-[22px] leading-none text-graphite [font-variant-numeric:lining-nums]">{usd(lo.amount)}</p> : <p className={`${T.label} text-graphite`}>Fare on enquiry</p>}
             {lo && lo.cabin !== "From" && fares.length === 1 && <p className={`${T.label} mt-1 text-stone-text`}>{lo.cabin}</p>}
             {lo && solo?.pct && <p className={`${T.label} mt-1 text-stone-text`}>Solo {usd(Math.round(lo.amount * solo.pct))}</p>}
-            <HoldSailing slug={key} from={d.date.slice(0, 10)} to={(d.dateTo ?? (nights ? new Date(Date.parse(`${d.date.slice(0, 10)}T12:00:00Z`) + nights * 864e5).toISOString() : d.date)).slice(0, 10)} className={`${T.label} mt-2 inline-block text-house underline underline-offset-4`} />
+            {book ? <Link href={checkoutHref(ctx.ship.slug, d.date)} className={`${T.label} mt-2 inline-block text-house underline underline-offset-4`}>Book</Link> : <HoldSailing slug={key} from={d.date.slice(0, 10)} to={(d.dateTo ?? (nights ? new Date(Date.parse(`${d.date.slice(0, 10)}T12:00:00Z`) + nights * 864e5).toISOString() : d.date)).slice(0, 10)} className={`${T.label} mt-2 inline-block text-house underline underline-offset-4`} />}
           </div>
         </div>
         {fares.length > 1 && (

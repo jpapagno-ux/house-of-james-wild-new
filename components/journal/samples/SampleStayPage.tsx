@@ -139,8 +139,8 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
 // rooms: the same rows the stay page prints (rate-card rooms with their filed rates, or the house room library), with the page's own room pick
 export type SampleRoom = { name: string; sleeps: number | null; list: string | null; now: string | null; basis?: string; facts?: string[]; lede?: string | null; features?: string[]; flag?: string; photo?: { url: string; alt: string } | null; action?: React.ReactNode };
 // stays: a reserve (Stage 10) prints its lodges and private residences in the rooms' place, as the same cards
-export type StaysHead = { label: string; title: string; glanceLabel: string; glanceValue: string; from?: string | null };
-export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar, footnote, stays, after }: { v: View; variant: Variant; rooms: SampleRoom[]; roomsFallback?: React.ReactNode; basis: string; promo: string | null; bar?: React.ReactNode; footnote?: string | null; stays?: StaysHead; /** under the cards: a lodge page lists the other lodges on its reserve */ after?: React.ReactNode }) {
+export type StaysHead = { label: string; title: string; glanceLabel: string; glanceValue: string; from?: string | null; /** a voyage (JWC-STYLE-01 for Voyages): the cruise icons, and its own facts first in the glance */ icon?: FieldIconName; glance?: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] };
+export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar, footnote, stays, after, gallery }: { v: View; variant: Variant; rooms: SampleRoom[]; roomsFallback?: React.ReactNode; basis: string; promo: string | null; bar?: React.ReactNode; footnote?: string | null; stays?: StaysHead; /** under the cards: a lodge page lists the other lodges on its reserve */ after?: React.ReactNode; /** Timeless Voyages: one refined photo scroll in place of the pinned chapters (James, 16 Dec 2026) */ gallery?: React.ReactNode }) {
   const { s } = v;
   const priced = rooms.map((r) => r.now ?? r.list).filter(Boolean) as string[];
   const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === pathwaySlugOf(s.slug))?.primary.name ?? null : null;
@@ -148,10 +148,11 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   // The Exceptional Few (James, 28 Nov 2026): the six signals sit in the at-a-glance grid, first, then the usual facts.
   const glance: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] = [
     ...(ef ? ef.signals.map((g) => ({ icon: "frond" as FieldIconName, label: SIGNAL_LABEL[g.key], value: g.line, wide: true })) : []),
+    ...(stays?.glance ?? []),
     ...(v.suited.length && !ef ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
     ...(s.bestMonths ? [{ icon: "sun" as FieldIconName, label: "Best months", value: s.bestMonths }] : []),
-    ...(stays ? [{ icon: "tree-ring" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "tree-ring" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
-    ...(stays ? (stays.from ? [{ icon: "key" as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "key" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
+    ...(stays ? [{ icon: (stays.icon ?? "tree-ring") as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "tree-ring" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
+    ...(stays ? (stays.from ? [{ icon: (stays.icon ? "anchor" : "key") as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "key" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
     ...(s.airport ? [{ icon: "signpost" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
     ...(pwName ? [{ icon: "compass" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
   ];
@@ -190,7 +191,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   const Rooms = rooms.length === 0 ? (roomsFallback ? <div className={`${WRAP} ${GAP} scroll-mt-32`}>{roomsFallback}</div> : null) : (
     <section id="rooms" aria-label="Rooms" className={`!bg-mist ${GAP}`}>
       <div className={WRAP}>
-        <Head icon="tree-ring" label={stays?.label ?? "Rooms"} title={stays?.title ?? "Where You’ll Sleep"} />
+        <Head icon={stays?.icon ?? "tree-ring"} label={stays?.label ?? "Rooms"} title={stays?.title ?? "Where You’ll Sleep"} />
       </div>
       {promo && <p className={`${WRAP} ${T.label} mt-4 text-house`}>{promo}</p>}
       {bar && <div className={`${WRAP} mt-6`}>{bar}</div>}
@@ -271,7 +272,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
           </div>
         )}
       </section>
-      {(variant === "a" || variant === "d") && <>
+      {gallery && <>{gallery}{Rooms}</>}
+      {!gallery && (variant === "a" || variant === "d") && <>
         {chapters.slice(0, 1).map((c, i) => <Chapter key={c.label} no={`0${i + 1}`} grand={!!ef} {...c} />)}
         {Rooms}
         {chapters.slice(1).map((c, i) => <Chapter key={c.label} no={`0${i + 2}`} grand={!!ef} {...c} />)}

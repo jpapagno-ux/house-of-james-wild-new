@@ -2,6 +2,8 @@ import ShipPageBody from "@/components/ships/ShipPageBody";
 import { FILMS } from "@/lib/content/films";
 import { SHIPS, shipBySlug, shipPath } from "@/lib/content/ships";
 import { buildMetadata } from "@/lib/seo";
+import JournalStayPage from "@/components/journal/JournalStayPage";
+import { voyageCtx, voyageLive } from "@/lib/journal-style/voyage";
 
 // /voyages/ships/<ship>: every vessel on the one shared ship template
 // (components/ships/RecordShip): the ship, her day by day, cabins, deck plan and
@@ -21,5 +23,9 @@ export async function generateMetadata({ params }: P) {
 }
 
 export default async function ShipPage({ params }: P) {
-  return <ShipPageBody slug={(await params).ship} />;
+  const ship = (await params).ship;
+  // The new voyage design (JWC-STYLE-01 for Voyages), live for the approved ships (James, 16 Dec 2026).
+  const c = voyageLive(ship) ? voyageCtx(ship) : null;
+  if (c) return <JournalStayPage slug={c.slug} sample="d" voyage={c} />;
+  return <ShipPageBody slug={ship} />;
 }

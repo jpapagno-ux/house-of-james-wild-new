@@ -117,7 +117,7 @@ export function VoyageChoices({ ctx }: { ctx: VoyageCtx }) {
   if (!list.length) return null;
   const card = (x: (typeof list)[number]) => (
     <li key={x.slug} className="border-b border-[color:var(--jw-hairline)]">
-      <Link href={`${ctx.shipHref}/${x.slug}`} className="group flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4">
+      <Link href={ctx.itinHref(x.slug)} className="group flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4">
         <span className="min-w-0 flex-1">
           <span className="block font-display font-medium text-[22px] leading-tight text-graphite group-hover:text-house">{x.it.name.replace(/,\s*\d+ nights?$/i, "")}</span>
           <span className={`${T.label} mt-1 block text-stone-text`}>{x.it.nights ? `${x.it.nights} nights · ` : ""}{undash(x.it.direction)}{x.next ? ` · next ${D(x.next, false)}` : ""}</span>
@@ -183,7 +183,7 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
               </table>
             )}
             <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
-              {href && <Link href={`${ctx.shipHref}/${href}`} className="ledger-btn-ghost">This voyage, day by day</Link>}
+              {href && <Link href={ctx.itinHref(href)} className="ledger-btn-ghost">This voyage, day by day</Link>}
               <a href="#reserve" className="ledger-btn-ghost">Hold this sailing</a>
             </p>
           </div>

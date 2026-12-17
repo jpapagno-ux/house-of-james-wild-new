@@ -20,8 +20,16 @@ import { endOf, today } from "@/lib/dates";
 /** The pilot ships: Aliikai (Voyages), Wind Star (Voyages) and Four Seasons I (Timeless Voyages). */
 export const VOYAGE_PILOTS = ["aliikai", "wind-star", "four-seasons-i"] as const;
 
-/** Where the preview pages live. */
+/** Where the preview pages lived; they now send the traveller to the live pages (James approved, 16 Dec 2026). */
 export const VOYAGE_PREVIEW = "/preview/voyages-journal";
+
+/** Live on the new design (James, 16 Dec 2026: "approved ... go live with all sample cruises first"). */
+export const VOYAGE_LIVE: readonly string[] = VOYAGE_PILOTS;
+export const voyageLive = (slug: string) => VOYAGE_LIVE.includes(slug);
+
+/** A voyage that already had its own well-linked address keeps it: Aliikai's 10 Day Raja Ampat North. */
+export const ITIN_PATH: Record<string, string> = { "aliikai/10-day-raja-ampat-north-9-nights": "/voyages/raja-ampat/aliikai-10-day-raja-ampat-north" };
+export const itinPath = (ship: string, itin: string) => ITIN_PATH[`${ship}/${itin}`] ?? `${shipPath(ship)}/${itin}`;
 
 const slugify = (x: string) => x.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 /** An itinerary's own address, from its name ("Dreams of Tahiti, 7 nights" → dreams-of-tahiti-7-nights). */
@@ -52,6 +60,8 @@ export type VoyageCtx = {
   itineraries: { it: ShipItinerary; slug: string; sailings: number; from: number | null; next: string | null }[];
   departures: ShipDeparture[];
   path: string; shipHref: string; liveHref: string;
+  /** the address of one of her voyages */
+  itinHref: (itin: string) => string;
   /** which itinerary page a sailing belongs to */
   itinOf: (d: ShipDeparture) => string | null;
   /** the per person or per suite basis the operator publishes, in a few words */
@@ -81,18 +91,18 @@ export function voyageCtx(slug: string, itin?: string): VoyageCtx | null {
   const low = departures.filter((d) => lowest(d)).sort((a, b) => lowest(a)!.amount - lowest(b)!.amount)[0];
   const lowNights = low ? (low.nights ?? (Number(/(\d+)\s*nights?/i.exec(low.itinerary)?.[1]) || ship.itineraries.find((i) => sameItin(low, i, only))?.nights || null)) : null;
   const fromNote = low ? [lowNights ? `${lowNights} nights` : null, one ? null : low.itinerary.replace(/,\s*\d+ nights?$/i, "")].filter(Boolean).join(", ") || null : null;
-  const shipHref = `${VOYAGE_PREVIEW}/${slug}`;
+  const shipHref = shipPath(slug);
   const basis = ship.fareUnit === "suite" || /per suite/i.test(ship.fareBasis ?? "") ? "per suite, for the voyage" : ship.rateBasis === "per-night" ? "per person, for the voyage" : "per person, double occupancy";
   return {
     slug, ship, waters: e.waters, watersName: waterFor(e)?.name ?? null, timeless: timelessVoyageFor(slug),
     itinerary: one?.it ?? null, itineraries, departures,
-    path: one ? `${shipHref}/${one.slug}` : shipHref, shipHref, liveHref: shipPath(slug),
+    path: one ? itinPath(slug, one.slug) : shipHref, shipHref, liveHref: shipPath(slug), itinHref: (x) => itinPath(slug, x),
     basis, from: froms.length ? Math.min(...froms) : null, fromNote,
     itinOf: (d) => itineraries.find((x) => sameItin(d, x.it, only))?.slug ?? null,
   };
 }
 
-/** Every pilot page, for generateStaticParams. */
+/** Every pilot voyage page (ship and itinerary slugs), for generateStaticParams. */
 export const voyagePages = () => VOYAGE_PILOTS.flatMap((s) => { const c = voyageCtx(s); return c ? c.itineraries.filter((x) => x.sailings > 0 || c.itineraries.length === 1).map((x) => ({ ship: s, itinerary: x.slug })) : []; });
 
 export const usd = (n: number) => `US$${n.toLocaleString("en-US")}`;
@@ -148,22 +158,23 @@ export function voyageGlance(ctx: VoyageCtx): { icon: "wave" | "hull" | "signal-
   ];
 }
 
-const CDN = "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b";
+// Copied from Aliikai's own media to the house Cloudinary library before launch (16 Dec 2026).
+const CDN = "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto,c_limit,w_1600/jwco/voyages/ships/aliikai/expect";
 type Card = { title: string; line: string | null; photo: { url: string; alt: string; ai: boolean } | null };
 /** What You Can Expect as picture cards, where the ship's own photographs are filed (Aliikai's Experience and Feature records). */
 export const VOYAGE_EXPECT: Record<string, { experiences: Card[]; features: Card[]; also: string | null }> = {
   aliikai: {
     experiences: [
-      { title: "Diving", line: "Expert-guided small-group dives with full gear and Nitrox, from Raja Ampat's reefs to manta stations, at your level.", photo: { url: `${CDN}/684792b32ba1312195bf8bbe_Aliikai-Diving.webp`, alt: "Diving a Raja Ampat reef from Aliikai", ai: false } },
-      { title: "Snorkelling", line: "Glide over coral reefs, swim with manta rays, or meet the gentle whale shark in warm, clear water.", photo: { url: `${CDN}/684792f157be66f5080ba354_Aliikai-Snorkeling.webp`, alt: "Snorkelling over coral from Aliikai", ai: false } },
-      { title: "Kayak and stand-up paddle", line: "Hidden lagoons, mangrove forests and clear bays, at your own pace.", photo: { url: `${CDN}/6847928005301fb963e4a458_Aliikai-Paddleboard.webp`, alt: "Stand-up paddle boarding in a Raja Ampat lagoon", ai: false } },
-      { title: "Trekking", line: "Hike to the summits for the sunset view, or into Papua's forest for the bird of paradise.", photo: { url: `${CDN}/68479362f1b8c50f5e581446_Aliikai-Trekking.webp`, alt: "Trekking to a viewpoint over Raja Ampat", ai: false } },
+      { title: "Diving", line: "Expert-guided small-group dives with full gear and Nitrox, from Raja Ampat's reefs to manta stations, at your level.", photo: { url: `${CDN}/card-diving`, alt: "Diving a Raja Ampat reef from Aliikai", ai: false } },
+      { title: "Snorkelling", line: "Glide over coral reefs, swim with manta rays, or meet the gentle whale shark in warm, clear water.", photo: { url: `${CDN}/card-snorkelling`, alt: "Snorkelling over coral from Aliikai", ai: false } },
+      { title: "Kayak and stand-up paddle", line: "Hidden lagoons, mangrove forests and clear bays, at your own pace.", photo: { url: `${CDN}/card-paddle`, alt: "Stand-up paddle boarding in a Raja Ampat lagoon", ai: false } },
+      { title: "Trekking", line: "Hike to the summits for the sunset view, or into Papua's forest for the bird of paradise.", photo: { url: `${CDN}/card-trekking`, alt: "Trekking to a viewpoint over Raja Ampat", ai: false } },
     ],
     features: [
-      { title: "Diverse marine life", line: "Manta rays, whale sharks and rare reef species in the most biodiverse waters on the planet.", photo: { url: `${CDN}/6847944508e422dca6ac9dfe_Aliikai-Wildlife%20(1).webp`, alt: "Reef life in Raja Ampat", ai: false } },
-      { title: "Whale sharks", line: "Dive or snorkel with whale sharks in remote waters, safely and respectfully.", photo: { url: `${CDN}/68479484dad1c52ab7aa5301_Raja_Ampat-Diving-with-whale-sharks.webp`, alt: "Swimming with a whale shark", ai: false } },
-      { title: "Remote islands", line: "Hidden beaches, bright reefs and remote jungle, each island its own chapter.", photo: { url: `${CDN}/6847945c5f59e88767340450_Aliikai-RemoteIslands.webp`, alt: "Limestone islands of Raja Ampat", ai: false } },
-      { title: "An unhurried day", line: "A flexible day shaped around discovery and rest, from sunrise dives to sunset beach walks.", photo: { url: `${CDN}/68479470c30afaeff22d4c37_Aliikai-InformalSchedule.webp`, alt: "Sunset on Aliikai's deck", ai: false } },
+      { title: "Diverse marine life", line: "Manta rays, whale sharks and rare reef species in the most biodiverse waters on the planet.", photo: { url: `${CDN}/card-marine-life`, alt: "Reef life in Raja Ampat", ai: false } },
+      { title: "Whale sharks", line: "Dive or snorkel with whale sharks in remote waters, safely and respectfully.", photo: { url: `${CDN}/card-whale-sharks`, alt: "Swimming with a whale shark", ai: false } },
+      { title: "Remote islands", line: "Hidden beaches, bright reefs and remote jungle, each island its own chapter.", photo: { url: `${CDN}/card-remote-islands`, alt: "Limestone islands of Raja Ampat", ai: false } },
+      { title: "An unhurried day", line: "A flexible day shaped around discovery and rest, from sunrise dives to sunset beach walks.", photo: { url: `${CDN}/card-unhurried-day`, alt: "Sunset on Aliikai's deck", ai: false } },
     ],
     also: null,
   },

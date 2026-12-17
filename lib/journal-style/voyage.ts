@@ -312,3 +312,15 @@ export const VOYAGE_DECKS: Record<string, { decks: { deck: string; url: string }
     note: "Decks 2 to 6 as Four Seasons Yachts shows them on her own page; the suite decks above follow once the full plan is filed.",
   },
 };
+
+
+/** The page's own key for the shared trip answers (the request form's dates), as voyageRecord names the page. */
+export const voyageKey = (ctx: VoyageCtx) => `voyage-${ctx.ship.slug}${ctx.itinerary ? `-${itinSlug(ctx.itinerary)}` : ""}`;
+
+/** Travelling solo, as each operator publishes it (James, 16 Dec 2026: "accommodate for single travelers and show this
+ *  price as supplement"). `pct` is the operator's own single rate, applied to a sailing's lowest fare. */
+export const VOYAGE_SOLO: Record<string, { pct?: number; line: string }> = {
+  aliikai: { line: "Travelling solo: a single supplement of 50% of the nightly rate, as Aliikai publishes it." },
+  "wind-star": { pct: 1.75, line: "Travelling solo: from 175% of the per person fare (200% on select sailings and in the larger suites), as Windstar publishes it." },
+  "four-seasons-i": { line: "Fares are per suite, not per person, so a solo traveller pays the suite fare and no supplement." },
+};

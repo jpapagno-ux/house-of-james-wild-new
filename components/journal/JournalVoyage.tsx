@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import HoldSailing from "./HoldSailing";
 import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
 import MapBoot from "@/components/journey/MapBoot";
 import RouteViews from "@/components/maps/terrain/RouteViews";
@@ -8,7 +9,7 @@ import { terrainRoute } from "@/components/maps/terrain/routed";
 import { readRoute, shipRouteId } from "@/lib/content/ships/routes";
 import { volumeMark } from "@/lib/volumes";
 import type { ShipDay } from "@/lib/content/ships/types";
-import { lowest, usd, voyageExplore, voyageGuides, voyageMore, voyagePairs, voyageSeasons, VOYAGE_DECKS, itinSlug, type VoyageCtx } from "@/lib/journal-style/voyage";
+import { lowest, usd, voyageExplore, voyageGuides, voyageMore, voyagePairs, voyageSeasons, VOYAGE_DECKS, VOYAGE_SOLO, itinSlug, voyageKey, type VoyageCtx } from "@/lib/journal-style/voyage";
 
 // The voyage's own sections on the locked stay template (JWC-STYLE-01 for Voyages, James, 16 Dec 2026): the day by day
 // with its chart, the voyages a ship sails (each with its own page), every dated sailing with its fares, and what the
@@ -158,13 +159,15 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
   // "Hold". What every sailing in a month shares (the voyage, its route, the day by day) is said once, above them.
   const shortDay = (iso: string) => new Date(`${iso.slice(0, 10)}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
   const nameOf = (d: (typeof ctx.departures)[number]) => undash(d.itinerary.replace(/,\s*\d+ nights?$/i, ""));
+  const key = voyageKey(ctx);
+  const solo = VOYAGE_SOLO[ctx.slug];
   const row = (d: (typeof ctx.departures)[number], same: boolean) => {
     const lo = lowest(d);
     const fares = Object.entries(d.prices ?? {}).filter((e): e is [string, number] => typeof e[1] === "number" && e[1] > 0);
     const left = d.cabinsLeft ? Object.values(d.cabinsLeft).reduce((a, b) => a + (b ?? 0), 0) : null;
     const status = d.status && !/^open$/i.test(d.status) ? d.status : left === 0 ? "Waitlist" : null;
     const nights = d.nights ?? (d.dateTo ? Math.round((Date.parse(d.dateTo) - Date.parse(d.date)) / 864e5) : null);
-    const href = !ctx.itinerary ? ctx.itinOf(d) : null;
+    const href = !ctx.itinerary && ctx.itineraries.length > 1 ? ctx.itinOf(d) : null;
     return (
       <li key={`${d.date}-${d.itinerary}`} id={`sailing-${d.date}`} className="scroll-mt-32 border-b border-[color:var(--jw-hairline)] py-4">
         <div className="flex items-start justify-between gap-4">
@@ -176,7 +179,8 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
           <div className="shrink-0 text-right">
             {lo ? <p className="font-display text-[22px] leading-none text-graphite [font-variant-numeric:lining-nums]">{usd(lo.amount)}</p> : <p className={`${T.label} text-graphite`}>Fare on enquiry</p>}
             {lo && lo.cabin !== "From" && fares.length === 1 && <p className={`${T.label} mt-1 text-stone-text`}>{lo.cabin}</p>}
-            <a href="#reserve" className={`${T.label} mt-2 inline-block text-house underline underline-offset-4`}>Hold</a>
+            {lo && solo?.pct && <p className={`${T.label} mt-1 text-stone-text`}>Solo {usd(Math.round(lo.amount * solo.pct))}</p>}
+            <HoldSailing slug={key} from={d.date.slice(0, 10)} to={(d.dateTo ?? (nights ? new Date(Date.parse(`${d.date.slice(0, 10)}T12:00:00Z`) + nights * 864e5).toISOString() : d.date)).slice(0, 10)} className={`${T.label} mt-2 inline-block text-house underline underline-offset-4`} />
           </div>
         </div>
         {fares.length > 1 && (
@@ -219,13 +223,13 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
             const names = [...new Set(list.map(nameOf))];
             const same = !!ctx.itinerary || names.length === 1;
             const first = list[0];
-            const href = !ctx.itinerary ? ctx.itinOf(first) : null;
+            // the day by day is already on this page when it is a voyage page or the ship sails one voyage
+            const href = !ctx.itinerary && ctx.itineraries.length > 1 ? ctx.itinOf(first) : null;
             return (
               <div className="mb-6 md:ml-[11rem]">
                 {same && (
                   <p className="pb-3 text-[16px] leading-relaxed text-graphite">
-                    {ctx.itinerary ? undash(ctx.itinerary.name.replace(/,\s*\d+ nights?$/i, "")) : names[0]}<span className="text-stone-text"> · {undash(first.direction)}</span>
-                    {href && <> <Link href={ctx.itinHref(href)} className="ledger-btn-ghost ml-1">Day by day</Link></>}
+                    {href ? <Link href={ctx.itinHref(href)} className="underline underline-offset-4 hover:text-house">{names[0]}</Link> : ctx.itinerary ? undash(ctx.itinerary.name.replace(/,\s*\d+ nights?$/i, "")) : names[0]}<span className="text-stone-text"> · {undash(first.direction)}</span>
                   </p>
                 )}
                 <ul className="border-t border-[color:var(--jw-keyline)]">{list.map((d) => row(d, same))}</ul>
@@ -239,6 +243,7 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
   return (
     <section id="dates" aria-label="Dates and fares" className="scroll-mt-32">
       <Head icon="wave" label={`${ctx.departures.length} sailings · fares ${ctx.basis}`} title="Dates & Fares" lede={ctx.from ? `From ${usd(ctx.from)} ${ctx.basis}, as ${s.operator} publishes them. Open a month to see each sailing and its fare by ${ctx.basis.startsWith("per suite") ? "suite" : "cabin"}.` : null} />
+      {VOYAGE_SOLO[ctx.slug] && <p className={`${T.body} mt-4 max-w-[62ch] text-graphite`}>{VOYAGE_SOLO[ctx.slug].line}</p>}
       <div className="max-w-5xl">
         {years.map((y, yi) => (
           <div key={y} className="mt-10">

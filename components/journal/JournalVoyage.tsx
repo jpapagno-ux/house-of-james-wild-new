@@ -1,8 +1,14 @@
 import Link from "next/link";
+import Image from "next/image";
 import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
 import MapBoot from "@/components/journey/MapBoot";
+import RouteViews from "@/components/maps/terrain/RouteViews";
+import { routeViewsOn, terrainWaters } from "@/components/maps/terrain/flag";
+import { terrainRoute } from "@/components/maps/terrain/routed";
+import { readRoute, shipRouteId } from "@/lib/content/ships/routes";
+import { volumeMark } from "@/lib/volumes";
 import type { ShipDay } from "@/lib/content/ships/types";
-import { lowest, usd, type VoyageCtx } from "@/lib/journal-style/voyage";
+import { lowest, usd, voyageExplore, voyageGuides, voyageMore, voyagePairs, voyageSeasons, VOYAGE_DECKS, itinSlug, type VoyageCtx } from "@/lib/journal-style/voyage";
 
 // The voyage's own sections on the locked stay template (JWC-STYLE-01 for Voyages, James, 16 Dec 2026): the day by day
 // with its chart, the voyages a ship sails (each with its own page), every dated sailing with its fares, and what the
@@ -68,12 +74,18 @@ export function RouteSketch({ days, title }: { days: ShipDay[]; title: string })
 export function VoyageDays({ ctx, map }: { ctx: VoyageCtx; map?: { html: string; figCss?: string } | null }) {
   const it = ctx.itinerary ?? (ctx.itineraries.length === 1 ? ctx.itineraries[0].it : null);
   if (!it || !it.days.length) return null;
+  // The animated MapTiler 3D route, as on every ship page and journey (James, 16 Dec 2026: "update the animated maps to
+  // the style using map tiler and other journeys"): one frame, two views, the chart behind the switch and as the fallback.
+  const routed = routeViewsOn() && terrainWaters(ctx.waters) ? (readRoute(shipRouteId(ctx.ship, it)) ?? readRoute(itinSlug(it).replace(/-\d+-nights$/, ""))) : null;
+  const terrain = routed ? { kind: "voyage" as const, ink: volumeMark("voyages"), title: `${ctx.ship.name}, ${it.name.replace(/,\s*\d+ nights?$/i, "")}`, exaggeration: 1.8, id: "voyage-3d",
+    routes: [terrainRoute(it.name.split(":")[0], routed, it.days.map((d) => ({ day: d.day, name: d.place, lat: d.lat, lng: d.lng, mode: d.mode })))] } : null;
+  const chart = map ? <><link rel="stylesheet" href="/maps/jw-maps.css" precedence="default" />{map.figCss && <link rel="stylesheet" href={map.figCss} precedence="default" />}<div className="ship-route bg-paper" dangerouslySetInnerHTML={{ __html: map.html }} /><MapBoot /></> : <RouteSketch days={it.days} title={`Route of ${it.name} aboard ${ctx.ship.name}`} />;
   return (
     <section id="itinerary" aria-label="The voyage, day by day" className="scroll-mt-32">
       <Head icon="compass" label={<>{it.nights ? `${it.nights} nights` : "The voyage"} · {undash(it.direction)}</>} title="Day by Day" lede={it.name.replace(/,\s*\d+ nights?$/i, "")} />
       <div className="mt-10 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div className="lg:sticky lg:top-28 self-start">
-          {map ? <><link rel="stylesheet" href="/maps/jw-maps.css" precedence="default" />{map.figCss && <link rel="stylesheet" href={map.figCss} precedence="default" />}<div className="ship-route bg-paper" dangerouslySetInnerHTML={{ __html: map.html }} /><MapBoot /></> : <RouteSketch days={it.days} title={`Route of ${it.name} aboard ${ctx.ship.name}`} />}
+          {terrain ? <RouteViews chart={chart} terrain={terrain} /> : chart}
         </div>
         <ol className="border-t-2 border-[color:var(--jw-stone)]">
           {it.days.map((d, i) => (
@@ -179,24 +191,45 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
       </li>
     );
   };
-  const first = keys.slice(0, 4), rest = keys.slice(4);
-  const block = (k: string) => (
-    <div key={k} className="mt-10">
-      <p className={`${T.label} text-house`}>{M(k)} · {months[k].length} sailing{months[k].length === 1 ? "" : "s"}</p>
-      <ul className="mt-3 border-t-2 border-[color:var(--jw-stone)]">{months[k].map(row)}</ul>
-    </div>
-  );
+  // Month accordions (James, 16 Dec 2026: "use accordions or a smarter way to show dates ... a lot of dates for cruises like
+  // Windstar's"): one folded row a month, grouped by year, showing the count, the lowest fare and the sailing days at a
+  // glance; open a month for each sailing and its fare by cabin. The first month opens on its own.
+  const years = [...new Set(keys.map((k) => k.slice(0, 4)))];
+  const day = (iso: string) => String(Number(iso.slice(8, 10)));
+  const monthRow = (k: string, open: boolean) => {
+    const list = months[k];
+    const lows = list.map(lowest).filter((x): x is NonNullable<ReturnType<typeof lowest>> => !!x).map((x) => x.amount);
+    const lo = lows.length ? Math.min(...lows) : null;
+    const name = new Date(`${k}-15T12:00:00Z`).toLocaleDateString("en-GB", { month: "long", timeZone: "UTC" });
+    return (
+      <li key={k} className="border-b border-[color:var(--jw-hairline)]">
+        <details className="group/m" open={open}>
+          <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-center gap-x-6 gap-y-2 py-5 md:grid-cols-[11rem_1fr_auto_auto] [&::-webkit-details-marker]:hidden">
+            <span className="font-display font-medium text-[24px] leading-none text-graphite">{name}</span>
+            <span className="order-3 col-span-2 flex flex-wrap gap-1.5 md:order-none md:col-span-1" aria-label={`Sailing on the ${list.map((d) => day(d.date)).join(", ")}`}>
+              {[...new Set(list.map((d) => day(d.date)))].map((x) => <span key={x} aria-hidden className="inline-flex h-8 min-w-8 items-center justify-center border border-[color:var(--jw-keyline)] px-1.5 font-display text-[16px] text-graphite [font-variant-numeric:lining-nums_tabular-nums]">{x}</span>)}
+            </span>
+            <span className="text-right">
+              {lo ? <span className="block font-display text-[22px] leading-none text-graphite [font-variant-numeric:lining-nums]">from {usd(lo)}</span> : <span className={`${T.label} text-graphite`}>Fares on enquiry</span>}
+              <span className={`${T.label} mt-1 block text-stone-text`}>{list.length} sailing{list.length === 1 ? "" : "s"}</span>
+            </span>
+            <span aria-hidden className="hidden md:block font-mono text-[20px] leading-none text-stone-text transition-transform group-open/m:rotate-45 motion-reduce:transition-none">+</span>
+          </summary>
+          <ul className="mb-6 border-t border-[color:var(--jw-keyline)] md:ml-[11rem]">{list.map(row)}</ul>
+        </details>
+      </li>
+    );
+  };
   return (
     <section id="dates" aria-label="Dates and fares" className="scroll-mt-32">
-      <Head icon="wave" label={`${ctx.departures.length} sailings · fares ${ctx.basis}`} title="Dates & Fares" lede={ctx.from ? `From ${usd(ctx.from)} ${ctx.basis}, as ${s.operator} publishes them.` : null} />
+      <Head icon="wave" label={`${ctx.departures.length} sailings · fares ${ctx.basis}`} title="Dates & Fares" lede={ctx.from ? `From ${usd(ctx.from)} ${ctx.basis}, as ${s.operator} publishes them. Open a month to see each sailing and its fare by ${ctx.basis.startsWith("per suite") ? "suite" : "cabin"}.` : null} />
       <div className="max-w-5xl">
-        {first.map(block)}
-        {rest.length > 0 && (
-          <details className="group mt-6">
-            <summary className="ledger-btn-ghost cursor-pointer list-none py-3 [&::-webkit-details-marker]:hidden">Show every sailing to {M(rest.at(-1) as string)}</summary>
-            {rest.map(block)}
-          </details>
-        )}
+        {years.map((y, yi) => (
+          <div key={y} className="mt-10">
+            <p className={`${T.label} text-house`}>{y} · {keys.filter((k) => k.startsWith(y)).reduce((n, k) => n + months[k].length, 0)} sailings</p>
+            <ul className="mt-3 border-t-2 border-[color:var(--jw-stone)]">{keys.filter((k) => k.startsWith(y)).map((k, i) => monthRow(k, yi === 0 && i === 0))}</ul>
+          </div>
+        ))}
       </div>
       <p className={`${T.body} mt-8 max-w-[62ch] text-stone-text`}>{undash(s.pricesNote)}</p>
     </section>
@@ -221,6 +254,173 @@ export function VoyageIncluded({ ctx }: { ctx: VoyageCtx }) {
         {col("Not included", s.exclusions ?? [])}
       </div>
       {s.children && <p className={`${T.body} mt-8 max-w-[62ch] text-stone-text`}>{undash(s.children)}</p>}
+    </section>
+  );
+}
+
+
+/** The Ship's Log (James, 16 Dec 2026): her particulars as a log entry, in place of the stay's postcard. Filed facts only. */
+export function ShipLog({ ctx }: { ctx: VoyageCtx }) {
+  const s = ctx.ship;
+  if (!s.facts.length) return null;
+  return (
+    <section id="ship-log" aria-label={`${s.name} at a glance`} className="scroll-mt-32">
+      <Head icon="anchor" label={`${s.name} at a glance · as ${s.operator} files her`} title="The Ship’s Log" />
+      <dl className="mt-10 grid border-t-2 border-[color:var(--jw-stone)] md:grid-cols-2 md:gap-x-16">
+        {s.facts.map(([k, val]) => (
+          <div key={k} className="grid grid-cols-[9rem_1fr] gap-4 border-b border-[color:var(--jw-hairline)] py-4">
+            <dt className={`${T.label} pt-1 text-stone-text`}>{k}</dt>
+            <dd className={`${T.body} text-graphite`}>{undash(val)}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  );
+}
+
+/** Cruising the waters: the house's own guide for the place, its facts and the first-visit advice, folded; or, where
+ *  no guide is filed yet, where she sails month by month from her dated sailings. */
+export function VoyageWaters({ ctx }: { ctx: VoyageCtx }) {
+  const guides = voyageGuides(ctx);
+  if (guides.length) {
+    const name = guides.map((g) => g.name).join(" & ");
+    return (
+      <section id="waters" aria-label={`Cruising ${name}`} className="scroll-mt-32">
+        <Head icon="compass" label="The waters · from the house guides" title={`Cruising ${name}`} lede={guides[0].answer?.split(/(?<=[.!?])\s+/).slice(0, 2).join(" ")} />
+        {guides.map((g, gi) => (
+          <div key={g.slug} className="mt-12">
+            {guides.length > 1 && <p className={`${T.label} text-stone-text`}>{g.name}</p>}
+            <dl className="mt-4 grid border-t-2 border-[color:var(--jw-stone)] md:grid-cols-2 md:gap-x-16">
+              {g.facts.slice(0, 6).map(([k, val]) => (
+                <div key={k} className="grid grid-cols-[8rem_1fr] gap-4 border-b border-[color:var(--jw-hairline)] py-4">
+                  <dt className={`${T.label} pt-1 text-stone-text`}>{k}</dt>
+                  <dd className={`${T.body} text-graphite`}>{undash(val)}</dd>
+                </div>
+              ))}
+            </dl>
+            {g.firstTime && (
+              <div className="mt-8 max-w-3xl border-b border-[color:var(--jw-hairline)]">
+                {g.firstTime.points.map(([t, b], i) => (
+                  <details key={t} open={gi === 0 && i === 0} className="group border-t border-[color:var(--jw-hairline)] py-4">
+                    <summary className="flex cursor-pointer list-none items-baseline justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                      <h3 className="font-display italic text-[22px] leading-tight text-graphite">{t}</h3>
+                      <span aria-hidden className="font-mono text-[18px] leading-none text-stone-text transition-transform group-open:rotate-45 motion-reduce:transition-none">+</span>
+                    </summary>
+                    <p className={`${T.body} mt-2 max-w-[62ch] text-stone-text`}>{undash(b)}</p>
+                  </details>
+                ))}
+              </div>
+            )}
+            <p className="mt-6"><Link href={g.path} className="ledger-btn-ghost">Read the {g.name} guide</Link></p>
+          </div>
+        ))}
+      </section>
+    );
+  }
+  const months = voyageSeasons(ctx);
+  if (!months.length) return null;
+  return (
+    <section id="waters" aria-label="Where she sails" className="scroll-mt-32">
+      <Head icon="compass" label="The waters · from her dated sailings" title="Where She Sails, Month by Month" lede={undash(ctx.ship.overview.find((p) => /summer|winter|season/i.test(p))?.split(/(?<=[.!?])\s+/).find((x) => /summer|winter/i.test(x)) ?? "") || null} />
+      <ul className="mt-10 max-w-4xl border-t-2 border-[color:var(--jw-stone)]">
+        {months.map((m, i) => (
+          <li key={m.month}>
+            <details open={i === 0} className="group border-b border-[color:var(--jw-hairline)] py-4">
+              <summary className="flex cursor-pointer list-none items-baseline justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                <h3 className="font-display text-[22px] leading-tight text-graphite">{M(m.month)}</h3>
+                <span className={`${T.label} text-stone-text`}>{m.count} sailing{m.count === 1 ? "" : "s"} <span aria-hidden className="ml-3 inline-block font-mono text-[18px] leading-none transition-transform group-open:rotate-45 motion-reduce:transition-none">+</span></span>
+              </summary>
+              <p className={`${T.body} mt-2 max-w-[70ch] text-stone-text`}>{m.voyages.join(" · ")}</p>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function StayCard({ s, when }: { s: { slug: string; name: string; hero: string | null; tagline: string | null; country: string | null }; when: string }) {
+  return (
+    <li className="w-[70vw] max-w-[340px] shrink-0 snap-start">
+      <Link href={`/stays/${s.slug}`} className="group block">
+        <figure className="relative aspect-[4/5] overflow-hidden bg-mist">{s.hero && <Image src={s.hero} alt={`${s.name}${s.country ? `, ${s.country}` : ""}`} fill sizes="(min-width:768px) 340px, 70vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.03] motion-reduce:transition-none" />}</figure>
+        <p className={`${T.label} mt-4 text-stone-text`}>{when}{s.country ? ` · ${s.country}` : ""}</p>
+        <h3 className="mt-2 font-display font-medium text-[22px] leading-tight text-graphite group-hover:underline underline-offset-4">{s.name}</h3>
+        {s.tagline && <p className={`${T.body} mt-2 line-clamp-2 text-stone-text`}>{undash(s.tagline)}</p>}
+      </Link>
+    </li>
+  );
+}
+
+/** Before & After the voyage: the house's own stays either side, from the filed pairings. */
+export function VoyagePairs({ ctx }: { ctx: VoyageCtx }) {
+  const p = voyagePairs(ctx);
+  if (!p || (!p.before.length && !p.after.length)) return null;
+  return (
+    <section id="before-after" aria-label="Before and after the voyage" className="scroll-mt-32">
+      <Head icon="tree-ring" label={ctx.timeless ? "Before · Aboard · Beyond" : "Nights on land, from the house's Stays"} title="Before & After the Voyage" lede={p.note ? undash(p.note) : null} />
+      <ul className="mt-10 -mx-5 md:-mx-10 flex snap-x snap-mandatory gap-4 md:gap-6 overflow-x-auto px-5 md:px-10 pb-3 [scrollbar-width:none]">
+        {p.before.map((s) => <StayCard key={`b-${s.slug}`} s={s} when="Before you sail" />)}
+        {p.after.map((s) => <StayCard key={`a-${s.slug}`} s={s} when="After you land" />)}
+      </ul>
+    </section>
+  );
+}
+
+/** More Voyages in these waters (a Timeless Voyage shows only the Timeless Voyages). */
+export function VoyageMore({ ctx }: { ctx: VoyageCtx }) {
+  const cards = voyageMore(ctx);
+  if (!cards.length) return null;
+  return (
+    <section id="more" aria-label="More voyages" className="scroll-mt-32">
+      <Head icon="hull" label={ctx.timeless ? "The collection" : `Also sailing ${ctx.watersName ?? "these waters"}`} title={ctx.timeless ? "More Timeless Voyages" : "More Voyages in These Waters"} />
+      <ul className="mt-10 grid gap-8 md:grid-cols-3">
+        {cards.map((c) => (
+          <li key={c.slug}>
+            <Link href={c.href} className="group block">
+              <figure className="relative aspect-[4/3] overflow-hidden bg-mist">{c.image && <Image src={c.image.url} alt={c.image.alt} fill sizes="(min-width:768px) 33vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.03] motion-reduce:transition-none" />}</figure>
+              <p className={`${T.label} mt-4 text-stone-text`}>{c.eyebrow}</p>
+              <h3 className="mt-2 font-display font-medium text-[24px] leading-tight text-graphite group-hover:underline underline-offset-4">{c.name}</h3>
+              <p className={`${T.body} mt-2 line-clamp-2 text-stone-text`}>{undash(c.line)}</p>
+              {c.price && <p className={`${T.label} mt-3 text-graphite`}>{c.price.label} {c.price.amount}</p>}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** Explore further: the house's own pages for the place, the country and the collection. */
+export function VoyageExplore({ ctx }: { ctx: VoyageCtx }) {
+  const links = voyageExplore(ctx);
+  if (!links.length) return null;
+  return (
+    <nav aria-label="Explore further" className="border-t border-[color:var(--jw-keyline)] pt-8">
+      <p className={`${T.label} text-stone-text`}>Explore further</p>
+      <ul className="mt-3 flex flex-wrap gap-x-8 gap-y-2">{links.map((l) => <li key={l.href}><Link href={l.href} className="ledger-btn-ghost">{l.label}</Link></li>)}</ul>
+    </nav>
+  );
+}
+
+
+/** Deck plans, as the operator publishes them; where none is filed, the line says it is on its way. */
+export function VoyageDecks({ ctx }: { ctx: VoyageCtx }) {
+  const d = VOYAGE_DECKS[ctx.slug];
+  return (
+    <section id="decks" aria-label="Deck plans" className="scroll-mt-32">
+      <Head icon="porthole" label={`As ${ctx.ship.operator} publishes them`} title="Deck Plans" />
+      {d ? <>
+        <ol className="mt-10 border-t-2 border-[color:var(--jw-stone)]">
+          {[...d.decks].reverse().map((x) => (
+            <li key={x.deck} className="grid gap-4 border-b border-[color:var(--jw-hairline)] py-6 md:grid-cols-[8rem_1fr] md:items-center">
+              <p className={`${T.label} text-stone-text`}>{x.deck}</p>
+              <a href={x.url} target="_blank" rel="noopener" className="block bg-white"><Image src={x.url} alt={`${ctx.ship.name} deck plan, ${x.deck}`} width={2000} height={376} sizes="(min-width:768px) 80vw, 100vw" className="h-auto w-full" unoptimized /></a>
+            </li>
+          ))}
+        </ol>
+        <p className={`${T.body} mt-6 max-w-[62ch] text-stone-text`}>{d.note} Deck plans courtesy of {ctx.ship.operator}.</p>
+      </> : <p className={`${T.body} mt-8 max-w-[62ch] text-stone-text`}>{ctx.ship.operator}&rsquo;s deck plan is on its way to the house. Every cabin above is listed with its deck, and the house sends the plan with your quote.</p>}
     </section>
   );
 }

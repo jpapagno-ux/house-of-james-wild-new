@@ -140,7 +140,7 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
 export type SampleRoom = { name: string; sleeps: number | null; list: string | null; now: string | null; basis?: string; facts?: string[]; lede?: string | null; features?: string[]; flag?: string; photo?: { url: string; alt: string } | null; action?: React.ReactNode };
 // stays: a reserve (Stage 10) prints its lodges and private residences in the rooms' place, as the same cards
 export type StaysHead = { label: string; title: string; glanceLabel: string; glanceValue: string; from?: string | null; /** a voyage (JWC-STYLE-01 for Voyages): the cruise icons, and its own facts first in the glance */ icon?: FieldIconName; glance?: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] };
-export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar, footnote, stays, after }: { v: View; variant: Variant; rooms: SampleRoom[]; roomsFallback?: React.ReactNode; basis: string; promo: string | null; bar?: React.ReactNode; footnote?: string | null; stays?: StaysHead; /** under the cards: a lodge page lists the other lodges on its reserve */ after?: React.ReactNode }) {
+export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar, footnote, stays, after, gallery }: { v: View; variant: Variant; rooms: SampleRoom[]; roomsFallback?: React.ReactNode; basis: string; promo: string | null; bar?: React.ReactNode; footnote?: string | null; stays?: StaysHead; /** under the cards: a lodge page lists the other lodges on its reserve */ after?: React.ReactNode; /** Timeless Voyages: one refined photo scroll in place of the pinned chapters (James, 16 Dec 2026) */ gallery?: React.ReactNode }) {
   const { s } = v;
   const priced = rooms.map((r) => r.now ?? r.list).filter(Boolean) as string[];
   const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === pathwaySlugOf(s.slug))?.primary.name ?? null : null;
@@ -272,7 +272,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
           </div>
         )}
       </section>
-      {(variant === "a" || variant === "d") && <>
+      {gallery && <>{gallery}{Rooms}</>}
+      {!gallery && (variant === "a" || variant === "d") && <>
         {chapters.slice(0, 1).map((c, i) => <Chapter key={c.label} no={`0${i + 1}`} grand={!!ef} {...c} />)}
         {Rooms}
         {chapters.slice(1).map((c, i) => <Chapter key={c.label} no={`0${i + 2}`} grand={!!ef} {...c} />)}

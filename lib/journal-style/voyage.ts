@@ -1,4 +1,11 @@
-import { shipBySlug, shipPath, waterFor } from "@/lib/content/ships";
+import { SHIPS, shipBySlug, shipPath, waterFor } from "@/lib/content/ships";
+import { shipCard, type ShipCardData } from "@/lib/content/ships/cards";
+import { WATERS_HUBS, registryShip } from "@/lib/content/ships/registry";
+import { GUIDES, type Guide } from "@/lib/content/guides";
+import { pairingFor } from "@/lib/content/indonesia-pairings";
+import { stayBySlug } from "@/lib/content/stays";
+import { TIMELESS_VOYAGES } from "@/lib/content/timeless-voyages";
+import { isBuilt } from "@/lib/routes";
 import type { ShipCabin, ShipDeparture, ShipItinerary, ShipRecord } from "@/lib/content/ships/types";
 import type { StayData } from "@/lib/content/stays";
 import { timelessVoyageFor, type TimelessVoyage } from "@/lib/content/timeless-voyages";
@@ -50,6 +57,8 @@ export type VoyageCtx = {
   /** the per person or per suite basis the operator publishes, in a few words */
   basis: string;
   from: number | null;
+  /** the sailing that gives the from fare, in a few words ("3 nights, Komodo National Park") */
+  fromNote: string | null;
 };
 
 export function voyageCtx(slug: string, itin?: string): VoyageCtx | null {
@@ -69,13 +78,16 @@ export function voyageCtx(slug: string, itin?: string): VoyageCtx | null {
   if (itin && !one) return null;
   const departures = one ? all.filter((d) => sameItin(d, one.it, only)) : all;
   const froms = departures.map(lowest).filter(Boolean).map((x) => (x as { amount: number }).amount);
+  const low = departures.filter((d) => lowest(d)).sort((a, b) => lowest(a)!.amount - lowest(b)!.amount)[0];
+  const lowNights = low ? (low.nights ?? (Number(/(\d+)\s*nights?/i.exec(low.itinerary)?.[1]) || ship.itineraries.find((i) => sameItin(low, i, only))?.nights || null)) : null;
+  const fromNote = low ? [lowNights ? `${lowNights} nights` : null, one ? null : low.itinerary.replace(/,\s*\d+ nights?$/i, "")].filter(Boolean).join(", ") || null : null;
   const shipHref = `${VOYAGE_PREVIEW}/${slug}`;
   const basis = ship.fareUnit === "suite" || /per suite/i.test(ship.fareBasis ?? "") ? "per suite, for the voyage" : ship.rateBasis === "per-night" ? "per person, for the voyage" : "per person, double occupancy";
   return {
     slug, ship, waters: e.waters, watersName: waterFor(e)?.name ?? null, timeless: timelessVoyageFor(slug),
     itinerary: one?.it ?? null, itineraries, departures,
     path: one ? `${shipHref}/${one.slug}` : shipHref, shipHref, liveHref: shipPath(slug),
-    basis, from: froms.length ? Math.min(...froms) : null,
+    basis, from: froms.length ? Math.min(...froms) : null, fromNote,
     itinOf: (d) => itineraries.find((x) => sameItin(d, x.it, only))?.slug ?? null,
   };
 }
@@ -111,7 +123,7 @@ export function voyageRecord(ctx: VoyageCtx): StayData {
     features: { paras: [], items: [] },
     onlyHere: s.overview.slice(0, 2).map(undash),
     why: [],
-    facts: {}, faqs: s.faqs.map(([q, a]) => ({ q: undash(q), a: undash(a) })), reviewed: true, reserveChild: false, parentSlug: null, engine: null,
+    facts: {}, faqs: [...s.faqs.map(([q, a]) => ({ q: undash(q), a: undash(a) })), ...voyageGuides(ctx).flatMap((g) => (g.faqs ?? []).slice(0, 4)).map((f) => ({ q: undash(f.q), a: undash(f.a) }))].filter((f, i, all) => all.findIndex((x) => x.q === f.q) === i), reviewed: true, reserveChild: false, parentSlug: null, engine: null,
     pathway: null, volumes: ["voyages"], placeSlug: null,
   };
 }
@@ -154,5 +166,138 @@ export const VOYAGE_EXPECT: Record<string, { experiences: Card[]; features: Card
       { title: "An unhurried day", line: "A flexible day shaped around discovery and rest, from sunrise dives to sunset beach walks.", photo: { url: `${CDN}/68479470c30afaeff22d4c37_Aliikai-InformalSchedule.webp`, alt: "Sunset on Aliikai's deck", ai: false } },
     ],
     also: null,
+  },
+};
+
+
+// ---- Round two (James, 16 Dec 2026: "activities and under on the bottom other suggested cruises and link to destination
+// or countries and information about cruising the area"): Ashore & Aboard, Cruising the waters, Before & After, More
+// Voyages, Explore further. Every line comes from a filed record: the ship, the house guides, the house pairings.
+
+/** Ashore & Aboard: the filed picture cards, or for Four Seasons I her own photographs and her own filed words. */
+export function voyageExpect(ctx: VoyageCtx): { experiences: Card[]; features: Card[]; also: string | null } | null {
+  if (VOYAGE_EXPECT[ctx.slug]) return VOYAGE_EXPECT[ctx.slug];
+  if (ctx.slug === "four-seasons-i") {
+    const g = (k: string) => { const x = ctx.ship.gallery.find((p) => p.url.endsWith(`/${k}`)); return x ? { url: x.url, alt: x.alt, ai: false } : null; };
+    return {
+      experiences: [],
+      features: [
+        { title: "The marina", line: "At the waterline, a marina that opens on both sides of the yacht for swimming and watersports, which the fare includes.", photo: g("marina") },
+        { title: "The pool deck", line: "An outdoor pool on deck, with loungers either side.", photo: g("pool") },
+        { title: "A terrace on every suite", line: "Every one of the 95 suites has its own terrace, from the 44 square metre Seaview Suite up.", photo: g("suite-loft-terrace") },
+        { title: "Suites that connect", line: "More than 100 combinations of suites connect, so a family or a party of friends can take a run of rooms together.", photo: null },
+        { title: "Evenings at anchor", line: "Never more than 222 guests, with one member of staff for every guest.", photo: g("night") },
+      ],
+      also: "The days ashore are planned with the house, port by port, once you have chosen your sailing.",
+    };
+  }
+  return null;
+}
+
+/** The house place guides for the waters a ship (or one voyage) sails. */
+const SHIP_GUIDES: Record<string, string[]> = { aliikai: ["raja-ampat", "komodo"], "wind-star": ["tahaa", "bora-bora"] };
+export function voyageGuides(ctx: VoyageCtx): Guide[] {
+  const keys = SHIP_GUIDES[ctx.slug] ?? [];
+  const all = keys.map((k) => GUIDES[k]).filter((g): g is Guide => !!g);
+  if (!ctx.itinerary) return all;
+  const words = `${ctx.itinerary.name} ${ctx.itinerary.direction} ${ctx.itinerary.days.map((d) => d.place).join(" ")}`.toLowerCase();
+  const mine = all.filter((g) => words.includes(g.name.toLowerCase().split(" ")[0].replace(/'/g, "")) || words.includes(g.name.toLowerCase().split(" ")[0]));
+  return mine.length ? mine : all.slice(0, 1);
+}
+
+/** Where she sails, month by month, from her dated sailings: for a ship with no house guide for her waters yet. */
+export function voyageSeasons(ctx: VoyageCtx): { month: string; voyages: string[]; count: number }[] {
+  const by = new Map<string, Set<string>>();
+  const n = new Map<string, number>();
+  for (const d of ctx.departures) {
+    const k = d.date.slice(0, 7);
+    if (!by.has(k)) by.set(k, new Set());
+    by.get(k)!.add(d.itinerary.replace(/,\s*\d+ nights?$/i, "").replace(/\s*[\u2013\u2014]\s*/g, ", "));
+    n.set(k, (n.get(k) ?? 0) + 1);
+  }
+  return [...by.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([k, v]) => ({ month: k, voyages: [...v], count: n.get(k) ?? 0 }));
+}
+
+/** Before & After: the house's own stays either side of the voyage, from the filed pairings. */
+export function voyagePairs(ctx: VoyageCtx): { note: string | null; before: NonNullable<ReturnType<typeof stayBySlug>>[]; after: NonNullable<ReturnType<typeof stayBySlug>>[] } | null {
+  const st = (xs: string[]) => xs.map((x) => stayBySlug(x.replace(/^stay:/, ""))).filter((x): x is NonNullable<typeof x> => !!x && !!x.hero);
+  const p = pairingFor(ctx.slug);
+  if (p) return { note: p.note, before: st(p.before), after: st(p.after) };
+  if (ctx.timeless && (ctx.timeless.before.length || ctx.timeless.beyond.length)) return { note: null, before: st(ctx.timeless.before), after: st(ctx.timeless.beyond) };
+  if (ctx.slug === "wind-star") {
+    const tahaa = GUIDES.tahaa?.stays ?? [];
+    return { note: "Wind Star sails from Papeete, so a night on Tahiti before you board breaks the long flight, and the lagoon she shares with Raiatea is Taha'a's.", before: st(["intercontinental-tahiti-resort-spa", "pearl-resort-le-tahiti"]), after: st(tahaa) };
+  }
+  return null;
+}
+
+/** More Voyages: other ships on the same waters; a Timeless Voyage shows only the Timeless Voyages. */
+export function voyageMore(ctx: VoyageCtx): ShipCardData[] {
+  const rows = ctx.timeless
+    ? TIMELESS_VOYAGES.filter((t) => t.vesselSlug !== ctx.slug).map((t) => registryShip(t.vesselSlug))
+    : SHIPS.filter((x) => x.slug !== ctx.slug && x.reg.waters.some((w) => (registryShip(ctx.slug)?.waters ?? []).includes(w))).map((x) => x.reg);
+  return rows.filter((r): r is NonNullable<typeof r> => !!r).map(shipCard).filter((c): c is ShipCardData => !!c && !!c.image).sort((a, b) => Number(b.page) - Number(a.page)).slice(0, 3);
+}
+
+/** Explore further: the house's own pages for the waters, the places and the countries. Internal links only. */
+export function voyageExplore(ctx: VoyageCtx): { label: string; href: string }[] {
+  const reg = registryShip(ctx.slug);
+  const out: { label: string; href: string }[] = [];
+  for (const g of voyageGuides(ctx)) out.push({ label: `${g.name} guide`, href: g.path });
+  for (const w of reg?.waters ?? []) { const h = WATERS_HUBS[w]; if (h && !h.path.startsWith("/voyages/ships/")) out.push({ label: h.path.startsWith("/voyages") ? `Voyages in ${h.name.replace(/^The /, "the ")}` : h.name.replace(/\s*\(.*\)/, ""), href: h.path }); }
+  const COUNTRY: Record<string, { label: string; href: string }> = { Indonesia: { label: "Indonesia", href: "/destinations/asia/indonesia" }, "French Polynesia": { label: "French Polynesia", href: "/destinations/oceania/tahiti" }, Bahamas: { label: "The Bahamas", href: "/destinations/caribbean/bahamas" } };
+  for (const c of reg?.country ?? []) if (COUNTRY[c]) out.push(COUNTRY[c]);
+  if (ctx.timeless) out.push({ label: "All Timeless Voyages", href: "/voyages/timeless-voyages" });
+  out.push({ label: "Every voyage", href: "/voyages" });
+  const seen = new Set<string>();
+  return out.filter((l) => { const k = l.href.split("#")[0]; if (seen.has(k) || !isBuilt(l.href)) return false; seen.add(k); return true; });
+}
+
+// ---- The photo scroll and the deck plans (James, 16 Dec 2026: "not enough images ... add some more images on a scroll even
+// use ai by cloudinary"; "more info and images on the pages and itinerary and deck plans"). Brand photographs first, from
+// the house's Cloudinary library; AI pictures only of the setting (never the ship, her rooms, pool or people), marked.
+const CLD = "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto,c_limit,w_2400/";
+export type GalleryShot = { url: string; alt: string; ai?: boolean };
+export const VOYAGE_GALLERY: Record<string, GalleryShot[]> = {
+  aliikai: [
+    { url: `${CLD}wildco/voyages/vessels/aliikai/DJI_0472-1`, alt: "Aliikai under full sail, from the air" },
+    { url: `${CLD}wildco/voyages/home-hero/02-raja-ampat-lagoons`, alt: "The Wayag lagoons and karst islands from above, Raja Ampat" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/28LilyRose`, alt: "Aliikai under sail on open water" },
+    { url: `${CLD}wildco/voyages/home-hero/03-over-under-reef`, alt: "A Raja Ampat reef and island, above and below the water" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/30LilyRose`, alt: "Aliikai's sails set, from above" },
+    { url: `${CLD}wildco/guides/raja-ampat-indonesia/destination/diver-fusiliers-reef`, alt: "A diver among fusiliers on a Raja Ampat reef" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/7U7A3749-scaled-1`, alt: "On deck under sail" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/komodo/surfboard-lagoon`, alt: "A guest on a board in calm turquoise water, Aliikai at anchor beyond" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/komodo/padar-island-aerial`, alt: "Padar Island's ridges and crescent bays from the air, Komodo National Park" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/komodo/tatawa-diving`, alt: "A diver over a coral reef full of fish at Tatawa, Komodo" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/komodo/pink-beach`, alt: "A small boat in the shallows off the pink sand of a Komodo beach" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/19LilyRose`, alt: "Aliikai at anchor at sunset" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/21LilyRose`, alt: "Dinner on Aliikai's deck by lantern light" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/7U7A4287-scaled-1`, alt: "Aliikai's bow and name at sunset" },
+    { url: `${CLD}wildco/voyages/vessels/aliikai/7U7A4261-scaled-1`, alt: "Aliikai at anchor as the light goes" },
+  ],
+  "four-seasons-i": [
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/night`, alt: "Rendering of Four Seasons I lit at night on a calm sea under a full moon" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/exuma-sandbars`, alt: "Sandbars and shallows of the Exuma Cays, the Bahamas", ai: true },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/marina`, alt: "Rendering of the marina on Four Seasons I, cushioned loungers on a teak platform below a staircase" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-funnel`, alt: "Rendering of the Funnel Suite terrace at night, a splash pool and loungers below the glass funnel" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/kotor-bay`, alt: "The Bay of Kotor, Montenegro, at golden hour", ai: true },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/pool`, alt: "Rendering of the pool deck on Four Seasons I, loungers and parasols either side of a long pool" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-aft-terrace`, alt: "Rendering of an aft suite terrace, a splash pool in front of outdoor sofas and a dining table" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/pitons-saint-lucia`, alt: "The Pitons, Saint Lucia, from the sea", ai: true },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-loft-terrace`, alt: "Rendering of the Loft Suite's upper terrace, a curved daybed outside the glass-walled bedroom" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-signature-terrace`, alt: "Rendering of a forward suite terrace with a dining table and steps up to a raised splash pool" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/cyclades-sunset`, alt: "A Cycladic village above the Aegean at sunset", ai: true },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-ocean-terrace`, alt: "Rendering of an Ocean Suite terrace with cushioned loungers and a sofa above the sea" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-seaview-terrace`, alt: "Rendering of a Seaview Suite seen from its terrace at dusk" },
+  ],
+};
+
+/** Deck plans as the operator publishes them (Four Seasons I: the decks shown on her own page, 2 to 6). */
+const DECK = "https://res.cloudinary.com/jhlnq5h5/image/upload/f_png,w_2000/";
+export const VOYAGE_DECKS: Record<string, { decks: { deck: string; url: string }[]; note: string }> = {
+  "four-seasons-i": {
+    decks: [2, 3, 4, 5, 6].map((n) => ({ deck: `Deck ${n}`, url: `${DECK}jwco/voyages/ships/four-seasons-i/decks/deck-${n}` })),
+    note: "Decks 2 to 6 as Four Seasons Yachts shows them on her own page; the suite decks above follow once the full plan is filed.",
   },
 };

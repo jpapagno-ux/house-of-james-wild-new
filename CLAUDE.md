@@ -157,6 +157,7 @@
   is still missing. No piecemeal roll-outs across regions.
 - New stays join by adding their slug to that file and an introduction to `intros.json` (`tests/journal-style.test.ts`
   fails without one). Change the template only when James asks.
+- No postcard, no colour wash on card photographs (James, 17 Dec 2026: "wasted space"; "get rid of the photo tints and the red photo tints"): the "A card from the house" postcard is removed from every stay page and from the country pages; do not add it back. Record cards (`components/hub/ToneCard.tsx`) show the photograph clean, with only a low ink fade behind the name, on a white body; the pathway shows in the top tab, the dot, the eyebrow and the arrow only.
 - No vertical lines (James, 23 Nov 2026: "I do not want any vertical lines on the site anywhere"): no accent bar beside
   text and no column dividers on public pages; separate with space and horizontal hairlines. `app/globals.css` removes
   them site-wide (desks, tables and form steppers excepted); do not add new ones. Scroll effects only where they help.

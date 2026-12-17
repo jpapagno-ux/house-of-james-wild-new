@@ -26,6 +26,7 @@
       "/wildlife/[slug]": "Reading, not bookable. Returned by the house search under Wildlife (James, 24 Nov 2026); not an Atlas result.",
       "/advisors/[slug]": "People, not places. The Atlas returns where to go.",
       "/legal/[doc]": "House terms.",
+      "/voyages/terms/[operator]": "An operator's terms and how booking works, reached from a voyage's checkout (James, 17 Dec 2026); not a result.",
       "/booking/property/[slug]": "Booking Live step, reached from a stay.",
       "/booking/quote/[id]": "A traveller's own quote, private.",
       "/journal-style/samples/[variant]/[slug]": "Design samples, not public records.",

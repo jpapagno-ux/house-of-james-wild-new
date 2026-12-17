@@ -4,9 +4,10 @@ import { gateway } from "@/lib/booking-live/payments/gateway";
 import { originOf } from "@/lib/booking-live/notify/send";
 import { voyageCtx } from "@/lib/journal-style/voyage";
 import { shipSheet } from "@/lib/voyages/checkout";
-import { priceCabin, toMinor } from "@/lib/voyages/checkout-price";
+import { priceCabin, schedule, toMinor } from "@/lib/voyages/checkout-price";
 
-// POST /api/v1/voyages/checkout: pay for a voyage in full (James, 16 Dec 2026: "full payment online").
+// POST /api/v1/voyages/checkout: pay for a voyage (James, 16 Dec 2026: "full payment online"; 17 Dec: "if deposits are
+// accepted travelers pay that and get reminder emails about balances due").
 // The browser sends only its choices (ship, sailing, cabin, adults, extras). The price is worked out here again from
 // the ship's filed fares (lib/voyages/checkout.ts); nothing priced is taken from the request. A booking and a pending
 // payment are written first, then Stripe Checkout opens for exactly that amount; the Stripe webhook settles it
@@ -58,21 +59,24 @@ export const POST = withTraveler("payments", async ({ req, user, requestId }) =>
   if (re || !room) return dbError(re, requestId);
 
   const total = toMinor(priced.total);
+  // the operator's deposit where it accepts one; the balance reminder emails come from the daily balance-due job
+  const plan = schedule(sheet, cabin.type, sailing.date, priced.total, new Date().toISOString().slice(0, 10));
+  const payNow = toMinor(plan.payNow);
   const { data: b, error: be } = await admin.from("bookings").insert({
     traveler_user_id: user.id, property_id: prop.id, room_type_id: room.id, source: "traveler_checkout",
     arrival_date: sailing.date, departure_date: sailing.dateTo, adults, children: 0, currency: "USD",
-    grand_total_minor: total, deposit_due_minor: 0, status: "confirmed",
-    details: { kind: "voyage", ship, sailing: sailing.date, itinerary: sailing.itinerary, direction: sailing.direction, nights: sailing.nights, cabin: cabin.type, adults, solo: adults === 1, lines: priced.lines, guests, extras, operator: sheet.operator },
+    grand_total_minor: total, deposit_due_minor: plan.kind === "deposit" ? payNow : 0, balance_due_date: plan.balanceDue, status: "confirmed",
+    details: { kind: "voyage", ship, sailing: sailing.date, itinerary: sailing.itinerary, direction: sailing.direction, nights: sailing.nights, cabin: cabin.type, adults, solo: adults === 1, lines: priced.lines, guests, extras, operator: sheet.operator, payment: plan },
   }).select("id, public_reference").single();
   if (be || !b) return dbError(be, requestId);
-  const { data: p, error: pye } = await admin.from("payments").insert({ booking_id: b.id, traveler_user_id: user.id, kind: "balance", amount_minor: total, currency: "USD", provider: gw.name, note: "Voyage paid in full at checkout" }).select("id").single();
+  const { data: p, error: pye } = await admin.from("payments").insert({ booking_id: b.id, traveler_user_id: user.id, kind: plan.kind === "deposit" ? "deposit" : "balance", amount_minor: payNow, currency: "USD", provider: gw.name, note: plan.kind === "deposit" ? `Voyage deposit at checkout; balance due ${plan.balanceDue}` : "Voyage paid in full at checkout" }).select("id").single();
   if (pye || !p) return dbError(pye, requestId);
 
   const origin = originOf(req);
   try {
     const session = await gw.createCheckout({
-      paymentId: p.id, bookingReference: b.public_reference, propertyName: `${sheet.name}, ${sailing.itinerary}, ${sailing.date}, ${cabin.type}`, kind: "balance",
-      amountMinor: total, currency: "USD", travelerEmail: user.email ?? null,
+      paymentId: p.id, bookingReference: b.public_reference, propertyName: `${sheet.name}, ${sailing.itinerary}, ${sailing.date}, ${cabin.type}`, kind: plan.kind === "deposit" ? "deposit" : "balance",
+      amountMinor: payNow, currency: "USD", travelerEmail: user.email ?? null,
       successUrl: `${origin}/account/trips?paid=${b.public_reference}`, cancelUrl: `${origin}/voyages/checkout?ship=${encodeURIComponent(ship)}&sailing=${sailing.date}&cabin=${encodeURIComponent(cabin.type)}`,
     });
     await admin.from("payments").update({ provider_reference: session.providerReference }).eq("id", p.id);

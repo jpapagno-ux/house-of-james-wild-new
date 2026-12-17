@@ -10,7 +10,7 @@ import { terrainRoute } from "@/components/maps/terrain/routed";
 import { readRoute, shipRouteId } from "@/lib/content/ships/routes";
 import { volumeMark } from "@/lib/volumes";
 import type { ShipDay } from "@/lib/content/ships/types";
-import { lowest, usd, voyageExplore, voyageGuides, voyageMore, voyagePairs, voyageSeasons, VOYAGE_DECKS, VOYAGE_SOLO, itinSlug, voyageKey, type VoyageCtx } from "@/lib/journal-style/voyage";
+import { lowest, usd, voyageExplore, voyageGuides, voyageMore, voyagePairs, voyageSeasons, VOYAGE_DECKS, VOYAGE_SOLO, itinSlug, voyageKey, voyageRegion, type VoyageCtx } from "@/lib/journal-style/voyage";
 
 // The voyage's own sections on the locked stay template (JWC-STYLE-01 for Voyages, James, 16 Dec 2026): the day by day
 // with its chart, the voyages a ship sails (each with its own page), every dated sailing with its fares, and what the
@@ -117,30 +117,54 @@ export function VoyageChoices({ ctx }: { ctx: VoyageCtx }) {
   if (ctx.itinerary || ctx.itineraries.length < 2) return null;
   const list = ctx.itineraries.filter((x) => x.sailings > 0).sort((a, b) => (a.next ?? "9").localeCompare(b.next ?? "9"));
   if (!list.length) return null;
-  const card = (x: (typeof list)[number]) => (
-    <li key={x.slug} className="border-b border-[color:var(--jw-hairline)]">
-      <Link href={ctx.itinHref(x.slug)} className="group flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4">
-        <span className="min-w-0 flex-1">
-          <span className="block font-display font-medium text-[22px] leading-tight text-graphite group-hover:text-house">{x.it.name.replace(/,\s*\d+ nights?$/i, "")}</span>
-          <span className={`${T.label} mt-1 block text-stone-text`}>{x.it.nights ? `${x.it.nights} nights · ` : ""}{undash(x.it.direction)}{x.next ? ` · next ${D(x.next, false)}` : ""}</span>
-        </span>
-        <span className="text-right">
-          {x.from ? <span className="block font-display text-[24px] leading-none text-graphite">From {usd(x.from)}</span> : <span className={`${T.label} text-graphite`}>Fare on enquiry</span>}
-          <span className={`${T.label} mt-1 block text-stone-text`}>{x.sailings} sailing{x.sailings === 1 ? "" : "s"} · {ctx.basis}</span>
-        </span>
+  // Picture cards by region (James, 17 Dec 2026: "this section needs redefining"; "mobile optimized and desktop
+  // optimized"): one swipe row a region on a phone, three and a bit across on a computer; regions in the order she sails.
+  const fallback = { url: ctx.ship.hero.url, alt: ctx.ship.hero.alt, ai: false };
+  const groups = new Map<string, { label: string; rows: { x: (typeof list)[number]; image: { url: string; alt: string; ai?: boolean } }[] }>();
+  for (const x of list) {
+    const r = voyageRegion(x.it);
+    const k = r?.key ?? "more";
+    if (!groups.has(k)) groups.set(k, { label: r?.label ?? "More voyages", rows: [] });
+    groups.get(k)!.rows.push({ x, image: r?.image ?? fallback });
+  }
+  const card = ({ x, image }: { x: (typeof list)[number]; image: { url: string; alt: string; ai?: boolean } }) => (
+    <li key={x.slug} className="w-[78vw] max-w-[360px] shrink-0 snap-start md:w-[30%] md:max-w-none">
+      <Link href={ctx.itinHref(x.slug)} className="group block">
+        <figure className="relative aspect-[4/3] overflow-hidden bg-mist">
+          <Image src={image.url} alt={image.alt} fill sizes="(min-width:768px) 30vw, 78vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04] motion-reduce:transition-none" />
+          {image.ai && <figcaption className="absolute bottom-2 left-3 right-3 font-mono text-[10px] tracking-[0.2em] uppercase text-white [text-shadow:0_1px_2px_rgba(0,0,0,.85)]">Image coming soon · AI generated</figcaption>}
+          {x.it.nights && <span className="absolute left-3 top-3 bg-white/95 px-2 py-1 font-mono text-[11px] tracking-[0.18em] uppercase text-graphite">{x.it.nights} nights</span>}
+        </figure>
+        <h4 className="mt-4 font-display font-medium text-[21px] leading-tight text-graphite group-hover:text-house">{undash(x.it.name.replace(/,\s*\d+ nights?$/i, ""))}</h4>
+        {undash(x.it.direction) !== undash(x.it.name.replace(/,\s*\d+ nights?$/i, "")) && <p className="mt-1 text-[15px] leading-snug text-stone-text">{undash(x.it.direction)}</p>}
+        <p className="mt-3 flex items-baseline justify-between gap-3 border-t border-[color:var(--jw-hairline)] pt-3">
+          {x.from ? <span className="font-display text-[20px] leading-none text-graphite [font-variant-numeric:lining-nums]">From {usd(x.from)}</span> : <span className={`${T.label} text-graphite`}>Fare on enquiry</span>}
+          <span className={`${T.label} shrink-0 text-stone-text`}>{x.next ? `Next ${D(x.next, false)}` : `${x.sailings} sailing${x.sailings === 1 ? "" : "s"}`}</span>
+        </p>
       </Link>
     </li>
   );
+  const keys = [...groups.keys()];
   return (
     <section id="voyages" aria-label="Voyages" className="scroll-mt-32">
-      <Head icon="signal-flag" label={`${list.length} voyages with dated sailings`} title="Choose Your Voyage" lede={`Each voyage has its own page with the day by day, its sailings and every ${ctx.basis.startsWith("per suite") ? "suite" : "cabin"} fare.`} />
-      <ul className="mt-10 max-w-4xl border-t-2 border-[color:var(--jw-stone)]">{list.slice(0, 10).map(card)}</ul>
-      {list.length > 10 && (
-        <details className="group mt-2 max-w-4xl">
-          <summary className="ledger-btn-ghost cursor-pointer list-none py-3 [&::-webkit-details-marker]:hidden">Show all {list.length} voyages</summary>
-          <ul>{list.slice(10).map(card)}</ul>
-        </details>
+      <Head icon="signal-flag" label={`${list.length} voyages · ${keys.length} ${keys.length === 1 ? "region" : "regions"}`} title="Choose Your Voyage" lede={`Each voyage has its own page with the day by day, its sailings and every ${ctx.basis.startsWith("per suite") ? "suite" : "cabin"} fare.`} />
+      {keys.length > 1 && (
+        <nav aria-label="Regions" className="mt-8 -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
+          {keys.map((k) => <a key={k} href={`#voyages-${k}`} className="house-chip shrink-0">{groups.get(k)!.label} · {groups.get(k)!.rows.length}</a>)}
+        </nav>
       )}
+      {keys.map((k) => {
+        const g = groups.get(k)!;
+        return (
+          <div key={k} id={`voyages-${k}`} className="mt-12 scroll-mt-32">
+            <h3 className="flex items-baseline justify-between gap-4 border-b border-[color:var(--jw-keyline)] pb-3">
+              <span className="font-display italic text-[26px] md:text-[30px] leading-tight text-graphite">{g.label}</span>
+              <span className={`${T.label} text-stone-text`}>{g.rows.length} {g.rows.length === 1 ? "voyage" : "voyages"}</span>
+            </h3>
+            <ul className="mt-6 -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-3 [scrollbar-width:none] md:mx-0 md:gap-6 md:px-0">{g.rows.map(card)}</ul>
+          </div>
+        );
+      })}
     </section>
   );
 }
@@ -365,7 +389,7 @@ export function VoyageWaters({ ctx }: { ctx: VoyageCtx }) {
 
 function StayCard({ s, when }: { s: { slug: string; name: string; hero: string | null; tagline: string | null; country: string | null }; when: string }) {
   return (
-    <li className="w-[70vw] max-w-[340px] shrink-0 snap-start">
+    <li className="w-[70vw] max-w-[340px] shrink-0 snap-start md:w-[30%] md:max-w-none">
       <Link href={`/stays/${s.slug}`} className="group block">
         <figure className="relative aspect-[4/5] overflow-hidden bg-mist">{s.hero && <Image src={s.hero} alt={`${s.name}${s.country ? `, ${s.country}` : ""}`} fill sizes="(min-width:768px) 340px, 70vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.03] motion-reduce:transition-none" />}</figure>
         <p className={`${T.label} mt-4 text-stone-text`}>{when}{s.country ? ` · ${s.country}` : ""}</p>
@@ -376,17 +400,51 @@ function StayCard({ s, when }: { s: { slug: string; name: string; hero: string |
   );
 }
 
-/** Before & After the voyage: the house's own stays either side, from the filed pairings. */
+/** Before & After the voyage (Timeless Voyages: Before · Aboard · Beyond; James, 17 Dec 2026: "do we offer pre and post
+ *  trip info and experiences with scroll images"): the house's stays near the ports, then things to do there, each a
+ *  swipe row of pictures on a phone and a wide row on a computer. */
 export function VoyagePairs({ ctx }: { ctx: VoyageCtx }) {
   const p = voyagePairs(ctx);
-  if (!p || (!p.before.length && !p.after.length)) return null;
+  if (!p) return null;
+  const row = "mt-5 -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-3 [scrollbar-width:none] md:mx-0 md:gap-6 md:px-0";
+  const sub = (t: string, n: string) => (
+    <h3 className="mt-12 flex items-baseline justify-between gap-4 border-b border-[color:var(--jw-keyline)] pb-3">
+      <span className="font-display italic text-[24px] md:text-[28px] leading-tight text-graphite">{t}</span>
+      <span className={`${T.label} text-stone-text`}>{n}</span>
+    </h3>
+  );
   return (
     <section id="before-after" aria-label="Before and after the voyage" className="scroll-mt-32">
-      <Head icon="tree-ring" label={ctx.timeless ? "Before · Aboard · Beyond" : "Nights on land, from the house's Stays"} title="Before & After the Voyage" lede={p.note ? undash(p.note) : null} />
-      <ul className="mt-10 -mx-5 md:-mx-10 flex snap-x snap-mandatory gap-4 md:gap-6 overflow-x-auto px-5 md:px-10 pb-3 [scrollbar-width:none]">
-        {p.before.map((s) => <StayCard key={`b-${s.slug}`} s={s} when="Before you sail" />)}
-        {p.after.map((s) => <StayCard key={`a-${s.slug}`} s={s} when="After you land" />)}
-      </ul>
+      <Head icon="tree-ring" label={ctx.timeless ? "Before · Aboard · Beyond" : "Nights on land, from the house's Stays"} title={ctx.timeless ? "Before & Beyond the Voyage" : "Before & After the Voyage"}
+        lede={p.note ? undash(p.note) : ctx.timeless ? "A Timeless Voyage is planned as one journey: the nights ashore either side, the days in port and the voyage between them, by one advisor." : null} />
+      {p.before.length > 0 && <>
+        {sub(`Before you sail${p.ports.embark ? ` from ${p.ports.embark}` : ""}`, `${p.before.length} ${p.before.length === 1 ? "stay" : "stays"}`)}
+        <ul className={row}>{p.before.map((s) => <StayCard key={`b-${s.slug}`} s={s} when="Before you sail" />)}</ul>
+      </>}
+      {p.experiences.length > 0 && <>
+        {sub("Ashore, Either Side", "From our stays there")}
+        <ul className={row}>
+          {p.experiences.map((x) => (
+            <li key={`${x.stay}-${x.title}`} className="w-[70vw] max-w-[320px] shrink-0 snap-start md:w-[24%] md:max-w-none">
+              <figure className="relative aspect-[4/5] overflow-hidden bg-mist">
+                <Image src={x.photo.url} alt={x.photo.alt} fill sizes="(min-width:768px) 24vw, 70vw" className="object-cover" />
+                <div aria-hidden className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-[#1A1816]/85 to-transparent" />
+                <figcaption className="absolute inset-x-4 bottom-4 text-white">
+                  {x.photo.ai && <span className="mb-2 block font-mono text-[10px] tracking-[0.2em] uppercase">Image coming soon · AI generated</span>}
+                  <span className="block font-display text-[21px] leading-tight">{x.title}</span>
+                  <span className="mt-1 block font-mono text-[10px] tracking-[0.2em] uppercase text-white/80">{x.stay}</span>
+                </figcaption>
+              </figure>
+              {x.line && <p className={`${T.body} mt-3 line-clamp-3 text-stone-text`}>{undash(x.line)}</p>}
+            </li>
+          ))}
+        </ul>
+      </>}
+      {p.after.length > 0 && <>
+        {sub(`${ctx.timeless ? "Beyond the voyage" : "After you land"}${p.ports.disembark ? ` in ${p.ports.disembark}` : ""}`, `${p.after.length} ${p.after.length === 1 ? "stay" : "stays"}`)}
+        <ul className={row}>{p.after.map((s) => <StayCard key={`a-${s.slug}`} s={s} when={ctx.timeless ? "Beyond the voyage" : "After you land"} />)}</ul>
+      </>}
+      <p className={`${T.body} mt-8 max-w-[62ch] text-stone-text`}>Where the house has no stay near the port yet, your advisor builds the nights and the days ashore around the voyage.</p>
     </section>
   );
 }

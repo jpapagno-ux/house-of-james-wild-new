@@ -13,7 +13,9 @@ export type CabinSheet = {
   left: number | null;
   maxAdults: number;
 };
-export type SailingSheet = { date: string; dateTo: string; nights: number | null; itinerary: string; direction: string; cabins: CabinSheet[] };
+/** A port and the house's own stays near it (nights before boarding there, or after landing there). */
+export type PortStays = { port: string | null; stays: { name: string; slug: string; km: number }[] };
+export type SailingSheet = { date: string; dateTo: string; nights: number | null; itinerary: string; direction: string; cabins: CabinSheet[]; embark: PortStays; disembark: PortStays };
 export type ShipSheet = {
   ship: string; name: string; operator: string; currency: "USD";
   basis: "per-person" | "per-suite";
@@ -24,7 +26,25 @@ export type ShipSheet = {
   terms: string[];
   addOns: string[];        // only what the operator itself publishes; requested, quoted by the house
   sailings: SailingSheet[];
+  /** the operator's deposit rule, when it accepts one; null: paid in full at booking */
+  deposit: { pct: number; finalDays: Record<string, number> & { default: number } } | null;
+  termsHref: string | null;
 };
+
+/** What is paid today and what is due later (James, 17 Dec 2026): the operator's deposit when it accepts one and the
+ *  balance date is still ahead (with 3 days' grace), otherwise the full fare. Dates are YYYY-MM-DD. */
+export function schedule(sheet: Pick<ShipSheet, "deposit">, cabinType: string, sailingDate: string, total: number, today: string): { payNow: number; balance: number; balanceDue: string | null; kind: "deposit" | "full" } {
+  const d = sheet.deposit;
+  if (d) {
+    const days = d.finalDays[cabinType] ?? d.finalDays.default;
+    const due = new Date(Date.parse(`${sailingDate}T12:00:00Z`) - days * 864e5).toISOString().slice(0, 10);
+    if (Date.parse(`${due}T12:00:00Z`) - Date.parse(`${today}T12:00:00Z`) > 3 * 864e5) {
+      const payNow = Math.round(total * d.pct) / 100;
+      return { payNow, balance: Math.round((total - payNow) * 100) / 100, balanceDue: due, kind: "deposit" };
+    }
+  }
+  return { payNow: total, balance: 0, balanceDue: null, kind: "full" };
+}
 
 export type PriceLine = { label: string; amount: number };
 export type Priced = { lines: PriceLine[]; total: number; perGuest: number | null };

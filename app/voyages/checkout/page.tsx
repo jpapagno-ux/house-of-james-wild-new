@@ -4,7 +4,7 @@ import VoyageCheckout from "@/components/voyages/VoyageCheckout";
 import { shipPath } from "@/lib/content/ships";
 import { FLAGS } from "@/lib/booking-live/flags";
 import { paymentsEnabled } from "@/lib/booking-live/payments/gateway";
-import { voyageCtx, voyagePairs } from "@/lib/journal-style/voyage";
+import { voyageCtx } from "@/lib/journal-style/voyage";
 import { shipSheet } from "@/lib/voyages/checkout";
 import { buildMetadata } from "@/lib/seo";
 
@@ -24,14 +24,12 @@ export default async function Page({ searchParams }: P) {
   const sheet = shipSheet(sp.ship ?? "");
   const ctx = sheet ? voyageCtx(sheet.ship) : null;
   if (!sheet || !ctx || !sheet.sailings.length) notFound();
-  const pairs = voyagePairs(ctx);
-  const stays = [...(pairs?.before ?? []).map((s) => ({ name: s.name, when: "before" as const })), ...(pairs?.after ?? []).map((s) => ({ name: s.name, when: "after" as const }))];
   return (
     <>
       <SiteHeader />
       <main id="main" className="bg-white">
         <VoyageCheckout sheet={sheet} sailing={sp.sailing ?? null} cabin={sp.cabin ?? null} shipHref={shipPath(sheet.ship)} hero={{ url: ctx.ship.hero.url, alt: ctx.ship.hero.alt }}
-          canPay={FLAGS.payments && paymentsEnabled()} accounts={FLAGS.accounts} stays={stays} />
+          canPay={FLAGS.payments && paymentsEnabled()} accounts={FLAGS.accounts} />
       </main>
     </>
   );

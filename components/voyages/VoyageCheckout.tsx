@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { priceCabin, type ShipSheet } from "@/lib/voyages/checkout-price";
+import { priceCabin, schedule, type ShipSheet } from "@/lib/voyages/checkout-price";
 
 // The voyage checkout (James, 16 Dec 2026): sailing, cabin, travellers, extras, then pay in full. One page, five steps,
 // the price beside them the whole way. The figures shown here are the same ones the server charges (checkout-price.ts);
@@ -28,9 +28,25 @@ function Step({ n, title, children }: { n: number; title: string; children: Reac
   );
 }
 
-export default function VoyageCheckout({ sheet, sailing: start, cabin: startCabin, shipHref, hero, canPay, accounts, stays }: {
+// Nights before and after (James, 17 Dec 2026): only the house's own stays near the port where the voyage begins (before)
+// or ends (after), nearest first; where there are none, the advisor builds the nights around the voyage.
+const CUSTOM = "Custom build itinerary with an advisor";
+function PortNights({ label, side, at, value, onChange }: { label: string; side: string; at: { port: string | null; stays: { name: string; slug: string; km: number }[] }; value: string; onChange: (v: string) => void }) {
+  return (
+    <label><span className={`${T.label} text-stone-text`}>{label}{at.port ? ` · ${side} at ${at.port}` : ""}</span>
+      <select className={`${FIELD} mt-2`} value={value} onChange={(e) => onChange(e.target.value)}>
+        <option value="">None</option>
+        {at.stays.map((s) => <option key={s.slug} value={s.name}>{s.name} · {s.km} km from the port</option>)}
+        <option value={CUSTOM}>{CUSTOM}</option>
+      </select>
+      {!at.stays.length && <span className={`${T.body} mt-2 block text-[14px] text-stone-text`}>No house stay near {at.port ?? "this port"} yet: choose a custom build and your advisor plans the nights around the voyage.</span>}
+    </label>
+  );
+}
+
+export default function VoyageCheckout({ sheet, sailing: start, cabin: startCabin, shipHref, hero, canPay, accounts }: {
   sheet: ShipSheet; sailing: string | null; cabin: string | null; shipHref: string; hero: { url: string; alt: string };
-  canPay: boolean; accounts: boolean; stays: { name: string; when: "before" | "after" }[];
+  canPay: boolean; accounts: boolean;
 }) {
   const [date, setDate] = useState(sheet.sailings.find((s) => s.date === start)?.date ?? sheet.sailings[0].date);
   const sailing = sheet.sailings.find((s) => s.date === date) ?? sheet.sailings[0];
@@ -51,12 +67,13 @@ export default function VoyageCheckout({ sheet, sailing: start, cabin: startCabi
   const max = cabin?.maxAdults ?? 2;
   const n = Math.min(adults, max);
   const priced = useMemo(() => (cabin ? priceCabin(sheet, cabin, n) : null), [sheet, cabin, n]);
+  const plan = useMemo(() => (cabin && priced ? schedule(sheet, cabin.type, sailing.date, priced.total, new Date().toISOString().slice(0, 10)) : null), [sheet, cabin, priced, sailing.date]);
   const byMonth = useMemo(() => sheet.sailings.reduce<Record<string, typeof sheet.sailings>>((a, s) => { (a[s.date.slice(0, 7)] ||= []).push(s); return a; }, {}), [sheet]);
   const extrasLines = [before && `Nights before: ${before}`, after && `Nights after: ${after}`, flights && `Flights and transfers${flightsFrom ? ` from ${flightsFrom}` : ""}`, insurance && "Travel insurance", ...addOns, note && `Note: ${note}`].filter(Boolean) as string[];
   const ready = !!cabin && !!priced && accept && (cabin.left !== 0);
 
   function pickSailing(d: string) {
-    setDate(d);
+    setDate(d); setBefore(""); setAfter("");
     const s = sheet.sailings.find((x) => x.date === d);
     if (cabinType && !s?.cabins.some((c) => c.type === cabinType && c.left !== 0)) setCabinType(null);
   }
@@ -123,11 +140,13 @@ export default function VoyageCheckout({ sheet, sailing: start, cabin: startCabi
                 return (
                   <li key={c.type}>
                     <button type="button" disabled={full} onClick={() => { setCabinType(c.type); if (adults > c.maxAdults) setAdults(c.maxAdults); }} aria-pressed={on}
-                      className={`flex w-full items-baseline justify-between gap-4 border px-4 py-4 text-left transition-colors ${on ? "border-graphite bg-[color:var(--jw-mist,#F4F2EF)]" : "border-[color:var(--jw-keyline)] hover:border-graphite"} disabled:opacity-40`}>
+                      className={`flex w-full items-baseline justify-between gap-4 border px-4 py-4 text-left transition-colors ${on ? "border-graphite bg-[color:var(--jw-mist,#F4F2EF)]" : "border-[color:var(--jw-keyline)] hover:border-graphite"} disabled:cursor-not-allowed disabled:opacity-50`}>
                       <span><span className="block font-display text-[20px] leading-tight text-graphite">{c.type}</span>
-                        <span className={`${T.label} mt-1 block text-stone-text`}>Up to {c.maxAdults} adults{full ? " · full" : c.left ? ` · ${c.left} left` : ""}</span></span>
-                      <span className="shrink-0 text-right"><span className="block font-display text-[22px] leading-none text-graphite">{usd(c.fare)}</span>
-                        <span className={`${T.label} mt-1 block text-stone-text`}>{sheet.basis === "per-suite" ? "the suite" : "per person"}</span></span>
+                        <span className={`${T.label} mt-1 block text-stone-text`}>Up to {c.maxAdults} adults{c.left ? ` · ${c.left} left` : ""}</span></span>
+                      {full
+                        ? <span className={`${T.label} shrink-0 self-center border border-graphite px-2 py-1 text-graphite`}>Sold</span>
+                        : <span className="shrink-0 text-right"><span className="block font-display text-[22px] leading-none text-graphite">{usd(c.fare)}</span>
+                          <span className={`${T.label} mt-1 block text-stone-text`}>{sheet.basis === "per-suite" ? "the suite" : "per person"}</span></span>}
                     </button>
                   </li>
                 );
@@ -157,14 +176,8 @@ export default function VoyageCheckout({ sheet, sailing: start, cabin: startCabi
           <Step n={4} title="Extras">
             <p className={`${T.body} text-stone-text`}>The house arranges these around your voyage and quotes them separately; they are not charged today.</p>
             <div className="mt-6 grid gap-5">
-              <label><span className={`${T.label} text-stone-text`}>Nights before you sail</span>
-                <select className={`${FIELD} mt-2`} value={before} onChange={(e) => setBefore(e.target.value)}>
-                  <option value="">None</option>{stays.filter((s) => s.when === "before").map((s) => <option key={s.name}>{s.name}</option>)}<option>Suggest a stay for me</option>
-                </select></label>
-              <label><span className={`${T.label} text-stone-text`}>Nights after you land</span>
-                <select className={`${FIELD} mt-2`} value={after} onChange={(e) => setAfter(e.target.value)}>
-                  <option value="">None</option>{stays.filter((s) => s.when === "after").map((s) => <option key={s.name}>{s.name}</option>)}<option>Suggest a stay for me</option>
-                </select></label>
+              <PortNights label="Nights before you sail" side="Boarding" at={sailing.embark} value={before} onChange={setBefore} />
+              <PortNights label="Nights after you land" side="Landing" at={sailing.disembark} value={after} onChange={setAfter} />
               <label className="flex items-start gap-3"><input type="checkbox" className="mt-1 h-5 w-5" checked={flights} onChange={(e) => setFlights(e.target.checked)} /><span className={T.body}>Flights and transfers</span></label>
               {flights && <label><span className={`${T.label} text-stone-text`}>Flying from</span><input className={`${FIELD} mt-2`} value={flightsFrom} onChange={(e) => setFlightsFrom(e.target.value)} placeholder="City or airport" /></label>}
               <label className="flex items-start gap-3"><input type="checkbox" className="mt-1 h-5 w-5" checked={insurance} onChange={(e) => setInsurance(e.target.checked)} /><span className={T.body}>Travel insurance</span></label>
@@ -178,13 +191,14 @@ export default function VoyageCheckout({ sheet, sailing: start, cabin: startCabi
               <p className={`${T.label} text-stone-text`}>Your fare includes</p>
               <ul className={`${T.body} mt-2 text-graphite`}>{sheet.includes.map((x) => <li key={x}>· {x.replace(/\s*[\u2013\u2014]\s*/g, ", ")}</li>)}</ul>
             </>}
-            {sheet.terms.length > 0 && <details className="mt-6 border-y border-[color:var(--jw-hairline)] py-3"><summary className={`${T.label} cursor-pointer text-stone-text`}>{sheet.operator}&rsquo;s terms</summary><ul className={`${T.body} mt-3 space-y-2 text-stone-text`}>{sheet.terms.map((x) => <li key={x}>{x.replace(/\s*[\u2013\u2014]\s*/g, ", ")}</li>)}</ul></details>}
+            {sheet.termsHref && <p className="mt-6"><Link href={sheet.termsHref} target="_blank" className="ledger-btn-ghost">View terms</Link></p>}
+            {sheet.terms.length > 0 && <details className="mt-4 border-y border-[color:var(--jw-hairline)] py-3"><summary className={`${T.label} cursor-pointer text-stone-text`}>{sheet.operator}&rsquo;s terms, in short</summary><ul className={`${T.body} mt-3 space-y-2 text-stone-text`}>{sheet.terms.map((x) => <li key={x}>{x.replace(/\s*[\u2013\u2014]\s*/g, ", ")}</li>)}</ul></details>}
             {!canPay && <div className="mt-6 grid gap-3 md:grid-cols-2">
               <label><span className={`${T.label} text-stone-text`}>Your name</span><input className={`${FIELD} mt-2`} value={who.name} onChange={(e) => setWho({ ...who, name: e.target.value })} autoComplete="name" /></label>
               <label><span className={`${T.label} text-stone-text`}>Email</span><input type="email" className={`${FIELD} mt-2`} value={who.email} onChange={(e) => setWho({ ...who, email: e.target.value })} autoComplete="email" /></label>
             </div>}
             <label className="mt-6 flex items-start gap-3"><input type="checkbox" className="mt-1 h-5 w-5" checked={accept} onChange={(e) => setAccept(e.target.checked)} />
-              <span className={T.body}>I have read {sheet.operator}&rsquo;s terms{canPay ? ", and I understand the voyage is paid in full today and confirmed by the house with the operator" : ""}.</span></label>
+              <span className={T.body}>I have read {sheet.operator}&rsquo;s terms{canPay ? `, and I understand ${plan?.kind === "deposit" ? "the deposit is paid today" : "the voyage is paid in full today"} and confirmed by the house with the operator` : ""}.</span></label>
           </Step>
         </div>
 
@@ -198,12 +212,17 @@ export default function VoyageCheckout({ sheet, sailing: start, cabin: startCabi
               <p className={`${T.body} text-stone-text`}>{day(sailing.date)} to {day(sailing.dateTo)}</p>
               {priced ? <>
                 <ul className="mt-4 border-t border-[color:var(--jw-hairline)]">{priced.lines.map((l) => <li key={l.label} className="flex justify-between gap-4 border-b border-[color:var(--jw-hairline)] py-2 text-[15px] text-graphite"><span>{l.label}</span><span className="shrink-0 font-display text-[17px] [font-variant-numeric:lining-nums_tabular-nums]">{usd(l.amount)}</span></li>)}</ul>
-                <p className="mt-4 flex items-baseline justify-between"><span className={`${T.label} text-stone-text`}>{canPay ? "Pay today" : "Total"}</span><span className="font-display text-[32px] leading-none text-graphite [font-variant-numeric:lining-nums]">{usd(priced.total)}</span></p>
+                <p className="mt-4 flex items-baseline justify-between"><span className={`${T.label} text-stone-text`}>Total</span><span className="font-display text-[32px] leading-none text-graphite [font-variant-numeric:lining-nums]">{usd(priced.total)}</span></p>
+                {plan?.kind === "deposit" && <div className="mt-3 border-t border-[color:var(--jw-hairline)] pt-3 text-[15px] text-graphite">
+                  <p className="flex justify-between"><span>{canPay ? "Pay today" : "Deposit"} ({sheet.deposit?.pct}% deposit)</span><span className="font-display text-[19px]">{usd(plan.payNow)}</span></p>
+                  <p className="mt-1 flex justify-between text-stone-text"><span>Balance due {day(plan.balanceDue!)}</span><span className="font-display text-[17px]">{usd(plan.balance)}</span></p>
+                  <p className={`${T.body} mt-2 text-[14px] text-stone-text`}>We email a reminder before the balance is due; pay it from your Trips.</p>
+                </div>}
                 {priced.perGuest && n > 1 && <p className={`${T.label} mt-1 text-right text-stone-text`}>{usd(priced.perGuest)} per guest</p>}
                 {extrasLines.length > 0 && <p className={`${T.body} mt-3 text-stone-text`}>Plus extras the house quotes: {extrasLines.filter((x) => !x.startsWith("Note")).join(", ")}.</p>}
               </> : <p className={`${T.body} mt-4 text-stone-text`}>Choose a {sheet.basis === "per-suite" ? "suite" : "cabin"} to see your price.</p>}
               <button type="button" onClick={pay} disabled={!ready || state === "working"} className="ledger-btn ledger-btn--house mt-5 w-full justify-center disabled:opacity-40">
-                {state === "working" ? "One moment" : canPay ? `Pay ${priced ? usd(priced.total) : ""} in full` : "Send to the house"}
+                {state === "working" ? "One moment" : canPay ? (plan?.kind === "deposit" ? `Pay ${usd(plan.payNow)} deposit` : `Pay ${priced ? usd(priced.total) : ""} in full`) : "Send to the house"}
               </button>
               {state === "error" && <p role="alert" className={`${T.body} mt-3 text-house`}>{message}</p>}
               <p className={`${T.body} mt-4 text-[14px] text-stone-text`}>{canPay

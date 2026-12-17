@@ -4,6 +4,8 @@ import { WATERS_HUBS, registryShip } from "@/lib/content/ships/registry";
 import { GUIDES, type Guide } from "@/lib/content/guides";
 import { pairingFor } from "@/lib/content/indonesia-pairings";
 import { stayBySlug } from "@/lib/content/stays";
+import { portsOf } from "@/lib/voyages/ports";
+import { journalStay } from "@/lib/journal-style/stay";
 import { TIMELESS_VOYAGES } from "@/lib/content/timeless-voyages";
 import { isBuilt } from "@/lib/routes";
 import type { ShipCabin, ShipDeparture, ShipItinerary, ShipRecord } from "@/lib/content/ships/types";
@@ -258,17 +260,36 @@ export function voyageSeasons(ctx: VoyageCtx): { month: string; voyages: string[
   return [...by.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([k, v]) => ({ month: k, voyages: [...v], count: n.get(k) ?? 0 }));
 }
 
-/** Before & After: the house's own stays either side of the voyage, from the filed pairings. */
-export function voyagePairs(ctx: VoyageCtx): { note: string | null; before: NonNullable<ReturnType<typeof stayBySlug>>[]; after: NonNullable<ReturnType<typeof stayBySlug>>[] } | null {
-  const st = (xs: string[]) => xs.map((x) => stayBySlug(x.replace(/^stay:/, ""))).filter((x): x is NonNullable<typeof x> => !!x && !!x.hero);
+/** Before & After (Timeless Voyages: Before · Aboard · Beyond): the house's own stays either side of the voyage, the ones
+ *  near the port where this voyage begins or ends first (James, 17 Dec 2026), then the filed pairings; and things to do
+ *  there, from those stays' own picture cards (expect-cards.json), photographed ones only. */
+type PairStay = NonNullable<ReturnType<typeof stayBySlug>>;
+export type PairExperience = { title: string; line: string | null; photo: { url: string; alt: string; ai: boolean }; stay: string };
+export function voyagePairs(ctx: VoyageCtx): { note: string | null; before: PairStay[]; after: PairStay[]; experiences: PairExperience[]; ports: { embark: string | null; disembark: string | null } } | null {
+  const st = (xs: string[]) => xs.map((x) => stayBySlug(x.replace(/^stay:/, ""))).filter((x): x is PairStay => !!x && !!x.hero);
+  let note: string | null = null, before: PairStay[] = [], after: PairStay[] = [];
   const p = pairingFor(ctx.slug);
-  if (p) return { note: p.note, before: st(p.before), after: st(p.after) };
-  if (ctx.timeless && (ctx.timeless.before.length || ctx.timeless.beyond.length)) return { note: null, before: st(ctx.timeless.before), after: st(ctx.timeless.beyond) };
-  if (ctx.slug === "wind-star") {
-    const tahaa = GUIDES.tahaa?.stays ?? [];
-    return { note: "Wind Star sails from Papeete, so a night on Tahiti before you board breaks the long flight, and the lagoon she shares with Raiatea is Taha'a's.", before: st(["intercontinental-tahiti-resort-spa", "pearl-resort-le-tahiti"]), after: st(tahaa) };
+  if (p) { note = p.note; before = st(p.before); after = st(p.after); }
+  else if (ctx.timeless && (ctx.timeless.before.length || ctx.timeless.beyond.length)) { before = st(ctx.timeless.before); after = st(ctx.timeless.beyond); }
+  else if (ctx.slug === "wind-star") {
+    note = "Wind Star sails from Papeete, so a night on Tahiti before you board breaks the long flight, and the lagoon she shares with Raiatea is Taha'a's.";
+    before = st(["intercontinental-tahiti-resort-spa", "pearl-resort-le-tahiti"]); after = st(GUIDES.tahaa?.stays ?? []);
   }
-  return null;
+  const ports = ctx.itinerary ? portsOf(ctx.itinerary) : null;
+  // a voyage page shows only the stays near its own ports: the ship's general pairings may sit in other waters
+  if (ports && ctx.itineraries.length > 1) {
+    note = null;
+    before = st(ports.embark.stays.map((x) => x.slug));
+    after = st(ports.disembark.stays.map((x) => x.slug));
+  }
+  if (!before.length && !after.length) return null;
+  const experiences: PairExperience[] = [];
+  for (const s of [...before, ...after]) {
+    const ex = journalStay(s.slug)?.expect?.experiences ?? [];
+    for (const c of ex.filter((c) => c.photo).slice(0, 2)) experiences.push({ title: c.title, line: c.line, photo: c.photo!, stay: s.name });
+    if (experiences.length >= 8) break;
+  }
+  return { note, before, after, experiences, ports: { embark: ports?.embark.port ?? null, disembark: ports?.disembark.port ?? null } };
 }
 
 /** More Voyages: other ships on the same waters; a Timeless Voyage shows only the Timeless Voyages. */
@@ -381,3 +402,40 @@ export const VOYAGE_SOLO: Record<string, { pct?: number; line: string }> = {
   amangati: { line: "Fares are per suite, for the whole voyage, so a solo traveller pays the suite fare and no supplement." },
   "sirius-yacht-galapagos": { pct: 1.5, line: "Travelling solo: single occupancy is 1.5 times the sharing rate, as Galaxy Cruises publishes it." },
 };
+
+// ---- Choose Your Voyage as picture cards by region (James, 17 Dec 2026: "this section needs redefining and ai photos
+// enhanced for missing images where needed"). Each voyage is filed under the waters its name and route name; its picture
+// is the ship's own photograph of those waters where the house has one, else an AI picture of the setting (marked).
+const AI_REGION = (k: string) => `${CLD}jwco/voyages/regions/ai/${k}`;
+const FS_AI = (k: string) => `${CLD}jwco/voyages/ships/four-seasons-i/ai/${k}`;
+type Region = { key: string; label: string; test: RegExp; image: GalleryShot };
+const REGIONS: Region[] = [
+  { key: "raja", label: "Raja Ampat", test: /raja|sorong|wayag|misool|ambon|banda/i, image: { url: `${CLD}wildco/voyages/home-hero/02-raja-ampat-lagoons`, alt: "The Wayag lagoons and karst islands from above, Raja Ampat" } },
+  { key: "komodo", label: "Komodo", test: /komodo|labuan|flores|whale shark/i, image: { url: `${CLD}wildco/voyages/vessels/aliikai/komodo/padar-island-aerial`, alt: "Padar Island's ridges and crescent bays from the air, Komodo National Park" } },
+  { key: "galapagos", label: "The Galapagos", test: /galap|baltra|san cristobal|isabela|genovesa|southern route|western route|northern route/i, image: { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/ai/marine-iguanas`, alt: "Marine iguanas on black lava rock in the Galapagos", ai: true } },
+  { key: "tahiti", label: "French Polynesia", test: /tahiti|papeete|bora|moorea|taha|raiatea|tuamotu|fakarava|polynesia/i, image: { url: `${CLD}jwco/ships/tahiti/raiatea-faaroa-river`, alt: "A conch-shell welcome in the shallows off Raiatea, French Polynesia" } },
+  { key: "bahamas", label: "The Bahamas", test: /bahamas|exuma|miami|nassau|harbour island|eleuthera/i, image: { url: FS_AI("exuma-sandbars"), alt: "Sandbars and shallows of the Exuma Cays, the Bahamas", ai: true } },
+  { key: "atlantic", label: "Across the Atlantic", test: /atlantic|crossing|las palmas|canar|madeira|azores/i, image: { url: AI_REGION("atlantic-crossing"), alt: "The open Atlantic at sunset", ai: true } },
+  { key: "caribbean", label: "The Caribbean", test: /caribbean|antilles|castries|philipsburg|maarten|grenadines|barbuda|nevis|dominica|tobago|lucia|martinique|guadeloupe|barbados|antigua|virgin|aruba|cura[cç]ao|bonaire|abc|dominican|saint john|st\.? john|barths|barts|bridgetown|oranjestad|grenada|cartagena/i, image: { url: FS_AI("pitons-saint-lucia"), alt: "The Pitons, Saint Lucia, from the sea", ai: true } },
+  { key: "greece", label: "Greece and Turkey", test: /greek|greece|aegean|athens|piraeus|mykonos|santorini|cyclad|hydra|rhodes|kos|antiparos|crete|corfu|kerkyra|turk|istanbul|bodrum|g[oö]cek|kusadasi|ephesus/i, image: { url: FS_AI("cyclades-sunset"), alt: "A Cycladic village above the Aegean at sunset", ai: true } },
+  { key: "adriatic", label: "The Adriatic", test: /adriatic|dubrovnik|croatia|montenegro|kotor|split|trogir|kor[cč]ula|hvar|venice|fusina|slovenia/i, image: { url: FS_AI("kotor-bay"), alt: "The Bay of Kotor, Montenegro, at golden hour", ai: true } },
+  { key: "riviera", label: "The Rivieras", test: /riviera|\bnice\b|monte carlo|monaco|cannes|tropez|portofino|corsica|argentario|rousse|genoa|ligur/i, image: { url: `${CLD}jwco/voyages/ships/amangati/ai/riviera-cove`, alt: "A cove on the French Riviera at golden hour", ai: true } },
+  { key: "italy", label: "Italy and Malta", test: /amalfi|naples|salerno|capri|sorrento|civitavecchia|rome|sicily|palermo|sardinia|malta|valletta|italian|taormina|messina/i, image: { url: AI_REGION("amalfi-coast"), alt: "The Amalfi Coast from the sea in morning light", ai: true } },
+  { key: "iberia", label: "Spain, Portugal and Morocco", test: /spain|mallorca|palma|barcelona|m[aá]laga|ibiza|menorca|balearic|lisbon|portugal|porto|casablanca|marrakesh|morocco|gibraltar|seville|c[aá]diz/i, image: { url: AI_REGION("balearic-cove"), alt: "A cove on Mallorca, the Balearic Islands", ai: true } },
+  { key: "egypt", label: "Egypt and the Eastern Mediterranean", test: /egypt|alexandria|cyprus|israel|haifa/i, image: { url: FS_AI("cyclades-sunset"), alt: "A Cycladic village above the Aegean at sunset", ai: true } },
+];
+export const REGION_IMAGE_EXTRA: Record<string, GalleryShot> = {
+  lisbon: { url: AI_REGION("lisbon"), alt: "Lisbon's rooftops and the Tagus at golden hour", ai: true },
+  valletta: { url: AI_REGION("valletta"), alt: "Valletta across the Grand Harbour at sunset", ai: true },
+  turkey: { url: AI_REGION("turkish-coast"), alt: "A bay on the Turkish Riviera in late afternoon light", ai: true },
+};
+
+/** The region a voyage sails, from its own name and route; null when nothing matches (the ship's photograph stands in). */
+export function voyageRegion(it: ShipItinerary): { key: string; label: string; image: GalleryShot } | null {
+  const words = `${it.name} ${it.direction}`;
+  const r = REGIONS.find((x) => x.test.test(words));
+  if (!r) return null;
+  // a closer picture where the route names the place
+  const image = /lisbon|portugal/i.test(words) ? REGION_IMAGE_EXTRA.lisbon : /valletta|malta/i.test(words) ? REGION_IMAGE_EXTRA.valletta : /turk|istanbul|bodrum|g[oö]cek/i.test(words) ? REGION_IMAGE_EXTRA.turkey : r.image;
+  return { key: r.key, label: r.label, image };
+}

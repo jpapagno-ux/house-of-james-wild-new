@@ -1,5 +1,7 @@
 import { voyageCtx, type VoyageCtx } from "@/lib/journal-style/voyage";
 import type { ShipDeparture } from "@/lib/content/ships/types";
+import { portsOf } from "./ports";
+import { policyForShip, termsHref } from "@/lib/content/operators/policies";
 import type { CabinSheet, SailingSheet, ShipSheet, SoloRule } from "./checkout-price";
 
 // Which ships can be paid for in full online, and how (James, 16 Dec 2026: "full payment online"). A ship joins only
@@ -36,7 +38,14 @@ function sailing(ctx: VoyageCtx, d: ShipDeparture, rule: Rule): SailingSheet {
     const left = d.cabinsLeft?.[c.type];
     return { type: c.type, fare, left: typeof left === "number" ? left : null, maxAdults: maxAdults(c.beds ?? undefined) };
   }).filter((c) => c.fare > 0);
-  return { date: d.date.slice(0, 10), dateTo: (d.dateTo ?? (nights ? addDays(d.date, nights) : d.date)).slice(0, 10), nights, itinerary: d.itinerary.replace(/,\s*\d+ nights?$/i, ""), direction: d.direction, cabins };
+  const it = ctx.itineraries.find((x) => ctx.itinOf(d) === x.slug)?.it;
+  const ports = portsOf(it);
+  // no day by day filed: the ports come from the sailing's own route line ("From Sorong", "Sorong to Ambon")
+  const dir = d.direction.replace(/\s*[\u2013\u2014]\s*/g, " to ");
+  const m = /confirm/i.test(dir) ? null : /(?:from\s+)?([A-Z][\w' .]+?)(?:\s+(?:to|round trip)\s*([A-Z][\w' .]+)?|$)/i.exec(dir);
+  if (!ports.embark.port && m) ports.embark.port = m[1].replace(/^from\s+/i, "").trim();
+  if (!ports.disembark.port && m) ports.disembark.port = (m[2] ?? m[1]).replace(/^from\s+/i, "").trim();
+  return { date: d.date.slice(0, 10), dateTo: (d.dateTo ?? (nights ? addDays(d.date, nights) : d.date)).slice(0, 10), nights, itinerary: d.itinerary.replace(/,\s*\d+ nights?$/i, ""), direction: d.direction, cabins, ...ports };
 }
 
 /** Everything the checkout needs for one ship, from her filed record only. Null when she cannot be paid for online. */
@@ -45,7 +54,9 @@ export function shipSheet(ship: string): ShipSheet | null {
   const ctx = rule ? voyageCtx(ship) : null;
   if (!rule || !ctx) return null;
   const s = ctx.ship;
+  const policy = policyForShip(ship);
   return {
+    deposit: policy?.deposit ?? null, termsHref: policy ? termsHref(policy) : null,
     ship, name: s.name, operator: s.operator, currency: "USD", basis: rule.basis, taxPct: rule.taxPct, taxLabel: rule.taxLabel, solo: rule.solo,
     includes: s.inclusions, terms: s.terms ?? [], addOns: rule.addOns,
     sailings: ctx.departures.filter((d) => !/waitlist|sold out|full/i.test(d.status ?? "")).map((d) => sailing(ctx, d, rule)).filter((x) => x.cabins.length > 0),

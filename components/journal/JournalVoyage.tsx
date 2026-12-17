@@ -428,9 +428,13 @@ export function VoyageExplore({ ctx }: { ctx: VoyageCtx }) {
 }
 
 
+// highest deck at the top once reversed for display: lower, main, upper, sun
+const RANK = (d: string) => (/sun|top|sky/i.test(d) ? 4 : /upper/i.test(d) ? 3 : /main/i.test(d) ? 2 : /lower/i.test(d) ? 1 : 0);
+
 /** Deck plans, as the operator publishes them; where none is filed, the line says it is on its way. */
 export function VoyageDecks({ ctx }: { ctx: VoyageCtx }) {
-  const d = VOYAGE_DECKS[ctx.slug];
+  // filed on the ship's record (Galaxy Sirius) or gathered for this design (Four Seasons I)
+  const d = VOYAGE_DECKS[ctx.slug] ?? (ctx.ship.deckPlans.length ? { decks: [...ctx.ship.deckPlans].sort((a, b) => RANK(b.deck) - RANK(a.deck)).reverse().map((x) => ({ deck: x.deck, url: x.image.url })), note: `As ${ctx.ship.operator} publishes them.` } : undefined);
   return (
     <section id="decks" aria-label="Deck plans" className="scroll-mt-32">
       <Head icon="porthole" label={`As ${ctx.ship.operator} publishes them`} title="Deck Plans" />

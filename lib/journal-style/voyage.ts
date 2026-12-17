@@ -18,7 +18,7 @@ import { endOf, today } from "@/lib/dates";
 // sailing with its fares), what is included, How to Reserve and the questions. Preview only until James approves.
 
 /** The pilot ships: Aliikai (Voyages), Wind Star (Voyages) and Four Seasons I (Timeless Voyages). */
-export const VOYAGE_PILOTS = ["aliikai", "wind-star", "four-seasons-i"] as const;
+export const VOYAGE_PILOTS = ["aliikai", "wind-star", "four-seasons-i", "amangati", "sirius-yacht-galapagos"] as const;
 
 /** Where the preview pages lived; they now send the traveller to the live pages (James approved, 16 Dec 2026). */
 export const VOYAGE_PREVIEW = "/preview/voyages-journal";
@@ -142,6 +142,8 @@ export function voyageRecord(ctx: VoyageCtx): StayData {
 export const VOYAGE_INTROS: Record<string, string> = {
   aliikai: "I love Aliikai because she is a hand-built phinisi for just fourteen guests, and Raja Ampat is best seen from a wooden deck like hers. I sailed her through these islands with my son Anthony in November 2024. The only traffic jam in Raja Ampat is mantas; I waited in it happily, twice. JW",
   "wind-star": "I love Wind Star because she is a real sailing yacht, four masts and six sails, for no more than 148 guests, and from March 2027 she sails French Polynesia every week. Her week calls at Raiatea, which shares its lagoon with Taha'a, my favourite island in French Polynesia. Seven nights from Papeete on a Monday fit neatly between nights on land. JW",
+  amangati: "I love Amangati because she is Aman's first yacht, with just 47 suites, every one with its own terrace, and many that connect into two and three bedrooms for a family. The Aman Spa takes most of a deck, with eight treatment suites on the sea, a hammam and a banya, and at her stern the marina opens on two floating platforms. Her first season sails the Mediterranean from May 2027, then crosses to the Caribbean for the winter. JW",
+  "sirius-yacht-galapagos": "I love Galaxy Sirius because she is a new catamaran, built in 2024, for just 16 guests with two naturalist guides aboard, so every landing stays small. Her three routes link by the day of the week into a full fortnight, and the Northern Route reaches Genovesa. The VIP lounge at Baltra and San Cristobal airports is included, which is a kind start after a long flight. JW",
   "four-seasons-i": "I love Four Seasons I because every one of her ninety-five suites has its own terrace, with one member of staff for every guest and never more than 222 aboard. A marina at the waterline opens on both sides of the yacht for swimming and the water toys. Many of her voyages run four, five or seven nights, and they join end to end, so the length is yours to choose. JW",
 };
 
@@ -188,6 +190,33 @@ export const VOYAGE_EXPECT: Record<string, { experiences: Card[]; features: Card
 /** Ashore & Aboard: the filed picture cards, or for Four Seasons I her own photographs and her own filed words. */
 export function voyageExpect(ctx: VoyageCtx): { experiences: Card[]; features: Card[]; also: string | null } | null {
   if (VOYAGE_EXPECT[ctx.slug]) return VOYAGE_EXPECT[ctx.slug];
+  const gal = (k: string) => { const x = ctx.ship.gallery.find((p) => p.url.endsWith(`/${k}`)); return x ? { url: x.url, alt: x.alt, ai: false } : null; };
+  const ai = (pid: string, alt: string) => ({ url: `${CLD}${pid}`, alt, ai: true });
+  if (ctx.slug === "amangati") return {
+    experiences: [],
+    features: [
+      { title: "The Aman Spa", line: "Most of a deck: eight treatment suites on the sea, a hammam, a banya and a two-storey Japanese garden.", photo: gal("spa") },
+      { title: "The infinity pool", line: "A heated 16-metre infinity pool high above the water.", photo: gal("pool") },
+      { title: "The marina", line: "Two floating platforms at the stern, with a sport tender for waterskiing.", photo: gal("marina") },
+      { title: "Alira", line: "All-day Mediterranean cooking in the open air.", photo: gal("alira") },
+      { title: "The Aman Grill", line: "An arc of tables around the open fire.", photo: gal("aman-grill") },
+      { title: "Hiori", line: "Teppanyaki at the counter; Akari serves washoku and an omakase.", photo: gal("hiori") },
+    ],
+    also: "All onboard gratuities, non-alcoholic drinks and beer are included. The days ashore are planned with the house, port by port.",
+  };
+  if (ctx.slug === "sirius-yacht-galapagos") return {
+    experiences: [
+      { title: "Giant tortoises", line: "Two bilingual naturalist guides lead every landing, for no more than 16 guests.", photo: gal("g13") },
+      { title: "Marine iguanas", line: "The 5-night Western Route covers Isabela and Fernandina.", photo: ai("jwco/voyages/ships/sirius-yacht-galapagos/ai/marine-iguanas", "Marine iguanas on black lava rock in the Galapagos") },
+      { title: "Sea lions", line: "The 4-night Southern Route calls at Espanola, Floreana, Santa Fe and South Plaza.", photo: ai("jwco/voyages/ships/sirius-yacht-galapagos/ai/sea-lions-beach", "Galapagos sea lions resting on a white sand beach") },
+    ],
+    features: [
+      { title: "The bow solarium", line: "Loungers at the bow, between landings.", photo: gal("g9") },
+      { title: "The rooftop jacuzzi", line: "A jacuzzi on the sun deck.", photo: gal("g8") },
+      { title: "Two lounges and a bar", line: "A bar, a dining room, two lounges and a boutique for 16 guests.", photo: gal("g6") },
+    ],
+    also: "The VIP lounge at Baltra and San Cristobal airports is included.",
+  };
   if (ctx.slug === "four-seasons-i") {
     const g = (k: string) => { const x = ctx.ship.gallery.find((p) => p.url.endsWith(`/${k}`)); return x ? { url: x.url, alt: x.alt, ai: false } : null; };
     return {
@@ -206,7 +235,7 @@ export function voyageExpect(ctx: VoyageCtx): { experiences: Card[]; features: C
 }
 
 /** The house place guides for the waters a ship (or one voyage) sails. */
-const SHIP_GUIDES: Record<string, string[]> = { aliikai: ["raja-ampat", "komodo"], "wind-star": ["tahaa", "bora-bora"] };
+const SHIP_GUIDES: Record<string, string[]> = { aliikai: ["raja-ampat", "komodo"], "wind-star": ["tahaa", "bora-bora"], "sirius-yacht-galapagos": ["galapagos"] };
 export function voyageGuides(ctx: VoyageCtx): Guide[] {
   const keys = SHIP_GUIDES[ctx.slug] ?? [];
   const all = keys.map((k) => GUIDES[k]).filter((g): g is Guide => !!g);
@@ -287,6 +316,32 @@ export const VOYAGE_GALLERY: Record<string, GalleryShot[]> = {
     { url: `${CLD}wildco/voyages/vessels/aliikai/7U7A4287-scaled-1`, alt: "Aliikai's bow and name at sunset" },
     { url: `${CLD}wildco/voyages/vessels/aliikai/7U7A4261-scaled-1`, alt: "Aliikai at anchor as the light goes" },
   ],
+  amangati: [
+    { url: `${CLD}jwco/voyages/ships/amangati/aerial`, alt: "Rendering of Amangati from above, her pool and sun decks stepped down to the stern" },
+    { url: `${CLD}jwco/voyages/ships/amangati/ai/riviera-cove`, alt: "A cove on the French Riviera at golden hour", ai: true },
+    { url: `${CLD}jwco/voyages/ships/amangati/pool`, alt: "Rendering of the heated 16-metre infinity pool high on Amangati" },
+    { url: `${CLD}jwco/voyages/ships/amangati/marina`, alt: "Rendering of the marina at Amangati's stern, two floating platforms on the water" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/cyclades-sunset`, alt: "A Cycladic village above the Aegean at sunset", ai: true },
+    { url: `${CLD}jwco/voyages/ships/amangati/spa`, alt: "Rendering of a treatment suite in the Aman Spa, open to a private terrace and the sea" },
+    { url: `${CLD}jwco/voyages/ships/amangati/alira`, alt: "Rendering of Alira, Amangati's open-air Mediterranean restaurant" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/kotor-bay`, alt: "The Bay of Kotor, Montenegro, at golden hour", ai: true },
+    { url: `${CLD}jwco/voyages/ships/amangati/aman-grill`, alt: "Rendering of the Aman Grill, an arc of tables around the open fire" },
+    { url: `${CLD}jwco/voyages/ships/amangati/selora`, alt: "Rendering of the Selora lounge beside the marina" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/pitons-saint-lucia`, alt: "The Pitons, Saint Lucia, from the sea", ai: true },
+    { url: `${CLD}jwco/voyages/ships/amangati/fitness`, alt: "Rendering of the fitness studio terrace above the sea" },
+  ],
+  "sirius-yacht-galapagos": [
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g1`, alt: "Galaxy Sirius under way in the Galapagos" },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g13`, alt: "A giant tortoise seen on a Galaxy Sirius excursion" },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g2`, alt: "Galaxy Sirius sailing near a Galapagos island" },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/ai/marine-iguanas`, alt: "Marine iguanas on black lava rock in the Galapagos", ai: true },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g9`, alt: "The bow solarium on Galaxy Sirius" },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g8`, alt: "The rooftop jacuzzi on Galaxy Sirius" },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/ai/sea-lions-beach`, alt: "Galapagos sea lions resting on a white sand beach", ai: true },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g3`, alt: "Galaxy Sirius cruising in the Galapagos Islands" },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g6`, alt: "The lounge on Galaxy Sirius" },
+    { url: `${CLD}jwco/voyages/ships/sirius-yacht-galapagos/g4`, alt: "The bar on Galaxy Sirius" },
+  ],
   "four-seasons-i": [
     { url: `${CLD}jwco/voyages/ships/four-seasons-i/night`, alt: "Rendering of Four Seasons I lit at night on a calm sea under a full moon" },
     { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/exuma-sandbars`, alt: "Sandbars and shallows of the Exuma Cays, the Bahamas", ai: true },
@@ -323,4 +378,6 @@ export const VOYAGE_SOLO: Record<string, { pct?: number; line: string }> = {
   aliikai: { line: "Travelling solo: a single supplement of 50% of the nightly rate, as Aliikai publishes it." },
   "wind-star": { pct: 1.75, line: "Travelling solo: from 175% of the per person fare (200% on select sailings and in the larger suites), as Windstar publishes it." },
   "four-seasons-i": { line: "Fares are per suite, not per person, so a solo traveller pays the suite fare and no supplement." },
+  amangati: { line: "Fares are per suite, for the whole voyage, so a solo traveller pays the suite fare and no supplement." },
+  "sirius-yacht-galapagos": { pct: 1.5, line: "Travelling solo: single occupancy is 1.5 times the sharing rate, as Galaxy Cruises publishes it." },
 };

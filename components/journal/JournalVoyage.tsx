@@ -154,7 +154,11 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
   );
   const months = ctx.departures.reduce<Record<string, typeof ctx.departures>>((a, d) => { const k = d.date.slice(0, 7); (a[k] ||= []).push(d); return a; }, {});
   const keys = Object.keys(months).sort();
-  const row = (d: (typeof ctx.departures)[number]) => {
+  // One compact line a sailing (James, 16 Dec 2026, on the Wind Star screenshot): the dates and nights, the fare and
+  // "Hold". What every sailing in a month shares (the voyage, its route, the day by day) is said once, above them.
+  const shortDay = (iso: string) => new Date(`${iso.slice(0, 10)}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+  const nameOf = (d: (typeof ctx.departures)[number]) => undash(d.itinerary.replace(/,\s*\d+ nights?$/i, ""));
+  const row = (d: (typeof ctx.departures)[number], same: boolean) => {
     const lo = lowest(d);
     const fares = Object.entries(d.prices ?? {}).filter((e): e is [string, number] => typeof e[1] === "number" && e[1] > 0);
     const left = d.cabinsLeft ? Object.values(d.cabinsLeft).reduce((a, b) => a + (b ?? 0), 0) : null;
@@ -162,32 +166,28 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
     const nights = d.nights ?? (d.dateTo ? Math.round((Date.parse(d.dateTo) - Date.parse(d.date)) / 864e5) : null);
     const href = !ctx.itinerary ? ctx.itinOf(d) : null;
     return (
-      <li key={`${d.date}-${d.itinerary}`} className="border-b border-[color:var(--jw-hairline)]">
-        <details className="group py-4">
-          <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-baseline gap-x-6 gap-y-1 md:grid-cols-[13rem_1fr_auto] [&::-webkit-details-marker]:hidden">
-            <span className="font-display text-[20px] leading-tight text-graphite [font-variant-numeric:lining-nums]">{D(d.date)}{d.dateTo ? <span className="block text-[15px] text-stone-text">to {D(d.dateTo)}</span> : null}</span>
-            <span className="order-3 col-span-2 md:order-none md:col-span-1">
-              <span className="block text-[16px] text-graphite">{undash(d.itinerary.replace(/,\s*\d+ nights?$/i, ""))}</span>
-              <span className={`${T.label} mt-1 block text-stone-text`}>{nights ? `${nights} nights · ` : ""}{undash(d.direction)}{status ? ` · ${status}` : ""}</span>
-            </span>
-            <span className="text-right">
-              {lo ? <span className="block font-display text-[24px] leading-none text-graphite">{usd(lo.amount)}</span> : <span className={`${T.label} text-graphite`}>Fare on enquiry</span>}
-              <span className={`${T.label} mt-1 block text-stone-text`}>{fares.length > 1 ? "From · see all" : lo && lo.cabin !== "From" ? lo.cabin : "From"}</span>
-            </span>
-          </summary>
-          <div className="mt-4 md:pl-[13rem]">
-            {fares.length > 1 && (
-              <table className="w-full max-w-xl text-[15px]">
-                <caption className={`${T.label} pb-2 text-left text-stone-text`}>Fare by {ctx.basis.startsWith("per suite") ? "suite" : "cabin"}, {ctx.basis}</caption>
-                <tbody>{fares.sort((a, b) => a[1] - b[1]).map(([c, f]) => <tr key={c} className="border-t border-[color:var(--jw-hairline)]"><td className="py-2 pr-4 text-graphite">{c}{d.cabinsLeft?.[c] === 0 ? <span className="text-stone-text"> · waitlist</span> : d.cabinsLeft?.[c] ? <span className="text-stone-text"> · {d.cabinsLeft[c]} left</span> : null}</td><td className="py-2 text-right font-display text-[18px] text-graphite [font-variant-numeric:lining-nums_tabular-nums]">{usd(f)}</td></tr>)}</tbody>
-              </table>
-            )}
-            <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
-              {href && <Link href={ctx.itinHref(href)} className="ledger-btn-ghost">This voyage, day by day</Link>}
-              <a href="#reserve" className="ledger-btn-ghost">Hold this sailing</a>
-            </p>
+      <li key={`${d.date}-${d.itinerary}`} id={`sailing-${d.date}`} className="scroll-mt-32 border-b border-[color:var(--jw-hairline)] py-4">
+        <div className="flex items-start justify-between gap-4">
+          <div className="min-w-0">
+            <p className="font-display text-[20px] leading-tight text-graphite [font-variant-numeric:lining-nums]">{shortDay(d.date)}{d.dateTo ? <span className="text-stone-text"> to {shortDay(d.dateTo)}</span> : null}</p>
+            <p className={`${T.label} mt-1 text-stone-text`}>{[nights ? `${nights} nights` : null, status].filter(Boolean).join(" · ")}</p>
+            {!same && (href ? <Link href={ctx.itinHref(href)} className="mt-1 block text-[16px] text-graphite underline-offset-4 hover:underline">{nameOf(d)}</Link> : <p className="mt-1 text-[16px] text-graphite">{nameOf(d)}</p>)}
           </div>
-        </details>
+          <div className="shrink-0 text-right">
+            {lo ? <p className="font-display text-[22px] leading-none text-graphite [font-variant-numeric:lining-nums]">{usd(lo.amount)}</p> : <p className={`${T.label} text-graphite`}>Fare on enquiry</p>}
+            {lo && lo.cabin !== "From" && fares.length === 1 && <p className={`${T.label} mt-1 text-stone-text`}>{lo.cabin}</p>}
+            <a href="#reserve" className={`${T.label} mt-2 inline-block text-house underline underline-offset-4`}>Hold</a>
+          </div>
+        </div>
+        {fares.length > 1 && (
+          <details className="group mt-2">
+            <summary className={`${T.label} cursor-pointer list-none text-stone-text [&::-webkit-details-marker]:hidden`}>Fare by {ctx.basis.startsWith("per suite") ? "suite" : "cabin"} <span aria-hidden className="ml-1 inline-block transition-transform group-open:rotate-45 motion-reduce:transition-none">+</span></summary>
+            <table className="mt-2 w-full max-w-xl text-[15px]">
+              <caption className="sr-only">Fare by {ctx.basis.startsWith("per suite") ? "suite" : "cabin"}, {ctx.basis}</caption>
+              <tbody>{fares.sort((a, b) => a[1] - b[1]).map(([c, f]) => <tr key={c} className="border-t border-[color:var(--jw-hairline)]"><td className="py-2 pr-4 text-graphite">{c}{d.cabinsLeft?.[c] === 0 ? <span className="text-stone-text"> · waitlist</span> : d.cabinsLeft?.[c] ? <span className="text-stone-text"> · {d.cabinsLeft[c]} left</span> : null}</td><td className="py-2 text-right font-display text-[18px] text-graphite [font-variant-numeric:lining-nums_tabular-nums]">{usd(f)}</td></tr>)}</tbody>
+            </table>
+          </details>
+        )}
       </li>
     );
   };
@@ -215,7 +215,23 @@ export function VoyageDates({ ctx, planHref }: { ctx: VoyageCtx; planHref: strin
             </span>
             <span aria-hidden className="hidden md:block font-mono text-[20px] leading-none text-stone-text transition-transform group-open/m:rotate-45 motion-reduce:transition-none">+</span>
           </summary>
-          <ul className="mb-6 border-t border-[color:var(--jw-keyline)] md:ml-[11rem]">{list.map(row)}</ul>
+          {(() => {
+            const names = [...new Set(list.map(nameOf))];
+            const same = !!ctx.itinerary || names.length === 1;
+            const first = list[0];
+            const href = !ctx.itinerary ? ctx.itinOf(first) : null;
+            return (
+              <div className="mb-6 md:ml-[11rem]">
+                {same && (
+                  <p className="pb-3 text-[16px] leading-relaxed text-graphite">
+                    {ctx.itinerary ? undash(ctx.itinerary.name.replace(/,\s*\d+ nights?$/i, "")) : names[0]}<span className="text-stone-text"> · {undash(first.direction)}</span>
+                    {href && <> <Link href={ctx.itinHref(href)} className="ledger-btn-ghost ml-1">Day by day</Link></>}
+                  </p>
+                )}
+                <ul className="border-t border-[color:var(--jw-keyline)]">{list.map((d) => row(d, same))}</ul>
+              </div>
+            );
+          })()}
         </details>
       </li>
     );

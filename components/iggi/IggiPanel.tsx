@@ -60,7 +60,7 @@ export default function IggiPanel({ ctx, heading = "Ask Iggi about this page", l
       } catch { /* leave empty; the Core decides */ }
       if (cancelled) return;
       const p = new URLSearchParams({
-        sourcePage: ctx.sourcePage.slice(0, 60),
+        sourcePage: ctx.sourcePage.slice(0, 200), // long enough for a voyage page, so Iggi knows which voyage (17 Dec 2026)
         entityType: ctx.entityType,
         entitySlug: ctx.entitySlug.slice(0, 120),
         v: "2",

@@ -82,9 +82,11 @@ export function shipSheet(slug: string, itin?: string, q?: string): VoyageSheet 
   const terms = termsOf(q);
   const monthsAsked = terms.map((t) => MONTHS.findIndex((m) => m === t || (t.length === 3 && m.startsWith(t)))).filter((i) => i >= 0);
   const hay = (it: ShipItinerary) => plain(`${it.name} ${it.direction} ${it.days.map((d) => d.place).join(" ")}`);
-  const score = (x: (typeof ctx.itineraries)[number]) => (itin && x.slug === itin ? 100 : 0) + terms.filter((t) => hay(x.it).includes(t)).length * 5
-    + (monthsAsked.length && ctx.departures.some((d) => ctx.itinOf(d) === x.slug && monthsAsked.includes(Number(d.date.slice(5, 7)) - 1)) ? 3 : 0) + (x.sailings ? 1 : 0);
-  const its = [...ctx.itineraries].sort((a, b) => score(b) - score(a) || (a.next ?? "9999").localeCompare(b.next ?? "9999"));
+  // each sailing's voyage and each voyage's score are worked out once (a ship can have a hundred voyages and sailings)
+  const itinOfDep = new Map(ctx.departures.map((d) => [d, ctx.itinOf(d)] as const));
+  const monthHit = new Set(monthsAsked.length ? ctx.departures.filter((d) => monthsAsked.includes(Number(d.date.slice(5, 7)) - 1)).map((d) => itinOfDep.get(d)) : []);
+  const scoreOf = new Map(ctx.itineraries.map((x) => { const h = terms.length ? hay(x.it) : ""; return [x.slug, (itin && x.slug === itin ? 100 : 0) + terms.filter((t) => h.includes(t)).length * 5 + (monthHit.has(x.slug) ? 3 : 0) + (x.sailings ? 1 : 0)] as const; }));
+  const its = [...ctx.itineraries].sort((a, b) => scoreOf.get(b.slug)! - scoreOf.get(a.slug)! || (a.next ?? "9999").localeCompare(b.next ?? "9999"));
   const voyages: Record<string, unknown>[] = [];
   const nearSlugs = new Set<string>();
   if (its.length) {
@@ -138,8 +140,8 @@ export function shipSheet(slug: string, itin?: string, q?: string): VoyageSheet 
 
   // sailings still ahead: the page's own voyage, then the months and places the traveller named, then the soonest
   const all = ctx.departures;
-  const fit = (d: (typeof all)[number]) => (itin && ctx.itinOf(d) === itin ? 4 : 0) + (monthsAsked.includes(Number(d.date.slice(5, 7)) - 1) ? 2 : 0) + (terms.some((t) => plain(`${d.itinerary} ${d.direction}`).includes(t)) ? 2 : 0);
-  const deps = [...all].sort((a, b) => fit(b) - fit(a) || a.date.localeCompare(b.date));
+  const fitOf = new Map(all.map((d) => [d, (itin && itinOfDep.get(d) === itin ? 4 : 0) + (monthsAsked.includes(Number(d.date.slice(5, 7)) - 1) ? 2 : 0) + (terms.length && terms.some((t) => plain(`${d.itinerary} ${d.direction}`).includes(t)) ? 2 : 0)] as const));
+  const deps = [...all].sort((a, b) => fitOf.get(b)! - fitOf.get(a)! || a.date.localeCompare(b.date));
   if (deps.length) {
     const shown = deps.slice(0, 14).sort((a, b) => a.date.localeCompare(b.date));
     L.push(`SAILINGS AHEAD (${deps.length} in all${deps.length > shown.length ? `, from ${dayLabel(all[0].date)} to ${dayLabel(all[all.length - 1].date)}; the ${shown.length} that best fit are shown, the rest are on her page` : ""}; fares ${unit}):`);

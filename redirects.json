@@ -215,6 +215,11 @@
     "permanent": true
   },
   {
+    "source": "/stays/gwe-gwe-beach",
+    "destination": "/stays/gwe-gwe-beach-lodge",
+    "permanent": true
+  },
+  {
     "source": "/stays/daunara-safari-camp",
     "destination": "/stays/dulini-daunara-lodge",
     "permanent": true

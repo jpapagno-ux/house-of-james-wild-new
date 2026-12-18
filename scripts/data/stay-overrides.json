@@ -11,6 +11,10 @@
   "  Founder status, date and note are set only in Stay Studio (house_status, house_status_date, founder_note) — one source; the nightly sync carries them here. They can't be set in this file."
  ],
  "stays": {
+  "gwe-gwe-beach": {
+   "hide": true,
+   "note": "James, 2026-12-18: duplicate of Gwe Gwe Beach Lodge (STY-2026-046864), the same lodge filed twice (\"Yes remove duplicate\"). Page retired; /stays/gwe-gwe-beach redirects to /stays/gwe-gwe-beach-lodge. The Stay Studio record itself still needs deleting there."
+  },
   "daunara-safari-camp": {
    "hide": true,
    "note": "James, 2026-11-20: duplicate of Dulini Daunara (STY-2026-563352), the same camp under its operator's current name. Page retired; /stays/daunara-safari-camp redirects to /stays/dulini-daunara-lodge."

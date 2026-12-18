@@ -11,6 +11,13 @@
   "  Founder status, date and note are set only in Stay Studio (house_status, house_status_date, founder_note) — one source; the nightly sync carries them here. They can't be set in this file."
  ],
  "stays": {
+  "sirai-house": {
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/hero",
+   "galleryAdd": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/veranda-view"
+   ],
+   "note": "James, 2026-12-18: \"use a photo best one for hero\". The house and pool at dusk, from the gallery on siraihouse.com, replaces the library interior; the Blue Pools clip comes off the hero."
+  },
   "gwe-gwe-beach": {
    "hide": true,
    "note": "James, 2026-12-18: duplicate of Gwe Gwe Beach Lodge (STY-2026-046864), the same lodge filed twice (\"Yes remove duplicate\"). Page retired; /stays/gwe-gwe-beach redirects to /stays/gwe-gwe-beach-lodge. The Stay Studio record itself still needs deleting there."

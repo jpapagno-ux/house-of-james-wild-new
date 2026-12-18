@@ -110,7 +110,12 @@ export function shipSheet(slug: string, itin?: string, q?: string): VoyageSheet 
 
   // the house's filed pairings and things to do
   if (pairs && (pairs.before.length || pairs.after.length)) {
-    L.push(`THE HOUSE PAIRS HER WITH${pairs.note ? ` (${one(pairs.note, 220)})` : ""}: before, ${pairs.before.length ? pairs.before.map((x) => stayLine(x.slug)).filter(Boolean).join("; ") : CUSTOM}; after, ${pairs.after.length ? pairs.after.map((x) => stayLine(x.slug)).filter(Boolean).join("; ") : CUSTOM}.`);
+    // a ship with many voyages: the port lists above decide before and after; these are the house's picks for her waters
+    const many = ctx.itineraries.length > 1;
+    const names = (xs: typeof pairs.before) => xs.map((x) => stayLine(x.slug)).filter(Boolean).join("; ");
+    L.push(many
+      ? `THE HOUSE ALSO PAIRS HER WITH (its own picks for her waters, for a voyage that begins or ends near them; the port lists above decide which is before and which is after)${pairs.note ? ` (${one(pairs.note, 220)})` : ""}: ${names([...pairs.before, ...pairs.after])}.`
+      : `THE HOUSE PAIRS HER WITH${pairs.note ? ` (${one(pairs.note, 220)})` : ""}: before, ${pairs.before.length ? names(pairs.before) : CUSTOM}; after, ${pairs.after.length ? names(pairs.after) : CUSTOM}.`);
     if (pairs.experiences.length) L.push(`THINGS TO DO ASHORE, BEFORE AND AFTER (from those stays' own filed experiences): ${pairs.experiences.map((e) => `${e.title} at ${e.stay}${e.line ? ` (${one(e.line, 110)})` : ""}`).join("; ")}`);
   }
   if (expect) {
@@ -147,7 +152,7 @@ export function shipSheet(slug: string, itin?: string, q?: string): VoyageSheet 
   // over the cap: the approved questions go first (they are on her page), then the long tail
   if (text.length > CAP) text = L.filter((l) => !l.startsWith("APPROVED QUESTIONS")).join("\n");
   if (text.length > CAP) text = `${text.slice(0, CAP).replace(/\n[^\n]*$/, "")}\n(More on her page: ${ctx.shipHref})`;
-  const opening = `You are looking at ${s.name}, ${s.brandLine}, sailed by ${s.operator}. Ask me about her ${/suite/i.test(unit) ? "suites" : "cabins"}, her sailings and fares, or where to stay before you board and after you land.`;
+  const opening = `You are looking at ${s.name}, ${s.brandLine}${plain(s.brandLine).includes(plain(s.operator)) ? "" : `, sailed by ${s.operator}`}. Ask me about her ${/suite/i.test(unit) ? "suites" : "cabins"}, her sailings and fares, or where to stay before you board and after you land.`;
   return {
     ok: true, kind: "ship", slug, name: s.name, ledgerId: s.ledgerId ?? null, path: ctx.shipHref, opening, text,
     data: { operator: s.operator, waters: ctx.watersName ?? s.waters, country: s.country, timeless: !!ctx.timeless, fareBasis: unit, from: ctx.from, solo: solo?.line ?? null, bookOnline: checkoutReady(slug), termsPath: policy ? termsHref(policy) : null, deposit: policy?.deposit ?? null, cabins: s.cabins.map((c) => ({ type: c.type, size: c.size, from: cabinFare(c, ctx)?.amount ?? null })), voyages, sailingsAhead: deps.length, guides: guides.map((g) => ({ name: g.name, path: g.path })) },

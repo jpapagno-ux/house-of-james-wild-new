@@ -144,6 +144,8 @@ const DEPARTURES: ShipDeparture[] = groups.flatMap((g) => g.sailings.map((x) => 
 export const ALIIKAI_RECORD: ShipRecord = {
   slug: "aliikai",
   name: "Aliikai",
+  // The Library's Vessel record (17 Dec 2026): the checkout files bookings against it and Iggi pins it by this ID.
+  ledgerId: S0.ledgerId,
   brandLine: "a hand-built phinisi",
   operator: "Aliikai Voyage",
   type: "phinisi",

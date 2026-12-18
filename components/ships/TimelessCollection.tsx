@@ -1,3 +1,4 @@
+import { TIMELESS_BEATS, TIMELESS_FOR_WHOM as FOR_WHOM, TIMELESS_WHY_US as WHY_US } from "@/lib/content/timeless-copy";
 import SiteHeader from "@/components/ledger/SiteHeader";
 import IggiPanel from "@/components/iggi/IggiPanel";
 import { IGGI_ON } from "@/lib/iggi/flag";
@@ -50,20 +51,6 @@ export default function TimelessCollection({ rows, path = TV_PATH, on = new Date
   // The welcome copy (James, 14 Nov 2026: "more welcoming... what we offer, why travelers should choose us, the benefits").
   // Drafted for his review. Every line is something the house already does or James has stated; no perks, credits or
   // prices are promised here, and nothing is put in his mouth as a quote.
-  const FOR_WHOM: [string, string][] = [
-    ["If a hotel suite is your measure", "These are ships built by hotel houses. Expect a real bedroom, a terrace, and service that runs on your clock."],
-    ["If you travel as a family or with friends", "Suites that connect and studios for children, where the ship has them, chosen so everyone is on the same corridor."],
-    ["If this is your first voyage", "Sailings of three to five nights, port to port, so you can try life at sea without giving it a fortnight."],
-    ["If you have sailed everywhere", "New ships in their first seasons, listed under Maiden Voyages as each one is announced."],
-  ];
-  const WHY_US: [string, string][] = [
-    ["One person, start to finish", "You deal with James and his team, not a call centre. Tell us who is travelling and when, and we come back with the sailing and the suite we would choose."],
-    ["The whole picture before you commit", "Every suite with its size and who it sleeps, every published sailing, what the fare covers and what it does not, the deposit and the cancellation terms. Nothing is left for the small print."],
-    ["Fares shown as the operator publishes them", "Per suite or per person, stated plainly on every ship page, and confirmed for your dates before anything is held."],
-    ["The right suite, not just a suite", "Forward or aft, which deck, which suites join for a family: the details that decide how the voyage feels."],
-    ["Before and beyond the ship", "The nights ashore either side, from the house's own Stays, and the days in port, planned as one journey with one itinerary."],
-    ["Experience at sea", "James has been sailing since 1989 and travelling for 44 years. The collection is chosen by someone who goes."],
-  ];
   const HOW: [string, string][] = [
     ["Tell us", "Who is travelling, roughly when, and what you want the days to feel like."],
     ["We propose", "The ship, the sailing and the suite we would choose, with the fare and the operator's terms in writing."],
@@ -140,15 +127,16 @@ export default function TimelessCollection({ rows, path = TV_PATH, on = new Date
   ) : undefined;
   // Why cruise this way (James, 17 Dec 2026): each reason a fact filed on a ship of the collection, with her picture.
   const CLD = "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto,c_limit,w_2400/";
-  const BEATS: WhyBeat[] = [
-    { kicker: "The rhythm", title: "Unpack Once, Wake Somewhere New", body: "Your suite travels with you: one unpacking, then a new harbour most mornings, from Exuma Sound to the Dalmatian coast.", ship: "Four Seasons I", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/night`, alt: "Rendering of Four Seasons I lit at night on a calm sea" } },
-    { kicker: "The suite", title: "A Suite, Not a Cabin", body: "Every one of Amangati's 47 suites has its own terrace, from 60 square metres up. Every one of Four Seasons I's 95 suites has one too, from 44.", ship: "Amangati · Four Seasons I", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-loft-terrace`, alt: "Rendering of the Loft Suite's upper terrace on Four Seasons I" } },
-    { kicker: "The harbours", title: "Small Harbours, Close In", body: "Ships this size call where the voyages are named for: Hydra, Antiparos, Korčula, Kotor, Argentario.", ship: "Four Seasons I · Amangati", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/kotor-bay`, alt: "The Bay of Kotor at golden hour", ai: true } },
-    { kicker: "The water", title: "The Sea at Your Feet", body: "At the stern the marina opens onto the water: swimming and watersports from the yacht, and on Amangati two floating platforms and a sport tender for waterskiing.", ship: "Amangati · Four Seasons I", image: { url: `${CLD}jwco/voyages/ships/amangati/marina`, alt: "Rendering of the marina at Amangati's stern" } },
-    { kicker: "The spa", title: "Wellness, Afloat", body: "The Aman Spa takes most of a deck: eight treatment suites on the sea, a hammam, a banya and a two-storey Japanese garden.", ship: "Amangati", image: { url: `${CLD}jwco/voyages/ships/amangati/spa`, alt: "Rendering of a treatment suite in the Aman Spa, open to the sea" } },
-    { kicker: "The table", title: "A Different Table Every Night", body: "Four restaurants aboard Amangati: washoku and an omakase at Akari, teppanyaki at Hiori, fire cooking at the Aman Grill, and Alira in the open air.", ship: "Amangati", image: { url: `${CLD}jwco/voyages/ships/amangati/aman-grill`, alt: "Rendering of the Aman Grill around the open fire" } },
-    { kicker: "The house", title: "One Advisor, Shore to Shore", body: "The nights ashore either side from the house's own Stays, the days in port and the voyage between them, planned as one journey by one person.", ship: "James Wild & Co", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/cyclades-sunset`, alt: "A Cycladic village above the Aegean at sunset", ai: true } },
+  const BEAT_IMAGES: WhyBeat["image"][] = [
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/night`, alt: "Rendering of Four Seasons I lit at night on a calm sea" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-loft-terrace`, alt: "Rendering of the Loft Suite's upper terrace on Four Seasons I" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/kotor-bay`, alt: "The Bay of Kotor at golden hour", ai: true },
+    { url: `${CLD}jwco/voyages/ships/amangati/marina`, alt: "Rendering of the marina at Amangati's stern" },
+    { url: `${CLD}jwco/voyages/ships/amangati/spa`, alt: "Rendering of a treatment suite in the Aman Spa, open to the sea" },
+    { url: `${CLD}jwco/voyages/ships/amangati/aman-grill`, alt: "Rendering of the Aman Grill around the open fire" },
+    { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/cyclades-sunset`, alt: "A Cycladic village above the Aegean at sunset", ai: true },
   ];
+  const BEATS: WhyBeat[] = TIMELESS_BEATS.map((b, i) => ({ ...b, image: BEAT_IMAGES[i] }));
   // The ships as full-width chapters (James, 17 Dec 2026: "more wow"): her picture across the screen, her number, her
   // facts and her fare, with the next ship rising over the last as you scroll.
   const Chapters = ({ xs }: { xs: typeof all }) => (

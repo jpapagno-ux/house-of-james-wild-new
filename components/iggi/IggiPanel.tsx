@@ -10,6 +10,7 @@ import { folioFromCore, getFolio, isFolioId, saveFolio, type Folio } from "@/lib
 import { chatFromCore, RESUME_HREF, saveFolioToAccount, stashPending } from "@/lib/folio/account-save";
 import { FLAGS } from "@/lib/booking-live/flags";
 import IggiAtlas, { type IggiPlace } from "@/components/iggi/IggiAtlas";
+import { HOUSE_AI_LINE } from "@/lib/iggi/disclosure";
 
 // "Ask Iggi" panel — Stage 2 of the Iggi Intelligence Core (Contract C3).
 // Mints a same-origin embed token from /api/iggi/token, then loads the Iggi
@@ -222,7 +223,7 @@ export default function IggiPanel({ ctx, heading = "Ask Iggi about this page", l
           </div>
         </aside>
       )}
-      <p className="mt-3 text-[13px] ledger-muted">Iggi is an AI guide run by James Wild &amp; Co. Chats may be reviewed by the house to improve the Ledger; don&rsquo;t share payment details here.</p>
+      <p className="mt-3 text-[13px] ledger-muted">Iggi is an AI guide run by James Wild &amp; Co. {HOUSE_AI_LINE} Chats may be reviewed by the house to improve the Ledger; don&rsquo;t share payment details here.</p>
     </section>
   );
 }

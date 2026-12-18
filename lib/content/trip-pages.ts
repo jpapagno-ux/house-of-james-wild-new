@@ -184,6 +184,35 @@ const BZ_IMAGES: Record<string, TripImg> = {
   "PHOTO · BELIZE": CA.belize,
 };
 
+// The Celtic Passage (9 Dec 2026): each stay's own photographs, filed in Cloudinary from the hotels' own sites.
+const CS = (folder: string, id: string, alt: string, who: string): TripImg => ({ url: `${CLD}jwco/stays/${folder}/${id}`, alt, credit: `Photograph courtesy of ${who}` });
+const CE = {
+  wilder: CS("the-wilder-townhouse", "hero", "The red brick facade of The Wilder Townhouse on Adelaide Road, Dublin", "The Wilder Townhouse"),
+  merrion: CS("the-merrion-dublin", "g1", "The Georgian facade of The Merrion on Upper Merrion Street, Dublin", "The Merrion"),
+  fingal: CS("fingal-edinburgh", "hero", "Fingal, a former lighthouse tender, in Alexandra Dock, Leith", "Fingal"),
+  fingalDusk: CS("fingal-edinburgh", "g1", "Fingal at dusk in the Port of Leith", "Fingal"),
+  glencoe: CS("glencoe-house", "hero", "Glencoe House among the trees above Loch Leven", "Glencoe House"),
+  glencoeLochan: CS("glencoe-house", "g5", "Glencoe Lochan in autumn", "Glencoe House"),
+  inverlochy: CS("inverlochy-castle-hotel", "g4", "The drive to Inverlochy Castle with Ben Nevis behind", "Inverlochy Castle"),
+  kinloch: CS("kinloch-lodge", "hero", "Kinloch Lodge on the shore of Loch na Dal, Isle of Skye", "Kinloch Lodge"),
+  kinlochLoch: CS("kinloch-lodge", "g3", "The loch and hills around Kinloch Lodge, Sleat", "Kinloch Lodge"),
+  chimneys: CS("the-three-chimneys", "hero", "The Three Chimneys above Loch Dunvegan, Isle of Skye", "The Three Chimneys"),
+  duisdaleRoad: CS("duisdale-house-hotel", "g3", "The road through Sleat at dusk, Isle of Skye", "Duisdale House Hotel"),
+  nessWalk: CS("ness-walk", "hero", "Ness Walk on the River Ness at sunset, Inverness", "Ness Walk"),
+  inverness: CS("ness-walk", "g8", "The River Ness and Inverness from above", "Ness Walk"),
+  boath: CS("boath-house", "hero", "Boath House, a Georgian mansion near Nairn", "Boath House"),
+} satisfies Record<string, TripImg>;
+const CE_IMAGES: Record<string, TripImg> = {
+  "PHOTO · THE WILDER TOWNHOUSE": CE.wilder, "The Wilder Townhouse": CE.wilder,
+  "PHOTO · GEORGIAN DUBLIN": CE.merrion, "Georgian Dublin and Trinity College": CE.merrion,
+  "PHOTO · FINGAL": CE.fingal, "Fingal": CE.fingal, "PHOTO · LEITH": CE.fingalDusk, "The Royal Yacht Britannia": CE.fingalDusk,
+  "PHOTO · GLENCOE": CE.glencoe, "Glencoe House": CE.glencoe, "Rannoch Moor and Glencoe": CE.glencoeLochan,
+  "PHOTO · KINLOCH LODGE": CE.kinloch, "Kinloch Lodge": CE.kinloch, "Glenfinnan and the Mallaig ferry": CE.kinlochLoch,
+  "PHOTO · THE QUIRAING": CE.duisdaleRoad, "Trotternish: the Storr and the Quiraing": CE.duisdaleRoad,
+  "PHOTO · NESS WALK": CE.nessWalk, "Ness Walk or Boath House": CE.nessWalk, "Eilean Donan and Loch Ness": CE.inverness,
+  "PHOTO · INVERNESS": CE.inverness,
+};
+
 // Hero slides: the place first, then the people and the water. Cloudinary
 // originals where the house has them; Costa Rica has none for this route yet,
 // so its slides come from the country page and the route's stays in the library.
@@ -197,6 +226,7 @@ export const TRIP_SLIDES: Record<string, TripImg[]> = {
   "yucatan-and-the-riviera-maya-with-chable": [CA.chableYucatan, CA.mezzanine, CA.chableMaroma],
   "guatemala-in-7-days": [CA.guatemala, CA.bokehHero, CA.palopoHero, CA.petenItza, CA.bolontikuPool],
   "deep-belize": [CA.blancaneaux, CA.belizeForest, CA.thatchCaye, CA.belize],
+  "the-celtic-passage": [CE.kinlochLoch, CE.glencoeLochan, CE.fingal, CE.wilder, CE.chimneys, CE.inverlochy],
   // Cayuga's own photos (cayugacollection.com gallery), re-hosted on Cloudinary with alt and place.
   "the-original-costa-route-7-days": [
     { url: CAY("senda-monteverde/senda-monteverde-04"), alt: "A balcony looking over the cloud forest at Senda Monteverde" },
@@ -258,6 +288,7 @@ export const TRIP_IMAGES: Record<string, { hero?: TripImg; images: Record<string
   "yucatan-and-the-riviera-maya-with-chable": { images: MX_IMAGES },
   "guatemala-in-7-days": { images: GT_IMAGES },
   "deep-belize": { images: BZ_IMAGES },
+  "the-celtic-passage": { images: CE_IMAGES },
   "5-day-komodo-island": {
     images: {
       "PHOTO · LABUAN BAJO HARBOUR": { url: `${KOM}labuan-bajo-harbour`, alt: "Labuan Bajo harbour, Flores, with boats at anchor in turquoise water" },

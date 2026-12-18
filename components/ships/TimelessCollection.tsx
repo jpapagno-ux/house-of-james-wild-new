@@ -8,12 +8,10 @@ import Image from "next/image";
 import Link from "next/link";
 import ScrollHero from "@/components/exceptional-few/ScrollHero";
 import { shipBySlug } from "@/lib/content/ships";
-import ShipCard from "./ShipCard";
-import TimelessStamp from "./TimelessStamp";
+import TimelessWhy, { type WhyBeat } from "./TimelessWhy";
 import { PassportStamp } from "@/components/ledger/VolumeKit";
 import { shipCard } from "@/lib/content/ships/cards";
 import { registryShip } from "@/lib/content/ships/registry";
-import { exceptionalFewForVessel } from "@/lib/content/exceptional-few";
 import type { TimelessVoyage } from "@/lib/content/timeless-voyages";
 import { TV_PATH } from "@/lib/content/timeless-voyages-flag";
 import { volumeEyebrow } from "@/lib/volumes";
@@ -130,7 +128,7 @@ export default function TimelessCollection({ rows, path = TV_PATH, on = new Date
             <p className="text-[11px] tracking-[0.28em] uppercase" style={{ color: BRASS }}>A numbered collection · Inside Voyages</p>
             <p className="ledger-display mt-3 text-[1.7rem] leading-[1.15] md:text-[2.5rem] max-w-2xl">{"Ships with a hotel's manners and a yacht's harbours, chosen one at a time."}</p>
             {(FOUNDER_NOTE_APPROVED || draftNote) && (
-              <figure className="mt-7 max-w-xl border-l pl-5" style={{ borderColor: BRASS }}>
+              <figure className="mt-7 max-w-xl border-t pt-5" style={{ borderColor: BRASS }}>
                 <blockquote className="ledger-display italic text-[1.25rem] md:text-[1.45rem] leading-snug">{FOUNDER_NOTE}</blockquote>
                 <figcaption className="mt-2 text-[12px] tracking-[0.18em] uppercase opacity-75">JW{!FOUNDER_NOTE_APPROVED && " · draft line for James to approve; not on the live page"}</figcaption>
               </figure>
@@ -140,21 +138,48 @@ export default function TimelessCollection({ rows, path = TV_PATH, on = new Date
       </section>
     </>
   ) : undefined;
-  const Plain = ({ t }: { t: TimelessVoyage }) => (
-    <article className="h-full ledger-paper border ledger-border p-5 flex flex-col gap-3">
-      <TimelessStamp tv={t} shipName={t.vesselName ?? t.vesselSlug} size={96} ink="currentColor" />
-      <h3 className="ledger-display text-2xl">{t.vesselName ?? t.vesselSlug}</h3>
-      {t.operator && <p className="ledger-eyebrow">{t.operator}</p>}
-      {t.heroLine && <p className="text-[15px] leading-relaxed ledger-muted">{t.heroLine}</p>}
-      <p className="mt-auto text-[13px] ledger-muted">{t.launchDate ? `First sailing ${fmt(t.launchDate)}. ` : ""}Ship page to follow.</p>
-    </article>
-  );
-  const Grid = ({ xs }: { xs: typeof all }) => (
-    <ul className="grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-      {xs.map((x) => <li key={x.t.vesselSlug} className="flex flex-col min-w-0">
-        {x.t.collectionNumber > 0 && x.t.collectionNumber < 900 && <p className="ledger-display text-[1.6rem] leading-none mb-3" style={{ color: BRASS }}><span className="text-[0.6em] tracking-[0.2em] uppercase align-middle mr-2 opacity-80">No.</span>{String(x.t.collectionNumber).padStart(3, "0")}</p>}
-        <div className="flex-1 flex flex-col [&>*]:flex-1">{x.card ? <ShipCard c={x.card} timeless={exceptionalFewForVessel(x.t.vesselSlug) ? undefined : x.t} /> : <Plain t={x.t} />}</div></li>)}
-    </ul>
+  // Why cruise this way (James, 17 Dec 2026): each reason a fact filed on a ship of the collection, with her picture.
+  const CLD = "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto,c_limit,w_2400/";
+  const BEATS: WhyBeat[] = [
+    { kicker: "The rhythm", title: "Unpack Once, Wake Somewhere New", body: "Your suite travels with you: one unpacking, then a new harbour most mornings, from Exuma Sound to the Dalmatian coast.", ship: "Four Seasons I", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/night`, alt: "Rendering of Four Seasons I lit at night on a calm sea" } },
+    { kicker: "The suite", title: "A Suite, Not a Cabin", body: "Every one of Amangati's 47 suites has its own terrace, from 60 square metres up. Every one of Four Seasons I's 95 suites has one too, from 44.", ship: "Amangati · Four Seasons I", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/suite-loft-terrace`, alt: "Rendering of the Loft Suite's upper terrace on Four Seasons I" } },
+    { kicker: "The harbours", title: "Small Harbours, Close In", body: "Ships this size call where the voyages are named for: Hydra, Antiparos, Korčula, Kotor, Argentario.", ship: "Four Seasons I · Amangati", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/kotor-bay`, alt: "The Bay of Kotor at golden hour", ai: true } },
+    { kicker: "The water", title: "The Sea at Your Feet", body: "At the stern the marina opens onto the water: swimming and watersports from the yacht, and on Amangati two floating platforms and a sport tender for waterskiing.", ship: "Amangati · Four Seasons I", image: { url: `${CLD}jwco/voyages/ships/amangati/marina`, alt: "Rendering of the marina at Amangati's stern" } },
+    { kicker: "The spa", title: "Wellness, Afloat", body: "The Aman Spa takes most of a deck: eight treatment suites on the sea, a hammam, a banya and a two-storey Japanese garden.", ship: "Amangati", image: { url: `${CLD}jwco/voyages/ships/amangati/spa`, alt: "Rendering of a treatment suite in the Aman Spa, open to the sea" } },
+    { kicker: "The table", title: "A Different Table Every Night", body: "Four restaurants aboard Amangati: washoku and an omakase at Akari, teppanyaki at Hiori, fire cooking at the Aman Grill, and Alira in the open air.", ship: "Amangati", image: { url: `${CLD}jwco/voyages/ships/amangati/aman-grill`, alt: "Rendering of the Aman Grill around the open fire" } },
+    { kicker: "The house", title: "One Advisor, Shore to Shore", body: "The nights ashore either side from the house's own Stays, the days in port and the voyage between them, planned as one journey by one person.", ship: "James Wild & Co", image: { url: `${CLD}jwco/voyages/ships/four-seasons-i/ai/cyclades-sunset`, alt: "A Cycladic village above the Aegean at sunset", ai: true } },
+  ];
+  // The ships as full-width chapters (James, 17 Dec 2026: "more wow"): her picture across the screen, her number, her
+  // facts and her fare, with the next ship rising over the last as you scroll.
+  const Chapters = ({ xs }: { xs: typeof all }) => (
+    <ol className="-mx-5 md:-mx-10">
+      {xs.map((x, i) => {
+        const rec = shipBySlug(x.t.vesselSlug)?.data;
+        const img = rec?.hero ?? x.card?.image ?? null;
+        const href = x.card?.href ?? `/voyages/ships/${x.t.vesselSlug}`;
+        return (
+          <li key={x.t.vesselSlug} className="sticky top-0 md:top-16" style={{ zIndex: i + 1 }}>
+            <Link href={href} className="group relative block h-[88svh] min-h-[520px] overflow-hidden text-[#F1E9DA]">
+              {img && <Image src={lean(img.url)} alt={img.alt} fill sizes="100vw" className="object-cover transition-transform duration-[1600ms] group-hover:scale-[1.03] motion-reduce:transition-none" />}
+              <span aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,rgba(12,26,36,.15),rgba(12,26,36,.25)_45%,rgba(12,26,36,.92))]" />
+              <span className="absolute inset-x-5 md:inset-x-10 bottom-8 md:bottom-14 block max-w-3xl">
+                {x.t.collectionNumber > 0 && x.t.collectionNumber < 900 && <span className="block font-display text-[56px] md:text-[88px] leading-none text-transparent [-webkit-text-stroke:1px_#E0B978]">No. {String(x.t.collectionNumber).padStart(3, "0")}</span>}
+                <span className="mt-2 block font-mono text-[11px] tracking-[0.28em] uppercase text-[#E0B978]">{x.t.operator ?? x.card?.eyebrow}{x.t.launchDate && x.t.launchDate > on ? ` · First sailing ${fmt(x.t.launchDate)}` : ""}</span>
+                <span className="mt-2 block font-display text-[42px] md:text-[72px] leading-[0.98]">{nameOf(x)}</span>
+                {x.t.heroLine && <span className="mt-3 block max-w-xl text-[17px] md:text-[19px] leading-relaxed text-[#F1E9DA]/90">{x.t.heroLine}</span>}
+                <span className="mt-5 flex flex-wrap items-baseline gap-x-6 gap-y-2">
+                  {(x.card?.facts ?? []).slice(0, 3).map(([k, v]) => <span key={k} className="font-mono text-[11px] tracking-[0.2em] uppercase text-white/80">{k} · {v}</span>)}
+                </span>
+                <span className="mt-6 flex flex-wrap items-center gap-6">
+                  {x.card?.price && <span className="font-display text-[24px] md:text-[28px]">{x.card.price.label} {x.card.price.amount}</span>}
+                  <span className="ledger-btn-ghost !text-[#F1E9DA] !border-[#F1E9DA]/70">Her voyages</span>
+                </span>
+              </span>
+            </Link>
+          </li>
+        );
+      })}
+    </ol>
   );
   return (
     <div className="theme-sea theme-sea-page jw-tv-night">
@@ -178,9 +203,10 @@ export default function TimelessCollection({ rows, path = TV_PATH, on = new Date
       <SiteHeader />
       <HubShell name="Timeless Voyages" path={path} trail={trail} eyebrow={volumeEyebrow("voyages", "Voyages", "Timeless Voyages")} title="Timeless Voyages" intro={intro} answer={answer} entrance={entrance}
         filling="Ships join the collection one at a time, as each operator's own material is filed; nothing is listed before it is.">
+        <div className="-mx-5 md:-mx-10"><TimelessWhy beats={BEATS} /></div>
         <HubSection eyebrow="Who it is for" title="Is a Timeless Voyage Right for You?" id="timeless-for-h">
           <ul className="grid gap-x-10 gap-y-7 sm:grid-cols-2 max-w-5xl">
-            {FOR_WHOM.map(([k, v]) => <li key={k} className="border-l-2 border-crimson/50 pl-4"><p className="ledger-display text-[1.3rem] leading-snug">{k}</p><p className="mt-1.5 text-[15.5px] leading-relaxed ledger-muted">{v}</p></li>)}
+            {FOR_WHOM.map(([k, v]) => <li key={k} className="border-t ledger-rule pt-4"><p className="ledger-display text-[1.3rem] leading-snug">{k}</p><p className="mt-1.5 text-[15.5px] leading-relaxed ledger-muted">{v}</p></li>)}
           </ul>
         </HubSection>
         <HubSection eyebrow="Why James Wild & Co" title="What Do You Get When You Sail with Us?" id="timeless-why-h">
@@ -189,10 +215,10 @@ export default function TimelessCollection({ rows, path = TV_PATH, on = new Date
           </ol>
         </HubSection>
         <HubSection eyebrow={`${sailing.length} ${sailing.length === 1 ? "ship" : "ships"} sailing`} title="Which Ships Are in the Collection?" id="timeless-ships-h">
-          {sailing.length > 0 ? <Grid xs={sailing} /> : <p className="text-[15px] ledger-muted max-w-2xl">The first ships are being filed.</p>}
+          {sailing.length > 0 ? <Chapters xs={sailing} /> : <p className="text-[15px] ledger-muted max-w-2xl">The first ships are being filed.</p>}
         </HubSection>
         <HubSection eyebrow="First seasons ahead" title="Maiden Voyages" id="maiden-voyages-h">
-          {maiden.length > 0 ? <Grid xs={maiden} /> : <p className="border-l-2 border-crimson pl-4 text-[15px] max-w-2xl">No maiden voyage is filed yet. A ship appears here once her operator has published her first season, and moves to the collection above once she is sailing.</p>}
+          {maiden.length > 0 ? <Chapters xs={maiden} /> : <p className="border-t ledger-rule pt-4 text-[15px] max-w-2xl">No maiden voyage is filed yet. A ship appears here once her operator has published her first season, and moves to the collection above once she is sailing.</p>}
         </HubSection>
         <HubSection eyebrow="How it works" title="How Do You Reserve a Timeless Voyage?" id="timeless-how-h">
           <ol className="grid gap-8 md:grid-cols-3 max-w-5xl">

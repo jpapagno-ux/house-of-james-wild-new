@@ -247,7 +247,7 @@ function Filmstrip({ frames, night }: { frames: FlyFrame[]; night: boolean }) {
     <li key={`${copy ? "b" : "a"}${f.src}${i}`} aria-hidden={copy || undefined} className="shrink-0 pr-2">
       <Link href={f.href} tabIndex={copy ? -1 : undefined} className="group relative block w-[132px] sm:w-[168px] aspect-[3/2] overflow-hidden bg-paper-card">
         <Image src={sharpen(f.src)} alt={copy ? "" : f.alt} fill sizes="168px" className="object-cover transition-transform duration-700 group-hover:scale-[1.06]" />
-        <span className="absolute inset-x-0 bottom-0 px-2 pt-5 pb-1.5 bg-gradient-to-t from-[rgba(38,20,22,0.88)] to-transparent font-mono text-[9px] tracking-[0.12em] uppercase text-white truncate">{f.name}</span>
+        <span className="absolute inset-x-0 bottom-0 px-2 pt-5 pb-1.5 bg-gradient-to-t from-[rgba(26,24,22,0.88)] to-transparent font-mono text-[9px] tracking-[0.12em] uppercase text-white truncate">{f.name}</span>
       </Link>
     </li>
   ));

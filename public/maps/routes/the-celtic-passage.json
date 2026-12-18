@@ -1,0 +1,229 @@
+{
+ "id": "the-celtic-passage",
+ "type": "overland",
+ "title": "The Celtic Passage",
+ "subtitle": "10 days · 9 nights · Dublin to Inverness by road, air and ferry",
+ "code": "ITN-LAND-2026-581427",
+ "days": {
+  "1": "Arrive in Dublin",
+  "2": "Literary Dublin",
+  "3": "The Wicklow Mountains",
+  "4": "Dublin to Edinburgh",
+  "5": "Leith, Dean Village and Stockbridge",
+  "6": "Into the Highlands",
+  "7": "The Road to the Isles",
+  "8": "Northern Skye",
+  "9": "Skye to Inverness",
+  "10": "Home from Inverness"
+ },
+ "stops": [
+  {
+   "day": 1,
+   "name": "Dublin · The Wilder Townhouse",
+   "lat": 53.333,
+   "lng": -6.256,
+   "kind": "lodge",
+   "url": "/stays/the-wilder"
+  },
+  {
+   "day": 3,
+   "name": "Powerscourt Estate",
+   "lat": 53.184,
+   "lng": -6.186,
+   "mode": "road"
+  },
+  {
+   "day": 3,
+   "name": "Sally Gap",
+   "lat": 53.136,
+   "lng": -6.312,
+   "mode": "road"
+  },
+  {
+   "day": 3,
+   "name": "Glendalough",
+   "lat": 53.0105,
+   "lng": -6.329,
+   "mode": "road"
+  },
+  {
+   "day": 3,
+   "name": "Dublin · The Wilder Townhouse",
+   "lat": 53.333,
+   "lng": -6.256,
+   "mode": "road",
+   "kind": "lodge",
+   "url": "/stays/the-wilder"
+  },
+  {
+   "day": 4,
+   "name": "Dublin Airport (DUB)",
+   "lat": 53.4264,
+   "lng": -6.2499,
+   "mode": "road",
+   "kind": "airport"
+  },
+  {
+   "day": 4,
+   "name": "Edinburgh Airport (EDI)",
+   "lat": 55.95,
+   "lng": -3.3725,
+   "mode": "air",
+   "kind": "airport"
+  },
+  {
+   "day": 4,
+   "name": "Leith · Fingal",
+   "lat": 55.981,
+   "lng": -3.173,
+   "mode": "road",
+   "kind": "lodge",
+   "url": "/stays/fingal-edinburgh"
+  },
+  {
+   "day": 6,
+   "name": "Callander",
+   "lat": 56.244,
+   "lng": -4.215,
+   "mode": "road"
+  },
+  {
+   "day": 6,
+   "name": "Loch Lubnaig",
+   "lat": 56.283,
+   "lng": -4.283,
+   "mode": "road"
+  },
+  {
+   "day": 6,
+   "name": "Rannoch Moor",
+   "lat": 56.618,
+   "lng": -4.77,
+   "mode": "road"
+  },
+  {
+   "day": 6,
+   "name": "Glencoe · Glencoe House",
+   "lat": 56.683,
+   "lng": -5.102,
+   "mode": "road",
+   "kind": "lodge",
+   "url": "/stays/glencoe-house"
+  },
+  {
+   "day": 7,
+   "name": "Fort William",
+   "lat": 56.8198,
+   "lng": -5.1052,
+   "mode": "road"
+  },
+  {
+   "day": 7,
+   "name": "Glenfinnan",
+   "lat": 56.872,
+   "lng": -5.438,
+   "mode": "road"
+  },
+  {
+   "day": 7,
+   "name": "Arisaig",
+   "lat": 56.91,
+   "lng": -5.847,
+   "mode": "road"
+  },
+  {
+   "day": 7,
+   "name": "Mallaig",
+   "lat": 57.006,
+   "lng": -5.828,
+   "mode": "road",
+   "kind": "port"
+  },
+  {
+   "day": 7,
+   "name": "Armadale",
+   "lat": 57.064,
+   "lng": -5.896,
+   "mode": "boat",
+   "kind": "port"
+  },
+  {
+   "day": 7,
+   "name": "Sleat · Kinloch Lodge",
+   "lat": 57.15,
+   "lng": -5.84,
+   "mode": "road",
+   "kind": "lodge",
+   "url": "/stays/kinloch-lodge"
+  },
+  {
+   "day": 8,
+   "name": "Portree",
+   "lat": 57.4125,
+   "lng": -6.196,
+   "mode": "road"
+  },
+  {
+   "day": 8,
+   "name": "Old Man of Storr",
+   "lat": 57.507,
+   "lng": -6.183,
+   "mode": "road"
+  },
+  {
+   "day": 8,
+   "name": "Quiraing",
+   "lat": 57.644,
+   "lng": -6.268,
+   "mode": "road"
+  },
+  {
+   "day": 8,
+   "name": "Sleat · Kinloch Lodge",
+   "lat": 57.15,
+   "lng": -5.84,
+   "mode": "road",
+   "kind": "lodge",
+   "url": "/stays/kinloch-lodge"
+  },
+  {
+   "day": 9,
+   "name": "Skye Bridge",
+   "lat": 57.276,
+   "lng": -5.727,
+   "mode": "road"
+  },
+  {
+   "day": 9,
+   "name": "Eilean Donan Castle",
+   "lat": 57.274,
+   "lng": -5.516,
+   "mode": "road"
+  },
+  {
+   "day": 9,
+   "name": "Fort Augustus · Loch Ness",
+   "lat": 57.145,
+   "lng": -4.68,
+   "mode": "road"
+  },
+  {
+   "day": 9,
+   "name": "Inverness · Ness Walk or Boath House",
+   "lat": 57.4778,
+   "lng": -4.2247,
+   "mode": "road",
+   "kind": "lodge",
+   "url": "/stays/ness-walk"
+  },
+  {
+   "day": 10,
+   "name": "Inverness Airport (INV)",
+   "lat": 57.5425,
+   "lng": -4.0475,
+   "mode": "road",
+   "kind": "airport"
+  }
+ ],
+ "map_note": "Road legs solid, the Dublin to Edinburgh flight and the Mallaig to Armadale ferry dashed. Town positions approximate; hotel pins follow from each hotel's own site. Alternative: the Skye Bridge when the ferry cannot sail."
+}

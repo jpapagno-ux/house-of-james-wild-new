@@ -10,6 +10,12 @@ export type SisterGroup = { key: string; name: string; line: string; slugs: stri
 
 export const GROUPS: SisterGroup[] = [
   {
+    key: "charming-inns",
+    name: "Charming Inns",
+    line: "Family-owned historic inns in Charleston's historic district, on King Street and Broad Street.",
+    slugs: ["fulton-lane-inn", "kings-courtyard-inn", "john-rutledge-house-inn"],
+  },
+  {
     key: "chable",
     name: "Chablé",
     line: "Chablé Yucatán, a hacienda with its own cenote in the Yucatán jungle, and Chablé Maroma on the Riviera Maya coast.",
@@ -66,8 +72,8 @@ export const GROUPS: SisterGroup[] = [
   {
     key: "more-collection",
     name: "MORE Collection",
-    line: "The More family's lodges and hotels in South Africa: Lion Sands in the Sabi Sand, Monwana in Thornybush, Marataba in the malaria-free Waterberg and Cape Cadogan in Cape Town.",
-    slugs: ["lion-sands", "monwana-thornybush", "marataba", "cape-cadogan-boutique-hotel"],
+    line: "The More family's lodges and hotels in South Africa: Lion Sands in the Sabi Sand, Marataba in the malaria-free Waterberg and Cape Cadogan in Cape Town. (Monwana left the collection in December 2026 and now runs on its own.)",
+    slugs: ["lion-sands", "marataba", "cape-cadogan-boutique-hotel"],
   },
   {
     key: "belmond",

@@ -158,7 +158,6 @@ export const HOSTS: Record<string, { state: HostConnect; host?: Host }> = {
   ...moreHost("camp:lion-sands/hinkwenu-residence", "lion-sands-hinkwenu", "Hinkwenu Residence", "The residence on exclusive use: who sleeps where and what the team does for you", "the Sabi Sand"),
   ...moreHost("reserve:lion-sands", "lion-sands", "Lion Sands", "The four lodges and two residences at Lion Sands, and which suits your party", "the Sabi Sand"),
   ...moreHost("stay:lion-sands", "lion-sands", "Lion Sands", "The four lodges and two residences at Lion Sands, and which suits your party", "the Sabi Sand"),
-  ...moreHost("stay:monwana-thornybush", "monwana", "Monwana", "The rooms at Monwana in Thornybush and which suits your party", "Thornybush"),
   ...moreHost("stay:marataba", "marataba", "Marataba", "The lodges at Marataba in the Marakele and which suits your party", "the Waterberg"),
   ...moreHost("stay:cape-cadogan-boutique-hotel", "cape-cadogan", "Cape Cadogan", "The rooms at Cape Cadogan in Gardens and which suits your party", "Cape Town"),
   "stay:wilderness-dumatau": { state: "available", host: {

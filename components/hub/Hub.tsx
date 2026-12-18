@@ -49,7 +49,7 @@ export function HubShell({ eyebrow, title, intro, answer, path, name, browse = [
         {/* Under an entrance a film band (a still and a link, never autoplay) sits after the answer, so it never repeats the hero. */}
         {film && entrance && <FilmBand {...film} />}
         {children}
-        <p className="mt-12 border-l-2 border-coast pl-4 text-[15px] ledger-muted max-w-2xl"><span className="ledger-eyebrow !text-coast-deep block mb-1">Filling from the Ledger</span>{filling}</p>
+        {filling && <p className="mt-12 border-l-2 border-coast pl-4 text-[15px] ledger-muted max-w-2xl"><span className="ledger-eyebrow !text-coast-deep block mb-1">Filling from the Ledger</span>{filling}</p>}
         <PlanClose title={closeTitle} />
       </div>
     </main>

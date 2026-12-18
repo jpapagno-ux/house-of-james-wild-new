@@ -33,11 +33,11 @@
   .dot { animation: none; }
 }
 
-/* ── Stay-page banner: the Ink to Garnet gradient (main's .jw-gradient sets the ground and the dark-button rules) ── */
+/* ── Stay-page banner: the ink ground (no colour tint, James, 9 Dec 2026) (main's .jw-gradient sets the ground and the dark-button rules) ── */
 .banner { color: #FFFFFF; }
 
-/* ── Hero: the garnet end of the Ink to Garnet gradient behind the photograph, the house photo fade below ── */
-.hero { background: linear-gradient(150deg, #5A1F23, #3A1C1F 45%, #1A1816); }
+/* ── Hero: the garnet end of the ink ground (no colour tint, James, 9 Dec 2026) behind the photograph, the house photo fade below ── */
+.hero { background: linear-gradient(150deg, #2E2B28, #1A1816); }
 .heroH { height: 100vh; height: 100svh; }
 .slide { position: absolute; inset: 0; }
 .kb { position: absolute; inset: 0; will-change: transform; }
@@ -105,7 +105,7 @@
 .line { color: var(--jw-crimson); font-family: 'Cormorant Garamond', Georgia, serif !important; font-style: italic; font-size: 1.35rem !important; letter-spacing: 0 !important; text-transform: none !important; }
 .noteText { color: var(--jw-stone-text); }
 /* No brand photograph yet: the garnet end of the house gradient, the name set large. */
-.colourField { background: linear-gradient(150deg, #5A1F23, #3A1C1F 45%, #1A1816); }
+.colourField { background: linear-gradient(150deg, #2E2B28, #1A1816); }
 .fieldName { font-size: clamp(2rem, 1.1rem + 3.4vw, 4.2rem); }
 /* "Pair it with": main's squared chip, the pathway's colour only as a 6px dot beside the printed name. */
 .pair { text-transform: none; letter-spacing: 0.04em; font-size: 13px; padding: 8px 12px; }
@@ -141,5 +141,5 @@
 .wear { position: absolute; inset: 0; background: radial-gradient(120px 120px at 100% 0%, rgb(46 43 40 / 0.03), transparent 70%), radial-gradient(120px 120px at 0% 100%, rgb(46 43 40 / 0.03), transparent 70%); }
 .heroCorners { position: absolute; inset: 0; z-index: 1; pointer-events: none; --corner: 28px; }
 @media (min-width: 768px) { .heroCorners { --corner: 44px; } }
-@media (prefers-reduced-transparency: reduce) { .cornerFx { display: none; } .cornerShape { fill: #3A1C1F; } .corner { filter: none; } .wear { display: none; } }
+@media (prefers-reduced-transparency: reduce) { .cornerFx { display: none; } .cornerShape { fill: #2E2B28; } .corner { filter: none; } .wear { display: none; } }
 @media (forced-colors: active) { .cornerFx, .wear { display: none; } .cornerShape { fill: CanvasText; } .corner { filter: none; } }

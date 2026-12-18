@@ -599,7 +599,7 @@ export default function TripPage({ trip: T, mapHtml, images = {}, hero, slides =
           <RecordHero image={slides[0]} slides={slides} film={film} eyebrow={T.slides[0].kicker} title={T.h1} tagline={T.sub} stamp={volStamp} tag={heroMark} />
         ) : (
           <header className="relative min-h-[70svh] flex items-end text-paper" style={{ background: T.slides[0].bg }}>
-            <div className="absolute inset-0 bg-gradient-to-t from-[rgba(38,20,22,0.88)] via-[rgba(38,20,22,0.20)] to-[rgba(26,24,22,0.10)]" aria-hidden="true" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[rgba(26,24,22,0.88)] via-[rgba(26,24,22,0.20)] to-[rgba(26,24,22,0.10)]" aria-hidden="true" />
             {heroMark}
             <div className="relative max-w-ledger mx-auto w-full px-5 md:px-10 pb-10 md:pb-14 pt-40">
               <p className="ledger-eyebrow !text-paper/80">{T.slides[0].kicker}</p>

@@ -38,7 +38,7 @@ The general accent that older components read (`--jw-accent`, `.ledger-crimson`,
 `bg-crimson`) is now **Graphite**, deepening to Ink. That one change keeps hundreds of eyebrows, hovers and active
 fills quiet. Reach for `text-house` / `.ledger-id` only for the crimson touches above.
 
-## 3. One gradient: Ink to Garnet
+## 3. One gradient: Ink to Graphite (Garnet retired, James, 9 Dec 2026: "we did away with the faded colors and tints")
 
 `linear-gradient(90deg | 180deg, #1A1816, #2E2B28, #3A1C1F, #5A1F23)` (`--jw-gradient`, `.jw-gradient`). Use only
 for hero photo fades (bottom fade to `rgba(38,20,22,0.88)`, `--jw-hero-fade`, `.jw-hero-fade`), the ticker band

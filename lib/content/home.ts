@@ -49,7 +49,7 @@ export const HOME = {
       // The film's own opening frame was only 1280×720 and looked soft full
       // screen; this is the same frame AI-upscaled in Cloudinary (25 Oct 2026).
       poster: "https://res.cloudinary.com/jhlnq5h5/image/upload/e_upscale/c_limit,w_2560/q_auto:good/f_jpg/jwco/site/home/home-film-poster.jpg",
-      label: "Wild Earth Stays film: wild places by land and by water",
+      label: "The James Wild & Co film: wild places by land and by water",
     },
     quotes: [
       { text: "I don't send anyone somewhere I wouldn't go back to. The Ledger is that list.", by: "James, Founder & Chief Expedition Officer" },
@@ -160,7 +160,7 @@ export const HOME = {
   film: {
     eyebrow: "The house film",
     title: "Wild Places, by Land and by Water",
-    intro: "The Wild Earth Stays film: the places the house was built on. Press play to watch it full size.",
+    intro: "The James Wild & Co film: the places the house was built on. Press play to watch it full size.",
     caption: "James knows a place.",
     // When the YouTube film is uploaded, set its ID here: the section becomes
     // a click-to-play lite embed and the page adds VideoObject schema.

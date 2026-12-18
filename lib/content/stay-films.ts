@@ -5,10 +5,14 @@
 const CLD = "https://res.cloudinary.com/jhlnq5h5/video/upload";
 
 export type WideFilm =
-  | { kind: "mp4"; src: string; srcMobile: string; poster: string; title: string; credit: string; hero?: boolean }
+  | { kind: "mp4"; src: string; srcMobile: string; poster: string; title: string; credit: string; hero?: boolean; /** below 720p: the film plays on phones only and the photograph holds the hero on larger screens (James, 2 Dec 2026) */ phoneOnly?: boolean }
   | { kind: "vimeo"; id: string; title: string; credit: string; hero?: boolean };
 
 export const STAY_FILMS: Record<string, WideFilm> = {
+  // Monwana's own welcome film (30 s, 1080p) from monwana.com (James, 15 Dec 2026: "use video"; Monwana now independent of MORE).
+  // Lion Sands Ivory Lodge's own hero film (13 s, 4K) from more.co.za (James, 15 Dec 2026: "go complete all").
+  "lion-sands-ivory-lodge": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/lion-sands-ivory-lodge/film/ivory-lodge-hero.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/lion-sands-ivory-lodge/film/ivory-lodge-hero.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg/jwco/stays/lion-sands-ivory-lodge/film/ivory-lodge-hero.jpg`, title: "Ivory Lodge on the Sabie River", credit: "Film courtesy of Lion Sands Game Reserve, MORE", hero: true },
+  "monwana-thornybush": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/monwana-thornybush/film/monwana-welcome-home.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/monwana-thornybush/film/monwana-welcome-home.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg/jwco/stays/monwana-thornybush/film/monwana-welcome-home.jpg`, title: "Coming home to the wild at Monwana", credit: "Film courtesy of Monwana Game Lodge", hero: true },
   // The brands' own films, from anantara.com, kaabaluum.com and singita.com (James, 27 Nov 2026: "use images and videos").
   "anantara-ubud-bali": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/anantara-ubud-bali/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/anantara-ubud-bali/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg/jwco/stays/anantara-ubud-bali/film.jpg`, title: "Anantara Ubud in the Payangan rainforest", credit: "Film courtesy of Anantara Ubud Bali Resort", hero: true },
   "kaaba-luum-mexico": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/kaaba-luum-mexico/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/kaaba-luum-mexico/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg/jwco/stays/kaaba-luum-mexico/film.jpg`, title: "Kaaba Luum in the jungle near Tulum", credit: "Film courtesy of Kaaba Luum", hero: true },
@@ -79,6 +83,7 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     title: "Awasi Patagonia, Chile",
     credit: "Film courtesy of Awasi",
     hero: true,
+    phoneOnly: true,
   },
   // Awasi Atacama (87 s, 540p)
   "awasi-atacama": {
@@ -89,6 +94,7 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     title: "Awasi Atacama, Chile",
     credit: "Film courtesy of Awasi",
     hero: true,
+    phoneOnly: true,
   },
   // Awasi Mendoza (80 s, 720p)
   "awasi-mendoza": {
@@ -182,6 +188,139 @@ export const STAY_FILMS: Record<string, WideFilm> = {
   "lepogo-lodges": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/lepogo-lodges/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/lepogo-lodges/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1920/jwco/stays/lepogo-lodges/film.jpg`, title: "Noka Camp, Lepogo Lodges", credit: "Film courtesy of Lepogo Lodges", hero: true },
   "birkenhead-house": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/birkenhead-house/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/birkenhead-house/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1920/jwco/stays/birkenhead-house/film.jpg`, title: "Birkenhead House, Hermanus", credit: "Film courtesy of The Royal Portfolio", hero: true },
   "the-silo-hotel": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1360/jwco/stays/the-silo-hotel/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/the-silo-hotel/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1360/jwco/stays/the-silo-hotel/film.jpg`, title: "The Silo Hotel, Cape Town", credit: "Film courtesy of The Royal Portfolio", hero: true },
+  // Africa backfill 2 (5 Dec 2026). Each film is the brand's own, from its own lodge page (andbeyond.com,
+  // timeandtideafrica.com, miavana.com, capecadogan.com), copied to the house Cloudinary. James, 2 Dec 2026: "use the videos".
+  // andBeyond Kichwa Tembo Tented Camp (77 s, 1080p; the opening title card is trimmed off)
+  "beyond-kichwa-camp": {
+    kind: "mp4",
+    src: `${CLD}/so_8,eo_38,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/beyond-kichwa-camp/film.mp4`,
+    srcMobile: `${CLD}/so_8,eo_38,q_auto,vc_auto,ac_none,w_960/jwco/stays/beyond-kichwa-camp/film.mp4`,
+    poster: `${CLD}/so_10,q_auto,f_jpg,w_1920/jwco/stays/beyond-kichwa-camp/film.jpg`,
+    title: "andBeyond Kichwa Tembo Tented Camp in the Masai Mara",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+  },
+  // andBeyond Phinda Homestead (127 s, 4K; the opening title card is trimmed off)
+  "phinda-homestead-by-and-beyond": {
+    kind: "mp4",
+    src: `${CLD}/so_6,eo_36,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/phinda-homestead-by-and-beyond/film.mp4`,
+    srcMobile: `${CLD}/so_6,eo_36,q_auto,vc_auto,ac_none,w_960/jwco/stays/phinda-homestead-by-and-beyond/film.mp4`,
+    poster: `${CLD}/so_8,q_auto,f_jpg,w_1920/jwco/stays/phinda-homestead-by-and-beyond/film.jpg`,
+    title: "andBeyond Phinda Homestead in the Phinda Private Game Reserve",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+  },
+  // andBeyond Mnemba Island (145 s, 4K; the opening title card is trimmed off)
+  "beyond-mnemba-by-and-beyond": {
+    kind: "mp4",
+    src: `${CLD}/so_6,eo_36,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/beyond-mnemba-by-and-beyond/film.mp4`,
+    srcMobile: `${CLD}/so_6,eo_36,q_auto,vc_auto,ac_none,w_960/jwco/stays/beyond-mnemba-by-and-beyond/film.mp4`,
+    poster: `${CLD}/so_6,q_auto,f_jpg,w_1920/jwco/stays/beyond-mnemba-by-and-beyond/film.jpg`,
+    title: "andBeyond Mnemba Island off Zanzibar",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+  },
+  // andBeyond Sossusvlei Desert Lodge (147 s, 404p: phones only until andBeyond sends a better file)
+  "beyond-sussuvlei-desert-lodge": {
+    kind: "mp4",
+    src: `${CLD}/so_8,eo_38,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/beyond-sussuvlei-desert-lodge/film.mp4`,
+    srcMobile: `${CLD}/so_8,eo_38,q_auto,vc_auto,ac_none,w_960/jwco/stays/beyond-sussuvlei-desert-lodge/film.mp4`,
+    poster: `${CLD}/so_12,q_auto,f_jpg,w_1920/jwco/stays/beyond-sussuvlei-desert-lodge/film.jpg`,
+    title: "andBeyond Sossusvlei Desert Lodge in the Namib",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+    phoneOnly: true,
+  },
+  // andBeyond Benguerra Island (63 s, 1080p; the opening title card is trimmed off)
+  "benguerra-island-by-and-beyond": {
+    kind: "mp4",
+    src: `${CLD}/so_7,eo_37,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/benguerra-island-by-and-beyond/film.mp4`,
+    srcMobile: `${CLD}/so_7,eo_37,q_auto,vc_auto,ac_none,w_960/jwco/stays/benguerra-island-by-and-beyond/film.mp4`,
+    poster: `${CLD}/so_8,q_auto,f_jpg,w_1920/jwco/stays/benguerra-island-by-and-beyond/film.jpg`,
+    title: "andBeyond Benguerra Island in the Bazaruto Archipelago",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+  },
+  // andBeyond Grumeti Serengeti River Lodge (150 s, 1080p; the opening title card is trimmed off)
+  "beyond-grumeti-safari-camp": {
+    kind: "mp4",
+    src: `${CLD}/so_7,eo_37,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/beyond-grumeti-safari-camp/film.mp4`,
+    srcMobile: `${CLD}/so_7,eo_37,q_auto,vc_auto,ac_none,w_960/jwco/stays/beyond-grumeti-safari-camp/film.mp4`,
+    poster: `${CLD}/so_8,q_auto,f_jpg,w_1920/jwco/stays/beyond-grumeti-safari-camp/film.jpg`,
+    title: "andBeyond Grumeti Serengeti River Lodge",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+  },
+  // andBeyond Ngala Safari Lodge (1080p; the opening title card is trimmed off)
+  "ngala-safari-lodge-by-beyond": {
+    kind: "mp4",
+    src: `${CLD}/so_7,eo_37,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/ngala-safari-lodge-by-beyond/film.mp4`,
+    srcMobile: `${CLD}/so_7,eo_37,q_auto,vc_auto,ac_none,w_960/jwco/stays/ngala-safari-lodge-by-beyond/film.mp4`,
+    poster: `${CLD}/so_12,q_auto,f_jpg,w_1920/jwco/stays/ngala-safari-lodge-by-beyond/film.jpg`,
+    title: "andBeyond Ngala Safari Lodge in the Kruger",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+  },
+  // andBeyond Suyian Lodge (1080p; the opening title card is trimmed off)
+  "suyian-lodge-by-and-beyond": {
+    kind: "mp4",
+    src: `${CLD}/so_6,eo_36,q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/suyian-lodge-by-and-beyond/film.mp4`,
+    srcMobile: `${CLD}/so_6,eo_36,q_auto,vc_auto,ac_none,w_960/jwco/stays/suyian-lodge-by-and-beyond/film.mp4`,
+    poster: `${CLD}/so_12,q_auto,f_jpg,w_1920/jwco/stays/suyian-lodge-by-and-beyond/film.jpg`,
+    title: "andBeyond Suyian Lodge in Laikipia",
+    credit: "Film courtesy of andBeyond",
+    hero: true,
+  },
+  // Time + Tide Chinzombo (15 s, 1080p)
+  "time-tide-chinzombo-2": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/time-tide-chinzombo-2/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/time-tide-chinzombo-2/film.mp4`,
+    poster: `${CLD}/so_1,q_auto,f_jpg,w_1920/jwco/stays/time-tide-chinzombo-2/film.jpg`,
+    title: "Time + Tide Chinzombo on the Luangwa River",
+    credit: "Film courtesy of Time + Tide",
+    hero: true,
+  },
+  // Time + Tide Mchenja (15 s, 1080p)
+  "time-tide-mchenja": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/time-tide-mchenja/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/time-tide-mchenja/film.mp4`,
+    poster: `${CLD}/so_8,q_auto,f_jpg,w_1920/jwco/stays/time-tide-mchenja/film.jpg`,
+    title: "Time + Tide Mchenja on the Luangwa River",
+    credit: "Film courtesy of Time + Tide",
+    hero: true,
+  },
+  // Time + Tide Chongwe (16 s, 1080p)
+  "time-tide-chongwe-2": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/time-tide-chongwe-2/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/time-tide-chongwe-2/film.mp4`,
+    poster: `${CLD}/so_8,q_auto,f_jpg,w_1920/jwco/stays/time-tide-chongwe-2/film.jpg`,
+    title: "Time + Tide Chongwe on the Lower Zambezi",
+    credit: "Film courtesy of Time + Tide",
+    hero: true,
+  },
+  // Miavana by Time + Tide (58 s, 720p)
+  "miavana-by-time-tide": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/miavana-by-time-tide/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/miavana-by-time-tide/film.mp4`,
+    poster: `${CLD}/so_1,q_auto,f_jpg,w_1920/jwco/stays/miavana-by-time-tide/film.jpg`,
+    title: "Miavana by Time + Tide off northern Madagascar",
+    credit: "Film courtesy of Time + Tide",
+    hero: true,
+  },
+  // Cape Cadogan (8 s, 1080p)
+  "cape-cadogan-boutique-hotel": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none,w_1920/jwco/stays/cape-cadogan-boutique-hotel/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/cape-cadogan-boutique-hotel/film.mp4`,
+    poster: `${CLD}/so_1,q_auto,f_jpg,w_1920/jwco/stays/cape-cadogan-boutique-hotel/film.jpg`,
+    title: "Cape Cadogan in Gardens, Cape Town",
+    credit: "Film courtesy of Cape Cadogan",
+    hero: true,
+  },
 };
 
 /** Back-compat for the in-page film band (components/stay/AmbientFilm). */

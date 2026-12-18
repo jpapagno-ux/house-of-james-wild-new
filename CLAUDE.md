@@ -7,7 +7,9 @@
 - House Crimson `#8B2525` is the single accent: seal, logo and rule, Ledger IDs, key dates, "Plan with James".
   One or two crimson touches per screen. `--jw-accent` / `.ledger-crimson` / `text-crimson` are Graphite now; use
   `text-house` / `.ledger-id` for real crimson.
-- The one gradient, Ink to Garnet (`#1A1816, #2E2B28, #3A1C1F, #5A1F23`): hero photo fades, the ticker, the opening.
+- No colour tints or faded colour washes (James, 9 Dec 2026: "we did away with the faded colors and tints"). The one gradient
+  is Ink to Graphite (`#1A1816, #2E2B28`), neutral: hero photo fades, volume entrances, the ticker, the opening. Garnet is
+  retired; `npm run check:palette` fails if it comes back. Wild Pathway colour on stay pages (below) is the only exception.
 - Volumes (the Heritage set) come only from `lib/volumes.ts`: a 5px tab, map pins and an occasional volume-mist
   panel, never sections, buttons or chips; volume words use the deep (`volumeInk`). Never write a volume hex anywhere
   else: `volumeCss()` feeds the CSS variables and `npm run check:palette` (before every build) fails on drift.
@@ -20,7 +22,7 @@
   the pathway stamp sits on the hero photograph in white ink, transparent, with one press-in and a slight drift (none
   under reduced motion); one slim tinted pathway row under the jump links; a faint pathway tint on the page ground
   (cards stay white); the bottom bar in the deep pathway colour. This is the one exception to the white ground and to
-  Ink to Garnet as the hero fade, and it lives only inside `.journal-style` stay pages. Pathway colour comes only from
+  the neutral hero fade, and it lives only inside `.journal-style` stay pages. Pathway colour comes only from
   the pathway scope (`.pathway-0N`, `--jw-path`): never write a pathway hex in a component. House Crimson stays the
   single accent. A stay with no approved pathway keeps the ink hero. No other tinted bands or sections.
 - Stay pages: Field questions fold (first one open); every answer stays in the page source and the FAQ markup is
@@ -33,6 +35,16 @@
 - No hare in the house watercolours (James, 23 Nov 2026): sign-in trails, Europe plates, the founder's sketchbook,
   guide and voyage plates and the email header show the place only. Do not paint the hare or Iggi into new plates.
 - Full rule: `docs/brand-colours.md`.
+
+## Around the Corner (James, 6 Dec 2026, JW-ATC-001 Addendum A)
+- Charleston pilot. Charming Inns is an approved partner: Fulton Lane Inn, Kings Courtyard Inn, John Rutledge House Inn
+  (STY-2026-000797 to 000799), filed under South Carolina (DST-2026-000116); the Charleston place (DST-2026-000117)
+  stays coming soon until its guide is written. Facts, rooms and photographs from each inn's own site only.
+- Collection address /stays/around-the-corner. Breadcrumb label stays "USA & Canada"; structured data says United States.
+- Parchment `#EDE7DA` as one panel only. Antique Brass and Coastal Mist are decoration only; text in them only on Ironwork.
+- Third-party press rankings may be shown, attributed to the publication as the brand's own site prints them.
+- Approved Library fields (independent property, walking times to named sights, recommended nights) and Iggi intents
+  come later: the intents after the site is built.
 
 ## Sources (James, 31 Oct 2026)
 - Facts, photos and pins for a property come only from that brand's own website (or its owner's
@@ -79,7 +91,7 @@
 
 ## Where the house sells (James, 1 Nov 2026)
 - No Habitas properties anywhere (Habitas closed Tulum and Namibia; records are excluded in the library).
-- No Middle East stays, pages or maps (e.g. UAE, Oman, Jordan, Saudi Arabia, Qatar, Israel). Turkey may be added later.
+- No Middle East stays, pages or maps (e.g. UAE, Oman, Jordan, Saudi Arabia, Qatar, Israel). Turkey is open and sold as Europe (James, 5 Dec 2026: keep the three stays and the Turkey country page).
 - Egypt and Morocco are Africa, not the Middle East, and can be sold.
 - No Malawi (James, 31 Oct 2026). Ethiopia is a future country (Lale's Camp held).
 
@@ -89,7 +101,7 @@
   desktop; Why I Added It (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
   as swipe cards with filed prices; a photo chapter; What You Can Expect (experiences and features, once); offers; Iggi in
   his card, above the map; map; How to Reserve (no sample quote; one line for the host call); questions; the pathway.
-- Film first on the hero (James, 2 Dec 2026: "if we see any videos on the websites for the properties, let's use those for our heroes"): when completing a stay, look on the brand's own site for a film; where one exists, copy it to Cloudinary (`jwco/stays/<stay>/film`), file it in `lib/content/stay-films.ts` with `hero: true` and the credit "Film courtesy of <brand>". The photograph stays as the poster and where film cannot play. Never a film from a booking site or a third party.
+- Film first on the hero (James, 2 Dec 2026: "if we see any videos on the websites for the properties, let's use those for our heroes"): when completing a stay, look on the brand's own site for a film; where one exists, copy it to Cloudinary (`jwco/stays/<stay>/film`), file it in `lib/content/stay-films.ts` with `hero: true` and the credit "Film courtesy of <brand>". The photograph stays as the poster and where film cannot play. Never a film from a booking site or a third party. Quality floor (James, 2 Dec 2026): a film below 720p is filed `phoneOnly: true`, so it plays on phones and the photograph holds the hero on larger screens until the brand sends a better file (Awasi Patagonia and Atacama today). A brand film that carries the brand's own small logo is kept (James, 5 Dec 2026, on the andBeyond films); trim title cards only.
 - Say each thing once. One house icon and one heading style per section. The anchor is for Voyages and Timeless Voyages only (James, 1 Dec 2026): on stays, hotels and reserves How to Reserve and the from price carry the key (`/icons/field/key.svg`). The whole cruise set stays on the voyage pages (James, 2 Dec 2026): stay, hotel and reserve pages use the land set only, drawn in the same hand: tree ring (rooms), signpost (map, nearest airport), compass (Wild Pathway), lantern (questions), tag (offers), key (reserve, from price). No advisor line or pathway chips under the hero.
 - Round two (James, 23 Nov 2026): the intro is a written traveller introduction of two or three sentences from the
   stay's own filed facts, kept in `lib/journal-style/intros.json` (no Ledger ID or "filed in the Ledger" wording on the
@@ -145,6 +157,7 @@
   is still missing. No piecemeal roll-outs across regions.
 - New stays join by adding their slug to that file and an introduction to `intros.json` (`tests/journal-style.test.ts`
   fails without one). Change the template only when James asks.
+- No postcard, no colour wash on card photographs (James, 17 Dec 2026: "wasted space"; "get rid of the photo tints and the red photo tints"): the "A card from the house" postcard is removed from every stay page and from the country pages; do not add it back. Record cards (`components/hub/ToneCard.tsx`) show the photograph clean, with only a low ink fade behind the name, on a white body; the pathway shows in the top tab, the dot, the eyebrow and the arrow only.
 - No vertical lines (James, 23 Nov 2026: "I do not want any vertical lines on the site anywhere"): no accent bar beside
   text and no column dividers on public pages; separate with space and horizontal hairlines. `app/globals.css` removes
   them site-wide (desks, tables and form steppers excepted); do not add new ones. Scroll effects only where they help.

@@ -1,9 +1,13 @@
+import { pathwaySlugOf } from "@/lib/content/gatherings";
 import Image from "next/image";
 import Link from "next/link";
 import { FieldIcon, type FieldIconName } from "@/components/ledger/FieldIcon";
+import { JwcoSeal } from "@/components/ledger/Marks";
 import AccordionRow from "@/components/journal/AccordionRow";
 import IggiMark from "@/components/iggi/IggiMark";
+import { HOUSE_AI_LINE } from "@/lib/iggi/disclosure";
 import PathwayStamp from "@/components/pathways/PathwayStamp";
+import HeroFilm from "./HeroFilm";
 import { pathwayStays } from "@/lib/content/pathways";
 import { PATHWAYS_ON } from "@/lib/content/pathways/flag";
 import TEMPLATE from "@/lib/journal-style/template-stays.json";
@@ -111,9 +115,10 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
   const ef = efEdition(s.ledgerId);
   return (
     <section id="journal-hero" aria-label={s.name} className="jw-onphoto relative isolate h-[100svh] min-h-[600px] overflow-hidden bg-ink-deep text-white">
-      {film
-        ? <video className="absolute inset-0 h-full w-full object-cover" autoPlay muted loop playsInline poster={film.poster} aria-label={film.title}><source src={film.srcMobile} media="(max-width: 767px)" /><source src={film.src} /></video>
-        : <Image src={hero.url} alt={hero.alt} fill priority sizes="100vw" className="object-cover" />}
+      {/* a film below 720p plays on phones only: the photograph holds the hero on larger screens, and no film is fetched there */}
+      {/* the film carries its own Pause film / Play film control, remembered for the viewer (James, 2 Dec 2026) */}
+      {(!film || film.phoneOnly) && <Image src={hero.url} alt={hero.alt} fill priority sizes="100vw" className="object-cover" />}
+      {film && <HeroFilm film={film} />}
       <span aria-hidden className="absolute inset-0" style={{ background: SCRIM }} />
       <div className={`${WRAP} relative flex h-full flex-col justify-end pb-28 md:pb-20`}>
         <p className={`${T.label} text-white/85`}>{ef ? `The Exceptional Few · ${collectionNo(ef.collectionNumber)}${s.country ? ` · ${s.country}` : ""}` : eyebrow ?? `Volume I · Stays${s.country ? ` · ${s.country}` : ""}`}</p>
@@ -121,7 +126,7 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
         {(ef?.heroLine ?? s.tagline) && <p className={`${T.lead} mt-4 max-w-2xl text-white/90`}>{ef?.heroLine ?? s.tagline}</p>}
         <div className="mt-8 flex flex-wrap items-center gap-5">
           <a href="#reserve" className="ledger-btn ledger-btn--house">Check your dates</a>
-          {film && <p className={`${T.label} text-white/70`}>{film.credit}</p>}
+          {film && <p className={`${T.label} text-white/70${film.phoneOnly ? " md:hidden" : ""}`}>{film.credit}</p>}
         </div>
       </div>
       {ef && <div aria-hidden className="pointer-events-none absolute right-4 top-24 md:top-auto md:right-10 md:bottom-20"><span className="block md:hidden"><EFStamp no={ef.collectionNumber} size={150} rotate={-6} seed={ef.collectionNumber * 7 + 3} onPhoto /></span><span className="hidden md:block"><EFStamp no={ef.collectionNumber} size={230} rotate={-6} seed={ef.collectionNumber * 7 + 3} onPhoto /></span></div>}
@@ -134,19 +139,20 @@ export function SampleHero({ v, variant, eyebrow }: { v: View; variant: Variant;
 // rooms: the same rows the stay page prints (rate-card rooms with their filed rates, or the house room library), with the page's own room pick
 export type SampleRoom = { name: string; sleeps: number | null; list: string | null; now: string | null; basis?: string; facts?: string[]; lede?: string | null; features?: string[]; flag?: string; photo?: { url: string; alt: string } | null; action?: React.ReactNode };
 // stays: a reserve (Stage 10) prints its lodges and private residences in the rooms' place, as the same cards
-export type StaysHead = { label: string; title: string; glanceLabel: string; glanceValue: string; from?: string | null };
-export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar, footnote, stays, after }: { v: View; variant: Variant; rooms: SampleRoom[]; roomsFallback?: React.ReactNode; basis: string; promo: string | null; bar?: React.ReactNode; footnote?: string | null; stays?: StaysHead; /** under the cards: a lodge page lists the other lodges on its reserve */ after?: React.ReactNode }) {
+export type StaysHead = { label: string; title: string; glanceLabel: string; glanceValue: string; from?: string | null; /** a voyage (JWC-STYLE-01 for Voyages): the cruise icons, and its own facts first in the glance */ icon?: FieldIconName; glance?: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] };
+export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar, footnote, stays, after, gallery }: { v: View; variant: Variant; rooms: SampleRoom[]; roomsFallback?: React.ReactNode; basis: string; promo: string | null; bar?: React.ReactNode; footnote?: string | null; stays?: StaysHead; /** under the cards: a lodge page lists the other lodges on its reserve */ after?: React.ReactNode; /** Timeless Voyages: one refined photo scroll in place of the pinned chapters (James, 16 Dec 2026) */ gallery?: React.ReactNode }) {
   const { s } = v;
   const priced = rooms.map((r) => r.now ?? r.list).filter(Boolean) as string[];
-  const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === s.slug)?.primary.name ?? null : null;
+  const pwName = PATHWAYS_ON ? pathwayStays().find((r) => r.slug === pathwaySlugOf(s.slug))?.primary.name ?? null : null;
   const ef = efEdition(s.ledgerId);
   // The Exceptional Few (James, 28 Nov 2026): the six signals sit in the at-a-glance grid, first, then the usual facts.
   const glance: { icon: FieldIconName; label: string; value: string; wide?: boolean }[] = [
     ...(ef ? ef.signals.map((g) => ({ icon: "frond" as FieldIconName, label: SIGNAL_LABEL[g.key], value: g.line, wide: true })) : []),
+    ...(stays?.glance ?? []),
     ...(v.suited.length && !ef ? [{ icon: "frond" as FieldIconName, label: "Best for", value: v.suited.slice(0, 3).join(", "), wide: true }] : []),
     ...(s.bestMonths ? [{ icon: "sun" as FieldIconName, label: "Best months", value: s.bestMonths }] : []),
-    ...(stays ? [{ icon: "tree-ring" as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "tree-ring" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
-    ...(stays ? (stays.from ? [{ icon: "key" as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "key" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
+    ...(stays ? [{ icon: (stays.icon ?? "tree-ring") as FieldIconName, label: stays.glanceLabel, value: stays.glanceValue, wide: true }] : rooms.length ? [{ icon: "tree-ring" as FieldIconName, label: "Rooms", value: `${rooms.length} room type${rooms.length === 1 ? "" : "s"}` }] : []),
+    ...(stays ? (stays.from ? [{ icon: (stays.icon ? "anchor" : "key") as FieldIconName, label: "From", value: stays.from }] : []) : priced.length ? [{ icon: "key" as FieldIconName, label: "From", value: `${priced[0]} ${basis.split("·")[0].trim()}` }] : []),
     ...(s.airport ? [{ icon: "signpost" as FieldIconName, label: "Nearest airport", value: s.airport, wide: true }] : []),
     ...(pwName ? [{ icon: "compass" as FieldIconName, label: "Wild Pathway", value: pwName }] : []),
   ];
@@ -185,7 +191,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
   const Rooms = rooms.length === 0 ? (roomsFallback ? <div className={`${WRAP} ${GAP} scroll-mt-32`}>{roomsFallback}</div> : null) : (
     <section id="rooms" aria-label="Rooms" className={`!bg-mist ${GAP}`}>
       <div className={WRAP}>
-        <Head icon="tree-ring" label={stays?.label ?? "Rooms"} title={stays?.title ?? "Where You’ll Sleep"} />
+        <Head icon={stays?.icon ?? "tree-ring"} label={stays?.label ?? "Rooms"} title={stays?.title ?? "Where You’ll Sleep"} />
       </div>
       {promo && <p className={`${WRAP} ${T.label} mt-4 text-house`}>{promo}</p>}
       {bar && <div className={`${WRAP} mt-6`}>{bar}</div>}
@@ -194,8 +200,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
           <li key={r.name} className="flex w-[78vw] max-w-[420px] shrink-0 snap-start flex-col bg-white">
             {r.photo
               ? <figure className="relative aspect-[4/5] overflow-hidden bg-mist"><Image src={r.photo.url} alt={r.photo.alt} fill sizes="(min-width:768px) 420px, 78vw" className="object-cover" /></figure>
-              /* a room with no photograph filed says so, so the gap is seen (James, 28 Nov 2026: "for rooms add photo coming soon") */
-              : <div data-photo-missing={r.name} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Photo coming soon</p></div>}
+              /* a room with no photograph filed says so, so the gap is seen (James, 28 Nov 2026: "for rooms add photo coming soon"), on the house seal (James, 15 Dec 2026: "use our logo in the placeholder") */
+              : <div data-photo-missing={r.name} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><JwcoSeal size={64} className="opacity-80" /><p className={T.label}>Photo coming soon</p></div>}
             <div className="flex flex-1 flex-col p-5 md:p-6">
               <h3 className="font-display font-medium text-[24px] leading-tight text-graphite">{r.name}</h3>
               <p className={`${T.label} mt-3 text-stone-text`}>{r.facts?.length ? r.facts.join(" · ") : r.sleeps ? `Sleeps ${r.sleeps}` : ""}{r.flag ? ` · ${r.flag}` : ""}</p>
@@ -266,7 +272,8 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
           </div>
         )}
       </section>
-      {(variant === "a" || variant === "d") && <>
+      {gallery && <>{gallery}{Rooms}</>}
+      {!gallery && (variant === "a" || variant === "d") && <>
         {chapters.slice(0, 1).map((c, i) => <Chapter key={c.label} no={`0${i + 1}`} grand={!!ef} {...c} />)}
         {Rooms}
         {chapters.slice(1).map((c, i) => <Chapter key={c.label} no={`0${i + 2}`} grand={!!ef} {...c} />)}
@@ -294,7 +301,7 @@ export function SampleBody({ v, variant, rooms, roomsFallback, basis, promo, bar
 
 // What you can expect: what there is to do and what the stay gives you, in one place, told once.
 const ICONS: FieldIconName[] = ["sun", "frond", "tree-ring", "coral"];
-export function SampleExpect({ v, cards, children }: { v: View; cards: { title: string; image?: string; alt?: string }[]; children?: React.ReactNode }) {
+export function SampleExpect({ v, cards, children, labels }: { v: View; cards: { title: string; image?: string; alt?: string }[]; children?: React.ReactNode; /** Gatherings tells the same section for a group */ labels?: { label: string; title: string; rows: [string, string] } }) {
   const { s } = v;
   const list = (items: string[]) => <ul className="space-y-2">{items.map((x) => <li key={x}>{x}</li>)}</ul>;
   const shown = cards.filter((c) => c.image);
@@ -320,7 +327,7 @@ export function SampleExpect({ v, cards, children }: { v: View; cards: { title: 
                     {/* an AI picture says so on the picture: white lettering, no box (James, 28 Nov 2026) */}
                     {c.photo.ai && <figcaption data-ai-picture className={`${T.label} absolute bottom-3 left-3 right-3 text-white [text-shadow:0_1px_2px_rgba(0,0,0,.85),0_0_10px_rgba(0,0,0,.6)]`}>Image coming soon · AI generated</figcaption>}
                   </figure>
-                : <div data-image-missing={c.title} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><FieldIcon name="mountain-sun" height={26} /><p className={T.label}>Image coming soon</p></div>}
+                : <div data-image-missing={c.title} className="flex aspect-[4/5] flex-col items-center justify-center gap-4 bg-mist text-stone-text"><JwcoSeal size={64} className="opacity-80" /><p className={T.label}>Image coming soon</p></div>}
               {/* the description folds under the name (James, 28 Nov 2026); the words stay in the page source */}
               {c.line
                 ? <details className="group mt-4 border-b border-[color:var(--jw-border,#DCD7D0)] pb-3">
@@ -338,10 +345,10 @@ export function SampleExpect({ v, cards, children }: { v: View; cards: { title: 
     );
     return (
       <section id="expect" aria-label="What you can expect" className="bg-white scroll-mt-32">
-        <Head icon="mountain-sun" label="Experiences and the stay" title="What You Can Expect" />
+        <Head icon="mountain-sun" label={labels?.label ?? "Experiences and the stay"} title={labels?.title ?? "What You Can Expect"} />
         {lead && <p className={`${T.lead} mt-6 max-w-3xl text-graphite`}>{lead}</p>}
-        {row("Things to do", v.expect.experiences)}
-        {row("At the stay", v.expect.features)}
+        {row(labels?.rows[0] ?? "Things to do", v.expect.experiences)}
+        {row(labels?.rows[1] ?? "At the stay", v.expect.features)}
         {v.expect.also && <p className={`${T.body} mt-8 max-w-[62ch] text-graphite`}>{v.expect.also}</p>}
       </section>
     );
@@ -384,6 +391,7 @@ export function SampleIggi({ name, children }: { name: string; children: React.R
           <p className={`${T.label} text-stone-text`}>Iggi · the house field guide</p>
           <h2 className={`${T.h2} mt-2 text-graphite`}>Ask Iggi About {name}</h2>
           <p className={`${T.lead} mt-3 max-w-2xl text-graphite`}>Iggi is the house&rsquo;s AI guide. He answers from the Ledger, says where each answer comes from, and hands prices and bookings to a person.</p>
+          <p className={`${T.body} mt-2 max-w-2xl text-stone-text`}>{HOUSE_AI_LINE}</p>
           <p className={`${T.label} mt-5 text-stone-text`}>Try asking</p>
           <ul className={`${T.body} mt-2 space-y-1 text-graphite`}>
             <li>Which room suits us?</li>

@@ -13,6 +13,7 @@ import polarCircle from "./trips/polar-circle-air-cruise.json";
 import mxChable from "./trips/yucatan-and-the-riviera-maya-with-chable.json";
 import gtSeven from "./trips/guatemala-in-7-days.json";
 import bzDeep from "./trips/deep-belize.json";
+import celticPassage from "./trips/the-celtic-passage.json";
 import { activeGroups } from "@/lib/dates";
 
 // Journeys (overland) and voyages, from James's route files. Each record is
@@ -107,6 +108,9 @@ const FILED: Record<string, Trip> = {
   "yucatan-and-the-riviera-maya-with-chable": mxChable as unknown as Trip,
   "guatemala-in-7-days": gtSeven as unknown as Trip,
   "deep-belize": bzDeep as unknown as Trip,
+  // The Celtic Edition (James, 9 Dec 2026): Ireland and Scotland, Overland · The Other Europe. Proposed stays, not yet
+  //   visited (James plans the route 12 to 22 May 2027); copy_approved false until James approves the preview.
+  "the-celtic-passage": celticPassage as unknown as Trip,
 };
 
 // Sailings past their date are dropped here (lib/dates.ts), and a group left

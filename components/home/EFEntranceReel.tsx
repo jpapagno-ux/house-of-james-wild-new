@@ -59,8 +59,8 @@ export default function EFEntranceReel({ slides, total, allHref }: { slides: EFS
           </div>
         );
       })}
-      {/* the house gradient, Ink to Garnet, from the foot and the left so the words always read */}
-      <div className="absolute inset-0 pointer-events-none" style={{ background: "linear-gradient(180deg, rgba(26,24,22,0.35) 0%, rgba(26,24,22,0) 28%, rgba(46,43,40,0.15) 55%, rgba(58,28,31,0.82) 88%, rgba(26,24,22,0.95) 100%)" }} />
+      {/* a neutral ink fade (no colour tint, James, 9 Dec 2026), from the foot and the left so the words always read */}
+      <div className="absolute inset-0 pointer-events-none" style={{ background: "linear-gradient(180deg, rgba(26,24,22,0.35) 0%, rgba(26,24,22,0) 28%, rgba(46,43,40,0.15) 55%, rgba(26,24,22,0.78) 88%, rgba(26,24,22,0.95) 100%)" }} />
       <div className="absolute inset-0 pointer-events-none hidden md:block" style={{ background: "linear-gradient(90deg, rgba(26,24,22,0.7) 0%, rgba(26,24,22,0.25) 42%, rgba(26,24,22,0) 65%)" }} />
 
       <div className="relative h-full max-w-ledger mx-auto px-5 md:px-10 flex flex-col justify-end pb-24 md:pb-28">

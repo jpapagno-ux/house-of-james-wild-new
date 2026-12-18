@@ -105,8 +105,9 @@ export const VOLUMES: MegaMenu[] = [
     tone: volumeLeather("gatherings"),
     intro: "Family residences for the generations who travel together.",
     browse: [
-      { label: "Celebrations", href: "/gatherings?for=celebrations" },
-      { label: "Multigenerational", href: "/gatherings?for=multigenerational" },
+      { label: "Find a house for your group", href: "/gatherings#finder-h" },
+      { label: "Private safari houses", href: "/gatherings#reserve-houses-h" },
+      { label: "Plan a gathering", href: "/plan?volume=gatherings" },
     ],
     ledger: [],
   },
@@ -231,9 +232,10 @@ export const LEGAL_NAV: NavLink[] = [
   { label: "Privacy", href: "/legal/privacy" },
 ];
 
-/** The volumes the header, menus and footer link to. Gatherings is a house brand named in
- *  plain text, never linked from shared chrome (James, 2 Nov 2026). */
-export const LINKED_VOLUMES = VOLUMES.filter((v) => v.href !== "/gatherings");
+/** The volumes the header, menus and footer link to: all six, in house order. Gatherings joined the shared chrome on
+ *  9 Dec 2026 (James, sending the phone menu without Volume III: "we don't offer the gatherings on the site navigation
+ *  yet"); it was plain text only from 2 Nov 2026. */
+export const LINKED_VOLUMES = VOLUMES;
 /** The house's lines, as plain text for the footer ("Stays · Voyages · Safaris · Gatherings"). */
 export const HOUSE_LINE = ["Stays", "Voyages", "Safaris", "Gatherings"];
 
@@ -265,6 +267,7 @@ export const LIVE_ROUTES: { path: string; priority: number; changeFrequency: "da
   { path: "/destinations/asia/indonesia/komodo", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/asia/indonesia/bali", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/south-america/chile/rapa-nui", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/destinations/usa-canada/south-carolina/charleston", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/south-america/chile/atacama", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/south-america/chile/patagonia", priority: 0.8, changeFrequency: "monthly" },
   { path: "/destinations/europe/slovenia/ljubljana", priority: 0.8, changeFrequency: "monthly" },
@@ -441,6 +444,11 @@ export const LIVE_ROUTES: { path: string; priority: number; changeFrequency: "da
   { path: "/overland/mexico/yucatan-and-the-riviera-maya-with-chable", priority: 0.7, changeFrequency: "monthly" },
   { path: "/overland/guatemala/guatemala-in-7-days", priority: 0.7, changeFrequency: "monthly" },
   { path: "/overland/belize/deep-belize", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/overland/scotland/the-celtic-passage", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/destinations/europe/ireland/dublin", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/destinations/europe/scotland/edinburgh", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/destinations/europe/scotland/scottish-highlands", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/destinations/europe/scotland/isle-of-skye", priority: 0.8, changeFrequency: "monthly" },
 ];
 
 /** Years on the road (exploring since 1982). The house says "44 years" in 2026. */

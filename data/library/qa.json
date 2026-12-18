@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-02",
+ "checkedOn": "2026-12-17",
  "rows": [
   {
    "stay_id": "6afcd60dd016b84dcfe94ea1",
@@ -995,6 +995,16 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade21473f",
+   "slug": "boath-house",
+   "name": "Boath House",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8db",
    "slug": "boluntiku-hotel",
    "name": "Bolontiku",
@@ -1669,6 +1679,16 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade214742",
+   "slug": "duisdale-house-hotel",
+   "name": "Duisdale House Hotel",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8f2",
    "slug": "dukes-camp-okavango",
    "name": "Duke's Camp Okavango",
@@ -2108,6 +2128,16 @@
    "released": false
   },
   {
+   "stay_id": "6b1901ad29ef5972049e18b3",
+   "slug": "fingal-edinburgh",
+   "name": "Fingal",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6ae8ed8ba6295b5316ea6cda",
    "slug": "flower-island-resort",
    "name": "Flower Island Resort",
@@ -2193,6 +2223,14 @@
    "released": false
   },
   {
+   "stay_id": "6b15b34f4b689df5d6fcfa1c",
+   "slug": "fulton-lane-inn",
+   "name": "Fulton Lane Inn",
+   "country": "South Carolina",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6afd877da1a15915eca3c1ea",
    "slug": "furnas-lake-forest-living",
    "name": "Furnas Lake Forest Living",
@@ -2269,6 +2307,26 @@
    "name": "Giraffe Manor",
    "country": "Kenya",
    "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b7",
+   "slug": "glencoe-house",
+   "name": "Glencoe House",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b4",
+   "slug": "gleneagles-townhouse",
+   "name": "Gleneagles Townhouse",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
    "released": true
   },
   {
@@ -2747,6 +2805,16 @@
    "released": true
   },
   {
+   "stay_id": "6b1901ad29ef5972049e18b8",
+   "slug": "inverlochy-castle-hotel",
+   "name": "Inverlochy Castle Hotel",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6afd8623688531433515a3ce",
    "slug": "ion-adventure-hotel",
    "name": "ION Adventure Hotel",
@@ -2912,6 +2980,16 @@
    "slug": "joali-being",
    "name": "JOALI BEING",
    "country": "Maldives",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
+   "stay_id": "6b15b34f4b689df5d6fcfa1e",
+   "slug": "john-rutledge-house-inn",
+   "name": "John Rutledge House Inn",
+   "country": "South Carolina",
    "missing": [
     "coordinates"
    ],
@@ -3142,6 +3220,26 @@
     "stay_copy"
    ],
    "released": false
+  },
+  {
+   "stay_id": "6b15b34f4b689df5d6fcfa1d",
+   "slug": "kings-courtyard-inn",
+   "name": "Kings Courtyard Inn",
+   "country": "South Carolina",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
+   "stay_id": "6b1901f612b5ba0ade214740",
+   "slug": "kinloch-lodge",
+   "name": "Kinloch Lodge",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
   },
   {
    "stay_id": "6ae86a86abf66f88c2c86510",
@@ -3623,6 +3721,17 @@
    "released": true
   },
   {
+   "stay_id": "6b1aaad225b216fcedc5a2d4",
+   "slug": "little-pipe-cay",
+   "name": "Little Pipe Cay",
+   "country": "Bahamas",
+   "missing": [
+    "name_check",
+    "coordinates"
+   ],
+   "released": false
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bffa06",
    "slug": "little-tubu-camp",
    "name": "Little Tubu Camp",
@@ -3954,7 +4063,7 @@
   {
    "stay_id": "6a85bfb37f6eb35689bff95a",
    "slug": "monwana-thornybush",
-   "name": "Monwana Thornybush",
+   "name": "Monwana Game Lodge",
    "country": "South Africa",
    "missing": [],
    "released": true
@@ -4114,6 +4223,16 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade21473e",
+   "slug": "ness-walk",
+   "name": "Ness Walk",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff967",
    "slug": "ngala-safari-lodge-by-beyond",
    "name": "Ngala Safari Lodge by &Beyond",
@@ -4264,10 +4383,8 @@
    "slug": "number-31",
    "name": "Number 31",
    "country": "Ireland",
-   "missing": [
-    "stay_copy"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff974",
@@ -4658,6 +4775,16 @@
    "name": "Potato Bush Camp",
    "country": "Zambia",
    "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b6",
+   "slug": "prestonfield-house",
+   "name": "Prestonfield House",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
    "released": true
   },
   {
@@ -5933,10 +6060,8 @@
    "slug": "the-merrion",
    "name": "The Merrion",
    "country": "Ireland",
-   "missing": [
-    "stay_copy"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6afd86526715b3c005a96baf",
@@ -6096,14 +6221,32 @@
    "released": true
   },
   {
+   "stay_id": "6b1901f612b5ba0ade214741",
+   "slug": "the-three-chimneys",
+   "name": "The Three Chimneys",
+   "country": "Scotland",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6a899f04c0279147ba8fcae1",
    "slug": "the-wilder",
-   "name": "The Wilder",
+   "name": "The Wilder Townhouse",
    "country": "Ireland",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b1901ad29ef5972049e18b5",
+   "slug": "the-witchery-by-the-castle",
+   "name": "The Witchery by the Castle",
+   "country": "Scotland",
    "missing": [
-    "stay_copy"
+    "coordinates"
    ],
-   "released": false
+   "released": true
   },
   {
    "stay_id": "6a89a1bfe69af346e5cd7251",

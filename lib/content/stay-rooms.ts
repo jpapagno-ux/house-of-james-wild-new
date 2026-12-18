@@ -37,6 +37,84 @@ export type StayRooms = {
 };
 
 const ROOMS: Record<string, StayRooms> = {
+  "wilderness-qorokwe": {
+    intro: "Eight tented suites with indoor showers and an extra-spacious family unit with its own splash pool, joined to the raised dining and lounge deck by walkways. Wilderness publishes one rate for every suite, per person sharing.",
+    currency: "USD",
+    basis: "per person a night, sharing",
+    seasons: [
+      { key: "f26", label: "Festive", dates: "20 Dec 2026 to 5 Jan 2027", to: "2027-01-05" },
+      { key: "g27", label: "Green season", dates: "6 Jan to 31 Mar 2027", to: "2027-03-31" },
+      { key: "a27", label: "April", dates: "1 to 30 Apr 2027", to: "2027-04-30" },
+      { key: "m27", label: "May", dates: "1 to 31 May 2027", to: "2027-05-31" },
+      { key: "p27", label: "Peak", dates: "1 Jun to 31 Oct 2027", to: "2027-10-31" },
+      { key: "n27", label: "Green season", dates: "1 Nov to 19 Dec 2027", to: "2027-12-19" },
+      { key: "f27", label: "Festive", dates: "20 Dec 2027 to 5 Jan 2028", to: "2028-01-05" },
+    ],
+    rooms: [
+      {
+        name: "Tented Suite", count: 8,
+        facts: ["Indoor shower", "On walkways to the main deck"],
+        features: ["A tented suite with an indoor shower", "Joined to the raised dining and lounge deck by walkways"],
+        rates: [{ season: "f26", rate: 2940 }, { season: "g27", rate: 1598 }, { season: "a27", rate: 1900 }, { season: "m27", rate: 2286 }, { season: "p27", rate: 3175 }, { season: "n27", rate: 1847 }, { season: "f27", rate: 3175 }],
+        image: { id: "jwco/stays/wilderness-qorokwe/rooms/tented-suite-1", alt: "A tented suite at Wilderness Qorokwe" },
+      },
+      {
+        name: "Family Unit", count: 1,
+        facts: ["Own splash pool", "Extra spacious"],
+        features: ["An extra-spacious family unit with its own splash pool"],
+        rates: [{ season: "f26", rate: 2940 }, { season: "g27", rate: 1598 }, { season: "a27", rate: 1900 }, { season: "m27", rate: 2286 }, { season: "p27", rate: 3175 }, { season: "n27", rate: 1847 }, { season: "f27", rate: 3175 }],
+        image: { id: "jwco/stays/wilderness-qorokwe/rooms/family-unit-1", alt: "The family unit at Wilderness Qorokwe" },
+      },
+    ],
+    included: ["Your suite", "All meals", "Twice-daily camp activities", "Park fees", "Laundry", "All local drinks"],
+    excluded: ["Premium imported drink brands and champagne", "Flights into the Okavango, which the house books with your stay"],
+    notes: [
+      "Rates are Wilderness's published rates in US dollars, per person a night, sharing, read from wildernessdestinations.com on 15 Dec 2026.",
+      "The house confirms the rate, what it includes and the deposit and cancellation terms with your quote, before anything is charged.",
+    ],
+    source: { label: "wildernessdestinations.com", url: "https://www.wildernessdestinations.com/africa/botswana/okavango-delta/qorokwe-camp" },
+    credit: "Photographs courtesy of Wilderness",
+  },
+
+  "wilderness-mombo-luxury-camp": {
+    intro: "Wood and canvas suites in a thicket of giant mangosteen and fig trees on Chief's Island, each with a private plunge pool and a view over the floodplain, and a family suite. Wilderness publishes one rate for every suite, per person sharing.",
+    currency: "USD",
+    basis: "per person a night, sharing",
+    seasons: [
+      { key: "f26", label: "Festive", dates: "20 Dec 2026 to 5 Jan 2027", to: "2027-01-05" },
+      { key: "g27", label: "Green season", dates: "6 Jan to 31 Mar 2027", to: "2027-03-31" },
+      { key: "a27", label: "April", dates: "1 to 30 Apr 2027", to: "2027-04-30" },
+      { key: "m27", label: "May", dates: "1 to 31 May 2027", to: "2027-05-31" },
+      { key: "p27", label: "Peak", dates: "1 Jun to 31 Oct 2027", to: "2027-10-31" },
+      { key: "n27", label: "Green season", dates: "1 Nov to 19 Dec 2027", to: "2027-12-19" },
+      { key: "f27", label: "Festive", dates: "20 Dec 2027 to 5 Jan 2028", to: "2028-01-05" },
+    ],
+    rooms: [
+      {
+        name: "Suite", count: 8,
+        facts: ["Private plunge pool", "Floodplain views"],
+        features: ["Wood and canvas, in a thicket of mangosteen and fig trees", "Sweeping views over an Okavango floodplain", "A private plunge pool and day bed on the veranda"],
+        rates: [{ season: "f26", rate: 5043 }, { season: "g27", rate: 3062 }, { season: "a27", rate: 3482 }, { season: "m27", rate: 4177 }, { season: "p27", rate: 5345 }, { season: "n27", rate: 3482 }, { season: "f27", rate: 5345 }],
+        image: { id: "jwco/stays/wilderness-mombo-luxury-camp/rooms/suite-1", alt: "A suite at Wilderness Mombo" },
+      },
+      {
+        name: "Family Suite", count: 1,
+        facts: ["Designed for families"],
+        features: ["Wilderness describes a generously appointed family suite; the house confirms its layout with your quote"],
+        rates: [{ season: "f26", rate: 5043 }, { season: "g27", rate: 3062 }, { season: "a27", rate: 3482 }, { season: "m27", rate: 4177 }, { season: "p27", rate: 5345 }, { season: "n27", rate: 3482 }, { season: "f27", rate: 5345 }],
+      },
+    ],
+    included: ["Your suite", "All meals", "Twice-daily camp activities", "Park fees", "Laundry", "All local drinks"],
+    excluded: ["Premium imported drink brands and champagne", "Flights into the Okavango, which the house books with your stay"],
+    notes: [
+      "Rates are Wilderness's published rates in US dollars, per person a night, sharing, read from wildernessdestinations.com on 15 Dec 2026.",
+      "Wilderness does not publish a photograph of the family suite; the house will add one when it does.",
+      "The house confirms the rate, what it includes and the deposit and cancellation terms with your quote, before anything is charged.",
+    ],
+    source: { label: "wildernessdestinations.com", url: "https://www.wildernessdestinations.com/africa/botswana/okavango-delta/mombo-camp" },
+    credit: "Photographs courtesy of Wilderness",
+  },
+
   "wilderness-dumatau": {
     intro: "Eight tented suites on raised walkways above Osprey Lagoon, each with its own plunge pool, and a family room. Wilderness publishes one rate for every suite, per person sharing.",
     currency: "USD",
@@ -57,12 +135,13 @@ const ROOMS: Record<string, StayRooms> = {
         facts: ["Private plunge pool", "Deck over Osprey Lagoon"],
         features: ["Raised on wooden walkways above the lagoon", "Interiors of hand-crafted mosaic tile, acacia wood and local textiles", "A private plunge pool on the deck"],
         rates: [{ season: "g26", rate: 2285 }, { season: "f26", rate: 3678 }, { season: "g27", rate: 1914 }, { season: "a27", rate: 2422 }, { season: "m27", rate: 3177 }, { season: "p27", rate: 4587 }, { season: "n27", rate: 2422 }, { season: "f27", rate: 3899 }],
-        image: { id: "wilderness-destinations/botswana/wilderness-dumatau/camp/wilderness-dumatau-from-the-river", alt: "Wilderness DumaTau from the Linyanti channel, the suites along the lagoon" },
+        image: { id: "jwco/stays/wilderness-dumatau/rooms/tented-suite-1", alt: "A tented suite at Wilderness DumaTau" },
       },
       {
         name: "Family Room", count: 1,
         facts: ["Designed for families"],
         features: ["Wilderness lists a family room among the camp's facilities; the house confirms its layout with your quote"],
+        image: { id: "jwco/stays/wilderness-dumatau/rooms/family-suite-1", alt: "The family room at Wilderness DumaTau" },
         rates: [{ season: "g26", rate: 2285 }, { season: "f26", rate: 3678 }, { season: "g27", rate: 1914 }, { season: "a27", rate: 2422 }, { season: "m27", rate: 3177 }, { season: "p27", rate: 4587 }, { season: "n27", rate: 2422 }, { season: "f27", rate: 3899 }],
       },
     ],
@@ -71,7 +150,6 @@ const ROOMS: Record<string, StayRooms> = {
     notes: [
       "Rates are Wilderness's published rates in US dollars, per person a night, sharing, read from wildernessdestinations.com on 10 Nov 2026.",
       "Wilderness describes eight suites and a family room, and up to 18 guests across nine tents.",
-      "Wilderness has not published photographs of the suites themselves; the house will add them when it does.",
       "The house confirms the rate, what it includes and the deposit and cancellation terms with your quote, before anything is charged.",
     ],
     source: { label: "wildernessdestinations.com", url: "https://www.wildernessdestinations.com/africa/botswana/linyanti-region/dumatau-camp" },

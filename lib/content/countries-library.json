@@ -1062,9 +1062,47 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "needs_review",
+   "facts": [
+    [
+     "Best months",
+     "May to October, the dry winter, for the best game viewing as animals gather at the water. The Okavango flood usually peaks from about June to August, ideal for mokoro and boat safaris."
+    ],
+    [
+     "Getting there",
+     "Fly into Maun (MUB) or Kasane (BBK), usually via Johannesburg. Light aircraft fly on to the camps of the Okavango Delta, the Linyanti and the Kalahari, on short bush-strip flights."
+    ],
+    [
+     "Who it suits",
+     "Couples, photographers and returning safari travellers who want remote camps, private concessions and very few other vehicles."
+    ],
+    [
+     "Signature experiences",
+     "Gliding through the Okavango Delta by mokoro, big elephant herds in Chobe and the Linyanti, walking on the islands of the Delta, and the salt pans of the Makgadikgadi."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit the Okavango Delta?",
+     "a": "The dry season from May to October, when the receding water concentrates wildlife around the permanent channels and lagoons. The annual flood, fed by rain in the Angolan highlands, usually peaks from about June to August and turns the Delta into a water world ideal for mokoro and boat safaris."
+    },
+    {
+     "q": "What is the Okavango Delta famous for?",
+     "a": "It is a rare inland delta that spreads into the Kalahari instead of reaching the sea, and in 2014 it became the 1,000th site inscribed on UNESCO's World Heritage List. It is known for elephant, lion, leopard, wild dog, hippo and more than 400 bird species, seen by mokoro, boat, vehicle and on foot."
+    },
+    {
+     "q": "How many days do you need in the Okavango Delta?",
+     "a": "At least four nights to see both water and land activities, and six to seven nights across two camps for permanent and seasonal water. Many travellers add Chobe, the Linyanti or the Kalahari."
+    },
+    {
+     "q": "How do you get to the Okavango Delta?",
+     "a": "Fly into Maun (MUB), the gateway to the Delta, usually from Johannesburg or Kasane. From Maun, light aircraft reach the camps on bush airstrips in about 15 to 45 minutes."
+    },
+    {
+     "q": "Is Botswana a good choice for a first safari?",
+     "a": "Yes. Botswana limits visitor numbers through its private concessions, the camps are small and the guiding is strong, so even a first safari feels uncrowded. Every activity is led by a licensed guide."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Botswana",
@@ -1487,9 +1525,43 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "November to April, the dry season, with the coolest days from November to February. Temples and forests are green and quiet in the rains from May to October."
+    ],
+    [
+     "Getting there",
+     "Fly into Phnom Penh or Siem Reap Angkor International (SAI) for the temples, often via Bangkok or Singapore. Sihanoukville International (KOS) serves the islands of the Koh Rong archipelago, reached by boat."
+    ],
+    [
+     "Who it suits",
+     "Culture lovers, families and returning Asia travellers who want the temples of Angkor, rainforest camps in the Cardamom Mountains and a private island."
+    ],
+    [
+     "Signature experiences",
+     "Sunrise at Angkor Wat and the temples of Angkor, tented camps in the Cardamom rainforest, and private islands in the Koh Rong archipelago."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit Cambodia?",
+     "a": "November to April, the dry season, with the coolest weather from November to February. March and April are hot. The rains from May to October make the countryside green and the temples quieter."
+    },
+    {
+     "q": "Is Angkor a UNESCO World Heritage Site?",
+     "a": "Yes. Angkor, the capital of the Khmer Empire from the 9th to the 15th century, was inscribed in 1992 and includes Angkor Wat, Angkor Thom and the Bayon."
+    },
+    {
+     "q": "How many days do you need at Angkor?",
+     "a": "Two or three full days to see Angkor Wat, the Bayon, Ta Prohm and a more distant temple such as Banteay Srei without rushing."
+    },
+    {
+     "q": "How do you reach Cambodia's private islands?",
+     "a": "Fly into Sihanoukville (KOS), then go by boat to the islands of the Koh Rong archipelago."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Cambodia",
@@ -1499,12 +1571,12 @@
       "best",
       "best",
       "best",
-      "good",
-      "good",
-      "good",
-      "good",
-      "good",
-      "good",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
       "best",
       "best"
      ]
@@ -2775,72 +2847,82 @@
    "region": "europe",
    "regionName": "Europe",
    "ledgerId": "DST-2026-000026",
-   "subtitle": "Why Journey To Ireland",
-   "leading": "Ireland is a country of Atlantic edges, layered history, and deeply rooted hospitality, where rugged landscapes meet lively towns and quiet country roads. A carefully crafted journey reveals its character through coastal villages, ancestral places, considered stays, and time to follow the weather, music, and conversation.",
+   "subtitle": "The Dublin Urban Edition",
+   "leading": "Ireland is a country of Atlantic edges, Georgian cities and deeply rooted hospitality. Begin in Dublin, in a townhouse a short walk from St Stephen's Green, give a day to the Wicklow Mountains, and keep the west coast for a journey of its own along the Wild Atlantic Way.",
    "hero": {
     "src": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/67703e856_267b6510b_6a8727d01dbe6232fb5fd6b5_Ariel_20House_20Hero.png",
     "alt": "Ireland, Europe"
    },
    "story": [
     {
-     "eyebrow": "Why Journey To Ireland",
-     "title": "A More Intimate Way to Experience the Emerald Isle",
+     "eyebrow": "The Dublin Urban Edition",
+     "title": "Georgian Dublin, Literary Dublin, and the Mountains an Hour Away",
      "blocks": [
       {
-       "p": "Ireland rewards travelers who leave room for detours. Rather than moving from landmark to landmark, a thoughtfully designed journey might trace the wild edge of Connemara, follow harbors and headlands, or travel north and west through landscapes shaped by the Atlantic. The distinction is in the pace and the detail, with time for cliffside walks, historic houses, village pubs, and the changing light that gives each region its own atmosphere."
+       "h": "Georgian Dublin",
+       "p": "The squares and doorways of Dublin 2: St Stephen's Green, Merrion Square and Fitzwilliam Square. The house stays in three townhouses here: The Wilder Townhouse on Adelaide Road, Number 31 on Leeson Close, and The Merrion, four Georgian townhouses of the 1760s on Upper Merrion Street."
       },
       {
-       "p": "The country’s stays make the journey feel personal. From coastal bases such as Breac.House and King Sitric to heritage properties including Castle Leslie, The Merrion, and Hayfield Manor, accommodation becomes part of the story rather than simply a place to sleep. My Epic Africa creates journeys around these contrasts, balancing Ireland’s untamed coastline with its gardens, cities, country estates, and warm local welcome."
+       "h": "Literary and cultural Dublin",
+       "p": "Trinity College, the National Gallery and the National Concert Hall are all on foot from the townhouses, and the evening belongs to traditional music."
+      },
+      {
+       "h": "Irish food",
+       "p": "Restaurant Patrick Guilbaud at The Merrion, breakfast in The Wilder's Garden Room, and Irish seafood across the city."
+      },
+      {
+       "h": "The Wicklow Mountains, Powerscourt and Glendalough",
+       "p": "About 50 km south of the city: the gardens of Powerscourt Estate, the high road over the Sally Gap, and Glendalough, the valley of the two lakes, where St Kevin founded his monastery in the sixth century. The house plans it as one day with a private driver."
+      },
+      {
+       "h": "Dalkey and Killiney",
+       "p": "Dublin by the sea, south along the coast: village streets, Dalkey Island and the long curve of Killiney Bay."
       }
      ],
      "image": {
       "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_limit,w_2560/q_auto:good/f_jpg/jwco/stays/europe/breac-house/hero",
-      "alt": "Ireland: A More Intimate Way to Experience the Emerald Isle"
+      "alt": "Ireland: Georgian Dublin, Literary Dublin, and the Mountains an Hour Away"
      }
     },
     {
-     "eyebrow": "The Character Of Ireland",
-     "title": "Coastlines, Culture, and Country House Hospitality",
+     "eyebrow": "Beyond Dublin",
+     "title": "The Wild Atlantic Way, Country Houses, and the Road to Scotland",
      "blocks": [
       {
-       "h": "Atlantic Landscapes",
-       "p": "Ireland’s western seaboard is defined by weather, sea, and scale. Connemara, Achill Island, the harbors and headlands of the coast, and the landscapes of North by Northwest Ireland offer a sense of space and exposure that is best experienced slowly, with scenic drives and walks shaped by the conditions of the day."
+       "h": "The Wild Atlantic Way",
+       "p": "About 2,500 km of coast from Muff in County Donegal to Kinsale in County Cork, through nine counties. Connemara, Achill Island and the harbours and headlands of the west are best given a journey of their own."
       },
       {
-       "h": "History In The Landscape",
-       "p": "Ancient ruins, stone walls, historic estates, and old market towns make Ireland’s past part of the present journey. Places such as Castle Leslie and The Merrion add a refined sense of heritage, while regional stays in Limerick, Cahersiveen, and beyond create a closer connection to local character."
+       "h": "Where the house stays",
+       "p": "In Dublin, The Wilder Townhouse, Number 31 and The Merrion; beyond the city, Castle Leslie, Hayfield Manor, Breac.House and the guesthouses of the west."
       },
       {
-       "h": "The Irish Welcome",
-       "p": "Ireland’s hospitality is often found in small, memorable moments: a conversation over dinner, traditional music in a village gathering place, or the easy warmth of a well-run guesthouse. Properties including Aiteall Boutique Accommodation, Ariel House, Number 31, and The Wilder bring distinct interpretations of that welcome."
-      },
-      {
-       "h": "A Journey With Room To Breathe",
-       "p": "Ireland is particularly rewarding when an itinerary is not overfilled. A carefully crafted route can connect Dublin, the southern counties, Connemara, the Atlantic coast, and the northwest while preserving time for weather-led walks, unplanned discoveries, and evenings in characterful hotels and country retreats."
+       "h": "Suggested journeys",
+       "p": "The Celtic Passage: three nights in Dublin with a day in Wicklow, then a short flight to Edinburgh and on through Glencoe to the Isle of Skye and Inverness, ten days in all."
       }
      ],
      "image": {
       "src": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/eec19dde3_da1e04ac4_697a1381f7ac415cea3407e4_castle-leslie-exterior.jpg",
-      "alt": "Ireland: Coastlines, Culture, and Country House Hospitality"
+      "alt": "Ireland: The Wild Atlantic Way, Country Houses, and the Road to Scotland"
      }
     }
    ],
    "facts": [
     [
      "Best months",
-     "May through September is generally the most favorable period for sightseeing and coastal walks. Spring and autumn can offer quieter roads and fewer visitors, but Ireland’s weather is changeable throughout the year."
+     "May to September is generally the most favourable period for sightseeing and coastal walks. Spring and autumn can offer quieter roads, but Ireland's weather is changeable throughout the year."
     ],
     [
      "Getting there",
-     "Most international visitors arrive by air into Dublin, with additional access through airports including Cork and Shannon depending on the itinerary. Ireland can also be reached by ferry from Great Britain and France, and onward travel is typically by private vehicle, rental car, or a carefully planned driver-led route."
+     "Most international visitors arrive by air into Dublin (DUB), about 8 to 8.5 hours nonstop from Miami, with Cork and Shannon for the south and west. Dublin's townhouses are 30 to 45 minutes from the airport."
     ],
     [
      "Who it suits",
-     "Ireland suits travelers who value landscape, history, local culture, and unhurried exploration. It works particularly well for couples, families, solo travelers, and guests seeking a high-touch journey built around characterful stays rather than a standard packaged tour."
+     "Travellers who value landscape, history, local culture and unhurried exploration: couples, families and solo travellers who want characterful stays rather than a packaged tour."
     ],
     [
      "Signature experiences",
-     "Signature experiences include tracing the Atlantic coast, exploring Connemara and Achill Island, following harbors and headlands, visiting historic estates and ruins, discovering Ireland’s literary and musical traditions, and staying in distinctive properties such as Breac.House, Castle Leslie, The Merrion, Hayfield Manor, and The Wilder."
+     "Georgian and literary Dublin on foot, a day at Powerscourt, the Sally Gap and Glendalough, Dalkey and Killiney by the sea, and the Wild Atlantic Way."
     ]
    ],
    "faqs": [
@@ -2849,24 +2931,28 @@
      "a": "Ireland can be visited year-round. May through September generally offers the best conditions for sightseeing and coastal walks, while spring and autumn bring fewer visitors and distinctive light, though weather remains changeable in every season."
     },
     {
-     "q": "Is Ireland safe for travelers?",
-     "a": "Ireland is generally considered a safe destination for travelers. As with any country, visitors should take normal precautions in cities, on the road, and when walking in remote coastal or rural areas."
+     "q": "Where should I stay in Dublin?",
+     "a": "In Georgian Dublin 2. The house has three townhouses: The Wilder Townhouse near St Stephen's Green, Number 31 on Leeson Close, and The Merrion on Upper Merrion Street."
+    },
+    {
+     "q": "How far is Glendalough from Dublin?",
+     "a": "About 50 km south of the city centre, in Wicklow Mountains National Park. With Powerscourt and the Sally Gap it makes a full day of 7 to 8 hours with stops."
     },
     {
      "q": "How many days do you need in Ireland?",
-     "a": "A week allows time to explore one or two regions without rushing. Ten to fourteen days is more suitable for combining Dublin with the south, Connemara, the Atlantic coast, or the north and northwest."
+     "a": "Three nights for Dublin and a day in Wicklow. A week allows one or two regions beyond the city; ten to fourteen days suit Dublin with the south, Connemara or the Wild Atlantic Way."
     },
     {
-     "q": "What is Ireland famous for?",
-     "a": "Ireland is famous for its dramatic Atlantic coastline, green countryside, rich literary and musical traditions, historic ruins, castles, and welcoming hospitality. It is also known for distinctive regional landscapes, from Connemara to the western peninsulas and island communities."
+     "q": "How long is the Wild Atlantic Way?",
+     "a": "About 2,500 km, officially from Muff in County Donegal to Kinsale in County Cork, through nine counties: Donegal, Sligo, Leitrim, Mayo, Galway, Clare, Limerick, Kerry and Cork."
     },
     {
-     "q": "What are the best places to visit in Ireland?",
-     "a": "The best places depend on the style of journey, but compelling regions include Dublin, County Cork and Kerry, Connemara, Achill Island, Limerick, and the north and northwest. The itineraries Connemara at the Wild Edge, Harbors, Headlands & Irish Hearths, and North by Northwest Ireland are designed around these varied landscapes and local character."
+     "q": "Can you combine Ireland and Scotland?",
+     "a": "Yes. The Celtic Passage begins with three nights in Dublin, flies to Edinburgh in about 70 to 80 minutes, and drives on through Glencoe and the Isle of Skye to Inverness."
     },
     {
-     "q": "What are the best things to do on an Ireland trip?",
-     "a": "Travelers can explore coastal paths, historic estates, villages, gardens, ruins, and lively towns, while making time for traditional music and regional food. Ireland is especially well suited to scenic road journeys that combine outdoor discovery with distinctive guesthouses, hotels, and country stays."
+     "q": "Is Ireland safe for travellers?",
+     "a": "Ireland is generally considered a safe destination. As anywhere, take normal precautions in cities, on the road and when walking in remote coastal or rural areas."
     }
    ],
    "contentStatus": "published",
@@ -2892,20 +2978,20 @@
    ],
    "airports": [
     [
+     "Dublin Airport (DUB)",
+     "Serves 4 stays in the Ledger here"
+    ],
+    [
      "Donegal Airport (CFN)",
      "Serves 1 stay in the Ledger here"
     ],
     [
      "City of Derry Airport (LDY)",
      "Serves 1 stay in the Ledger here"
-    ],
-    [
-     "Dublin Airport (DUB)",
-     "Serves 1 stay in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "CFN · LDY",
+   "flyInto": "DUB · CFN",
    "bestShort": "May–Sep",
    "atlasName": "Ireland"
   },
@@ -3054,9 +3140,43 @@
     "alt": "Japan, Asia"
    },
    "story": [],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "Late March to early May for the cherry blossom and spring, and October to November for the autumn colour. Summer is hot and humid, and winter is crisp and clear."
+    ],
+    [
+     "Getting there",
+     "Fly into Tokyo Haneda (HND) or Narita (NRT), or Kansai International (KIX) for Kyoto and Osaka. The Shinkansen links Tokyo and Kyoto in about two hours fifteen minutes."
+    ],
+    [
+     "Who it suits",
+     "Couples, families and food lovers who want Tokyo's energy, Kyoto's temples and gardens and a quiet ryokan in one trip."
+    ],
+    [
+     "Signature experiences",
+     "The temples and gardens of Kyoto, Tokyo's restaurants, cherry blossom in spring and maple colour in autumn, the Shinkansen, and a stay in a traditional ryokan."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit Japan?",
+     "a": "Late March to early May for the cherry blossom and mild spring days, and October to November for the autumn colour. Both are busy, so book well ahead."
+    },
+    {
+     "q": "How do you get from Tokyo to Kyoto?",
+     "a": "By Shinkansen bullet train from Tokyo Station, about two hours fifteen minutes on the fastest service."
+    },
+    {
+     "q": "How many days do you need in Japan?",
+     "a": "Ten days covers Tokyo and Kyoto with a ryokan night in between. A week works for the two cities alone."
+    },
+    {
+     "q": "Is Kyoto a UNESCO World Heritage Site?",
+     "a": "Yes. The Historic Monuments of Ancient Kyoto, in Kyoto, Uji and Otsu, were inscribed in 1994 and include 17 temples, shrines and a castle."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Japan",
@@ -3064,9 +3184,9 @@
      "months": [
       "good",
       "good",
-      "best",
-      "best",
-      "best",
+      "good",
+      "good",
+      "good",
       "good",
       "good",
       "good",
@@ -3093,7 +3213,7 @@
    ],
    "transfers": [],
    "flyInto": "HND · NRT",
-   "bestShort": "Mar–May",
+   "bestShort": "Oct–Nov",
    "atlasName": "Japan"
   },
   {
@@ -3151,26 +3271,64 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "June to October, the long dry season, with the Great Migration usually in the Maasai Mara from about July to October. January and February are also dry and good across the country."
+    ],
+    [
+     "Getting there",
+     "Fly into Jomo Kenyatta International (NBO) in Nairobi. Light aircraft for the Mara, Laikipia and Amboseli leave from Wilson Airport (WIL) in Nairobi, and Nanyuki (NYK) serves Laikipia and Lewa."
+    ],
+    [
+     "Who it suits",
+     "Families, first-time and returning safari travellers, and anyone who wants the Mara's big cats, rhino conservancies in Laikipia and the classic Kenyan bush camp."
+    ],
+    [
+     "Signature experiences",
+     "The Mara River crossings and big cats of the Maasai Mara, rhino tracking and walking in the Laikipia and Lewa conservancies, elephants beneath Kilimanjaro in Amboseli, and breakfast with the giraffes at Giraffe Manor in Nairobi."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit the Maasai Mara?",
+     "a": "July to October, when the Great Migration is usually in the Mara and the river crossings happen. The Mara has resident lion, leopard and cheetah all year, so January to March is also rewarding, with fewer vehicles."
+    },
+    {
+     "q": "What is a conservancy in Kenya?",
+     "a": "Conservancies are private or community lands next to the national reserves, such as those around the Maasai Mara and in Laikipia. They limit the number of guests and vehicles and allow walking, night drives and off-road viewing that the reserves do not."
+    },
+    {
+     "q": "How do you get to the Maasai Mara from Nairobi?",
+     "a": "By light aircraft from Wilson Airport in Nairobi, about 45 minutes to an hour to the Mara airstrips, which saves a drive of five to six hours."
+    },
+    {
+     "q": "How many days do you need in Kenya?",
+     "a": "Seven to ten nights lets you combine the Mara with Laikipia or Amboseli. Many travellers add the Indian Ocean coast or Tanzania's Serengeti across the border."
+    },
+    {
+     "q": "Where can you see rhino in Kenya?",
+     "a": "Lewa and the Laikipia conservancies, including Borana, protect black and white rhino and are among the best places in Africa to see them, often on foot with a guide."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Kenya",
      "note": "From the Ledger's best-months notes",
      "months": [
+      "good",
+      "good",
+      "good",
+      "good",
+      "good",
+      "best",
+      "best",
       "best",
       "best",
       "best",
       "good",
-      "good",
-      "best",
-      "best",
-      "best",
-      "best",
-      "best",
-      "good",
-      "best"
+      "good"
      ]
     }
    ],
@@ -3254,10 +3412,63 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
-   "months": [],
+   "facts": [
+    [
+     "Best months",
+     "April to November, the dry season, for most of the island and for the lemurs, with whales off the north east from about July to September. January to March is the cyclone season."
+    ],
+    [
+     "Getting there",
+     "Fly into Antananarivo (TNR) or Nosy Be (NOS), often via Paris, Nairobi, Johannesburg or Mauritius. Maroantsetra (WMN) serves the Masoala peninsula, and private island lodges in the north are reached by helicopter."
+    ],
+    [
+     "Who it suits",
+     "Nature lovers, divers, families and returning travellers who want lemurs, rainforest and private islands that feel nothing like Africa."
+    ],
+    [
+     "Signature experiences",
+     "Lemurs and chameleons in the eastern rainforests, the Masoala peninsula where forest meets sea, private islands off the north coast, whale watching, and the Tsingy limestone forests in the west."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit Madagascar?",
+     "a": "April to November, the dry season, is best for most of the island. Humpback whales are off the north east from about July to September. Avoid January to March, the cyclone season."
+    },
+    {
+     "q": "What makes Madagascar's wildlife unique?",
+     "a": "Madagascar split from the African mainland about 160 million years ago, and most of its plants and animals, including all of its lemurs, live nowhere else on Earth."
+    },
+    {
+     "q": "What are Madagascar's UNESCO World Heritage Sites?",
+     "a": "The Tsingy de Bemaraha Strict Nature Reserve (inscribed 1990), the Royal Hill of Ambohimanga (2001) and the Rainforests of the Atsinanana (2007), which include Masoala National Park."
+    },
+    {
+     "q": "How do you get around Madagascar?",
+     "a": "Roads are slow, so the house links regions by domestic flight, helicopter and boat, especially for the north east and the private islands."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [
+    {
+     "area": "Across Madagascar",
+     "note": "From the Ledger's best-months notes",
+     "months": [
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "good"
+     ]
+    }
+   ],
    "airports": [
     [
      "Maroantsetra (WMN)",
@@ -3274,7 +3485,7 @@
    ],
    "transfers": [],
    "flyInto": "WMN · NOS",
-   "bestShort": "Ask James",
+   "bestShort": "Apr–Nov",
    "atlasName": "Madagascar"
   },
   {
@@ -3341,10 +3552,67 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
-   "months": [],
+   "facts": [
+    [
+     "Best months",
+     "December to April, the dry north east monsoon, for calm seas and the clearest water. May to November is wetter, and it is the manta season in Baa Atoll's Hanifaru Bay."
+    ],
+    [
+     "Getting there",
+     "Fly into Velana International (MLE) on Hulhulé, next to Malé, often via Dubai, Doha, Istanbul or Colombo. Resorts are reached by speedboat, seaplane or a domestic flight such as Dharavandhoo (DRV) for Baa Atoll, then a boat."
+    ],
+    [
+     "Who it suits",
+     "Honeymooners, families, divers and anyone who wants a private island, an overwater villa and a reef at the door."
+    ],
+    [
+     "Signature experiences",
+     "Snorkelling the house reef, manta rays and whale sharks, seaplane flights over the atolls, sandbank dinners, and private-island stays with their own staff."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit the Maldives?",
+     "a": "December to April, the dry north east monsoon, for calm seas, sun and clear water. May to November is the wetter south west monsoon, with lower rates and the best manta season in Baa Atoll."
+    },
+    {
+     "q": "How do you get to your resort in the Maldives?",
+     "a": "From Velana International Airport (MLE) by speedboat for nearby atolls, by seaplane in daylight hours, or by a domestic flight and boat for the farther atolls. The house times your international flights to the transfer."
+    },
+    {
+     "q": "How many islands are in the Maldives?",
+     "a": "About 1,190 coral islands in 26 natural atolls, of which only a few hundred are inhabited or hold a resort."
+    },
+    {
+     "q": "Where can you see manta rays in the Maldives?",
+     "a": "Hanifaru Bay in Baa Atoll, a UNESCO Biosphere Reserve, is famous for gatherings of manta rays from about May to November. Mantas are also seen in other atolls through the year."
+    },
+    {
+     "q": "Can you combine the Maldives with Sri Lanka?",
+     "a": "Yes. Colombo is a short flight from Malé, and Sri Lanka's south and west coasts are at their best in the same December to April season."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [
+    {
+     "area": "Across Maldives",
+     "note": "From the Ledger's best-months notes",
+     "months": [
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best"
+     ]
+    }
+   ],
    "airports": [
     [
      "Malé (MLE)",
@@ -3361,7 +3629,7 @@
    ],
    "transfers": [],
    "flyInto": "MLE · DRV",
-   "bestShort": "Ask James",
+   "bestShort": "Dec–Apr",
    "atlasName": "Maldives"
   },
   {
@@ -3639,9 +3907,47 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "May to October, the dry winter, for Etosha and the Skeleton Coast, with clear desert skies at Sossusvlei. Nights are cold in June and July."
+    ],
+    [
+     "Getting there",
+     "Fly into Windhoek's Hosea Kutako International (WDH), usually via Johannesburg or Cape Town. Light aircraft fly on to Sossusvlei, Damaraland, the Skeleton Coast and Etosha, which turns long gravel drives into short scenic flights."
+    ],
+    [
+     "Who it suits",
+     "Photographers, returning safari travellers and families who want desert landscapes, desert-adapted wildlife and some of the darkest skies in Africa."
+    ],
+    [
+     "Signature experiences",
+     "The red dunes of Sossusvlei and Deadvlei, desert-adapted elephants and black rhino in Damaraland and the Hoanib, the wild Skeleton Coast, Etosha's waterholes in the dry season, and a balloon over the Namib at dawn."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit Namibia?",
+     "a": "May to October, when the dry season concentrates wildlife at Etosha's waterholes and the desert days are clear and mild. November to April brings heat and some rain, and good birding."
+    },
+    {
+     "q": "What is the Namib Sand Sea?",
+     "a": "A UNESCO World Heritage Site, inscribed in 2013, of coastal fog desert with some of the highest dunes in the world, including those around Sossusvlei and Deadvlei."
+    },
+    {
+     "q": "Where can you see desert elephants in Namibia?",
+     "a": "In Damaraland and the Hoanib and Hoarusib river valleys of the Kaokoveld, where elephants, black rhino and lions have adapted to the desert."
+    },
+    {
+     "q": "Should you fly or drive in Namibia?",
+     "a": "Both work. Self-drive is popular on the gravel roads, but distances are long, so the house usually links the remote camps by light aircraft from Windhoek."
+    },
+    {
+     "q": "How many days do you need in Namibia?",
+     "a": "Ten to twelve nights covers Sossusvlei, Damaraland or the Skeleton Coast, and Etosha without long transfer days."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Namibia",
@@ -3656,7 +3962,7 @@
       "best",
       "best",
       "best",
-      "good",
+      "best",
       "good",
       "good"
      ]
@@ -3670,7 +3976,7 @@
    ],
    "transfers": [],
    "flyInto": "WDH",
-   "bestShort": "May–Sep",
+   "bestShort": "May–Oct",
    "atlasName": "Namibia"
   },
   {
@@ -3721,10 +4027,59 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "needs_review",
-   "months": [],
+   "facts": [
+    [
+     "Best months",
+     "October and November, after the monsoon, for clear mountain views, and March to May, when the rhododendrons bloom. June to September is the monsoon."
+    ],
+    [
+     "Getting there",
+     "Fly Kathmandu to Pokhara (about 25 minutes), then Pokhara to Jomsom (about 25 minutes), weather permitting; or a private helicopter from Kathmandu to Jomsom in about 90 minutes; or drive from Pokhara up the Kali Gandaki in 5 to 6 hours."
+    ],
+    [
+     "Who it suits",
+     "Walkers, riders and culture-minded travellers who want the high Himalaya with every day planned for them."
+    ],
+    [
+     "Signature experiences",
+     "Treks between villages and monasteries in the Jomsom Valley, the Bon village of Lubra, Muktinath and Kagbeni, riding Mustang horses, and helicopter flights past Annapurna, Dhaulagiri and Nilgiri."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "How do you get to Mustang in Nepal?",
+     "a": "Fly from Kathmandu to Pokhara and on to Jomsom, about 25 minutes each, in a day when the weather allows. A private helicopter flies Kathmandu to Jomsom in about 90 minutes, and the road from Pokhara takes 5 to 6 hours."
+    },
+    {
+     "q": "Do you need a permit for Mustang?",
+     "a": "Yes. The Annapurna region needs ACAP and TIMS trekking permits; Shinta Mani Mustang asks guests for a passport copy and photograph in advance to arrange them."
+    },
+    {
+     "q": "When is the best time to visit Nepal?",
+     "a": "October and November, after the monsoon, for clear mountain views, and March to May, when the rhododendrons bloom. June to September is the monsoon."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [
+    {
+     "area": "Across Nepal",
+     "note": "From the Ledger's best-months notes",
+     "months": [
+      "good",
+      "good",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "good",
+      "good",
+      "good"
+     ]
+    }
+   ],
    "airports": [
     [
      "Jomsom Airport (JMO)",
@@ -3741,7 +4096,7 @@
    ],
    "transfers": [],
    "flyInto": "JMO · PKR",
-   "bestShort": "Ask James",
+   "bestShort": "Oct–Nov",
    "atlasName": "Nepal"
   },
   {
@@ -4531,9 +4886,47 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "June to September and December to February, the dry seasons, for gorilla trekking in Volcanoes National Park. Trekking runs all year; the trails are muddier in the rains."
+    ],
+    [
+     "Getting there",
+     "Fly into Kigali International (KGL). Volcanoes National Park is about two and a half hours by road from Kigali, or about 30 minutes by helicopter. Nyungwe and Akagera are also reached by road or helicopter."
+    ],
+    [
+     "Who it suits",
+     "Travellers who want to sit with mountain gorillas, walk with chimpanzees in an ancient forest and add a Big Five safari, all in a small, well-run country."
+    ],
+    [
+     "Signature experiences",
+     "Mountain gorilla trekking in Volcanoes National Park, golden monkeys on the bamboo slopes, chimpanzees and the canopy walk in Nyungwe Forest, and a Big Five safari in Akagera."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to go gorilla trekking in Rwanda?",
+     "a": "June to September and December to February, the dry seasons, when the trails are firmer. Trekking runs every day of the year."
+    },
+    {
+     "q": "How do you get a gorilla permit in Rwanda?",
+     "a": "Permits are issued by the Rwanda Development Board, are limited each day and often sell out months ahead in high season. The house secures them with your booking."
+    },
+    {
+     "q": "How long is a gorilla trek?",
+     "a": "From about one to several hours of walking, depending on where the gorilla family is that morning, followed by one hour with the gorillas."
+    },
+    {
+     "q": "Is Nyungwe a UNESCO World Heritage Site?",
+     "a": "Yes. Nyungwe National Park was inscribed in 2023 for its montane rainforest, home to chimpanzees and many other primates."
+    },
+    {
+     "q": "Can you combine Rwanda with a safari?",
+     "a": "Yes. Akagera National Park in the east has the Big Five, and many travellers pair Rwanda's gorillas with Tanzania or Kenya."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Rwanda",
@@ -4564,6 +4957,172 @@
    "flyInto": "KGL",
    "bestShort": "Jun–Sep",
    "atlasName": "Rwanda"
+  },
+  {
+   "slug": "scotland",
+   "name": "Scotland",
+   "region": "europe",
+   "regionName": "Europe",
+   "ledgerId": "DST-2026-000035",
+   "subtitle": "The Edinburgh Urban Edition",
+   "leading": "Scotland puts its cities and its wild places within a day's drive of each other. Begin in Edinburgh, in a lighthouse ship, a castle-gate suite or a country house beneath Arthur's Seat, then drive north across Rannoch Moor to Glencoe, along the Road to the Isles to the Skye ferry, and home from Inverness.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/boath-house/hero",
+    "alt": "Scotland, Europe"
+   },
+   "story": [
+    {
+     "eyebrow": "The Edinburgh Urban Edition",
+     "title": "Edinburgh, Then the Highlands and the Isles",
+     "blocks": [
+      {
+       "h": "Edinburgh",
+       "p": "The Old and New Towns are a UNESCO World Heritage site. The house has four stays: Fingal, a 1963 lighthouse tender moored in Leith; Gleneagles Townhouse on St Andrew Square; The Witchery by the Castle on the Royal Mile; and Prestonfield House in twenty acres beneath Arthur's Seat."
+      },
+      {
+       "h": "Glencoe and Fort William",
+       "p": "From Edinburgh, about 2.5 to 3 hours by Callander, Loch Lubnaig and Rannoch Moor to Glencoe House, Lord Strathcona's 1896 mansion above Loch Leven, or to Inverlochy Castle beneath Ben Nevis."
+      },
+      {
+       "h": "The Road to the Isles",
+       "p": "West from Fort William past Glenfinnan and Arisaig to Mallaig, where CalMac's ferry crosses to Armadale on Skye in about 45 minutes."
+      },
+      {
+       "h": "The Isle of Skye",
+       "p": "Kinloch Lodge and Duisdale House in Sleat, and The Three Chimneys near Dunvegan. The house recommends four nights, in May or September."
+      },
+      {
+       "h": "Inverness and Nairn",
+       "p": "Ness Walk on the River Ness, or Boath House and its walled garden near Nairn, for the last night before the flight home."
+      }
+     ],
+     "image": {
+      "src": "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b/69f0db08a569af612e24d540_Scotland%20-%20Section%201%20Image.jpg",
+      "alt": "Scotland: Edinburgh, Then the Highlands and the Isles"
+     }
+    },
+    {
+     "eyebrow": "Find Your Stillness in Scotland",
+     "title": "Castles, Whisky, Wildlife and the Open Road",
+     "blocks": [
+      {
+       "h": "Castle and country-house stays",
+       "p": "Inverlochy Castle, where Queen Victoria stayed a week in 1873; Prestonfield, rebuilt for Sir James Dick in the seventeenth century; Glencoe House and Boath House."
+      },
+      {
+       "h": "Whisky and the table",
+       "p": "Talisker and Torabhaig on Skye, The Three Chimneys at Colbost, Rhubarb at Prestonfield and Skye's langoustines, oysters, venison and lamb."
+      },
+      {
+       "h": "Wildlife and wilderness",
+       "p": "Red deer on the hill, white-tailed eagles and sea cliffs on Skye, seals and dolphins in the firths. Follow the Scottish Outdoor Access Code."
+      },
+      {
+       "h": "Walking and photography",
+       "p": "Glencoe, the Quiraing and the Old Man of Storr, with long light in May and September."
+      },
+      {
+       "h": "Scenic self-drive journeys",
+       "p": "The Celtic Passage: a one-way car from Edinburgh Airport to Inverness Airport, by Glencoe, the Road to the Isles and Skye. Many western roads are single track with passing places."
+      }
+     ],
+     "image": {
+      "src": "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b/69f0dac492cf52d62033cf37_Scotland%20-%20Section%202%20Image.jpg",
+      "alt": "Scotland: Castles, Whisky, Wildlife and the Open Road"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Best months",
+     "May to September, with the longest days and the Skye ferries on their summer timetable; May and September for a quieter Skye. Winter brings Hogmanay."
+    ],
+    [
+     "Getting there",
+     "Fly into Edinburgh (EDI), about 70 to 80 minutes from Dublin, or Glasgow (GLA); fly home from Inverness (INV), about 1 hour 40 minutes to London Heathrow."
+    ],
+    [
+     "Who it suits",
+     "Couples, food lovers, walkers and photographers who want a city, the Highlands and an island in one journey."
+    ],
+    [
+     "Signature experiences",
+     "Edinburgh's Old and New Towns, Rannoch Moor and Glencoe, the Road to the Isles and the Mallaig ferry, Skye's Trotternish and Cuillin, and a castle or country-house night."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Where should I stay in Edinburgh?",
+     "a": "The house has four: Fingal, a lighthouse ship in Leith; Gleneagles Townhouse on St Andrew Square; The Witchery by the Castle on the Royal Mile; and Prestonfield House beneath Arthur's Seat."
+    },
+    {
+     "q": "How many nights do you need on the Isle of Skye?",
+     "a": "Four nights is the James Wild recommendation; two give an introduction, and five to seven allow the whole island with Raasay."
+    },
+    {
+     "q": "How do you get to Skye from Glencoe?",
+     "a": "By the Road to the Isles to Mallaig, about 2 to 3 hours, then CalMac's ferry to Armadale, about 45 minutes; booking is essential. When it cannot sail, drive round by the Skye Bridge, about 4 hours from Glencoe."
+    },
+    {
+     "q": "When is the best time to visit Scotland?",
+     "a": "VisitScotland describes each season rather than naming a best month. Spring brings gardens in flower and longer days; summer has daylight late into the evening, island hopping and Highland Games in August; autumn brings colour, misty lochs and dark starry skies; winter has snow on the hills and Hogmanay."
+    },
+    {
+     "q": "How do you get to Scotland?",
+     "a": "Scotland's international airports are Aberdeen, Edinburgh, Glasgow, Glasgow Prestwick and Inverness. Hubs for connections include London Heathrow, Paris Charles de Gaulle, Amsterdam Schiphol, Frankfurt, Reykjavík Keflavík and Madrid. By sea, DFDS sails Amsterdam to Newcastle, just over an hour's drive from the Scottish border."
+    },
+    {
+     "q": "Which UNESCO World Heritage sites are in Scotland?",
+     "a": "Scotland has seven World Heritage sites among its 16 UNESCO designations. They include St Kilda (1986), the Old and New Towns of Edinburgh (1995), the Heart of Neolithic Orkney (1999), New Lanark (2001), the Forth Bridge (2015) and the Flow Country (2024)."
+    },
+    {
+     "q": "What other UNESCO places can you visit in Scotland?",
+     "a": "Besides its World Heritage sites, Scotland has two Biosphere Reserves (Galloway and Southern Ayrshire, and Wester Ross), three Global Geoparks (the Isle of Arran, the North West Highlands and Shetland) and four Creative Cities."
+    },
+    {
+     "q": "Can you combine Scotland with England?",
+     "a": "Yes. Newcastle is just over an hour's drive from the Scottish border, and the house's English stays in Somerset and Staffordshire can be joined to a Scottish journey. James plans both as one trip."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [
+    {
+     "area": "Across Scotland",
+     "note": "From the Ledger's best-months notes",
+     "months": [
+      "good",
+      "good",
+      "good",
+      "good",
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "good",
+      "good",
+      "good"
+     ]
+    }
+   ],
+   "airports": [
+    [
+     "Inverness Airport (INV)",
+     "Serves 6 stays in the Ledger here"
+    ],
+    [
+     "Edinburgh Airport (EDI)",
+     "Serves 4 stays in the Ledger here"
+    ],
+    [
+     "Glasgow Airport (GLA)",
+     "Serves 2 stays in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "INV · EDI",
+   "bestShort": "May–Sep",
+   "atlasName": "United Kingdom"
   },
   {
    "slug": "seychelles",
@@ -4626,10 +5185,63 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
-   "months": [],
+   "facts": [
+    [
+     "Best months",
+     "April to May and October to November, between the two trade winds, for calm seas and clear water. The outer islands' fly-fishing season runs from about October to May."
+    ],
+    [
+     "Getting there",
+     "Fly into Seychelles International (SEZ) on Mahé, often via Dubai, Doha or Addis Ababa. Light aircraft fly to the outer islands, including Alphonse, and short flights or ferries reach Praslin and La Digue."
+    ],
+    [
+     "Who it suits",
+     "Divers, fly-fishers, honeymooners and families who want granite islands, coral atolls and very few other people."
+    ],
+    [
+     "Signature experiences",
+     "Fly-fishing the flats of Alphonse, Astove and Cosmoledo, the giant tortoises of the outer islands, the coco de mer forest of the Vallée de Mai on Praslin, and private-island stays in the inner granite islands."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit the Seychelles?",
+     "a": "April to May and October to November, between the trade winds, when the sea is calmest and clearest. The islands are warm all year."
+    },
+    {
+     "q": "How many islands are in the Seychelles?",
+     "a": "There are 115, from the granite inner islands around Mahé, Praslin and La Digue to the coral atolls of the outer islands, such as Alphonse, Astove and Cosmoledo."
+    },
+    {
+     "q": "What are the Seychelles' UNESCO World Heritage Sites?",
+     "a": "Aldabra Atoll (inscribed 1982), home to one of the largest populations of giant tortoises, and the Vallée de Mai Nature Reserve on Praslin (1983), the forest of the coco de mer palm."
+    },
+    {
+     "q": "How do you get to Alphonse Island?",
+     "a": "By light aircraft from Mahé, about an hour's flight south west to the outer islands."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [
+    {
+     "area": "Across Seychelles",
+     "note": "From the Ledger's best-months notes",
+     "months": [
+      "best",
+      "best",
+      "best",
+      "best",
+      "best",
+      "good",
+      "good",
+      "good",
+      "good",
+      "best",
+      "best",
+      "best"
+     ]
+    }
+   ],
    "airports": [
     [
      "Seychelles International Airport (SEZ)",
@@ -4638,7 +5250,7 @@
    ],
    "transfers": [],
    "flyInto": "SEZ",
-   "bestShort": "Ask James",
+   "bestShort": "Apr–May",
    "atlasName": "Seychelles"
   },
   {
@@ -4663,6 +5275,88 @@
    "flyInto": "Ask James",
    "bestShort": "Ask James",
    "atlasName": "Slovenia"
+  },
+  {
+   "slug": "south-carolina",
+   "name": "South Carolina",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2026-000116",
+   "subtitle": "A historic district made for walking",
+   "leading": "South Carolina's Lowcountry city of Charleston keeps its historic district close enough to walk: King Street's shops and restaurants, Broad Street's eighteenth century houses and St. Michael's Church. The house sends travellers who want an independent inn inside that history, with breakfast in the room and the city at the door.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fulton-lane-inn/hero",
+    "alt": "South Carolina, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "A historic district made for walking",
+     "title": "Charleston",
+     "blocks": [
+      {
+       "p": "The house's Charleston stays sit inside the historic district, a few steps from King Street and Broad Street. Fulton Lane Inn and Kings Courtyard Inn are on King Street itself; John Rutledge House Inn is the 1763 home of John Rutledge, a signer of the United States Constitution, on Broad Street, a short walk from St. Michael's Church."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/john-rutledge-house-inn/hero",
+      "alt": "South Carolina: Charleston"
+     }
+    },
+    {
+     "eyebrow": "Where the house sends you",
+     "title": "Arriving in Charleston",
+     "blocks": [
+      {
+       "h": "Arriving",
+       "p": "Charleston International Airport (CHS) has nonstop flights from cities across the United States."
+      },
+      {
+       "h": "Where to stay",
+       "p": "Three family-owned Charming Inns in the historic district: Fulton Lane Inn, Kings Courtyard Inn and John Rutledge House Inn."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/kings-courtyard-inn/hero",
+      "alt": "South Carolina: Arriving in Charleston"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly into Charleston International Airport (CHS), which has nonstop flights from cities across the United States; the inns are in the downtown historic district."
+    ],
+    [
+     "Who it suits",
+     "Couples, friends and families who want a walkable historic city and a small independent inn."
+    ],
+    [
+     "Signature experiences",
+     "Walking King Street's shops, galleries and restaurants, Broad Street's historic houses and St. Michael's Church, with afternoon wine or tea and evening sherry back at the inn."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Where does the house send travellers in South Carolina?",
+     "a": "To Charleston's historic district, where the house has selected three family-owned inns: Fulton Lane Inn and Kings Courtyard Inn on King Street, and John Rutledge House Inn on Broad Street."
+    },
+    {
+     "q": "How do you get to Charleston, South Carolina?",
+     "a": "Fly into Charleston International Airport (CHS), which has nonstop flights from cities across the United States."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Charleston International Airport (CHS)",
+     "Serves 3 stays in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "CHS",
+   "bestShort": "Ask James",
+   "atlasName": "South Carolina"
   },
   {
    "slug": "spain",
@@ -5482,17 +6176,55 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "June to October, the dry season, for the Serengeti and the Mara River crossings in the north, usually July to October. January to March for the calving season on the short-grass plains of the southern Serengeti and Ndutu. Zanzibar is best June to October and December to February."
+    ],
+    [
+     "Getting there",
+     "Fly into Kilimanjaro International (JRO) or Dar es Salaam (DAR), or connect through Nairobi. Light aircraft leave Arusha Airport (ARK) for airstrips across the Serengeti, Ngorongoro and Lake Manyara, and Zanzibar International (ZNZ) is a short flight from the mainland."
+    ],
+    [
+     "Who it suits",
+     "First-time safari travellers, families and photographers who want the Great Migration, the Ngorongoro Crater and a beach week on Zanzibar in one trip."
+    ],
+    [
+     "Signature experiences",
+     "Following the Great Migration across the Serengeti, a day on the floor of the Ngorongoro Crater, walking with chimpanzees in the Mahale Mountains, and the reefs and stone town of Zanzibar."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to see the Great Migration in Tanzania?",
+     "a": "The herds calve on the southern Serengeti plains around Ndutu from about January to March, then move north. The Mara River crossings in the northern Serengeti usually run from July to October. The exact timing follows the rains, so the house places you by month."
+    },
+    {
+     "q": "How do you get around on safari in Tanzania?",
+     "a": "Most travellers fly into Kilimanjaro (JRO) and use light aircraft from Arusha (ARK) to bush airstrips beside the camps, which saves long road days. Ngorongoro and Lake Manyara can also be reached by road from Arusha."
+    },
+    {
+     "q": "How many days do you need in Tanzania?",
+     "a": "Allow at least seven nights for two or three areas, for example the Serengeti and the Ngorongoro highlands, and add four or five nights on Zanzibar for a beach finish."
+    },
+    {
+     "q": "What are Tanzania's UNESCO World Heritage Sites for wildlife?",
+     "a": "Serengeti National Park (inscribed 1981), the Ngorongoro Conservation Area (1979), Kilimanjaro National Park (1987) and the Selous Game Reserve, now largely Nyerere National Park (1982)."
+    },
+    {
+     "q": "Can you see chimpanzees in Tanzania?",
+     "a": "Yes. The Mahale Mountains, on the shore of Lake Tanganyika in the far west, are one of the best places in Africa to walk with wild chimpanzees. Camps there are reached by light aircraft and boat."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Tanzania",
      "note": "From the Ledger's best-months notes",
      "months": [
-      "good",
-      "good",
-      "good",
+      "best",
+      "best",
+      "best",
       "good",
       "good",
       "best",
@@ -5501,7 +6233,7 @@
       "best",
       "best",
       "good",
-      "good"
+      "best"
      ]
     }
    ],
@@ -6024,9 +6756,43 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "It changes by region. The south and the Con Dao islands are dry from about December to April. The central coast, around Nha Trang and Cam Ranh, is best from about February to August. The north, Hanoi and Ha Long Bay, is cool and dry from about October to April."
+    ],
+    [
+     "Getting there",
+     "Fly into Hanoi (HAN), Ho Chi Minh City (SGN) or Da Nang (DAD). Cam Ranh International (CXR) serves the resorts near Nha Trang, Lien Khuong (DLI) serves Da Lat, and Con Dao is a short flight from Ho Chi Minh City."
+    ],
+    [
+     "Who it suits",
+     "Food lovers, families and couples who want a beach resort, a cruise on Ha Long Bay and the cities of Hanoi and Hoi An in one trip."
+    ],
+    [
+     "Signature experiences",
+     "Ha Long Bay's limestone islands, the old town of Hoi An, the caves of Phong Nha-Ke Bang, Hanoi's street food, and private beaches on Ninh Van Bay and the Con Dao islands."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit Vietnam?",
+     "a": "There is no single season, because the country is long. December to April suits the south, February to August the central coast, and October to April the north. The house plans the route around your month."
+    },
+    {
+     "q": "What are Vietnam's best-known UNESCO World Heritage Sites?",
+     "a": "Ha Long Bay (inscribed 1994), Hoi An Ancient Town (1999), Phong Nha-Ke Bang National Park (2003), home to Son Doong cave, and the Trang An landscape near Ninh Binh (2014)."
+    },
+    {
+     "q": "How do you get to the Con Dao islands?",
+     "a": "By a short domestic flight from Ho Chi Minh City to Con Dao, about an hour."
+    },
+    {
+     "q": "How many days do you need in Vietnam?",
+     "a": "Ten to fourteen nights covers the north, the centre and a beach in the south. With a week, choose two regions."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Vietnam",
@@ -6036,12 +6802,12 @@
       "best",
       "best",
       "best",
+      "best",
+      "best",
+      "best",
+      "best",
       "good",
-      "good",
-      "good",
-      "good",
-      "good",
-      "good",
+      "best",
       "best",
       "best"
      ]
@@ -6063,7 +6829,7 @@
    ],
    "transfers": [],
    "flyInto": "CXR · SGN",
-   "bestShort": "Nov–Apr",
+   "bestShort": "Dec–Apr",
    "atlasName": "Vietnam"
   },
   {
@@ -6231,19 +6997,57 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "June to October, the dry season, for walking safaris in South Luangwa and canoeing on the Lower Zambezi. Kafue's Busanga Plains are reached from about June, and the Victoria Falls are at their fullest from about February to May."
+    ],
+    [
+     "Getting there",
+     "Fly into Lusaka (LUN) or Livingstone (LVI), often via Johannesburg. Mfuwe Airport (MFU) serves South Luangwa, and light aircraft link the Lower Zambezi and Kafue."
+    ],
+    [
+     "Who it suits",
+     "Returning safari travellers, walkers and paddlers who want true wilderness, few vehicles and Victoria Falls in the same trip."
+    ],
+    [
+     "Signature experiences",
+     "Walking safaris in South Luangwa, where the walking safari began, canoeing past elephants on the Lower Zambezi, the Busanga Plains of Kafue, and Victoria Falls from the Livingstone side, with Livingstone Island when the river allows."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time for a safari in Zambia?",
+     "a": "June to October, the dry season, when game gathers along the rivers and the walking and canoe camps are open. Many bush camps close in the rains from about November to April."
+    },
+    {
+     "q": "Why is South Luangwa known for walking safaris?",
+     "a": "The walking safari was pioneered in South Luangwa, and it remains one of the best places in Africa to explore on foot with an armed scout and a specialist guide."
+    },
+    {
+     "q": "When are the Victoria Falls at their biggest?",
+     "a": "From about February to May, after the rains, when the spray can hide the view. From about September to December the flow drops and the rock face shows, especially on the Zambian side."
+    },
+    {
+     "q": "Is Victoria Falls a UNESCO World Heritage Site?",
+     "a": "Yes. Mosi-oa-Tunya, Victoria Falls, shared by Zambia and Zimbabwe, was inscribed in 1989."
+    },
+    {
+     "q": "How do you get to South Luangwa?",
+     "a": "Fly to Mfuwe Airport (MFU), about an hour from Lusaka, then drive to the camps along the Luangwa River."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Zambia",
      "note": "From the Ledger's best-months notes",
      "months": [
       "good",
-      "good",
-      "good",
-      "good",
-      "good",
+      "best",
+      "best",
+      "best",
+      "best",
       "best",
       "best",
       "best",
@@ -6334,17 +7138,51 @@
      }
     }
    ],
-   "facts": [],
-   "faqs": [],
-   "contentStatus": "none",
+   "facts": [
+    [
+     "Best months",
+     "April to October, the dry season, with the best game from about July to October in Hwange and Mana Pools. Victoria Falls are fullest from about February to May."
+    ],
+    [
+     "Getting there",
+     "Fly into Victoria Falls International (VFA), often via Johannesburg. Light aircraft connect Hwange, Mana Pools, Lake Kariba and the Malilangwe reserve in the south east."
+    ],
+    [
+     "Who it suits",
+     "Returning safari travellers, walkers and families who want strong guiding, quiet parks and Victoria Falls in one trip."
+    ],
+    [
+     "Signature experiences",
+     "Walking and canoeing in Mana Pools, the elephant herds of Hwange, houseboats and sunsets on Lake Kariba, the Malilangwe reserve in the south east, and Victoria Falls from the Zimbabwe side, which has the widest views."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When is the best time to visit Zimbabwe for safari?",
+     "a": "The dry season, about April to October, with the best game from about July to October, when animals gather at the waterholes and rivers."
+    },
+    {
+     "q": "What is Mana Pools known for?",
+     "a": "Walking and canoeing among elephants on the Zambezi floodplain. Mana Pools National Park, with the Sapi and Chewore safari areas, is a UNESCO World Heritage Site, inscribed in 1984."
+    },
+    {
+     "q": "Which side of Victoria Falls is best?",
+     "a": "The Zimbabwe side has the longer view of the falls. The Zambian side gets closer to the edge and, in low water, Livingstone Island. Many travellers see both."
+    },
+    {
+     "q": "How many days do you need in Zimbabwe?",
+     "a": "Seven to ten nights combines Victoria Falls with Hwange and Mana Pools or Lake Kariba."
+    }
+   ],
+   "contentStatus": "approved",
    "months": [
     {
      "area": "Across Zimbabwe",
      "note": "From the Ledger's best-months notes",
      "months": [
       "good",
-      "good",
-      "good",
+      "best",
+      "best",
       "best",
       "best",
       "best",

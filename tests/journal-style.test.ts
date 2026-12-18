@@ -50,7 +50,9 @@ test("every template stay has a written introduction, with no dashes or Ledger w
 test("expect cards: every stay is on the template, every photograph named is described for that stay, no dashes", async () => {
   const { readFileSync } = await import("node:fs");
   const read = (f: string) => JSON.parse(readFileSync(new URL(`../lib/journal-style/${f}`, import.meta.url), "utf8"));
-  const list = read("template-stays.json").stays as string[];
+  // Lodges on a reserve (reserves.json "camps") render the locked template under the key "<reserve>-<camp>".
+  const camps = Object.entries((read("reserves.json") as { camps: Record<string, string[]> }).camps).flatMap(([r, cs]) => cs.map((c) => `${r}-${c}`));
+  const list = [...(read("template-stays.json").stays as string[]), ...camps];
   const notes = read("photo-notes.json") as Record<string, { describe: Record<string, unknown>; extra: { id: string }[] } | string>;
   type Row = { title: string; line?: string; photo?: string | null };
   const cards = read("expect-cards.json") as Record<string, { experiences: Row[]; features: Row[]; also?: string } | string>;

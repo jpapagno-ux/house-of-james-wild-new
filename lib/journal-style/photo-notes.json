@@ -34230,5 +34230,69 @@
     "section": "experiences"
    }
   ]
+ },
+ "explora-at-uyuni-flats": {
+  "describe": {
+   "walking-the-salt-flat": {
+    "alt": "Travellers walking the shore of a salt lake below the Altiplano's mountains",
+    "section": "experiences"
+   },
+   "connect-36": {
+    "alt": "Explora's Uyuni lodge on a rocky rise above the white salt flat",
+    "section": "exterior"
+   }
+  }
+ },
+ "explora-el-calafate": {
+  "describe": {
+   "340b1869b_d3adac647_6a10e48fdb31e9561d0fdd3e_CalafateCarouselDesktop_Mesa-de-trabajo-1.jpg": {
+    "alt": "Explora El Calafate, long red buildings on the Patagonian steppe at sunset",
+    "section": "exterior"
+   },
+   "f714265db_3ebb6aaba_6a1f6c29644dbee948415468_CalafateCarouselDesktop-09.jpg": {
+    "alt": "Explora El Calafate on the steppe below dark hills at dusk",
+    "section": "exterior"
+   },
+   "a1560c2a2_7a9d72d9e_6a1f6c2839fe1ff827d1b611_CalafateCarouselDesktop-03.jpg": {
+    "alt": "Rendering of the timber lounge and bar at Explora El Calafate, with windows to the mountains",
+    "section": "dining"
+   },
+   "f116f62eb_2cd4946bd_6a1f6c28dea556e1b8d6fd45_CalafateCarouselDesktop-02.jpg": {
+    "alt": "Rendering of a timber lined room at Explora El Calafate with windows onto the steppe",
+    "section": "rooms"
+   }
+  }
+ },
+ "torres-del-paine-c-reserve": {
+  "describe": {
+   "48578477e_583fa0792_6a10ea3beb6be5759deb121c_Desktop-09.jpg": {
+    "alt": "Rendering of the timber lodge among trees on Explora's conservation reserve",
+    "section": "exterior"
+   },
+   "9f07b53e4_9eb8fe9a1_6a21afdff42e0093a37fbd48_Desktop-04.jpg": {
+    "alt": "Rendering of the lodge on a grass rise with snow peaks beyond",
+    "section": "exterior"
+   },
+   "fcaeaae48_a17de9309_6a21afe004636546d9597773_Desktop-11.jpg": {
+    "alt": "Rendering of the lounge with wide windows onto forest and hills",
+    "section": "rooms"
+   },
+   "8e41820ad_a37f8d443_6a21afe1b23d113bef0203f4_Desktop-06.jpg": {
+    "alt": "Rendering of the library lounge under the timber roof",
+    "section": "rooms"
+   }
+  }
+ },
+ "explora-at-atacama": {
+  "describe": {
+   "d26310a59_89890e5e1_6a1d8dc9d7f3639ed5a0c24e_62-Yali-Room-King-min-2.jpg": {
+    "alt": "A Yali Room at Explora Atacama",
+    "section": "rooms"
+   },
+   "ecc9f7aaa_c2db05034_6a1d8d28404b59f795417d0e_82-Tulur-Room-2.jpg": {
+    "alt": "A Tulur Room at Explora Atacama",
+    "section": "rooms"
+   }
+  }
  }
 }

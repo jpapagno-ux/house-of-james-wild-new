@@ -16,7 +16,7 @@ export default function GatewayNight({ country, exclude, className = "mt-16" }: 
           <Image src={g.stay.hero} alt={`${g.stay.name}, ${g.city}`} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
         </div>
       )}
-      <div className="p-6 md:p-8 flex flex-col justify-center" style={{ background: `linear-gradient(165deg, color-mix(in srgb, ${a} 11%, #FFFFFF) 0%, color-mix(in srgb, ${a} 3%, #FFFFFF) 60%, #FFFFFF 100%)` }}>
+      <div className="p-6 md:p-8 flex flex-col justify-center bg-white">
         <p className="ledger-eyebrow" style={{ color: a }}>Your night in {g.city}</p>
         <p className="ledger-display text-[1.6rem] mt-1">{g.stay.name}</p>
         <p className="mt-2 text-[15.5px] leading-relaxed">{g.line}</p>

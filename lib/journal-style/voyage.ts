@@ -218,9 +218,19 @@ export function voyageExpect(ctx: VoyageCtx): { experiences: Card[]; features: C
     features: [c("The sun deck jacuzzi", "g7"), c("Sun loungers on deck", "g8"), c("The lounge", "g6"), c("Dining with panoramic windows", "g4")],
     also: null,
   };
-  if (ctx.slug.startsWith("ecoventura-")) return {
+  if (ctx.slug === "ecoventura-evolve-yacht") return {
     experiences: [c("Kayaking", "g9"), c("Snorkelling", "g10"), c("Blue-footed boobies", "g11"), c("Galapagos penguins", "g12")],
     features: [c("Dining aboard", "g3"), c("The guest spaces", "g4"), c("The staterooms", "g6")],
+    also: null,
+  };
+  if (ctx.slug === "ecoventura-origin-yacht") return {
+    experiences: [c("Kayaking", "g9"), c("Snorkelling", "g10"), c("Blue-footed boobies", "g11"), c("Giant tortoises in the Santa Cruz highlands", "g12")],
+    features: [c("Dining aboard", "g3"), c("The guest spaces", "g4"), c("The staterooms", "g6")],
+    also: null,
+  };
+  if (ctx.slug === "ecoventura-theory-yacht") return {
+    experiences: [c("Snorkelling", "g9"), c("Galapagos penguins", "g10"), c("Sea turtles", "g11"), c("Island landings", "g12")],
+    features: [c("The guest spaces", "g3"), c("Dining aboard", "g4"), c("The staterooms", "g6")],
     also: null,
   };
   if (ctx.slug === "beyond-amazon-explorer") return {

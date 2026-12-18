@@ -24,7 +24,6 @@ import LiveRatesBand from "@/components/record/LiveRatesBand";
 import { PRICED } from "@/lib/content/priced-stays";
 import { cardFor } from "@/lib/content/rate-cards";
 import { KIND as HOST_KIND } from "@/components/record/HostPanel";
-import Signature from "@/components/record/Signature";
 import IggiPanel from "@/components/iggi/IggiPanel";
 import { whoPlansSchema } from "@/components/advisor/WhoPlans";
 import type { ChartData } from "@/components/destination/LedgerChart";
@@ -33,7 +32,6 @@ import { CHART_SOUTH_AFRICA } from "@/lib/charts/south-africa";
 import LIB_CHARTS from "@/lib/charts/countries.json";
 import { FLAGS } from "@/lib/booking-live/flags";
 import { IGGI_ON } from "@/lib/iggi/flag";
-import { CHOSEN } from "@/lib/content/voice/chosen";
 import { regionBySlug } from "@/lib/content/regions";
 import { staysIn } from "@/lib/content/stays";
 import { isBuilt } from "@/lib/routes";
@@ -41,7 +39,7 @@ import { absoluteUrl } from "@/lib/seo";
 import { graph, imageObject, lodging } from "@/lib/schema";
 import { entryNo } from "@/lib/volumes";
 import { campCopy, campFeatures, day, journalStay, money, rateHeld, pct, span, SECTION_LABEL, SECTION_ORDER, type SectionKey } from "@/lib/journal-style/stay";
-import { JournalDetail, JournalExperiences, JournalHero, JournalJumpRow, JournalMap, JournalOffers, JournalOverview, JournalQuestions, JournalReserve, JournalRooms, Postcard, SectionHead, StickyBar, PhotoViewer, PhotoLink, PhotoStrip, DatesBar, PickRoom, RequestForm } from "./journal-style";
+import { JournalDetail, JournalExperiences, JournalHero, JournalJumpRow, JournalMap, JournalOffers, JournalOverview, JournalQuestions, JournalReserve, JournalRooms, SectionHead, StickyBar, PhotoViewer, PhotoLink, PhotoStrip, DatesBar, PickRoom, RequestForm } from "./journal-style";
 import type { OfferRow } from "./JournalOffers";
 import { SampleBody, SampleExpect, SampleHero, SampleSwitch, type Variant } from "./samples/SampleStayPage";
 import TalkSheet, { TalkButton, TalkRow } from "./TalkSheet";
@@ -214,7 +212,6 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
   let n = 0;
   const N = { rooms: rates || v.lib.rooms.length ? no(++n) : "", exp: no(++n), detail: features.length || reasons.length ? no(++n) : "", offers: offerRows.length ? no(++n) : "", reserve: no(++n), map: hasMap ? no(++n) : "", questions: s.faqs.length ? no(++n) : "" };
   const jump: [string, string][] = [...(reasons.length ? [["Why we vetted it", "why"] as [string, string]] : []), ...(v.video ? [["Film", "film"] as [string, string]] : []), ...(rates || v.lib.rooms.length || v.roomData || s.rooms.paras.length || s.rooms.items.length ? [["Rooms", "rooms"] as [string, string]] : []), ["Experiences", "experiences"], ...(offerRows.length ? [["Offers", "offers"] as [string, string]] : []), ["Reserve", "reserve"], ...(v.hostReady ? [["Meet the host", "host"] as [string, string]] : []), ...(hasMap ? [["Map", "location"] as [string, string]] : []), ...(s.faqs.length ? [["Questions", "questions"] as [string, string]] : [])];
-  const sign = CHOSEN["signoff-4"];
   const inSection = (k: SectionKey) => v.photos.filter((p) => p.section === k);
   const roomNames = voyage ? cabinRows.map((r) => r.name) : camp ? suiteRows.map((r) => r.name) : reserve ? campRows.map((r) => r.name) : roomRows.length ? roomRows.map((r) => r.name) : v.roomData?.rooms.map((r) => r.name) ?? [];
   const strip = (k: SectionKey, label: string) => { const list = inSection(k); return list.length ? <PhotoStrip tab={k} photos={list.map((p) => ({ url: p.url, alt: p.alt }))} total={list.length} label={label} /> : null; };
@@ -333,7 +330,6 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
             {sample && !voyage && <><SampleExpect v={v} cards={experienceCards} labels={gathering ? { label: "Days for every age", title: "What the Family Will Do", rows: ["Experiences, by age", "At the house"] } : undefined}>{strip("experiences", "experience photographs")}</SampleExpect>{gathering && <GatheringTeam g={gathering} team={teamOf(gathering)} />}{!gathering && GATHERINGS.some((g) => g.parent === s.slug) && <section aria-label="For families and groups" className="border-t border-[color:var(--jw-keyline)] pt-8"><p className="font-mono text-[11px] tracking-[0.24em] uppercase text-stone-text">Gatherings · for families and groups</p><ul className="mt-3 flex flex-wrap gap-x-8 gap-y-2">{GATHERINGS.filter((g) => g.parent === s.slug).map((g) => <li key={g.slug}><Link href={gatheringPath(g)} className="ledger-btn-ghost">{g.name}{sleepsLine(g) ? `, ${sleepsLine(g)?.toLowerCase()}` : ""}</Link></li>)}</ul></section>}{offersEl}<TalkRow name={s.name} hasIggi={!!iggiEl} />{mapEl}{reserveEl(null, true)}{v.hostReady && v.host.host?.calendlyUrl && <p className="!-mt-10"><a href={v.host.host.calendlyUrl} className="ledger-btn-ghost">Meet the host first: book the group call</a></p>}{questionsEl}</>}
 
             {pw && <FollowThePathway primary={pw.primary} secondary={pw.secondary} related={onPathway(pw.primaryPathway).filter((x) => x.slug !== s.slug).slice(0, 4)} pathwayHref={(p) => pathwayHref(p.key)} />}
-            {sign && !voyage && <Postcard line={sign} signature={<Signature className="w-28" />} place={s.country} ledgerId={s.ledgerId} postmark={s.country} />}
 
             <section aria-label="Plan with the house" className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-t border-[color:var(--jw-keyline)] pt-10">
               <div><p className="font-mono text-[10px] tracking-[0.24em] uppercase text-stone-text">Every enquiry goes to the house</p><p className="font-display italic text-[30px] md:text-[34px] text-graphite mt-1">{voyage ? "Let us plan your voyage" : gathering ? "Let us plan your gathering" : <>Let us plan your {s.country ? `${s.country} ` : ""}stay</>}</p></div>

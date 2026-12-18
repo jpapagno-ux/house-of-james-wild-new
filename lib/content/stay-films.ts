@@ -85,17 +85,6 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     hero: true,
     phoneOnly: true,
   },
-  // Sirai House's own Blue Pools clip from siraihouse.com (9.5 s, portrait, 1080 wide): phones only; the photograph holds the hero on larger screens.
-  "sirai-house": {
-    kind: "mp4",
-    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/sirai-house/film.mp4`,
-    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/sirai-house/film.mp4`,
-    poster: `${CLD}/so_3,q_auto,f_jpg/jwco/stays/sirai-house/film.jpg`,
-    title: "The Blue Pools near Sirai House, Borana Conservancy, Kenya",
-    credit: "Film courtesy of Sirai House",
-    hero: true,
-    phoneOnly: true,
-  },
   // Awasi Atacama (87 s, 540p)
   "awasi-atacama": {
     kind: "mp4",

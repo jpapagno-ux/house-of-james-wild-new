@@ -36,6 +36,7 @@ import { regionBySlug } from "@/lib/content/regions";
 import { staysIn } from "@/lib/content/stays";
 import { isBuilt } from "@/lib/routes";
 import { absoluteUrl } from "@/lib/seo";
+import { voyageJsonLd } from "@/lib/voyages/schema";
 import { graph, imageObject, lodging } from "@/lib/schema";
 import { entryNo } from "@/lib/volumes";
 import { campCopy, campFeatures, day, journalStay, money, rateHeld, pct, span, SECTION_LABEL, SECTION_ORDER, type SectionKey } from "@/lib/journal-style/stay";
@@ -350,12 +351,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
         links={<><SaveToFolio slug={s.slug} name={s.name} inline />{sample ? <TalkButton /> : <Link href={planHref} className="ledger-btn-ghost">Speak with an advisor</Link>}</>}
         action={voyage ? <a href="#dates" className="ledger-btn ledger-btn--house ledger-btn--compact">See sailings</a> : <a href="#reserve" className="ledger-btn ledger-btn--house ledger-btn--compact">Check<span className="hidden sm:inline">&nbsp;your</span>&nbsp;dates</a>} />
 
-      {voyage ? <JsonLd data={{ "@context": "https://schema.org", "@type": "TouristTrip", name: voyage.itinerary ? `${s.name} aboard ${voyage.ship.name}` : voyage.ship.name, description: v.answer, url: absoluteUrl(path),
-        image: v.photos.slice(0, 12).map((i) => i.url),
-        provider: { "@type": "Organization", name: voyage.ship.operator },
-        ...(voyage.itinerary ? { itinerary: { "@type": "ItemList", itemListElement: voyage.itinerary.days.map((d, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Place", name: d.place, ...(Number.isFinite(d.lat) ? { geo: { "@type": "GeoCoordinates", latitude: d.lat, longitude: d.lng } } : {}) } })) } } : {}),
-        ...(voyage.from ? { offers: { "@type": "AggregateOffer", priceCurrency: "USD", lowPrice: voyage.from, offerCount: voyage.departures.length, availabilityStarts: voyage.departures[0]?.date, availabilityEnds: voyage.departures.at(-1)?.date, seller: { "@type": "TravelAgency", name: "James Wild & Co", url: absoluteUrl("/") } } } : {}),
-      }} /> : <JsonLd data={graph({
+      {voyage ? <JsonLd data={voyageJsonLd(voyage, { path, name: voyage.itinerary ? `${s.name} aboard ${voyage.ship.name}` : voyage.ship.name, description: v.answer, images: v.photos.slice(0, 12).map((i) => i.url) })} /> : <JsonLd data={graph({
         ...lodging({ path, name: s.name, description: v.answer, image: v.photos.slice(0, 24).map((i) => { const u = i.url.startsWith("/") ? absoluteUrl(i.url) : i.url; return v.credit ? imageObject(u, i.alt, v.credit) : u; }), subtype: s.category === "resort" ? "Resort" : s.category === "hotel" ? "Hotel" : "LodgingBusiness", country: s.country ?? undefined, geo: s.coords ?? undefined, ledgerId: s.ledgerId ?? undefined }),
         ...(camp ? { containedInPlace: { "@type": "TouristAttraction", name: reserveName, url: absoluteUrl(`/safaris/${camp.reserve.slug}`) } } : {}),
         ...(reserve ? { containsPlace: reserve.camps.map((c) => { const h = campHref(reserve, c); return { "@type": "LodgingBusiness", name: c.name, ...(h ? { url: absoluteUrl(h) } : {}) }; }) } : {}),

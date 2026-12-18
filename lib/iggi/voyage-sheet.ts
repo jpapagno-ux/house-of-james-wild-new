@@ -193,6 +193,51 @@ export function fleetRoster() {
   return SHIPS.map((e) => ({ slug: e.slug, name: e.data.name, operator: e.data.operator, ledgerId: e.data.ledgerId ?? null, waters: e.data.waters, country: e.data.country, timeless: TIMELESS_VOYAGES.some((t) => t.vesselSlug === e.slug), path: shipPath(e.slug) }));
 }
 
+// Ships near a stay or in a country (James, 18 Dec 2026: "so Iggi can suggest ships from stay and country pages").
+// Near a stay: any ship with a filed call within NEAR_KM of the stay, nearest first; then ships filed for the stay's
+// country. For a country page: ships the registry files under that country. Filed facts only, the house's own pages.
+const NEAR_KM = 150;
+const dist = (a: { lat: number; lng: number }, b: { lat: number; lng: number }) => {
+  const r = Math.PI / 180, h = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lng - a.lng) * r) / 2) ** 2;
+  return 6371 * 2 * Math.asin(Math.sqrt(h));
+};
+const slugOf = (t: string) => plain(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export function shipsNear(o: { stay?: string; country?: string }): { ok: true; place: string; count: number; text: string; ships: { slug: string; name: string; ledgerId: string | null; path: string }[] } | null {
+  const st = o.stay ? stayBySlug(o.stay) : null;
+  // a country can be filed under two names ("tahiti" the page, "French Polynesia (Tahiti)" the record): try both
+  const ALIAS: Record<string, string> = { tahiti: "french-polynesia", usa: "united-states", "usa-canada": "united-states", uk: "united-kingdom", galapagos: "ecuador" };
+  const keys = [...new Set([o.country, st?.countrySlug, st?.country].map((x) => slugOf(x ?? "")).flatMap((k) => (ALIAS[k] ? [ALIAS[k], k] : [k])).filter((k) => k.length >= 4))];
+  const countryKey = keys[0] ?? "";
+  if (!st && !countryKey) return null;
+  type Hit = { e: (typeof SHIPS)[number]; km: number | null; call: string | null };
+  const hits: Hit[] = [];
+  for (const e of SHIPS) {
+    let best: { km: number; call: string } | null = null;
+    if (st?.coords) for (const it of e.data.itineraries) for (const d of it.days) {
+      if (typeof d.lat !== "number" || typeof d.lng !== "number") continue;
+      const km = dist(st.coords, { lat: d.lat, lng: d.lng });
+      if (km <= NEAR_KM && (!best || km < best.km)) best = { km, call: d.place.split(/[,(]/)[0].trim() };
+    }
+    const inCountry = e.reg.country.some((c) => { const k = slugOf(c); return k.length >= 4 && keys.some((q) => k === q || q.includes(k) || k.includes(q)); });
+    if (best) hits.push({ e, km: Math.round(best.km), call: best.call });
+    else if (inCountry) hits.push({ e, km: null, call: null });
+  }
+  hits.sort((a, b) => (a.km ?? 9999) - (b.km ?? 9999) || a.e.data.name.localeCompare(b.e.data.name));
+  const named = hits.flatMap((h) => h.e.reg.country).find((c) => keys.some((q) => { const k = slugOf(c); return k === q || q.includes(k) || k.includes(q); }));
+  const place = st?.name ?? named ?? (o.country ?? "").replace(/-/g, " ");
+  const L: string[] = [];
+  if (!hits.length) return { ok: true, place, count: 0, ships: [], text: `SHIPS NEAR ${place}: the house files no ship that calls near here or sails this country. Say so plainly, and that every voyage the house files is at /voyages.` };
+  L.push(`SHIPS THE HOUSE FILES ${st ? `NEAR ${st.name}${st.country ? ` (${st.country})` : ""}` : `IN ${place}`} (${hits.length}; name the operator with each ship; a stay here pairs before or after the voyage):`);
+  for (const h of hits.slice(0, 12)) {
+    const s = h.e.data, ctx = voyageCtx(h.e.slug);
+    const emb = ctx ? [...new Set(ctx.itineraries.map((x) => portsOf(x.it).embark.port).filter(Boolean))].slice(0, 4) : [];
+    L.push(`- ${s.name}${s.ledgerId ? ` [${s.ledgerId}]` : ""}, ${s.operator}: ${s.type}, ${noDot(one(ctx?.watersName ?? s.waters, 90))}. ${h.km !== null ? `Calls at ${h.call}, about ${h.km} km from ${st!.name}. ` : ""}${emb.length ? `Embarks ${emb.join(", ")}. ` : ""}${ctx?.from ? `From ${usd(ctx.from)} ${ctx.basis}. ` : ""}${ctx?.departures.length ? `${ctx.departures.length} sailing${ctx.departures.length === 1 ? "" : "s"} ahead, next ${dayLabel(ctx.departures[0].date)}. ` : "Dates on request through the house. "}Page: ${shipPath(h.e.slug)}`);
+  }
+  if (hits.length > 12) L.push(`(${hits.length - 12} more at /voyages.)`);
+  L.push(`Offer two or three that fit, say how each relates to this place (calls nearby, or sails this country), and offer to tell them more about one: her suites, sailings, fares and the nights either side. Never name a ship that is not on this list.`);
+  return { ok: true, place, count: hits.length, text: L.join("\n"), ships: hits.map((h) => ({ slug: h.e.slug, name: h.e.data.name, ledgerId: h.e.data.ledgerId ?? null, path: shipPath(h.e.slug) })) };
+}
+
 /** A sheet by the slug the page sends Iggi: a ship slug, "voyage-<ship>…", or "timeless-voyages". */
 export function sheetFor(slug: string, q?: string, itin?: string): VoyageSheet | null {
   if (slug === "timeless-voyages") return timelessSheet();

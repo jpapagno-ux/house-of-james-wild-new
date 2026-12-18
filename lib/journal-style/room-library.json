@@ -21286,5 +21286,390 @@
     "plungePool": false
    }
   ]
+ },
+ "explora-at-atacama": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Tulur Room",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Yali Room",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Catur Suite",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   }
+  ]
+ },
+ "namale-resort-and-spa": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Garden Tropical Bure",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Ocean Tropical Bure",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Ocean Plunge Pool Bure",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": true,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Plunge Pool Villa",
+    "facts": [
+     "Plunge pool and hot tub"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "pearl-resort-le-nuku-hiva": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Bay View Bungalow",
+    "facts": [
+     "19 at the lodge"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Bay View Premium Bungalow",
+    "facts": [
+     "1 at the lodge"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "pearl-resort-le-tahiti": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Ocean View Room",
+    "facts": [
+     "463 sq ft",
+     "Hot tub or kitchen options"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Ocean View Room",
+    "facts": [
+     "463 sq ft",
+     "Hot tub or kitchen options"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Suite",
+    "facts": [
+     "786 sq ft",
+     "Kitchen option"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Ocean View Suite",
+    "facts": [
+     "786 sq ft"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Ocean View Duplex",
+    "facts": [
+     "786 sq ft"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean Front Signature Room with Hot Tub",
+    "facts": [
+     "540 sq ft"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean Front Signature Suite",
+    "facts": [
+     "823 sq ft",
+     "Hot tub or kitchen"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "pearl-resort-le-tikehau": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Overwater Bungalow",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Premium Overwater Bungalow",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "End of Pontoon Overwater Bungalow",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Overwater Suite",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Horizon Overwater Suite",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Beach Bungalow",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Royal Beach Villa with Pool",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": true,
+    "lede": "Photographs and details to follow."
+   }
+  ]
+ },
+ "royal-davui-island-resort": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Davui Plunge Pool Villa East",
+    "facts": [
+     "140 sq m"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Sunset Plunge Pool Villa",
+    "facts": [
+     "140 sq m"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Lagoon Plunge Pool Bungalow",
+    "facts": [
+     "116 to 128 sq m"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Island Plunge Pool Bungalow",
+    "facts": [
+     "116 to 128 sq m",
+     "Up to 3 guests"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "the-st-regis-bora-bora-resort": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Overwater Superior Villa",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Overwater Premier Suite Villa",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Two Bedrooms Overwater Royal Suite Villa",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Beach Front Suite Villa with Pool",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": true,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "The Royal Estate",
+    "facts": [
+     "1,200 sq m private compound"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "tokoriki-island-resort": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Beachfront Bure",
+    "facts": [
+     "60 sq m",
+     "8 on the island"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Beachfront Pool Bure",
+    "facts": [
+     "63 sq m",
+     "18 on the island",
+     "Personal pool"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Pool Villa",
+    "facts": [
+     "120 sq m villa, 70 sq m deck",
+     "3 on the island",
+     "Infinity edge pool"
+    ],
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "tahi": {
+  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "rooms": [
+   {
+    "name": "Villa",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Cottage",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Studio",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   },
+   {
+    "name": "Exclusive Use",
+    "facts": [],
+    "features": [],
+    "photos": [],
+    "plungePool": false,
+    "lede": "Photographs and details to follow."
+   }
+  ]
  }
 }

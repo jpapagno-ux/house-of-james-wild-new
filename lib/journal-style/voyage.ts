@@ -20,7 +20,7 @@ import { endOf, today } from "@/lib/dates";
 // sailing with its fares), what is included, How to Reserve and the questions. Preview only until James approves.
 
 /** The pilot ships: Aliikai (Voyages), Wind Star (Voyages) and Four Seasons I (Timeless Voyages). */
-export const VOYAGE_PILOTS = ["aliikai", "wind-star", "four-seasons-i", "amangati", "sirius-yacht-galapagos"] as const;
+export const VOYAGE_PILOTS = ["aliikai", "wind-star", "four-seasons-i", "amangati", "sirius-yacht-galapagos", "alya-catamaran-galapagos", "ecoventura-evolve-yacht", "ecoventura-origin-yacht", "ecoventura-theory-yacht", "beyond-amazon-explorer"] as const;
 
 /** Where the preview pages lived; they now send the traveller to the live pages (James approved, 16 Dec 2026). */
 export const VOYAGE_PREVIEW = "/preview/voyages-journal";
@@ -147,6 +147,11 @@ export const VOYAGE_INTROS: Record<string, string> = {
   amangati: "I love Amangati because she is Aman's first yacht, with just 47 suites, every one with its own terrace, and many that connect into two and three bedrooms for a family. The Aman Spa takes most of a deck, with eight treatment suites on the sea, a hammam and a banya, and at her stern the marina opens on two floating platforms. Her first season sails the Mediterranean from May 2027, then crosses to the Caribbean for the winter. JW",
   "sirius-yacht-galapagos": "I love Galaxy Sirius because she is a new catamaran, built in 2024, for just 16 guests with two naturalist guides aboard, so every landing stays small. Her three routes link by the day of the week into a full fortnight, and the Northern Route reaches Genovesa. The VIP lounge at Baltra and San Cristobal airports is included, which is a kind start after a long flight. JW",
   "four-seasons-i": "I love Four Seasons I because every one of her ninety-five suites has its own terrace, with one member of staff for every guest and never more than 222 aboard. A marina at the waterline opens on both sides of the yacht for swimming and the water toys. Many of her voyages run four, five or seven nights, and they join end to end, so the length is yours to choose. JW",
+  "alya-catamaran-galapagos": "I love Alya because she is a steady catamaran for just 16 guests in nine cabins, with a naturalist guide aboard, so every landing stays small. Her three short routes from Baltra, four and five nights, suit travellers who want the Galapagos without a full week at sea. Children over six sail. JW",
+  "ecoventura-evolve-yacht": "I love Evolve because she takes only 20 guests in ten staterooms, with two naturalist guides and thirteen crew, so the islands never feel crowded. She is the newest of Ecoventura's three sister yachts, launched in 2023, and sails a seven night loop from San Cristobal every Sunday. Take Beaches and Bays or Volcanic Wonders, or sail the two back to back. JW",
+  "ecoventura-origin-yacht": "I love Origin because she was the first of Ecoventura's three sister yachts, launched in 2016, and she still does it properly: 20 guests, ten staterooms on one deck, two naturalist guides and an open bar. She sails seven nights from San Cristobal every Sunday, on Beaches and Bays or Volcanic Wonders. She suits a couple, a family or a first visit to the islands. JW",
+  "ecoventura-theory-yacht": "I love Theory because she carries only 20 guests in ten staterooms, with two naturalist guides, and her technology cuts fuel use by more than 30 percent against conventional yachts in the Galapagos. Launched in 2019, she sails seven nights from San Cristobal every Sunday. Small, quiet and responsible is how these islands should be seen. JW",
+  "beyond-amazon-explorer": "I love the Amazon Explorer because she is andBeyond's first river yacht, with just 15 suites for up to 32 guests, sailing the Marañón, Ucayali and Amazon rivers through the Pacaya-Samiria National Reserve. She starts sailing in December 2026, for three, four or seven nights from Nauta, near Iquitos. High water takes the skiffs into flooded forest; low water opens the trails. JW",
 };
 
 /** At a glance for a voyage: where she sails, who she takes, how long, where you board. Filed facts only. */
@@ -205,6 +210,23 @@ export function voyageExpect(ctx: VoyageCtx): { experiences: Card[]; features: C
       { title: "Hiori", line: "Teppanyaki at the counter; Akari serves washoku and an omakase.", photo: gal("hiori") },
     ],
     also: "All onboard gratuities, non-alcoholic drinks and beer are included. The days ashore are planned with the house, port by port.",
+  };
+  // Ashore & Aboard from each ship's own filed photographs (17 Dec 2026); a card with no photograph prints "Image coming soon".
+  const c = (title: string, k: string): Card => ({ title, line: null, photo: gal(k) });
+  if (ctx.slug === "alya-catamaran-galapagos") return {
+    experiences: [c("Sea lions on the beach", "g12"), c("Galapagos penguins", "g13")],
+    features: [c("The sun deck jacuzzi", "g7"), c("Sun loungers on deck", "g8"), c("The lounge", "g6"), c("Dining with panoramic windows", "g4")],
+    also: null,
+  };
+  if (ctx.slug.startsWith("ecoventura-")) return {
+    experiences: [c("Kayaking", "g9"), c("Snorkelling", "g10"), c("Blue-footed boobies", "g11"), c("Galapagos penguins", "g12")],
+    features: [c("Dining aboard", "g3"), c("The guest spaces", "g4"), c("The staterooms", "g6")],
+    also: null,
+  };
+  if (ctx.slug === "beyond-amazon-explorer") return {
+    experiences: [c("Macaws", "g13"), c("Red howler monkeys", "g14"), c("Naturalist talks in the Explorer Centre", "g9")],
+    features: [c("The River Retreat deck", "g5"), c("The pool", "g6"), c("The lounge", "g7"), c("The wellness centre", "g11")],
+    also: null,
   };
   if (ctx.slug === "sirius-yacht-galapagos") return {
     experiences: [

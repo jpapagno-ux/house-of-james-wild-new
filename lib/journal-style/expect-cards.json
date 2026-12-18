@@ -29100,5 +29100,687 @@
       }
     ],
     "features": []
+  },
+  "beyond-vira-vira-lodge": {
+    "experiences": [
+      {
+        "title": "Guided hiking and biking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-walk-andes",
+          "alt": "A walking trail (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback riding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-horse-temperate",
+          "alt": "Horses grazing in open country (AI generated picture)"
+        }
+      },
+      {
+        "title": "Rafting and kayaking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-kayak-temperate",
+          "alt": "A kayak on the shore (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cooking classes",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-cook",
+          "alt": "Fresh ingredients on a wooden table (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birding and nature walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-bird-andes",
+          "alt": "An Andean condor soaring over mountains (AI generated picture)"
+        }
+      },
+      {
+        "title": "The hot tub and wellness spa",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: a working organic farm and cheesery, with farm and cheese tours; private riverside suites and villas; a family welcome with children's activities; access to Villarrica National Park and its volcano."
+  },
+  "explora-at-uyuni-flats": {
+    "experiences": [
+      {
+        "title": "The Uyuni salt flat",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/makgadikgadi-salt-pan",
+          "alt": "The cracked white surface of a salt flat under a wide sky at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "The Altiplano by private 4x4",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-desert-track",
+          "alt": "An empty track crossing the Atacama Desert toward a snow-capped volcano (AI generated picture)"
+        }
+      },
+      {
+        "title": "Night skies",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-stars-desert",
+          "alt": "The Milky Way at night (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "The lodge above the salt",
+        "line": null,
+        "photo": "connect-36",
+        "ai": null
+      }
+    ],
+    "also": "Also at the stay: each crossing is private, for two travellers with an Explora guide and a local driver."
+  },
+  "explora-el-calafate": {
+    "experiences": [
+      {
+        "title": "Perito Moreno Glacier expeditions",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-glacier-lake",
+          "alt": "A glacier meeting a milky blue lake below Patagonian peaks (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback rides across Patagonia",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
+          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
+        }
+      },
+      {
+        "title": "Remote hiking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-forest-valley-trek",
+          "alt": "A forested Patagonian valley below a hanging glacier and granite walls (AI generated picture)"
+        }
+      },
+      {
+        "title": "Wildlife encounters",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-wildlife-andes",
+          "alt": "Guanacos on the Patagonian steppe below mountains (AI generated picture)"
+        }
+      },
+      {
+        "title": "Overland explorations",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-steppe-track",
+          "alt": "An empty gravel track crossing the Patagonian steppe toward snowy mountains (AI generated picture)"
+        }
+      },
+      {
+        "title": "Patagonian stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-stars-cold",
+          "alt": "The Milky Way at night (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "A remote estancia setting",
+        "line": null,
+        "photo": "340b1869b_d3adac647_6a10e48fdb31e9561d0fdd3e_CalafateCarouselDesktop_Mesa-de-trabajo-1.jpg",
+        "ai": null
+      },
+      {
+        "title": "Panoramic steppe landscapes",
+        "line": null,
+        "photo": "f714265db_3ebb6aaba_6a1f6c29644dbee948415468_CalafateCarouselDesktop-09.jpg",
+        "ai": null
+      }
+    ],
+    "also": "Also at the stay: all inclusive; views of the Andes and the Perito Moreno Glacier; architecture by José Cruz Ovalle; outdoor hot tubs; explorations led by Explora's guides."
+  },
+  "torres-del-paine-c-reserve": {
+    "experiences": [
+      {
+        "title": "Private reserve trekking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-private-reserve",
+          "alt": "Open grassland, a blue lake and a snowy range on a Patagonian reserve (AI generated picture)"
+        }
+      },
+      {
+        "title": "Wildlife observation",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-puma-tracking",
+          "alt": "A puma walking a grass ridge below snowy Patagonian peaks (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback riding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-horses-on-the-steppe",
+          "alt": "Saddled horses on the Patagonian steppe below snowy peaks (AI generated picture)"
+        }
+      },
+      {
+        "title": "Scenic overland journeys",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/patagonia-steppe-track",
+          "alt": "An empty gravel track crossing the Patagonian steppe toward snowy mountains (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Inside a protected conservation reserve",
+        "line": null,
+        "photo": "9f07b53e4_9eb8fe9a1_6a21afdff42e0093a37fbd48_Desktop-04.jpg",
+        "ai": null
+      },
+      {
+        "title": "Minimal impact architecture",
+        "line": null,
+        "photo": "48578477e_583fa0792_6a10ea3beb6be5759deb121c_Desktop-09.jpg",
+        "ai": null
+      }
+    ],
+    "also": "Also at the stay: all inclusive guided explorations; views of the Torres del Paine wilderness; wellness and restoration spaces."
+  },
+  "explora-at-atacama": {
+    "experiences": [
+      {
+        "title": "Desert hiking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-desert-track",
+          "alt": "An empty track crossing the Atacama Desert toward a snow-capped volcano (AI generated picture)"
+        }
+      },
+      {
+        "title": "Stargazing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/atacama-milky-way-plain",
+          "alt": "The Milky Way over an empty Atacama plain with volcanoes on the horizon (AI generated picture)"
+        }
+      },
+      {
+        "title": "Salt flat exploration",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/makgadikgadi-salt-pan",
+          "alt": "The cracked white surface of a salt flat under a wide sky at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Hot spring visits",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-hot-temperate",
+          "alt": "A natural hot spring (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback riding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-horse-temperate",
+          "alt": "Horses grazing in open country (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cycling",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-bike-temperate",
+          "alt": "A bicycle by a country road (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: all inclusive explorations with expert guides; astronomy; an outdoor spa and wellness spaces; locally inspired architecture."
+  },
+  "madikwe": {
+    "experiences": [
+      {
+        "title": "Daily game drives in open 4x4s",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-game-drive",
+          "alt": "An open safari vehicle on a sandy track at first light (AI generated picture)"
+        }
+      },
+      {
+        "title": "Walking safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/southern-africa-walking-trail",
+          "alt": "Animal tracks on a sandy path through dry grass at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching, over 350 species",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-bird-southern-africa",
+          "alt": "A lilac-breasted roller on a branch (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bush dinners and sundowners",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/bush-dinner-lanterns",
+          "alt": "A table set for dinner in the bush, lit by lanterns at dusk (AI generated picture)"
+        }
+      },
+      {
+        "title": "Wild dogs",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/african-wild-dogs",
+          "alt": "A pack of African wild dogs on a sandy track in mopane woodland (AI generated picture)"
+        }
+      },
+      {
+        "title": "Spa treatments",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Big Five country",
+        "line": null,
+        "photo": "ba95066f2_54a108329_69bd2e3dc69e8abe6870a01f_home-page-top",
+        "ai": null
+      }
+    ],
+    "also": "Also on the reserve: malaria free; family friendly lodges and activities; private guides and vehicles available; community owned conservancies."
+  },
+  "namale-resort-and-spa": {
+    "experiences": [
+      {
+        "title": "The spa",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      },
+      {
+        "title": "525 acres of rainforest to explore",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-waterfall-tropical",
+          "alt": "A waterfall in the forest (AI generated picture)"
+        }
+      },
+      {
+        "title": "The coastline",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-beach-pacific-island",
+          "alt": "An empty beach (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: adults only, 18 and over; all inclusive; 22 private bures and villas, some with plunge pools and infinity pools; whole resort rental for up to 46 guests."
+  },
+  "pearl-resort-le-nuku-hiva": {
+    "experiences": [
+      {
+        "title": "Marquesan cultural discovery",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-culture-pacific-island",
+          "alt": "An old village lane (AI generated picture)"
+        }
+      },
+      {
+        "title": "Volcanic landscape exploration",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-heli-tropical",
+          "alt": "The landscape from the air (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horseback adventures",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-horse-tropical",
+          "alt": "Horses grazing in open country (AI generated picture)"
+        }
+      },
+      {
+        "title": "Mountain hiking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-walk-pacific-island",
+          "alt": "A walking trail (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: twenty bungalows above Taiohae Bay; a pool and bar; a short walk to a black sand beach and Taiohae town; a member of Relais & Châteaux; archaeological site visits."
+  },
+  "pearl-resort-le-tahiti": {
+    "experiences": [
+      {
+        "title": "Polynesian wellness rituals",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cultural discovery",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-culture-pacific-island",
+          "alt": "An old village lane (AI generated picture)"
+        }
+      },
+      {
+        "title": "Matavai Bay sunsets",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-sunset-tropical",
+          "alt": "A table set for sundowners at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: ninety one rooms and suites on Lafayette Beach, black volcanic sand; an infinity pool; oceanfront dining; suites with hot tubs or kitchens; a two bedroom Royal Suite with its own pool."
+  },
+  "pearl-resort-le-tikehau": {
+    "experiences": [
+      {
+        "title": "Pink sand beach exploration",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-beach-pacific-island",
+          "alt": "An empty beach (AI generated picture)"
+        }
+      },
+      {
+        "title": "Lagoon snorkelling",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-dive-tropical",
+          "alt": "A reef under clear water (AI generated picture)"
+        }
+      },
+      {
+        "title": "Bird Island discovery",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-bird-pacific-island",
+          "alt": "A tropicbird over a lagoon (AI generated picture)"
+        }
+      },
+      {
+        "title": "Drift diving",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-turtle",
+          "alt": "A sea turtle swimming over a reef (AI generated picture)"
+        }
+      },
+      {
+        "title": "Ocean wellness rituals",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: twenty nine bungalows, 21 overwater and 8 on the beach; two restaurants, Poreho and Te Reka Ika, and the Kaina Bar; Tāvai Spa."
+  },
+  "royal-davui-island-resort": {
+    "experiences": [
+      {
+        "title": "Diving in small groups, six guests at most",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-dive-tropical",
+          "alt": "A reef under clear water (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sand cay picnics",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-beach-pacific-island",
+          "alt": "An empty beach (AI generated picture)"
+        }
+      },
+      {
+        "title": "Snorkelling",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-turtle",
+          "alt": "A sea turtle swimming over a reef (AI generated picture)"
+        }
+      },
+      {
+        "title": "Spa treatments",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: the Beqa Lagoon shark dive with specialist operators; adults only, 16 and over; sixteen villas, each with a private plunge pool; breakfast, lunch and dinner included; a helipad, 35 minutes from Nadi."
+  },
+  "tahi": {
+    "experiences": [
+      {
+        "title": "Nature walks",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-walk-pacific-island",
+          "alt": "A walking trail (AI generated picture)"
+        }
+      },
+      {
+        "title": "Birdwatching",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-bird-pacific-island",
+          "alt": "A tropicbird over a lagoon (AI generated picture)"
+        }
+      },
+      {
+        "title": "Horse riding",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-horse-temperate",
+          "alt": "Horses grazing in open country (AI generated picture)"
+        }
+      },
+      {
+        "title": "Surfing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-surf-temperate",
+          "alt": "A wave breaking over a reef (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cycling",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-bike-temperate",
+          "alt": "A bicycle by a country road (AI generated picture)"
+        }
+      },
+      {
+        "title": "Wellness treatments",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: guided conservation tours; honey tasting; community visits; solar power; wetland boardwalks and ancient dune forests; organic produce."
+  },
+  "the-st-regis-bora-bora-resort": {
+    "experiences": [
+      {
+        "title": "The private lagoonarium",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-dive-tropical",
+          "alt": "A reef under clear water (AI generated picture)"
+        }
+      },
+      {
+        "title": "The St. Regis Spa, on its own island",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: overwater villas from 1,550 sq ft; the Royal Estate, a 1,200 sq m private compound; Lagoon Restaurant, Bamboo, Te Pahu and Farniente Ristorante; a kids' club."
+  },
+  "tokoriki-island-resort": {
+    "experiences": [
+      {
+        "title": "Diving with the island's PADI 5 Star dive centre",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-dive-tropical",
+          "alt": "A reef under clear water (AI generated picture)"
+        }
+      },
+      {
+        "title": "Snorkelling",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-turtle",
+          "alt": "A sea turtle swimming over a reef (AI generated picture)"
+        }
+      },
+      {
+        "title": "Couples treatments in the spa",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sunsets from the beach",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-sunset-tropical",
+          "alt": "A table set for sundowners at sunset (AI generated picture)"
+        }
+      }
+    ],
+    "features": [],
+    "also": "Also at the stay: adults only, 16 and over; 36 bures and villas, 72 guests at most; personal pools in 28 of the 36; a main restaurant, Oishi Teppanyaki and a bar."
   }
 }

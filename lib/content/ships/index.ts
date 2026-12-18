@@ -1,3 +1,4 @@
+import LEDGER_IDS from "./ledger-ids.json";
 import { ALIIKAI_RECORD } from "./aliikai";
 import { NILE_SHIPS } from "./nile";
 import { AMAZON_SHIPS } from "./amazon";
@@ -45,11 +46,14 @@ const FILED: { data: ShipRecord; credit?: string; offerRefs: string[] }[] = [
   ...MEDITERRANEAN_SHIPS,
   ...ALASKA_SHIPS,
 ];
+// Ledger IDs for ships whose own record does not carry one (18 Dec 2026): the Library's Vessel records, VSL-, matched
+// by name or filed that day. A record's own ledgerId wins. Rascal and Silolona wait for James: the Library holds
+// "Rascal Voyages" and "Silolona Sojourns", which may be the operator, not the yacht.
 // Every registry ship with a page, in registry order. A page ship without a record fails the build.
 export const SHIPS: ShipEntry[] = SHIP_REGISTRY.filter((r) => r.page).map((reg) => {
   const f = FILED.find((x) => x.data.slug === reg.slug);
   if (!f) throw new Error(`Ship ${reg.slug} is marked page: true in the registry but has no record`);
-  return { slug: reg.slug, kind: "record", waters: reg.waters[0], reg, data: { ...f.data, pathway: reg.pathway ?? f.data.pathway ?? undefined, rateBasis: reg.rateBasis ?? f.data.rateBasis }, credit: f.credit, offerRefs: f.offerRefs };
+  return { slug: reg.slug, kind: "record", waters: reg.waters[0], reg, data: { ...f.data, ledgerId: f.data.ledgerId ?? (LEDGER_IDS as Record<string, string>)[reg.slug], pathway: reg.pathway ?? f.data.pathway ?? undefined, rateBasis: reg.rateBasis ?? f.data.rateBasis }, credit: f.credit, offerRefs: f.offerRefs };
 });
 
 export const shipBySlug = (slug: string) => SHIPS.find((s) => s.slug === slug);

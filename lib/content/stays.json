@@ -54378,7 +54378,7 @@
    "regionSlug": "africa",
    "misfiled": null,
    "category": "lodge",
-   "tagline": null,
+   "tagline": "A private house in the Borana Conservancy, at the foot of Mount Kenya",
    "quote": null,
    "hero": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/c7ee447cc_b3f65d860_6904bc581279a75df149d0fa_LibraryMainHouse.jpg",
    "gallery": [],
@@ -54392,16 +54392,38 @@
    "airportDirections": null,
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "Six private suites sleep twelve guests, with a pilot's room besides. Sirai House is taken on exclusive use, with a minimum stay of three nights and a team of forty.",
+     "The Master Suite has a dressing room, a marble bathtub and a private terrace with its own infinity pool. Suite 2 has a private terrace and an outdoor rain shower. Suites 3 and 4 share a drawing room with a fireplace and a veranda. Suites 5 and 6 sit among the treetops, with a walkway to a viewing platform."
+    ],
     "items": []
    },
    "experiences": {
     "paras": [],
-    "items": []
+    "items": [
+     "Safaris by 4x4",
+     "Riding safaris for experienced riders",
+     "Helicopter flying safaris",
+     "Rhino tracking",
+     "Blue Pools forest walk",
+     "Fly camping",
+     "E-bike safaris",
+     "Maasai visits"
+    ]
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "Spa with steam room, hot and cold tubs",
+     "Heated 20 metre infinity pool and gym",
+     "Cellar of more than 3,000 wines",
+     "Cinema, club room and library",
+     "Yoga room",
+     "Hide at the watering hole",
+     "Pickleball and basketball court",
+     "Boules and croquet",
+     "Two kilometre running track"
+    ]
    },
    "onlyHere": [],
    "why": [],

@@ -21397,24 +21397,31 @@
   ]
  },
  "pearl-resort-le-nuku-hiva": {
-  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "_source": "lenukuhiva.com (bungalows page), read 18 Dec 2026 at James's request. Room photographs are Le Nuku Hiva's own, copied to the house Cloudinary library (jwco/stays/pearl-resort-le-nuku-hiva/rooms/). Rates not filed: no Pearl Resorts rate sheet is on file.",
   "rooms": [
    {
     "name": "Bay View Bungalow",
     "facts": [
-     "19 at the lodge"
+     "19 at the lodge",
+     "Up to 3 guests"
     ],
     "features": [],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-nuku-hiva/rooms/bay-view-bungalow-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-nuku-hiva/rooms/bay-view-bungalow-2"
+    ],
     "plungePool": false
    },
    {
     "name": "Bay View Premium Bungalow",
     "facts": [
-     "1 at the lodge"
+     "1 at the lodge",
+     "Up to 3 guests"
     ],
     "features": [],
-    "photos": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-nuku-hiva/rooms/bay-view-premium-bungalow-1"
+    ],
     "plungePool": false
    }
   ]
@@ -21492,63 +21499,95 @@
   ]
  },
  "pearl-resort-le-tikehau": {
-  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "_source": "letikehau.com (each room's own page), read 18 Dec 2026 at James's request. Sizes and occupancy as the brand prints them; Beach Bungalow occupancy left out because the brand's page gives two figures. Room photographs are Le Tikehau's own, copied to the house Cloudinary library (jwco/stays/pearl-resort-le-tikehau/rooms/). Rates not filed: no Pearl Resorts rate sheet is on file.",
   "rooms": [
    {
     "name": "Overwater Bungalow",
-    "facts": [],
+    "facts": [
+     "592 sq ft",
+     "Up to 3 adults"
+    ],
     "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/overwater-bungalow-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/overwater-bungalow-2"
+    ],
+    "plungePool": false
    },
    {
     "name": "Premium Overwater Bungalow",
-    "facts": [],
+    "facts": [
+     "592 sq ft",
+     "Up to 3 adults"
+    ],
     "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/premium-overwater-bungalow-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/premium-overwater-bungalow-2"
+    ],
+    "plungePool": false
    },
    {
     "name": "End of Pontoon Overwater Bungalow",
-    "facts": [],
+    "facts": [
+     "592 sq ft",
+     "Up to 3 adults"
+    ],
     "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/end-of-pontoon-overwater-bungalow-1"
+    ],
+    "plungePool": false
    },
    {
     "name": "Overwater Suite",
-    "facts": [],
+    "facts": [
+     "1,001 sq ft"
+    ],
     "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/overwater-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/overwater-suite-2"
+    ],
+    "plungePool": false
    },
    {
     "name": "Horizon Overwater Suite",
-    "facts": [],
+    "facts": [
+     "1,001 sq ft"
+    ],
     "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/horizon-overwater-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/horizon-overwater-suite-2"
+    ],
+    "plungePool": false
    },
    {
     "name": "Beach Bungalow",
-    "facts": [],
+    "facts": [
+     "592 sq ft"
+    ],
     "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/beach-bungalow-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/beach-bungalow-2"
+    ],
+    "plungePool": false
    },
    {
     "name": "Royal Beach Villa with Pool",
-    "facts": [],
+    "facts": [
+     "170 sq m living space",
+     "Private pool, 63 sq m",
+     "Up to 6 adults"
+    ],
     "features": [],
-    "photos": [],
-    "plungePool": true,
-    "lede": "Photographs and details to follow."
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/royal-beach-villa-with-pool-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/pearl-resort-le-tikehau/rooms/royal-beach-villa-with-pool-2"
+    ],
+    "plungePool": true
    }
   ]
  },
@@ -21711,6 +21750,74 @@
     "photos": [],
     "plungePool": false,
     "lede": "Photographs and details to follow."
+   }
+  ]
+ },
+ "sirai-house": {
+  "_source": "siraihouse.com (accommodation page), read 18 Dec 2026 at James's request. Suite names as the house prints them. No suite photographs could be read from the brand's site: each card prints Photo coming soon. Sirai House is taken on exclusive use; no rate sheet is on file.",
+  "rooms": [
+   {
+    "name": "Master Suite",
+    "sleeps": 2,
+    "facts": [
+     "Private terrace and infinity pool"
+    ],
+    "lede": "The principal suite, with its own dressing room and a terrace that ends in a private infinity pool.",
+    "features": [
+     "Dressing room",
+     "Private terrace",
+     "Private infinity pool",
+     "Marble bathtub"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suite 2",
+    "sleeps": 2,
+    "facts": [
+     "Private terrace"
+    ],
+    "lede": "A suite with its own terrace and a rain shower under the sky.",
+    "features": [
+     "Private terrace",
+     "Outdoor rain shower"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suites 3 & 4",
+    "sleeps": 4,
+    "facts": [
+     "Two suites",
+     "Shared drawing room"
+    ],
+    "lede": "Two suites that share a drawing room with a fireplace and a veranda.",
+    "features": [
+     "Shared drawing room",
+     "Fireplace",
+     "Veranda",
+     "Outdoor shower"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suites 5 & 6",
+    "sleeps": 4,
+    "facts": [
+     "Two suites",
+     "Shared drawing room"
+    ],
+    "lede": "Two suites among the treetops, with a walkway out to a viewing platform.",
+    "features": [
+     "Shared drawing room",
+     "Walkway to a viewing platform",
+     "Granite or wooden bathtub"
+    ],
+    "photos": [],
+    "plungePool": false
    }
   ]
  }

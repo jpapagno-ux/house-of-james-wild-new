@@ -29848,5 +29848,134 @@
     ],
     "features": [],
     "also": "Also at the stay: adults only, 16 and over; 36 bures and villas, 72 guests at most; personal pools in 28 of the 36; a main restaurant, Oishi Teppanyaki and a bar."
+  },
+  "sirai-house": {
+    "experiences": [
+      {
+        "title": "Safaris by 4x4",
+        "line": "Game drives across the Borana Conservancy.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-wildlife-east-africa",
+          "alt": "Giraffes among acacia trees on the savanna (AI generated picture)"
+        }
+      },
+      {
+        "title": "Riding safaris",
+        "line": "On horseback through the conservancy, for experienced riders.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-horse-savanna",
+          "alt": "Horses grazing in open country (AI generated picture)"
+        }
+      },
+      {
+        "title": "Helicopter flying safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-heli-savanna",
+          "alt": "The landscape from the air (AI generated picture)"
+        }
+      },
+      {
+        "title": "Rhino tracking",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-rhino",
+          "alt": "A white rhino grazing in the bush (AI generated picture)"
+        }
+      },
+      {
+        "title": "Blue Pools forest walk",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-waterfall-savanna",
+          "alt": "A waterfall in the forest (AI generated picture)"
+        }
+      },
+      {
+        "title": "Fly camping",
+        "line": "A night out under the stars.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-stars-savanna",
+          "alt": "The Milky Way at night (AI generated picture)"
+        }
+      },
+      {
+        "title": "E-bike safaris",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-bike-savanna",
+          "alt": "A bicycle by a country road (AI generated picture)"
+        }
+      },
+      {
+        "title": "Maasai visits",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-beadwork",
+          "alt": "Beaded necklaces and bracelets laid out on red cloth (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "Spa",
+        "line": "Steam room, hot and cold tubs.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      },
+      {
+        "title": "Heated infinity pool and gym",
+        "line": "A heated 20 metre infinity pool.",
+        "photo": null
+      },
+      {
+        "title": "Wine cellar",
+        "line": "More than 3,000 wines.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-wine",
+          "alt": "Vines in late light and a glass of wine (AI generated picture)"
+        }
+      },
+      {
+        "title": "Yoga room",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-yoga",
+          "alt": "A yoga mat on a deck at sunrise (AI generated picture)"
+        }
+      },
+      {
+        "title": "Watering hole hide",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/elephants-at-waterhole",
+          "alt": "A herd of elephants drinking at a waterhole in dry woodland (AI generated picture)"
+        }
+      },
+      {
+        "title": "Cinema, club room and library",
+        "line": null,
+        "photo": null
+      },
+      {
+        "title": "Pickleball, basketball, boules and croquet",
+        "line": "A two kilometre running track too.",
+        "photo": null
+      }
+    ]
   }
 }

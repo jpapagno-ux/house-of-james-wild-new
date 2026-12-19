@@ -59,6 +59,15 @@
 - Never collect data from competing tour operators, travel companies, booking sites or OTAs.
 - Check with `scripts/audit/external-links.mjs` (the External links audit workflow) after any content build.
 
+## River cruises and Other Europe (James, 19 Dec 2026)
+- AmaWaterways and INK Hotel Amsterdam (MGallery Collection) are approved partners. Facts from amawaterways.com and
+  the hotel's own Accor pages only, never a booking site; no links out.
+- The river cross-sell is "Before, Aboard, Beyond": house nights at the embarkation or disembarkation city, the river
+  week, then what the house adds. Sample: /preview/europe/rhine-city-escapes (noindex) until James approves it.
+- The Netherlands is to be a country destination with its own page and guide, like the other countries.
+- Other Europe keeps its own features when the current design is applied: the watercolour plates
+  (`lib/content/europe-plates.ts`) and the stance.
+
 ## What's coming (James, 31 Oct 2026)
 - Lodges that are announced, opening or rebuilding are tagged "WHAT'S COMING SECTION" in their
   Stay Studio review notes (Singita Elela, Dec 2026; andBeyond Xaranna Okavango Delta Lodge,
@@ -86,7 +95,7 @@
   pull new dates. One rule, one helper: `lib/dates.ts`. Full rule: `docs/site-rules.md`.
 
 ## Rate years (James, 27 Nov 2026)
-- The site goes live 31 Dec 2026, so no 2026 rates are filed. File 2027, and 2028 wherever the partner's own rate sheet
+- James Wild & Co launches 30 Jan 2027 (James, 19 Dec 2026; was 31 Dec 2026), so no 2026 rates are filed. File 2027, and 2028 wherever the partner's own rate sheet
   gives it, for every stay, lodge and cruise. Never estimate a year the sheet does not print.
 
 ## Where the house sells (James, 1 Nov 2026)

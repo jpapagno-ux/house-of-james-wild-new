@@ -5434,6 +5434,16 @@
    "released": true
   },
   {
+   "stay_id": "6b26995c6cc17eefcb277c2b",
+   "slug": "sirai-beach",
+   "name": "Sirai Beach",
+   "country": "Kenya",
+   "missing": [
+    "coordinates"
+   ],
+   "released": true
+  },
+  {
    "stay_id": "6a89a1a83c33d698783bb8d9",
    "slug": "sirai-house",
    "name": "Sirai House Laikipia Kenya",

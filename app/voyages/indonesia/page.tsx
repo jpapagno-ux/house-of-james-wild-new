@@ -1,3 +1,5 @@
+import GuideSection from "@/components/guides/GuideSection";
+import { guidesFor } from "@/lib/content/field-guides";
 import PlanBand from "@/components/destination/PlanBand";
 import { HubSection } from "@/components/hub/Hub";
 import FieldNoteSet from "@/components/field-notes/FieldNoteSet";
@@ -14,5 +16,5 @@ const H = watersHub("indonesia");
 export const metadata = buildMetadata({ title: "Raja Ampat and Komodo Phinisi Voyages and Charters", description: `What does a Raja Ampat phinisi cost? Aliikai's shared voyages, Rascal Voyages, Silolona Sojourns and Celestia chartered whole, published nightly rates and two charter weeks.`, path: H.path, image: H.cards[0]?.image ?? undefined });
 
 export default function Page() {
-  return <VoyageHub {...H} after={<><HubSection eyebrow="From the islands" title="What Lives in These Waters?" id="field-notes-h" more={{ label: "All wildlife", href: "/wildlife" }}><FieldNoteSet notes={INDONESIA_HUB_NOTES.map((id) => FIELD_NOTES[id])} /></HubSection><CharterJourneys id="charter-the-whole-yacht" title="Which Week Should You Charter in Indonesia?" /><PlanBand place="Indonesia" compassHref="/compass" where={{ countrySlug: "indonesia", volume: "voyages" }} /></>} />;
+  return <VoyageHub {...H} after={<><GuideSection guides={guidesFor("waters:indonesia", "ship:aliikai")} source="voyages:indonesia" /><HubSection eyebrow="From the islands" title="What Lives in These Waters?" id="field-notes-h" more={{ label: "All wildlife", href: "/wildlife" }}><FieldNoteSet notes={INDONESIA_HUB_NOTES.map((id) => FIELD_NOTES[id])} /></HubSection><CharterJourneys id="charter-the-whole-yacht" title="Which Week Should You Charter in Indonesia?" /><PlanBand place="Indonesia" compassHref="/compass" where={{ countrySlug: "indonesia", volume: "voyages" }} /></>} />;
 }

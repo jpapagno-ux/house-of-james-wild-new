@@ -7,6 +7,7 @@ import { policyForShip, termsHref } from "@/lib/content/operators/policies";
 import { stayBySlug } from "@/lib/content/stays";
 import { placeGuideForStay } from "@/lib/content/guides";
 import { isBuilt } from "@/lib/routes";
+import { FIELD_GUIDES, guidesFor, guidesForShip } from "@/lib/content/field-guides";
 import { TIMELESS_VOYAGES } from "@/lib/content/timeless-voyages";
 import { TIMELESS_BEATS, TIMELESS_FOR_WHOM, TIMELESS_WHY_US } from "@/lib/content/timeless-copy";
 
@@ -138,6 +139,10 @@ export function shipSheet(slug: string, itin?: string, q?: string): VoyageSheet 
   const refs = [...guides.map((g) => `${g.name} guide (${g.path})`), ...places, ...explore.map((l) => `${l.label} (${l.href})`)].filter((v, i, a) => a.indexOf(v) === i).slice(0, 12);
   if (refs.length) L.push(`DESTINATION REFERENCES (the house's own pages; point the traveller to them by name): ${refs.join("; ")}`);
 
+  // the free field guide for her waters, so Iggi can offer it (the sign-up is on the house's own page)
+  const fg = guidesForShip(slug, shipBySlug(slug)?.reg.waters ?? []);
+  if (fg.length) L.push(`FREE FIELD GUIDE: ${fg.map((g) => `"${g.title}" (${g.blurb.replace(/\.$/, "")}), free for an email address at /field-guides#${g.key}`).join("; ")}. Offer it once, when they are still deciding or ask about the place, the seasons or how to get there.`);
+
   // sailings still ahead: the page's own voyage, then the months and places the traveller named, then the soonest
   const all = ctx.departures;
   const fitOf = new Map(all.map((d) => [d, (itin && itinOfDep.get(d) === itin ? 4 : 0) + (monthsAsked.includes(Number(d.date.slice(5, 7)) - 1) ? 2 : 0) + (terms.length && terms.some((t) => plain(`${d.itinerary} ${d.direction}`).includes(t)) ? 2 : 0)] as const));
@@ -189,6 +194,11 @@ export function timelessSheet(): VoyageSheet {
 }
 
 /** Every ship the house files, by name, so Iggi can recognise one on any page ("tell me about Amangati"). */
+/** The free field guides, by place, so Iggi can offer the one that fits on any page. */
+export function guideShelf() {
+  return FIELD_GUIDES.map((g) => ({ key: g.key, title: g.title, place: g.place, blurb: g.blurb, path: `/field-guides#${g.key}`, places: g.places }));
+}
+
 export function fleetRoster() {
   return SHIPS.map((e) => ({ slug: e.slug, name: e.data.name, operator: e.data.operator, ledgerId: e.data.ledgerId ?? null, waters: e.data.waters, country: e.data.country, timeless: TIMELESS_VOYAGES.some((t) => t.vesselSlug === e.slug), path: shipPath(e.slug) }));
 }
@@ -234,6 +244,8 @@ export function shipsNear(o: { stay?: string; country?: string }): { ok: true; p
     L.push(`- ${s.name}${s.ledgerId ? ` [${s.ledgerId}]` : ""}, ${s.operator}: ${s.type}, ${noDot(one(ctx?.watersName ?? s.waters, 90))}. ${h.km !== null ? `Calls at ${h.call}, about ${h.km} km from ${st!.name}. ` : ""}${emb.length ? `Embarks ${emb.join(", ")}. ` : ""}${ctx?.from ? `From ${usd(ctx.from)} ${ctx.basis}. ` : ""}${ctx?.departures.length ? `${ctx.departures.length} sailing${ctx.departures.length === 1 ? "" : "s"} ahead, next ${dayLabel(ctx.departures[0].date)}. ` : "Dates on request through the house. "}Page: ${shipPath(h.e.slug)}`);
   }
   if (hits.length > 12) L.push(`(${hits.length - 12} more at /voyages.)`);
+  const near = guidesFor(...keys, ...[...new Set(hits.flatMap((h) => h.e.reg.waters))].map((w) => `waters:${w}`));
+  if (near.length) L.push(`FREE FIELD GUIDE: ${near.slice(0, 2).map((g) => `"${g.title}", free for an email address at /field-guides#${g.key}`).join("; ")}. Offer it once.`);
   L.push(`Offer two or three that fit, say how each relates to this place (calls nearby, or sails this country), and offer to tell them more about one: her suites, sailings, fares and the nights either side. Never name a ship that is not on this list.`);
   return { ok: true, place, count: hits.length, text: L.join("\n"), ships: hits.map((h) => ({ slug: h.e.slug, name: h.e.data.name, ledgerId: h.e.data.ledgerId ?? null, path: shipPath(h.e.slug) })) };
 }

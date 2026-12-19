@@ -1,3 +1,5 @@
+import GuideSection from "@/components/guides/GuideSection";
+import { guidesFor } from "@/lib/content/field-guides";
 import VoyageHub from "@/components/ships/VoyageHub";
 import ShipCard from "@/components/ships/ShipCard";
 import FleetBrowser from "@/components/ships/FleetBrowser";
@@ -31,6 +33,7 @@ export default function Page() {
     <VoyageHub {...H} ships={ships} after={
       <>
         <IslandStays />
+        <GuideSection guides={guidesFor("waters:galapagos")} source="voyages:galapagos" />
         <HubSection eyebrow="From the islands" title="What Lives in the Galápagos?" id="field-notes-h" more={{ label: "All wildlife", href: "/wildlife" }}>
           <FieldNoteSet notes={GALAPAGOS_HUB_NOTES.map((id) => FIELD_NOTES[id])} />
         </HubSection>

@@ -21820,5 +21820,73 @@
     "plungePool": false
    }
   ]
+ },
+ "sirai-beach": {
+  "_source": "siraihouse.com (Sirai Beach accommodation page), read 19 Dec 2026 at James's request. Suite names as the house prints them. The brand's gallery does not say which suite each bedroom photograph shows, so each card prints Photo coming soon. No rate sheet is on file.",
+  "rooms": [
+   {
+    "name": "Master Suite",
+    "sleeps": 2,
+    "facts": [
+     "First floor of the main house",
+     "Garden and ocean views"
+    ],
+    "lede": "The whole first floor of the main house, reached by the staircase from the atrium.",
+    "features": [
+     "Sitting room and study",
+     "Dressing room",
+     "Two covered terraces",
+     "Private terrace with outdoor shower",
+     "Polished concrete bath"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suites 1 & 2",
+    "sleeps": 4,
+    "facts": [
+     "Two suites",
+     "One cottage"
+    ],
+    "lede": "Two suites in one large cottage to the right of the main house.",
+    "features": [
+     "Indoor and outdoor showers",
+     "Private roof terrace",
+     "Veranda onto the gardens"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suites 3 & 4",
+    "sleeps": 4,
+    "facts": [
+     "Two suites",
+     "One cottage"
+    ],
+    "lede": "Two suites to the left of the house, laid out as a mirror of Suites 1 and 2.",
+    "features": [
+     "Indoor and outdoor showers",
+     "Private roof terrace",
+     "Veranda onto the gardens"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suite 5",
+    "sleeps": 2,
+    "facts": [
+     "Its own cottage"
+    ],
+    "lede": "A cottage to itself, with a sun dappled terrace leading to the gardens.",
+    "features": [
+     "Terrace onto the gardens"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

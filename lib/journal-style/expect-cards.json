@@ -29977,5 +29977,108 @@
         "photo": null
       }
     ]
+  },
+  "sirai-beach": {
+    "experiences": [
+      {
+        "title": "Snorkelling, kayaking and paddle boarding",
+        "line": "Masks, fins, kayaks and boards are at the house.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-kayak-tropical",
+          "alt": "A kayak on the shore (AI generated picture)"
+        }
+      },
+      {
+        "title": "Private boat days",
+        "line": "The house's own 38 foot boat, with its captain.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-boat-tropical",
+          "alt": "A small boat on calm water (AI generated picture)"
+        }
+      },
+      {
+        "title": "Deep sea fishing",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/indian-ocean-deep-sea-fishing",
+          "alt": "A sport fishing boat on open blue water off a low sandy island (AI generated picture)"
+        }
+      },
+      {
+        "title": "Scuba diving",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-dive-tropical",
+          "alt": "A reef under clear water (AI generated picture)"
+        }
+      },
+      {
+        "title": "Sunset dhow cruise",
+        "line": "A traditional dhow on Kilifi Creek at sunset.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/indian-ocean-island-village",
+          "alt": "Fishing dhows on the beach beside a palm thatched island village (AI generated picture)"
+        }
+      },
+      {
+        "title": "Golf and riding at Vipingo Ridge",
+        "line": "Thirty minutes away by road.",
+        "photo": null
+      },
+      {
+        "title": "Kilifi town and its markets",
+        "line": null,
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/east-africa-market-baskets",
+          "alt": "Baskets of fruit and beans on a market stall (AI generated picture)"
+        }
+      }
+    ],
+    "features": [
+      {
+        "title": "The pool",
+        "line": "A 25 metre infinity lap pool above the Indian Ocean.",
+        "photo": "house-and-pool-at-dusk"
+      },
+      {
+        "title": "Tennis court",
+        "line": "Floodlit, with rackets and a coach on request.",
+        "photo": "gardens-and-tennis-court-from-the-air"
+      },
+      {
+        "title": "Spa, yoga and Pilates",
+        "line": "A therapist on request through the day.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-spa",
+          "alt": "Spa stones, towels and oils (AI generated picture)"
+        }
+      },
+      {
+        "title": "Rock pools and the shore",
+        "line": "A coral staircase leads down from the pool.",
+        "photo": null,
+        "ai": {
+          "id": "jwco/illustrations/stay-cards/ai-beach-indian-ocean",
+          "alt": "An empty beach (AI generated picture)"
+        }
+      },
+      {
+        "title": "The table",
+        "line": "Line caught fish from Head Chef Katana's kitchen.",
+        "photo": null
+      },
+      {
+        "title": "Gym",
+        "line": null,
+        "photo": null
+      }
+    ]
   }
 }

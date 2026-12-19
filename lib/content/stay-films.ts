@@ -96,6 +96,16 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     credit: "Film courtesy of Sirai House",
     hero: true,
   },
+  // Sirai Beach's own film from the Sirai Beach page of siraihouse.com (101 s, 720p; sound off on the hero).
+  "sirai-beach": {
+    kind: "mp4",
+    src: `${CLD}/q_auto:good,vc_auto,ac_none/jwco/stays/sirai-beach/film.mp4`,
+    srcMobile: `${CLD}/q_auto,vc_auto,ac_none,w_960/jwco/stays/sirai-beach/film.mp4`,
+    poster: `${CLD}/so_8,q_auto,f_jpg/jwco/stays/sirai-beach/film.jpg`,
+    title: "Sirai Beach, Kilifi, Kenya",
+    credit: "Film courtesy of Sirai Beach",
+    hero: true,
+  },
   // Awasi Atacama (87 s, 540p)
   "awasi-atacama": {
     kind: "mp4",

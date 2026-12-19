@@ -1,5 +1,6 @@
 import { VOLUME_STYLES, volumeForHref, volumeLeather } from "@/lib/volumes";
 import KnowsStrip from "./KnowsStrip";
+import GuideShelfBand from "@/components/guides/GuideShelfBand";
 import Link from "next/link";
 import Image from "next/image";
 import { FLAGS } from "@/lib/booking-live/flags";
@@ -87,14 +88,15 @@ function Column({ title, children }: { title: string; children: React.ReactNode 
   );
 }
 
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
+ 
 export default function SiteFooter({ tone }: { tone?: FooterTone }) {
   const year = new Date().getFullYear();
   const link = "text-[14.5px] hover:underline underline-offset-4 inline-flex items-center min-h-[44px] lg:min-h-0";
   return (
     <>
       <KnowsStrip />
-      <footer className="site-footer mt-20 pb-16 lg:pb-0" style={{ background: `linear-gradient(180deg, ${F.ground} 70%, ${F.groundEnd})`, color: F.body }}>
+      {!tone && <GuideShelfBand />}
+      <footer className={`site-footer ${tone ? "mt-20" : ""} pb-16 lg:pb-0`} style={{ background: `linear-gradient(180deg, ${F.ground} 70%, ${F.groundEnd})`, color: F.body }}>
         {/* top row: the seal and the house name; the weekly entry on the right */}
         <div className="max-w-[1400px] mx-auto px-5 md:px-10 pt-14 md:pt-20 pb-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 border-b" style={{ borderColor: F.rule }}>
           <div className="flex items-center gap-5">

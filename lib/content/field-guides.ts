@@ -2,7 +2,9 @@
 // beside them). Each place has a full field guide and, for most, a four-page quick guide.
 // Both are offered free for an email address (GuideOffer + /api/guides); the address goes to
 // Klaviyo once the keys are in Vercel. Placement: `places` lists every page key the guide
-// belongs on — a country slug, a guide slug, a region slug or a trip id.
+// belongs on — a country slug, a guide slug, a region slug or a trip id; for Voyages, "waters:<waters>" puts it on
+// every ship and hub of those waters and "ship:<slug>" on one ship (James, 19 Dec 2026: "a sign up free download and
+// email CTA site wide").
 const C = "https://res.cloudinary.com/jhlnq5h5";
 
 export type GuideFile = { url: string; pages?: number; mb: number };
@@ -45,7 +47,7 @@ export const FIELD_GUIDES: FieldGuide[] = [
     full: { url: pdf("v1792935746", "galapagos-field-guide-james-wild-co"), pages: 19, mb: 4.1 },
     quick: { url: pdf("v1792935748", "galapagos-quick-guide-james-wild-co"), pages: 4, mb: 1.9 },
     cover: cover("v1792935746", "galapagos-field-guide-james-wild-co"),
-    places: ["ecuador-galapagos", "south-america"],
+    places: ["ecuador-galapagos", "south-america", "waters:galapagos"],
   },
   {
     key: "indonesia", title: "Indonesia by Sea", place: "Indonesia",
@@ -53,7 +55,7 @@ export const FIELD_GUIDES: FieldGuide[] = [
     full: { url: pdf("v1792935735", "indonesia-field-guide-james-wild-co"), pages: 19, mb: 4.7 },
     quick: { url: pdf("v1792935737", "indonesia-quick-guide-james-wild-co"), pages: 4, mb: 2.3 },
     cover: cover("v1792935735", "indonesia-field-guide-james-wild-co"),
-    places: ["indonesia", "asia"],
+    places: ["indonesia", "asia", "waters:indonesia"],
   },
   {
     key: "raja-ampat-komodo-bali", title: "Raja Ampat, Komodo and Bali", place: "Raja Ampat, Komodo and Bali",
@@ -61,7 +63,7 @@ export const FIELD_GUIDES: FieldGuide[] = [
     full: { url: pdf("v1792654524", "raja-ampat-komodo-bali-field-guide-james-wild-co"), pages: 19, mb: 6.4 },
     quick: { url: pdf("v1792935737", "indonesia-quick-guide-james-wild-co"), pages: 4, mb: 2.3 },
     cover: cover("v1792654524", "raja-ampat-komodo-bali-field-guide-james-wild-co"),
-    places: ["raja-ampat", "komodo", "10-day-raja-ampat-north", "5-day-komodo-island"],
+    places: ["raja-ampat", "komodo", "10-day-raja-ampat-north", "5-day-komodo-island", "ship:aliikai"],
   },
   {
     key: "iceland", title: "Iceland", place: "Iceland",
@@ -77,10 +79,13 @@ export const FIELD_GUIDES: FieldGuide[] = [
     full: { url: pdf("v1792937451", "greenland-field-guide-james-wild-co"), pages: 20, mb: 4.6 },
     quick: { url: pdf("v1792937453", "greenland-quick-guide-james-wild-co"), pages: 4, mb: 2.1 },
     cover: cover("v1792937451", "greenland-field-guide-james-wild-co"),
-    places: ["greenland", "polar-arctic"],
+    places: ["greenland", "polar-arctic", "waters:arctic"],
   },
 ];
 
 /** The guides that belong on a page, by its key (country, guide, region or trip id). */
 export const guidesFor = (...keys: string[]) => FIELD_GUIDES.filter((g) => keys.some((k) => g.places.includes(k)));
 export const guideByKey = (key: string) => FIELD_GUIDES.find((g) => g.key === key);
+
+/** The guides for a ship: her own, then her waters'. One card per page is enough, so the first match leads. */
+export const guidesForShip = (slug: string, waters: string[]) => guidesFor(`ship:${slug}`, ...waters.map((w) => `waters:${w}`));

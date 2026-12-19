@@ -54304,6 +54304,89 @@
    "placeSlug": null
   },
   {
+   "slug": "sirai-beach",
+   "name": "Sirai Beach",
+   "ledgerId": "STY-2026-000812",
+   "country": "Kenya",
+   "countrySlug": "kenya",
+   "regionSlug": "africa",
+   "misfiled": null,
+   "category": "lodge",
+   "tagline": "A private family home on a cliff above the Indian Ocean at Kilifi",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-beach/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-beach/headland-from-the-air",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-beach/gardens-and-tennis-court-from-the-air",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-beach/suite-looking-to-the-garden"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": null,
+   "airport": "Kilifi Airstrip",
+   "airportDirections": "Kilifi is two hours by road from Mombasa and one hour from Malindi. Scheduled flights from Nairobi Wilson land at Vipingo Ridge, a 30 minute drive away. Sirai Air flies Nairobi to Kilifi Airstrip in about 1 hour 10 minutes, then it is a 5 minute drive. Charters also fly from Borana Airstrip, and there is a helipad in the grounds.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Six private suites sleep up to twelve guests, set apart in cottages around the main house.",
+     "The Master Suite takes the whole first floor of the main house, with a sitting room, a dressing room, two covered terraces and a private terrace with an outdoor shower, looking over the gardens to the ocean. Suites 1 and 2 share a large cottage to the right of the house; each has indoor and outdoor showers, a private roof terrace and a veranda onto the gardens. Suites 3 and 4 mirror them on the left. Suite 5 has its own cottage, with a terrace leading to the gardens."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Snorkelling, kayaking and paddle boarding",
+     "Private boat days on the house's 38 foot boat",
+     "Deep sea fishing",
+     "Scuba diving",
+     "Sailing and windsurfing",
+     "Wakeboarding and water skiing",
+     "Sunset dhow cruise on Kilifi Creek",
+     "Golf and riding at Vipingo Ridge",
+     "Kilifi town and its markets"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "25 metre infinity lap pool above the Indian Ocean",
+     "Spa therapist on request, with yoga and Pilates",
+     "Gym",
+     "Floodlit tennis court",
+     "Coral staircase down to the shore and rock pools",
+     "Line caught fish from Head Chef Katana's kitchen",
+     "Helipad in the grounds"
+    ]
+   },
+   "onlyHere": [],
+   "why": [],
+   "facts": {},
+   "faqs": [],
+   "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": {
+    "primary": "PATH-02",
+    "secondary": [],
+    "setting": "kenya",
+    "intentions": [],
+    "suitability": [],
+    "status": "approved",
+    "classifiedBy": "James Papagno",
+    "classifiedAt": "2026-12-19"
+   },
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "sirai-house",
    "name": "Sirai House \n Laikipia Kenya",
    "ledgerId": "STY-2026-764021",
@@ -54317,8 +54400,7 @@
    "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/hero",
    "gallery": [
     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/veranda-view",
-    "https://media.base44.com/images/public/6a7932161e9318dca1f24474/c7ee447cc_b3f65d860_6904bc581279a75df149d0fa_LibraryMainHouse.jpg",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/sirai-house/veranda-view"
+    "https://media.base44.com/images/public/6a7932161e9318dca1f24474/c7ee447cc_b3f65d860_6904bc581279a75df149d0fa_LibraryMainHouse.jpg"
    ],
    "bestMonths": null,
    "bestMonthsNote": null,

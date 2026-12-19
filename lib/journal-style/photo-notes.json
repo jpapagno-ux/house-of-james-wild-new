@@ -34294,5 +34294,45 @@
     "section": "rooms"
    }
   }
+ },
+ "sirai-beach": {
+  "describe": {
+   "hero": {
+    "alt": "Sirai Beach on its cliff above the surf, with the pool and gardens, from the air at dusk",
+    "section": "exterior"
+   },
+   "headland-from-the-air": {
+    "alt": "The house among the trees on the Kilifi headland above the Indian Ocean",
+    "section": "exterior"
+   },
+   "gardens-and-tennis-court-from-the-air": {
+    "alt": "The gardens, cottages and tennis court at Sirai Beach from the air, with Kilifi Creek beyond",
+    "section": "exterior"
+   },
+   "suite-looking-to-the-garden": {
+    "alt": "A suite with a draped four poster bed, its doors open to the lawn and the ocean",
+    "section": "rooms"
+   }
+  },
+  "extra": [
+   {
+    "id": "jwco/stays/sirai-beach/house-and-pool-at-dusk",
+    "alt": "The infinity pool and the lit main house under the baobabs at dusk",
+    "section": "pool"
+   }
+  ]
+ },
+ "sirai-house": {
+  "describe": {
+   "hero": {
+    "alt": "Sirai House at dusk: the thatched dining pavilion lit beside the pool and lawn",
+    "section": "exterior"
+   },
+   "veranda-view": {
+    "alt": "The view from the thatched veranda over the hills of the Borana Conservancy",
+    "section": "exterior"
+   }
+  },
+  "extra": []
  }
 }

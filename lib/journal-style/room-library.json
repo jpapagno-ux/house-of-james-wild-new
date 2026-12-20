@@ -21888,5 +21888,131 @@
     "plungePool": false
    }
   ]
+ },
+ "belmond-cap-juluca": {
+  "rooms": [
+   {
+    "name": "Deluxe Beachfront Rooms",
+    "sleeps": 2,
+    "facts": [
+     "King or twin beds",
+     "63 to 70 m² (677 to 750 sq ft)"
+    ],
+    "lede": "A beachfront room with an ocean view and its own sheltered terrace.",
+    "features": [
+     "Ocean view",
+     "Private sheltered terrace",
+     "Beachfront"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Beachfront Rooms",
+    "sleeps": 2,
+    "facts": [
+     "King or twin beds",
+     "62 to 73 m² (669 to 790 sq ft)"
+    ],
+    "lede": "A beachfront room with the premium ocean view and a sheltered terrace; some have a solarium or rooftop terrace.",
+    "features": [
+     "Premium ocean view",
+     "Sheltered terrace",
+     "Solarium or rooftop terrace in some",
+     "Beachfront"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/belmond-cap-juluca/rooms/premium-beachfront-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/belmond-cap-juluca/rooms/premium-beachfront-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beachfront Junior Suites",
+    "sleeps": 3,
+    "facts": [
+     "King or twin beds, with a sofa bed or rollaway",
+     "102 m² (1,100 sq ft)"
+    ],
+    "lede": "A junior suite on the beach with a large covered terrace; some have a rooftop terrace.",
+    "features": [
+     "Beachfront ocean view",
+     "Large covered terrace",
+     "Rooftop terrace in some"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Beachfront One Bedroom Suites",
+    "sleeps": 4,
+    "facts": [
+     "King bed, with a sofa bed",
+     "144 to 232 m² (1,550 to 2,500 sq ft)"
+    ],
+    "lede": "Three suites on the sand: the Suite with a large covered terrace, the Plunge Pool Casita Suite and the Pool Suite with a private swimming pool.",
+    "features": [
+     "Beachfront ocean view",
+     "Private plunge pool or swimming pool in the Casita and Pool Suites",
+     "Large covered terrace or furnished patio"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Beachfront Two Bedroom Suites",
+    "sleeps": 6,
+    "facts": [
+     "Two kings, or a king and two twins",
+     "206 to 217 m² (2,219 to 2,340 sq ft)"
+    ],
+    "lede": "Two bedrooms on the beach with two large private sheltered terraces, or the two bedroom Plunge Pool Casita, which sleeps five.",
+    "features": [
+     "Beachfront ocean view",
+     "Two large private sheltered terraces",
+     "Private plunge pool in the Casita"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Two Bedroom Jonquil Suite",
+    "sleeps": 5,
+    "facts": [
+     "King and two twin beds",
+     "306 m² (3,290 sq ft)"
+    ],
+    "lede": "The signature beachfront suite, with a sea-facing infinity pool, a Jacuzzi and an oceanfront terrace with outdoor showers.",
+    "features": [
+     "Private infinity pool and outdoor Jacuzzi",
+     "Oceanfront dining terrace",
+     "Round-trip transfers",
+     "Dedicated host service",
+     "Complimentary laundry service"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Signature Beachfront Pool Villas",
+    "sleeps": 14,
+    "facts": [
+     "Three or five bedrooms",
+     "335 to 481 m² (3,600 to 5,180 sq ft)"
+    ],
+    "lede": "The Beachfront Three Bedroom Private Pool Villa sleeps seven and the Beachfront Five Bedroom Villa sleeps fourteen, each with an oceanfront dining terrace and a private freshwater pool.",
+    "features": [
+     "Private freshwater pool",
+     "Oceanfront dining terrace",
+     "Beachfront ocean views"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/belmond-cap-juluca/rooms/signature-beachfront-pool-villas-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/belmond-cap-juluca/rooms/signature-beachfront-pool-villas-2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/belmond-cap-juluca/rooms/signature-beachfront-pool-villas-3"
+    ],
+    "plungePool": true
+   }
+  ]
  }
 }

@@ -22014,5 +22014,160 @@
     "plungePool": true
    }
   ]
+ },
+ "jungle-bay-dominica": {
+  "rooms": [
+   {
+    "name": "Bungalow Room, Garden View",
+    "sleeps": 2,
+    "facts": [
+     "One king or two twin beds"
+    ],
+    "lede": "A garden-view bungalow opening onto the greenery, with one king bed or two twins.",
+    "features": [
+     "Jungle spa bathroom",
+     "Air conditioning",
+     "Patio",
+     "Hand-painted bedding and bamboo furnishings"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jungle-bay-dominica/rooms/bungalow-room-garden-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Bungalow Room, Partial Ocean View",
+    "sleeps": 2,
+    "facts": [
+     "One king or two twin beds"
+    ],
+    "lede": "A bungalow with a partial ocean view, a glimpse of the Caribbean.",
+    "features": [
+     "Jungle spa bathroom",
+     "Air conditioning",
+     "Patio",
+     "Hand-painted bedding and bamboo furnishings"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jungle-bay-dominica/rooms/bungalow-room-partial-ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Bungalow Suite",
+    "sleeps": 3,
+    "facts": [
+     "King and twin beds",
+     "Garden view or partial ocean view"
+    ],
+    "lede": "A spacious suite with a king and a twin bed, in the garden or above the coastline.",
+    "features": [
+     "Jungle spa bathroom",
+     "Air conditioning",
+     "Patio",
+     "Hand-painted bedding and bamboo furnishings"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jungle-bay-dominica/rooms/bungalow-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jungle-bay-dominica/rooms/bungalow-suite-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Garden View Family Suite",
+    "sleeps": 4,
+    "facts": [
+     "King and two twin beds"
+    ],
+    "lede": "The largest bungalow, designed for families, with room for up to four and opening onto the garden.",
+    "features": [
+     "Jungle spa bathroom",
+     "Air conditioning",
+     "Patio",
+     "Hand-painted bedding and bamboo furnishings"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/jungle-bay-dominica/rooms/garden-view-family-suite-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "secret-bay-dominica": {
+  "rooms": [
+   {
+    "name": "Zabuco Villas",
+    "sleeps": null,
+    "facts": [
+     "1 or 2 bedrooms, 1 or 2 baths",
+     "Up to 4,083 sq ft indoors and out"
+    ],
+    "lede": "Panoramic views over the sea and the mountain peaks of Dominica, in the most secluded villas at Secret Bay.",
+    "features": [
+     "Private plunge pool with deck and outdoor shower",
+     "Shaded hammock sofa beneath the villa",
+     "Air conditioning"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Ti-Fèy Villas",
+    "sleeps": null,
+    "facts": [
+     "1.5 or 2.5 bedrooms, 2 or 3 baths",
+     "Up to 2,799 sq ft indoors and out"
+    ],
+    "lede": "Set on a lush hillside and blended into the rainforest, with jungle to ocean views.",
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Ylang Ylang Villas",
+    "sleeps": 2,
+    "facts": [
+     "1 bedroom, 1 bath",
+     "2,030 sq ft indoors and out"
+    ],
+    "lede": "Named for the flower their outline resembles, with vast balconies among the gardens.",
+    "features": [
+     "Private plunge pool reached from the bedroom",
+     "Large raised deck with dining area",
+     "Open-plan kitchen",
+     "Air conditioning in the bedroom"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Mapou Villas",
+    "sleeps": 2,
+    "facts": [
+     "1 bedroom, 1 bath"
+    ],
+    "lede": "Bungalow-style villas cantilevered on the cliff edge, with floor to ceiling glass and open ocean views from the bed.",
+    "features": [
+     "Private plunge pool with deck and outdoor shower",
+     "Outdoor rain shower above the treetops",
+     "Open-plan chef's kitchen",
+     "Air conditioning"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Multi-Villa Estates",
+    "sleeps": null,
+    "facts": [
+     "2 to 3.5 bedrooms, 2 to 4 baths",
+     "Up to 6,109 sq ft indoors and out"
+    ],
+    "lede": "Villas paired as a private estate for family, friends or a group.",
+    "features": [],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
  }
 }

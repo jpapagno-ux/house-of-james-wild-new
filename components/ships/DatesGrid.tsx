@@ -107,6 +107,7 @@ export default function DatesGrid({ ship, data, note, basis }: { ship: string; d
               <button type="button" onClick={() => setOpen(null)} aria-label="Close" className="w-11 h-11 flex items-center justify-center border ledger-border shrink-0"><X className="w-4 h-4" strokeWidth={1.5} /></button>
             </div>
             {open.status && <p className="mt-2 text-[14px]">{open.status}</p>}
+            {price(open.prices).length === 0 && <p className="mt-4 border-t ledger-rule pt-2 text-[15px] ledger-muted">Fare on request</p>}
             <dl className="mt-4 border-t ledger-rule text-[15px]">{price(open.prices).map(([k, v]) => <div key={k} className="flex justify-between gap-3 py-2 border-b ledger-rule"><dt className="ledger-muted">{k}</dt><dd className="whitespace-nowrap">{usd(v)}</dd></div>)}</dl>
             <p className="mt-2 text-[12px] ledger-muted">{basis ? `${basis.charAt(0).toUpperCase()}${basis.slice(1)}.` : "Per person, two sharing."}</p>
             <a href={open.plan} className="mt-4 ledger-btn ledger-btn--solid w-full justify-center min-h-[48px] inline-flex items-center">{open.status === "Full" ? "Join the waitlist" : "Hold a cabin"}</a>

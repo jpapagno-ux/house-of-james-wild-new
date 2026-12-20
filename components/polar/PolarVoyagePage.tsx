@@ -48,6 +48,7 @@ import SaveToFolio from "@/components/booking-live/SaveToFolio";
 // know before booking, FAQs and TouristTrip schema. Copy is Antarctica21's facts in the house
 // voice, kept short: the long-form polar guide is polarcrossings.com.
 
+const niceDay = (iso: string) => new Date(`${iso.slice(0, 10)}T12:00:00Z`).toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const SEC = "mt-16 md:mt-24 border-t ledger-rule pt-8 md:pt-10";
 const INDICATIVE = "Day order is indicative; the expedition team sets each day by weather and ice.";
 
@@ -65,9 +66,11 @@ export default function PolarVoyagePage({ v, opening, surface, tones }: { v: Pol
   const crumbs = [{ name: "Home", path: "/" }, { name: "Voyages", path: "/voyages" }, { name: "Polar Voyages", path: POLAR_PATH }, { name: v.name, path }];
   const primary = VOYAGE_PATHWAYS_ON ? pathwayOf(v.pathway.primary) : undefined;
   const secondary = primary ? v.pathway.secondary.map((p) => pathwayOf(p)).filter((p): p is Pathway => !!p) : [];
-  const priceLabel = v.status === "sold-out" ? "Status" : from ? "From" : "Rates";
-  const price = v.status === "sold-out" ? "Sold out" : from ? usd(from) : "Ask us";
-  const basis = v.status === "sold-out" ? `as ${op} shows it; ask James about the waitlist` : from ? `per person, ${a21 ? "double cabin" : "two sharing"}, as ${op} shows it` : "ask James for fares";
+  // Fares follow the shared commercial rules (lib/commercial/rules.ts): a "From" shows only when the Voyage Ledger
+  // holds a verified fare; otherwise the page says "Fare on request" and James quotes it.
+  const priceLabel = v.status === "sold-out" ? "Status" : from ? "From" : "Fare";
+  const price = v.status === "sold-out" ? "Sold out" : from ? usd(from) : "On request";
+  const basis = v.status === "sold-out" ? `as ${op} shows it; ask James about the waitlist` : from ? `per person, ${a21 ? "double cabin" : "two sharing"}, confirmed with ${op}${v.fare.fareChecked ? ` on ${niceDay(v.fare.fareChecked)}` : ""}` : "James confirms the current fare with you";
 
   // Exact sailings, once filed, run through the shared dates grid (chips coloured by ship).
   const grid = v.sailings.length ? datesData({
@@ -93,7 +96,8 @@ export default function PolarVoyagePage({ v, opening, surface, tones }: { v: Pol
     "@context": "https://schema.org", "@type": "TouristTrip", "@id": absoluteUrl(`${path}#trip`), name: v.name, url: absoluteUrl(path),
     description: t(v.answer), image: v.hero.url, touristType: v.suits.map((s) => s.who),
     itinerary: { "@type": "ItemList", itemListElement: v.itinerary.map((d, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Place", name: t(d.place), geo: { "@type": "GeoCoordinates", latitude: d.lat, longitude: d.lng } } })) },
-    ...(Object.keys(v.fromByShip).length && v.status !== "sold-out" ? { offers: Object.entries(v.fromByShip).map(([s, p]) => ({ "@type": "Offer", name: `${v.name} aboard ${shipName(s)}`, price: p, priceCurrency: "USD", url: absoluteUrl(`${path}#dates`), seller: { "@type": "TravelAgency", name: "James Wild & Co" } })) } : {}),
+    // Offers only for verified Ledger fares, with availability only where the Ledger confirms it (commercial rule 5).
+    ...(v.offers.length && v.status !== "sold-out" ? { offers: v.offers.map((o) => ({ "@type": "Offer", name: `${v.name} aboard ${shipName(o.ship)}, ${o.date}`, price: o.price, priceCurrency: "USD", validFrom: o.date, url: absoluteUrl(`${path}#dates`), ...(o.availability ? { availability: o.availability } : {}), seller: { "@type": "TravelAgency", name: "James Wild & Co" } })) } : {}),
     provider: { "@type": "TravelAgency", name: "James Wild & Co", url: absoluteUrl("/") },
   }];
 
@@ -188,20 +192,20 @@ export default function PolarVoyagePage({ v, opening, surface, tones }: { v: Pol
                 const r = registryShip(slug);
                 const c = r ? shipCard(r) : null;
                 if (!c) return null;
-                const own = v.fromByShip[slug] && v.status !== "sold-out" ? { label: "This voyage", amount: usd(v.fromByShip[slug]) } : v.status === "sold-out" ? { label: "Status", amount: "Sold out" } : { label: "Rates", amount: "Ask us" };
+                const own = v.fromByShip[slug] && v.status !== "sold-out" ? { label: "This voyage", amount: usd(v.fromByShip[slug]) } : v.status === "sold-out" ? { label: "Status", amount: "Sold out" } : { label: "Fare", amount: "On request" };
                 return <li key={slug}><ShipCard c={{ ...c, price: own, facts: c.facts.filter(([k]) => k === "Guests") }} /></li>;
               })}
             </ul>
-            <p className="mt-3 text-[12px] ledger-muted">Photographs: {v.photoCredit}. &ldquo;This voyage&rdquo; is the lowest fare per person, {a21 ? "double cabin" : "two sharing"}, {op} shows for this itinerary on that ship.</p>
+            <p className="mt-3 text-[12px] ledger-muted">Photographs: {v.photoCredit}. &ldquo;This voyage&rdquo; is the lowest confirmed fare per person, {a21 ? "double cabin" : "two sharing"}, for this itinerary on that ship; where none is confirmed, the fare is on request.</p>
           </section>
 
           <Band t={tones} tone="paper">
           <section id="dates" className={SEC}>
             <SectionHead eyebrow="Dates & rates" title={`When Does the ${v.name} Sail, and What Does It Cost?`} icon="sun"
-              intro={v.status === "not-open" ? `${op} shows this voyage as not yet open for booking; the months and fares below are as it publishes them.` : a21 ? "Antarctica21 publishes the months, the number of sailings and the fares from; exact dates and fares by cabin come from its live booking tool, and James confirms them when you ask." : `${op} publishes each sailing with its fare from, including its current offers, per person, two sharing; fares by cabin come from its booking tool, and James confirms them when you ask.`} />
-            {grid && <DatesGrid ship={v.name} data={grid} note={`Fares per person, two sharing, as ${op} shows them.`} />}
+              intro={v.status === "not-open" ? `${op} shows this voyage as not yet open for booking; the months below are as it publishes them.` : `A fare shows here once James has confirmed it with ${op}; until then it reads Fare on request, and James quotes it when you ask. Each sailing leaves this page two days before it departs.`} />
+            {grid && <DatesGrid ship={v.name} data={grid} note={`Fares per person, two sharing, as confirmed with ${op}. Fare on request where none is confirmed.`} />}
             {v.departures.length > 0
-              ? <MonthDepartures groups={v.departures} priceName={shipName} planHref={(g) => `${plan}&date=${encodeURIComponent(g.months[0] ?? g.season ?? "")}${g.status === "sold-out" ? "&waitlist=1" : ""}`} note={`Fares are per person, double cabin, in US dollars, as ${op} shows them.`} />
+              ? <MonthDepartures groups={v.departures} priceName={shipName} planHref={(g) => `${plan}&date=${encodeURIComponent(g.months[0] ?? g.season ?? "")}${g.status === "sold-out" ? "&waitlist=1" : ""}`} note={`Fares are per person, double cabin, in US dollars, once confirmed with ${op}.`} />
               : !grid && <NoDates name={`The ${v.name}`} planHref={plan} />}
             <div className="mt-10 grid md:grid-cols-2 gap-8">
               <div><p className="ledger-eyebrow ledger-crimson">Included</p>{included(v.inclusions, "in")}</div>

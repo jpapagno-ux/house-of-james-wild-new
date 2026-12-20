@@ -14,7 +14,8 @@ import RouteAtlas, { type AtlasRoute } from "@/components/journey/RouteAtlas";
 import ShipCard from "@/components/ships/ShipCard";
 import PolarFinder, { type FinderRow } from "@/components/polar/PolarFinder";
 import { voyageCard } from "@/lib/content/polar/cards";
-import { LENGTHS, MONTH_CHIPS, POLAR_CROSSINGS_URL, POLAR_PATH, POLAR_SHIP_NAMES, POLAR_VOYAGES, REGIONS, STYLES, polarRouteId, usd, voyageFrom, voyagePath, type PolarStyle } from "@/lib/content/polar";
+import { LENGTHS, MONTH_CHIPS, POLAR_CROSSINGS_URL, POLAR_PATH, POLAR_SHIP_NAMES, POLAR_VOYAGES, REGIONS, STYLES, polarRouteId, polarVoyagesWith, voyagePath, type PolarStyle } from "@/lib/content/polar";
+import { readLedger } from "@/lib/content/polar/ledger";
 import { VOYAGE_TYPES, registryShip } from "@/lib/content/ships/registry";
 import { shipCard } from "@/lib/content/ships/cards";
 import { volumeEyebrow, volumeInk } from "@/lib/volumes";
@@ -35,8 +36,6 @@ const V = POLAR_VOYAGES.filter((v) => v.operator === "Antarctica21");
 const words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
 const byStyle = (s: PolarStyle) => V.filter((v) => v.style === s);
 const dayRange = (s: PolarStyle) => { const d = byStyle(s).flatMap((v) => [v.days, ...(v.daysText ? v.daysText.match(/\d+/g)!.map(Number) : [])]); return Math.min(...d) === Math.max(...d) ? `${Math.min(...d)} days` : `${Math.min(...d)} to ${Math.max(...d)} days`; };
-const lows = V.map(voyageFrom).filter((n): n is number => typeof n === "number");
-const from = lows.length ? usd(Math.min(...lows)) : null;
 
 export const metadata = buildMetadata({
   title: "Polar Voyages: Antarctica21 Air-Cruises and Voyages",
@@ -45,14 +44,14 @@ export const metadata = buildMetadata({
   image: { url: V[0].hero.url, alt: V[0].hero.alt },
 });
 
-const ANSWER = `Polar Voyages is the house's polar arm. Here it files all ${words[V.length] ?? V.length} Antarctica21 itineraries, sailed by two small ships that carry at most 88 guests on an air-cruise. ${words[byStyle("fly-both").length].replace(/^\w/, (c) => c.toUpperCase())} fly over the Drake Passage both ways from Punta Arenas (${dayRange("fly-both")}), ${words[byStyle("fly-one").length]} fly one way and sail the other (${dayRange("fly-one")}), and ${words[byStyle("sail-both").length]} sail both ways to the Falklands, South Georgia and the Chilean fjords (${dayRange("sail-both")}).${from ? ` Fares start from ${from} per person.` : ""} James's full polar platform, with the long-form guides, is polarcrossings.com.`;
+const ANSWER = `Polar Voyages is the house's polar arm. Here it files all ${words[V.length] ?? V.length} Antarctica21 itineraries, sailed by two small ships that carry at most 88 guests on an air-cruise. ${words[byStyle("fly-both").length].replace(/^\w/, (c) => c.toUpperCase())} fly over the Drake Passage both ways from Punta Arenas (${dayRange("fly-both")}), ${words[byStyle("fly-one").length]} fly one way and sail the other (${dayRange("fly-one")}), and ${words[byStyle("sail-both").length]} sail both ways to the Falklands, South Georgia and the Chilean fjords (${dayRange("sail-both")}). James's full polar platform, with the long-form guides, is polarcrossings.com.`;
 
 const FAQS = [
   { q: "Should I fly or sail across the Drake Passage?", a: "Flying takes about two hours each way between Punta Arenas and King George Island and keeps your days for the ice: the Classic Antarctica and Polar Circle air-cruises fly both ways. Sailing takes about two days each way and brings Cape Horn and the seabirds of the crossing: the Antarctica Express, the Antarctica and South Georgia air-cruise and the Magellan Discoverer inaugural sail one leg, and the sea voyages sail both." },
   { q: "How many guests are on board?", a: "Up to 88 on an air-cruise and up to 96 on a sea voyage, on Magellan Explorer and Magellan Discoverer alike, per Antarctica21." },
   { q: "When do the voyages run?", a: "Antarctica21's air-cruises run from late November through March. The sea voyages sail in September and October, and the Patagonia and Falklands voyages also in April." },
   { q: "Does any voyage cross the Antarctic Circle?", a: "None is promised. Antarctica21's Polar Circle Air-Cruise aims to sail far south toward the Polar Circle, and ice and weather decide how far the ship gets." },
-  { q: "Why are there no exact departure dates yet?", a: "Antarctica21 shows exact dates and fares by cabin only in its live booking tool. Each voyage page lists the months, the number of sailings and the fares from that Antarctica21 publishes, and James confirms dates and cabins when you ask." },
+  { q: "Why do some fares read Fare on request?", a: "The house publishes a fare only once James has confirmed it with the operator in the last 30 days, the same rule as polarcrossings.com. Until then a sailing shows its date with Fare on request, and James quotes the current fare when you ask. Each sailing leaves the site two days before it departs." },
   { q: "Has James sailed with Antarctica21?", a: "Not yet. James sailed HX's Antarctic Circle voyage aboard MS Roald Amundsen in February and March 2020, and the house now books that voyage too. The Antarctica21 pages are filed from Antarctica21's own material." },
   { q: "Where is the full polar guide?", a: "At Polar Voyages, polarcrossings.com, James's full polar platform. This page keeps to the Antarctica21 voyages the house sells." },
 ];
@@ -64,7 +63,11 @@ const JAMES = [
 ].map((x) => ({ ...x, url: `https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/guides/antarctic-peninsula/destination/${x.id}` }));
 const JAMES_CREDIT = "James Papagno, February to March 2020";
 
-export default function PolarPage() {
+// Hourly, as polarcrossings.com: verified fares from the Voyage Ledger, sailings gone 48 hours before departure.
+export const revalidate = 3600;
+
+export default async function PolarPage() {
+  const live = polarVoyagesWith(await readLedger()).filter((v) => v.operator === "Antarctica21");
   const ink = volumeInk("voyages");
   const trail = [{ name: "Home", path: "/" }, { name: "Voyages", path: "/voyages" }, { name: VOYAGE_TYPES.expedition.name, path: VOYAGE_TYPES.expedition.path }, { name: NAME, path: POLAR_PATH }];
   const rows: FinderRow[] = [
@@ -74,7 +77,7 @@ export default function PolarPage() {
     { key: "month", label: "Month", options: Object.entries(MONTH_CHIPS).map(([key, label]) => ({ key, label })) },
     { key: "ship", label: "Ship", options: Object.entries(POLAR_SHIP_NAMES).filter(([key]) => V.some((v) => v.ships.includes(key))).map(([key, label]) => ({ key, label })) },
   ];
-  const items = V.map((v) => ({ slug: v.slug, keys: { style: [v.style], region: v.regions, length: [v.length], month: v.monthChips, ship: v.ships }, node: <ShipCard c={voyageCard(v)} /> }));
+  const items = live.map((v) => ({ slug: v.slug, keys: { style: [v.style], region: v.regions, length: [v.length], month: v.monthChips, ship: v.ships }, node: <ShipCard c={voyageCard(v)} /> }));
   const fleet = Object.keys(POLAR_SHIP_NAMES).map((slug) => registryShip(slug)).filter((r) => r?.operator === "Antarctica21").map((r) => shipCard(r!)).filter((c): c is NonNullable<typeof c> => !!c);
   const atlas: AtlasRoute[] = V.map((v) => ({
     id: polarRouteId(v), label: `${v.short} · ${v.nights} nights`, href: voyagePath(v.slug), where: v.route, group: STYLES[v.style].name, groupHref: `${POLAR_PATH}#finder-h`,
@@ -87,10 +90,10 @@ export default function PolarPage() {
         title="Polar Voyages: Antarctica by Small Ship"
         intro="The house's polar collection. Antarctica21's air-cruises and sea voyages, from the Peninsula to South Georgia, the Falklands and the Chilean fjords."
         answer={ANSWER}
-        filling="Exact departure dates and fares by cabin are added as Antarctica21 confirms them; until then each voyage shows its months, sailings and fares from.">
+        filling="Fares appear as James confirms them with Antarctica21; until then each voyage shows its months and sailings with Fare on request.">
         <HubSection eyebrow={`${V.length} itineraries · Antarctica21`} title="Which Polar Voyage Fits Your Trip?" id="finder-h">
           <PolarFinder rows={rows} items={items} />
-          <p className="mt-3 text-[12px] ledger-muted">Photographs: Antarctica21. &ldquo;From&rdquo; is the lowest fare per person, double cabin, that Antarctica21 shows for the voyage.</p>
+          <p className="mt-3 text-[12px] ledger-muted">Photographs: Antarctica21. &ldquo;From&rdquo; is the lowest confirmed fare per person, double cabin, for the voyage; Fare on request where none is confirmed.</p>
         </HubSection>
 
         <RouteAtlas id="polar-atlas" kind="voyage" dest="polar" legend="sea" kicker="POLAR VOYAGES · BY AIR AND SEA" eyebrow="The routes" title="Where Do the Voyages Go?"

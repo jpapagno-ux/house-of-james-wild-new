@@ -79,7 +79,7 @@ export function datesData(s: ShipRecord, plan: (what: string, date: string, full
     const lowest = Math.min(...ds.flatMap((d) => priced(d).map(([, p]) => p)));
     const prices = perNight ? ([["From", lowest]] as [string, number][]) : priced(ds[0]).sort((a, b) => a[1] - b[1]);
     return { key, label, sub, prices, count: ds.length, plan: plan(`${label}, ${s.name}`, `${from} to ${to}`, false), from, to };
-  }).sort((a, b) => a.from.localeCompare(b.from) || a.prices[0][1] - b.prices[0][1]);
+  }).sort((a, b) => a.from.localeCompare(b.from) || (a.prices[0]?.[1] ?? Infinity) - (b.prices[0]?.[1] ?? Infinity));
 
   const sailings: Sailing[] = bands ? [] : deps.filter(isSailing).sort((a, b) => a.date.localeCompare(b.date)).map((d, i) => {
     const st = status(d);

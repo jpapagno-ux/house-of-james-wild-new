@@ -10018,7 +10018,10 @@
    ],
    "status": "founder_vetted",
    "statusDate": "2025-08-01",
-   "coords": null,
+   "coords": {
+    "lat": 18.1664,
+    "lng": -63.1437
+   },
    "airport": "Clayton J. Lloyd International Airport (AXA)",
    "airportDirections": "Belmond gives 20 minutes by boat or a 7 minute flight from St Maarten (SXM), 50 minutes by air from San Juan (SJU) and 20 minutes by air from St Kitts (SKB). Arriving through St Maarten, the hotel's team meets you at Princess Juliana International Airport and escorts you to the dock; the crossing to Blowing Point takes about 25 to 40 minutes, depending on immigration. Anguilla's own airport, Clayton J. Lloyd International (AXA), is a short drive from the hotel.",
    "founderNote": null,

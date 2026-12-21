@@ -89,7 +89,6 @@ export const BUILT: string[] = [
   "/voyages/ships/aria-amazon",
   "/voyages/ships/delfin-iii",
   "/voyages/ships/anakonda-amazon-cruise",
-  "/voyages/ships/amazon-clipper-premium",
   // The Galapagos yachts (in LIVE_ROUTES since James approved publishing Voyages, 2 Nov 2026)
   "/voyages/ships/ecoventura-origin-yacht",
   "/voyages/ships/ecoventura-theory-yacht",

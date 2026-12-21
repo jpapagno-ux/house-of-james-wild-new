@@ -21634,45 +21634,142 @@
   ]
  },
  "the-st-regis-bora-bora-resort": {
-  "_source": "Room names as filed in the house library from the brand's own site. Room photographs and rates still to file: each card prints Photo coming soon (James, 17 Dec 2026).",
+  "_source": "The St. Regis Bora Bora Resort's own pages on marriott.com (accommodations), read 21 Dec 2026 at James's request. Room names, beds and views as the brand prints them today; these replace the names carried over from the old site. Size and occupancy are filed only for the Overwater Superior, the one room whose detail sheet was read. The brand's pages do not expose their photograph files, so each card prints Photo coming soon until the resort sends a media kit. No rate sheet is on file.",
   "rooms": [
    {
-    "name": "Overwater Superior Villa",
-    "facts": [],
-    "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
-   },
-   {
-    "name": "Overwater Premier Suite Villa",
-    "facts": [],
-    "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
-   },
-   {
-    "name": "Two Bedrooms Overwater Royal Suite Villa",
-    "facts": [],
-    "features": [],
-    "photos": [],
-    "plungePool": false,
-    "lede": "Photographs and details to follow."
-   },
-   {
-    "name": "Beach Front Suite Villa with Pool",
-    "facts": [],
-    "features": [],
-    "photos": [],
-    "plungePool": true,
-    "lede": "Photographs and details to follow."
-   },
-   {
-    "name": "The Royal Estate",
+    "name": "Overwater Superior",
     "facts": [
+     "1 King",
+     "144 sq m / 1,549 sq ft",
+     "Up to 3 guests"
+    ],
+    "lede": "An overwater villa on the lagoon, with a separate living room and its own deck.",
+    "features": [
+     "Lagoon view",
+     "Lagoon access",
+     "Separate living room",
+     "Butler service"
+    ],
+    "photos": [],
+    "plungePool": false,
+    "sleeps": 3
+   },
+   {
+    "name": "Overwater Deluxe",
+    "facts": [
+     "1 King"
+    ],
+    "lede": "An overwater villa looking to the island, with steps into the lagoon.",
+    "features": [
+     "Island view",
+     "Lagoon access"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Overwater Deluxe Otemanu",
+    "facts": [
+     "1 King",
+     "Sofa bed"
+    ],
+    "lede": "An overwater villa facing Mount Otemanu.",
+    "features": [
+     "Mount Otemanu view"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Overwater Premier Otemanu",
+    "facts": [
+     "1 King",
+     "Sofa bed"
+    ],
+    "lede": "An overwater villa facing Mount Otemanu, with a whirlpool.",
+    "features": [
+     "Mount Otemanu view",
+     "Whirlpool"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Overwater Royal with Pool",
+    "facts": [
+     "1 King"
+    ],
+    "lede": "An overwater villa with its own pool and steps into the lagoon.",
+    "features": [
+     "Private pool",
+     "Lagoon access"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Overwater Royal with Pool, Two Bedroom",
+    "facts": [
+     "2 bedrooms",
+     "2 King"
+    ],
+    "lede": "The two bedroom overwater villa, with a king bed in each room.",
+    "features": [
+     "Lagoon access"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Reef Side Garden",
+    "facts": [
+     "1 bedroom",
+     "1 King"
+    ],
+    "lede": "A garden villa on the reef side, with an ocean view and a private pool.",
+    "features": [
+     "Ocean view",
+     "Garden level",
+     "Private pool"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Beachside",
+    "facts": [
+     "1 King",
+     "Sofa bed"
+    ],
+    "lede": "A villa on the beach, with the lagoon in front.",
+    "features": [
+     "Lagoon view",
+     "Beach front access"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Reef Side Royal Garden",
+    "facts": [
+     "2 bedrooms",
+     "2 King"
+    ],
+    "lede": "The two bedroom garden villa on the reef side.",
+    "features": [
+     "Ocean view"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Royal Estate",
+    "facts": [
+     "3 bedrooms",
+     "3 King",
      "1,200 sq m private compound"
     ],
+    "lede": "The three bedroom estate, a private compound of its own.",
     "features": [],
     "photos": [],
     "plungePool": false

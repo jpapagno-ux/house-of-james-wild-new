@@ -187,6 +187,7 @@ export const BUILT: string[] = [
   "/destinations/asia/indonesia/bali",
   "/destinations/south-america/chile/rapa-nui",
   "/destinations/usa-canada/south-carolina/charleston",
+  "/destinations/south-america/peru/machu-picchu",
   "/destinations/south-america/chile/atacama",
   "/destinations/south-america/ecuador-galapagos/galapagos", // a place inside Ecuador & Galápagos (James approved, 2 Nov 2026)
   // Places inside French Polynesia (Tahiti) (2 Nov 2026)

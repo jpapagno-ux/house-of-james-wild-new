@@ -26744,7 +26744,10 @@
    ],
    "status": "unclassified",
    "statusDate": null,
-   "coords": null,
+   "coords": {
+    "lat": 13.8635,
+    "lng": -61.0752
+   },
    "airport": "Hewanorra International Airport (UVF)",
    "airportDirections": "Hewanorra International Airport (UVF) is 18 miles away, about 60 minutes by road; George Charles Airport (SLU) is 30 miles, about 75 minutes. A shared helicopter takes about 6 minutes from UVF and 8 from SLU, in daylight only. The resort arranges every transfer and an airport representative meets you outside arrivals.",
    "founderNote": null,
@@ -27378,7 +27381,10 @@
    ],
    "status": "unclassified",
    "statusDate": null,
-   "coords": null,
+   "coords": {
+    "lat": 15.242,
+    "lng": -61.364
+   },
    "airport": "Douglas-Charles Airport (DOM)",
    "airportDirections": "Douglas-Charles Airport (DOM), in the northeast, is about 1 hour 20 minutes by road. American Airlines flies direct from Miami, or connect through San Juan. Transfers are included with Adventure + Wellness bookings of three nights or more. Roseau, the capital, is about 20 minutes away.",
    "founderNote": null,
@@ -50145,7 +50151,10 @@
    ],
    "status": "unclassified",
    "statusDate": null,
-   "coords": null,
+   "coords": {
+    "lat": 15.556,
+    "lng": -61.4665
+   },
    "airport": "Douglas-Charles Airport (DOM)",
    "airportDirections": "Douglas-Charles Airport (DOM) and Canefield Airport are each about an hour's drive. American Airlines flies daily from Miami and United weekly from Newark; there are connections through Antigua, Barbados, St Maarten and San Juan, and a ferry from Guadeloupe, Martinique and St Lucia. Round-trip airport transfers are included.",
    "founderNote": null,
@@ -57953,7 +57962,10 @@
    ],
    "status": "founder_visited",
    "statusDate": "2022-05-01",
-   "coords": null,
+   "coords": {
+    "lat": 13.8265,
+    "lng": -61.062
+   },
    "airport": "Hewanorra International Airport (UVF)",
    "airportDirections": "The resort runs its own airport desk and offers an expedited arrival service and private Trident Suite airside services; it does not publish drive times.",
    "founderNote": null,

@@ -2913,9 +2913,7 @@
    "slug": "jade-mountain",
    "name": "Jade Mountain",
    "country": "St Lucia",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {
@@ -2998,9 +2996,7 @@
    "slug": "jungle-bay-dominica",
    "name": "Jungle Bay Dominica",
    "country": "Dominica",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {
@@ -5103,9 +5099,7 @@
    "slug": "secret-bay-dominica",
    "name": "Secret Bay",
    "country": "Dominica",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {
@@ -5775,9 +5769,7 @@
    "slug": "sugar-beach-viceroy",
    "name": "Sugar Beach, A Viceroy Resort",
    "country": "St Lucia",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {

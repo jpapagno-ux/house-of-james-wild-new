@@ -22266,5 +22266,216 @@
     "plungePool": true
    }
   ]
+ },
+ "jade-mountain": {
+  "rooms": [
+   {
+    "name": "Sky Whirlpool Suites",
+    "sleeps": 2,
+    "facts": [
+     "Five suites",
+     "About 1,650 sq ft on average",
+     "No private pool"
+    ],
+    "lede": "Two levels on the lower hillside, open to the view and completely private, with a large chromatherapy whirlpool tub for two in place of a pool.",
+    "features": [
+     "15 foot ceilings",
+     "Fourth wall open to the view",
+     "King bed"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Star Sanctuaries",
+    "sleeps": 2,
+    "facts": [
+     "1,400 to 1,800 sq ft",
+     "Infinity pool of about 450 sq ft"
+    ],
+    "lede": "Infinity pool sanctuaries set on various levels of Jade Mountain.",
+    "features": [
+     "15 foot ceilings",
+     "Fourth wall open to the view",
+     "King bed"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Moon Sanctuaries",
+    "sleeps": 2,
+    "facts": [
+     "1,600 to 1,950 sq ft",
+     "Infinity pool of about 650 sq ft"
+    ],
+    "lede": "Larger sanctuaries with a larger pool, on various levels of Jade Mountain.",
+    "features": [
+     "15 foot ceilings",
+     "Fourth wall open to the view",
+     "King bed"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Sun Sanctuaries",
+    "sleeps": 2,
+    "facts": [
+     "1,800 to 2,000 sq ft",
+     "Infinity pool of about 900 sq ft"
+    ],
+    "lede": "Corner sanctuaries on the north-east and south-west, with a panoramic 270 degree view.",
+    "features": [
+     "15 foot ceilings",
+     "Fourth wall open to the view",
+     "King bed"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Galaxy Sanctuaries",
+    "sleeps": 2,
+    "facts": [
+     "Three sanctuaries: JC1, JD1, JE1",
+     "About 2,000 sq ft on average",
+     "Infinity pool of about 900 sq ft"
+    ],
+    "lede": "On the south-west corner of Jade Mountain, with the most commanding panoramic views and the largest square footage.",
+    "features": [
+     "15 foot ceilings",
+     "Fourth wall open to the view",
+     "King bed"
+    ],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
+ },
+ "sugar-beach-viceroy": {
+  "rooms": [
+   {
+    "name": "Luxury Sugar Mill Rooms",
+    "sleeps": 2,
+    "facts": [
+     "One king bed",
+     "Luxury or Superior Luxury"
+    ],
+    "lede": "Redesigned and centrally placed, looking to Gros Piton and the tropical gardens; the Superior Luxury Sugar Mill Room adds a private rooftop terrace.",
+    "features": [
+     "Gros Piton and garden views",
+     "Private rooftop terrace in the Superior"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/luxury-sugar-mill-rooms-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury and Deluxe Cottages",
+    "sleeps": 2,
+    "facts": [
+     "King four-poster bed"
+    ],
+    "lede": "Plantation-style cottages with high beamed ceilings; the newly redesigned Deluxe Cottage has a terrace and plunge pool.",
+    "features": [
+     "Views of the rainforest, the Pitons and the Caribbean Sea",
+     "Terrace and plunge pool in the Deluxe"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/cottages-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/cottages-2"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Luxury Villas",
+    "sleeps": null,
+    "facts": [
+     "King four-poster bed",
+     "Luxury or Superior Luxury"
+    ],
+    "lede": "Plantation-inspired villas with privacy; the Superior Luxury Villa adds a separate living room with a sofa bed.",
+    "features": [
+     "Views of the rainforest, the Pitons and the Caribbean Sea"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/luxury-villas-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Grand Luxury Villas",
+    "sleeps": null,
+    "facts": [
+     "One or two bedrooms",
+     "1,015 sq ft with one bedroom, 1,866 sq ft with two",
+     "King four-poster beds"
+    ],
+    "lede": "Spacious villas for families or couples seeking seclusion, including the Ocean View Grand Luxury Villa and the Two Bedroom Grand Luxury Villa with two plunge pools.",
+    "features": [
+     "Views of the rainforest, the Pitons and the Caribbean Sea",
+     "Host service and turndown",
+     "Two plunge pools and private patios in the two bedroom"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/grand-luxury-villas-1"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Luxury Beachfront Bungalows",
+    "sleeps": 4,
+    "facts": [
+     "One or two bedrooms",
+     "King beds"
+    ],
+    "lede": "Set directly on the white sand, steps from the Caribbean Sea, with thatched roofs and whitewashed adobe walls.",
+    "features": [
+     "Caribbean Sea view",
+     "Private outdoor space and plunge pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/luxury-beachfront-bungalows-1"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "The Residences",
+    "sleeps": null,
+    "facts": [
+     "One to four bedrooms",
+     "2,080 sq ft with three bedrooms, 3,300 sq ft with four"
+    ],
+    "lede": "Residences with a full kitchen and living room; choose Beach, Oceanfront or Ocean View.",
+    "features": [
+     "Infinity-edge pool",
+     "Private patio, walled garden and balcony terraces",
+     "Full kitchen and living room",
+     "Washer and dryer"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/residences-1"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Four Bedroom Beachfront Collection",
+    "sleeps": null,
+    "facts": [
+     "Three beachfront homes",
+     "Four bedrooms each"
+    ],
+    "lede": "Three homes along the white sand of Glenconner Beach, with 180 degree views of the Pitons and the Caribbean Sea.",
+    "features": [
+     "180 degree views of the Pitons and the sea"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/four-bedroom-beachfront-collection-1"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

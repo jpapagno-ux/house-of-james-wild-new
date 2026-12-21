@@ -115,7 +115,7 @@ export const SHIP_REGISTRY: RegistryShip[] = [
     // programme; skiffs, kayaks, forest walks, river communities; wellness centre.
     traits: { minChildAge: 8, childNote: "8 and over on scheduled cruises; any age on a private charter", single: { kind: "percent", pct: 25 }, connecting: true, kidsProgramme: true, activities: ["wildlife", "kayaking", "hiking", "culture", "slow"] } },
 
-  // More Amazon ships (filed 2 Nov 2026 from each operator's site). MV Premium is Brazil's one ship for now.
+  // More Amazon ships (filed 2 Nov 2026 from each operator's site).
   { slug: "aria-amazon", name: "Aria Amazon", operator: "Aqua Expeditions", kind: "riverboat", types: ["river"], waters: ["amazon"], country: ["Peru"],
     pathway: { primary: "PATH-01", secondary: ["PATH-04"] }, charter: null, rateBasis: "per-cruise", status: "sailing", page: true,
     // Aqua Expeditions' site: two pairs of connecting suites; jungle walks, a village visit, the Manatee Rescue Center. No child age published.
@@ -128,11 +128,6 @@ export const SHIP_REGISTRY: RegistryShip[] = [
     pathway: { primary: "PATH-01", secondary: ["PATH-04"] }, charter: null, rateBasis: "per-cruise", status: "sailing", page: true,
     // Anakonda's site: four interconnected Standard Suites; birding, river dolphins, communities, a night forest walk; spa.
     traits: { connecting: true, activities: ["wildlife", "hiking", "culture", "slow"] } },
-  { slug: "amazon-clipper-premium", name: "MV Premium", operator: "Amazon Clipper Cruises", kind: "riverboat", types: ["river"], waters: ["amazon"], country: ["Brazil"],
-    pathway: { primary: "PATH-01", secondary: ["PATH-04"] }, charter: null, rateBasis: "per-cruise", status: "sailing", page: true,
-    // Amazon Clipper's site: canoe outings for caimans and birds, a jungle walk, a community visit.
-    traits: { activities: ["wildlife", "hiking", "culture"] } },
-
   // The Galapagos (filed 1 Nov 2026). Ecoventura: Off the Map because Ecoventura calls route B "remote and
   // pristine"; whole-yacht charter published. Galaxy Cruises: charters published; no Off the Map.
   { slug: "ecoventura-origin-yacht", name: "Origin", operator: "Ecoventura", kind: "yacht", types: ["expedition", "charter"], waters: ["galapagos"], country: ["Ecuador"],

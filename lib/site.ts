@@ -352,7 +352,6 @@ export const LIVE_ROUTES: { path: string; priority: number; changeFrequency: "da
   { path: "/voyages/ships/aqua-lares", priority: 0.7, changeFrequency: "weekly" },
   { path: "/voyages/ships/delfin-iii", priority: 0.7, changeFrequency: "monthly" },
   { path: "/voyages/ships/anakonda-amazon-cruise", priority: 0.7, changeFrequency: "monthly" },
-  { path: "/voyages/ships/amazon-clipper-premium", priority: 0.7, changeFrequency: "monthly" },
   { path: "/voyages/ships/ecoventura-origin-yacht", priority: 0.7, changeFrequency: "monthly" },
   { path: "/voyages/ships/ecoventura-theory-yacht", priority: 0.7, changeFrequency: "monthly" },
   { path: "/voyages/ships/ecoventura-evolve-yacht", priority: 0.7, changeFrequency: "monthly" },

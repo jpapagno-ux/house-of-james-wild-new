@@ -15,7 +15,6 @@ jwco/stays/singita-faru-faru-lodge/brand=wildebeest-migration:1475,lodge-9:853
 wilderness-destinations/botswana/wilderness-dumatau/camp=wilderness-dumatau-iconic:1136,wilderness-dumatau-floating-fire-pit:1136
 jwco/voyages/fiji/yasawa-princess-ii=g10:1441,g13:1440,g15:1440,g9:1440
 ~amandira=deck-sundown:760,deluxe-cabin:364,dinghy:760,exterior:760
-~amazon-clipper-premium=cabin-outside:1356,g2:1356,g5:1356,g7:1356,hero:1356
 ~anakonda-amazon-cruise=cabin-deluxe:800,cabin-standard:800,g10:800,g11:1200,g12:1200,g7:800,g8:800,g9:800
 ~aria-amazon=g2:1125,g3:1125,g4:1125,g5:1125,g7:750
 ~calipso-yacht-galapagos=cabin-standard:750,g1:750,g10:900,g11:900,g2:750,g3:750,g4:750,g5:750,g6:750,g7:750,g8:750,g9:750,hero:750

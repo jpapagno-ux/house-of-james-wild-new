@@ -6,11 +6,10 @@ import AriaAmazon from "./aria-amazon.json";
 import AquaNera from "./aqua-nera.json";
 import DelfinIii from "./delfin-iii.json";
 import Anakonda from "./anakonda-amazon-cruise.json";
-import MvPremium from "./amazon-clipper-premium.json";
 
 // The Amazon fleet, each filed from her operator's own site (photographs: each operator):
 // andBeyond Amazon Explorer, Aria Amazon (Aqua Expeditions) and Delfin III (Delfín Amazon
-// Cruises) in Peru; Anakonda in Ecuador; MV Premium (Amazon Clipper) as Brazil's one ship for now.
+// Cruises) in Peru; Anakonda in Ecuador.
 // Pathways per James's Amazon rule: Into the Green first, Where the Wild Lives second.
 // Every departure passes lib/dates.ts; a status with a launch month reads from it (status.ts).
 // Unpublished facts read "Ask us" in the files; nothing is filled in.
@@ -40,5 +39,4 @@ export const AMAZON_SHIPS: { data: ShipRecord; offerRefs: string[]; credit: stri
   { data: live(AquaNera), offerRefs: [], credit: "Aqua Expeditions" },
   { data: lowestOnly(live(DelfinIii)), offerRefs: [], credit: "Delfín Amazon Cruises" },
   { data: live(Anakonda), offerRefs: [], credit: "Anakonda Amazon Cruises" },
-  { data: live(MvPremium), offerRefs: [], credit: "Amazon Clipper" },
 ];

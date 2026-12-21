@@ -9,7 +9,7 @@
   `text-house` / `.ledger-id` for real crimson.
 - No colour tints or faded colour washes (James, 9 Dec 2026: "we did away with the faded colors and tints"). The one gradient
   is Ink to Graphite (`#1A1816, #2E2B28`), neutral: hero photo fades, volume entrances, the ticker, the opening. Garnet is
-  retired; `npm run check:palette` fails if it comes back. Wild Pathway colour on stay pages (below) is the only exception.
+  retired; `npm run check:palette` fails if it comes back.
 - Volumes (the Heritage set) come only from `lib/volumes.ts`: a 5px tab, map pins and an occasional volume-mist
   panel, never sections, buttons or chips; volume words use the deep (`volumeInk`). Never write a volume hex anywhere
   else: `volumeCss()` feeds the CSS variables and `npm run check:palette` (before every build) fails on drift.
@@ -17,14 +17,12 @@
   any `.ledger-btn` to `/plan`: 56px, Ink border, crimson arrow cell), the editorial line for quiet links (`.ledger-btn`,
   `.ledger-btn-ghost`: Cormorant italic, crimson arrow and rule), the seal once on the homepage (`.jw-seal-cta`).
   Chips, filters, tabs and search stay squared graphite (`.house-chip`), never pills. Never style a button per page.
-- Wild Pathways colour on stay pages (James, 21 Nov 2026: "lock in design for stays"). A stay with an approved pathway
-  grounds its hero in the deep pathway colour (the pathway colour mixed toward ink) and the photograph fades into it, low: the photograph stays clear and the colour rises only behind the title (James, 21 Nov 2026: "lowering the tint so you can see the images better");
-  the pathway stamp sits on the hero photograph in white ink, transparent, with one press-in and a slight drift (none
-  under reduced motion); one slim tinted pathway row under the jump links; a faint pathway tint on the page ground
-  (cards stay white); the bottom bar in the deep pathway colour. This is the one exception to the white ground and to
-  the neutral hero fade, and it lives only inside `.journal-style` stay pages. Pathway colour comes only from
-  the pathway scope (`.pathway-0N`, `--jw-path`): never write a pathway hex in a component. House Crimson stays the
-  single accent. A stay with no approved pathway keeps the ink hero. No other tinted bands or sections.
+- No pathway colour over stay photographs, films or page grounds (James, 20 Dec 2026: "remove all the tints from the videos
+  and the photos"). On every stay page the hero film or photograph fades to Ink only, the page ground is white and the bottom
+  bar is Ink. The pathway shows as the white stamp on the hero, one thin solid rule under the hero, the 3px line on the bottom
+  bar, and the graphite chips with their dot. This replaces the 21 Nov 2026 pathway hero, page tint and tinted row. Pathway
+  colour still comes only from the pathway scope (`.pathway-0N`, `--jw-path`). The pathway cards under a stay never show an AI
+  generated picture.
 - Stay pages: Field questions fold (first one open); every answer stays in the page source and the FAQ markup is
   unchanged; no photographs inside the questions (James, 21 Nov 2026).
 - Pathway chips are graphite outlines with a 6px pathway dot. River waters and The Exceptional Few are protected.
@@ -51,6 +49,8 @@
   media kit). Never use competitors as a source: other agencies, tour operators, booking sites,
   review sites or third-party guides. If the brand site can't supply it, flag the record for
   follow-up in Stay Studio instead of filling the gap.
+- Pins from the address (James, 20 Dec 2026): when a brand prints an address or place name but no coordinates, place the
+  pin from that address and note it in the record. Work through the missing pins country by country.
 
 ## No outbound links, no competitor data (James, 13 Nov 2026: "a hard freeze")
 - Never link out to an operator's, hotel's, cruise line's, tour company's, booking site's or OTA's pages, on any
@@ -106,7 +106,7 @@
 
 ## Stay template, locked (James, 22 Nov 2026: "fix this as the template and lock in the template")
 - Stays listed in `lib/journal-style/template-stays.json` render the locked layout, in this order: full-screen hero (film
-  where filed) with the pathway colour rising behind the title and the pathway stamp in white, legible on phone and
+  where filed) fading to Ink behind the title, with the pathway stamp in white, legible on phone and
   desktop; Why I Added It (italic serif intro, reasons folded, no boxed lines); a photo chapter; rooms
   as swipe cards with filed prices; a photo chapter; What You Can Expect (experiences and features, once); offers; Iggi in
   his card, above the map; map; How to Reserve (no sample quote; one line for the host call); questions; the pathway.

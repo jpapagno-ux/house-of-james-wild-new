@@ -97,7 +97,7 @@ export type ShipRecord = {
   quote?: string;
   /** Glance-bar wording where the facts would run long (Aliikai's guests line). */
   glance?: Partial<Record<"route" | "guests" | "ages" | "nights", string>>;
-  /** false when the operator publishes no dates or fares at all (MV Premium): the panel says "Ask us". */
+  /** false when the operator publishes no dates or fares at all: the panel says "Ask us". */
   datesPublished?: boolean;
   /** The operator publishes one schedule for a fleet (Ecoventura): Dates & rates says so. */
   fleetSchedule?: string;

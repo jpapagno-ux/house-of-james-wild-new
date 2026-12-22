@@ -9336,7 +9336,10 @@
    ],
    "status": "founder_vetted",
    "statusDate": "2026-11-02",
-   "coords": null,
+   "coords": {
+    "lat": 21.938,
+    "lng": -72.068
+   },
    "airport": "Providenciales International Airport (PLS)",
    "airportDirections": "About 50 minutes from Providenciales airport, as stated by COMO: a 15-minute drive, then a 35-minute boat ride.",
    "founderNote": "Vetted by James, who knows the COMO sales director. Not yet stayed; no founder stamp until he has.",
@@ -47483,6 +47486,80 @@
    "placeSlug": null
   },
   {
+   "slug": "rock-house-turks-and-caicos",
+   "name": "Rock House, Turks and Caicos",
+   "ledgerId": "STY-2026-000090",
+   "country": "Turks and Caicos",
+   "countrySlug": "turks-caicos",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Multi-generational groups"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 21.803,
+    "lng": -72.234
+   },
+   "airport": "Providenciales International Airport (PLS)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
+     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
+     "A jetty that runs 100 feet out into the protected water.",
+     "Suites with private terraces and ocean views, some with their own pool."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
+    }
+   ],
+   "facts": {},
+   "faqs": [],
+   "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "rosewood-phuket",
    "name": "Rosewood Phuket",
    "ledgerId": "STY-2026-000585",
@@ -48590,7 +48667,10 @@
    ],
    "status": "founder_vetted",
    "statusDate": "2026-11-13",
-   "coords": null,
+   "coords": {
+    "lat": 21.509,
+    "lng": -71.509
+   },
    "airport": "South Caicos International Airport (XSC)",
    "airportDirections": "Salterra is a ten minute drive from the South Caicos runway. American Airlines flies nonstop from Miami twice weekly (Wednesdays and Saturdays); BermudAir flies nonstop from Newark twice weekly (Thursdays and Sundays) from 20 December 2026 to 25 April 2027, about three and a half hours. Or fly into Providenciales (PLS) and take a 25 minute island hopper, a private boat or, in festive periods, a seasonal ferry from Walkin Marina. The resort shuttle is US$20 a person each way.",
    "founderNote": "Founder vetted (James, 13 Nov 2026), with a relationship to the house.",

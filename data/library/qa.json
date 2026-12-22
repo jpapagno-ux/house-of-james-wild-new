@@ -1537,9 +1537,7 @@
    "slug": "como-parrot-cay",
    "name": "COMO Parrot Cay",
    "country": "Turks and Caicos",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {
@@ -4870,6 +4868,14 @@
    "released": false
   },
   {
+   "stay_id": "6b2aa28fd22fbea73bf5c121",
+   "slug": "rock-house-turks-and-caicos",
+   "name": "Rock House, Turks and Caicos",
+   "country": "Turks and Caicos",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6ae8bd919444e668a1395913",
    "slug": "rosewood-phuket",
    "name": "Rosewood Phuket",
@@ -4950,9 +4956,7 @@
    "slug": "salterra",
    "name": "Salterra Resort & Spa",
    "country": "Turks and Caicos",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {

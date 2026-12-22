@@ -689,6 +689,7 @@ export const STAY_SLUGS: string[] = [
   "radhoo-tulum",
   "rayavadee",
   "reschio",
+  "rock-house-turks-and-caicos",
   "rosewood-phuket",
   "royal-davui-island-resort",
   "royal-malewane",

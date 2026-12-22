@@ -34334,5 +34334,25 @@
    }
   },
   "extra": []
+ },
+ "rock-house-turks-and-caicos": {
+  "describe": {
+   "hero": {
+    "alt": "Two-storey Reserve Villa with its pool above the ocean at Rock House, Providenciales",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The beach and wooden jetty at Rock House, Providenciales",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "A swimmer climbing the ladder out of the sea at Rock House, Providenciales",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "Steps leading down to the pool above the ocean at Rock House, Providenciales",
+    "section": "pool"
+   }
+  }
  }
 }

@@ -22624,5 +22624,87 @@
     "plungePool": false
    }
   ]
+ },
+ "rock-house-turks-and-caicos": {
+  "rooms": [
+   {
+    "name": "Studios",
+    "sleeps": null,
+    "facts": [
+     "Oceanfront, Ocean View Ridge and Oceanfront Pool View"
+    ],
+    "lede": "Breezy Mediterranean-style studios with a private terrace and ocean views.",
+    "features": [
+     "Private terrace",
+     "Ocean views"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Oceanfront One Bedroom",
+    "sleeps": 4,
+    "facts": [
+     "1 bedroom, 1 bathroom",
+     "1,261 sq ft",
+     "California king bed and a queen sleeper sofa"
+    ],
+    "lede": "A bedroom with a California king bed, a living area, a full kitchen and breakfast nook, and a terrace with a swimming pool.",
+    "features": [
+     "Terrace with swimming pool",
+     "Full kitchen",
+     "Shower and standalone tub"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Ocean View Ridge One and Two Bedroom",
+    "sleeps": null,
+    "facts": [
+     "One or two bedrooms"
+    ],
+    "lede": "Suites on the ridge above the sea, with private terraces and ocean views.",
+    "features": [
+     "Private terrace",
+     "Ocean views"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Oceanfront Two Bedroom",
+    "sleeps": 6,
+    "facts": [
+     "2 bedrooms, 2 bathrooms",
+     "1,747 sq ft on two levels",
+     "Two California king beds and a twin sleeper sofa"
+    ],
+    "lede": "Unobstructed ocean views, two primary bedrooms, a full kitchen, and a private terrace with a 9 by 18 foot infinity edge pool over the ocean.",
+    "features": [
+     "Infinity edge swimming pool",
+     "Full kitchen",
+     "Standalone soaking tub in each bathroom"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Reserve Villas",
+    "sleeps": null,
+    "facts": [
+     "Two, three, four, five and ten bedrooms",
+     "Two Bedroom also with a den"
+    ],
+    "lede": "Ocean view villas with a private swimming pool and outdoor living space, the comforts of a home with the resort around it.",
+    "features": [
+     "Private swimming pool",
+     "Outdoor living areas",
+     "California king beds"
+    ],
+    "photos": [],
+    "plungePool": true
+   }
+  ]
  }
 }

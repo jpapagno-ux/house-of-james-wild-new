@@ -22477,5 +22477,152 @@
     "plungePool": false
    }
   ]
+ },
+ "salterra": {
+  "rooms": [
+   {
+    "name": "Deluxe Guest Room",
+    "sleeps": null,
+    "facts": [
+     "1 king or 2 queen beds",
+     "455 sq ft"
+    ],
+    "lede": "An oceanfront, light-filled room overlooking the Caribbean.",
+    "features": [
+     "Oceanfront"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/salterra/rooms/deluxe-guest-rooms-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Grand Deluxe",
+    "sleeps": null,
+    "facts": [
+     "1 king or 2 queen beds",
+     "455 sq ft"
+    ],
+    "lede": "King rooms sit on the higher floors with wider views; queen rooms are on the ground floor with a private outdoor lanai.",
+    "features": [
+     "Private lanai on the ground floor queen rooms"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "One-Bedroom Suites",
+    "sleeps": null,
+    "facts": [
+     "1 king bed and 1 sofa bed",
+     "1,135 sq ft",
+     "One-Bedroom Suite or Superior One Bedroom"
+    ],
+    "lede": "Oceanfront suites with private balconies and floor-to-ceiling windows; the Superior One Bedroom is on the higher floors with a dining table for six.",
+    "features": [
+     "Private balcony",
+     "Floor-to-ceiling windows"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/salterra/rooms/one-bedroom-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/salterra/rooms/one-bedroom-suites-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two-Bedroom Suites",
+    "sleeps": null,
+    "facts": [
+     "1 king bed, 2 double beds and 1 sofa bed",
+     "1,165 to 1,240 sq ft",
+     "Two-Bedroom Suite or Superior Two Bedroom"
+    ],
+    "lede": "Oceanfront suites for a family, with floor-to-ceiling windows and a private balcony.",
+    "features": [
+     "Private balcony",
+     "Floor-to-ceiling windows"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/salterra/rooms/two-bedroom-suites-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/salterra/rooms/two-bedroom-suites-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Premier's Penthouse",
+    "sleeps": null,
+    "facts": [
+     "2 king beds, 1 queen bed and 1 double bunk",
+     "2,800 sq ft"
+    ],
+    "lede": "High above the beach, with the most space of any room at Salterra.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "wymara": {
+  "rooms": [
+   {
+    "name": "Studios",
+    "sleeps": null,
+    "facts": [
+     "Six studio types"
+    ],
+    "lede": "Garden, Pool View, Ocean View, Oceanfront, Oceanfront Grand and Grand Deluxe Oceanfront Studios at the resort on Grace Bay Beach.",
+    "features": [],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Oceanfront Suites",
+    "sleeps": null,
+    "facts": [
+     "One, two or three bedrooms",
+     "1,106, 1,835 and 2,542 sq ft"
+    ],
+    "lede": "Suites in the oceanfront beach view buildings; the One Bedroom Oceanfront Suite has a king bed in a private bedroom and takes up to three guests.",
+    "features": [
+     "King bed in a private bedroom",
+     "Oceanfront beach view buildings"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Penthouses",
+    "sleeps": null,
+    "facts": [
+     "Penthouse Studio, One Bedroom and Three Bedroom",
+     "Oceanfront Penthouse Suite of 3,700 sq ft"
+    ],
+    "lede": "The top floor of the resort, with the widest views of Grace Bay Beach.",
+    "features": [
+     "Views of Grace Bay Beach"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wymara/rooms/penthouses-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villas, Sunset Cove",
+    "sleeps": null,
+    "facts": [
+     "One, four, five and six bedrooms"
+    ],
+    "lede": "Oceanfront villas on the southern coast of Providenciales at Turtle Tail, a 2.5 mile drive from the resort, with a private beach and beach club.",
+    "features": [
+     "Private beach and ocean pool at Sunset Cove Beach Club",
+     "Villa manager"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wymara/rooms/villas-sunset-cove-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wymara/rooms/villas-sunset-cove-2"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

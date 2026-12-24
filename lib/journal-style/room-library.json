@@ -23155,5 +23155,370 @@
     "plungePool": false
    }
   ]
+ },
+ "the-dunmore": {
+  "rooms": [
+   {
+    "name": "Garden Cottages",
+    "sleeps": 2,
+    "facts": [
+     "260 to 450 sq ft",
+     "King bed"
+    ],
+    "lede": "Small and pretty, set in bougainvillea and night jasmine a few steps from the Clubhouse and the pool.",
+    "features": [
+     "Private patio or veranda",
+     "Nespresso machine and minibar",
+     "Air conditioning and WiFi",
+     "Sunrise coffee delivered"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/garden-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/garden-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Cottages",
+    "sleeps": 4,
+    "facts": [
+     "500 sq ft",
+     "King bed and a daybed"
+    ],
+    "lede": "White linen, cotton quilts and a private patio that looks out to the water.",
+    "features": [
+     "Private patio or veranda",
+     "Nespresso machine and minibar",
+     "Air conditioning and WiFi",
+     "Sunrise coffee delivered"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Coconut Cottages",
+    "sleeps": 4,
+    "facts": [
+     "760 sq ft",
+     "King bed and two twin beds"
+    ],
+    "lede": "The family choice, with twin beds in an alcove. Ground floor cottages open to the garden; upper ones have a large balcony and a glimpse of the sea.",
+    "features": [
+     "Private patio or veranda",
+     "Nespresso machine and minibar",
+     "Air conditioning and WiFi",
+     "Sunrise coffee delivered"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/coconut-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/coconut-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Hilltop Cottage",
+    "sleeps": 4,
+    "facts": [
+     "1,021 sq ft",
+     "Two bedrooms and two baths"
+    ],
+    "lede": "A cottage apart, near the entrance, with a covered deck and a pool of its own.",
+    "features": [
+     "Private pool",
+     "Covered deck",
+     "Nespresso machine and minibar",
+     "Air conditioning and WiFi",
+     "Sunrise coffee delivered"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/g2",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/hilltop-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sitting Pretty",
+    "sleeps": 8,
+    "facts": [
+     "5,757 sq ft",
+     "Four king bedrooms"
+    ],
+    "lede": "The owner's own beach house, with interiors by Tom Scheerer and a pool above the sand. Every bedroom has French doors to a private veranda.",
+    "features": [
+     "Oceanfront pool",
+     "Private beach access",
+     "Full kitchen, with a chef on request",
+     "Airport transfers included"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/sitting-pretty-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/sitting-pretty-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean House",
+    "sleeps": 8,
+    "facts": [
+     "4,745 sq ft",
+     "Four bedrooms"
+    ],
+    "lede": "Two main bedrooms over the pool, and a pool cottage with an ocean view king and a twin room.",
+    "features": [
+     "Wine cellar",
+     "Private pool",
+     "Private beach access",
+     "Full kitchen, with a chef on request",
+     "Airport transfers included"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/ocean-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Metcalfe House",
+    "sleeps": 10,
+    "facts": [
+     "3,928 sq ft",
+     "Five bedrooms and seven baths"
+    ],
+    "lede": "Bright 1960s colors in a main house, a guest cottage and a beachfront cottage with an open-air kitchen.",
+    "features": [
+     "Outdoor shower",
+     "Private pool",
+     "Private beach access",
+     "Full kitchen, with a chef on request",
+     "Airport transfers included"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/metcalfe-house-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/metcalfe-house-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Lily Pad",
+    "sleeps": 8,
+    "facts": [
+     "4,222 sq ft",
+     "Four bedrooms and four baths"
+    ],
+    "lede": "Above Pink Sands Beach, with the great room and main bedroom upstairs to catch the breeze and three guest rooms below.",
+    "features": [
+     "Two covered terraces",
+     "Private pool",
+     "Private beach access",
+     "Full kitchen, with a chef on request",
+     "Airport transfers included"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/lily-pad-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/rooms/lily-pad-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "rock-house-harbour-island": {
+  "rooms": [
+   {
+    "name": "Satin Leaf Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Main guest house"
+    ],
+    "lede": "An outdoor terrace among the palms, with a clear view of the bay.",
+    "features": [
+     "Terrace with a bay view",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/satin-leaf-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "White Sage Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Main guest house"
+    ],
+    "lede": "One of the larger rooms, with a sitting area and a private balcony over the pool deck.",
+    "features": [
+     "Private balcony",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/white-sage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Plumeria Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Main guest house"
+    ],
+    "lede": "A smaller room for two with a covered terrace and a wide view of the bay.",
+    "features": [
+     "Covered terrace with a bay view",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/plumeria-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/g4"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casuarina Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Garden view"
+    ],
+    "lede": "A garden room with a cabana of its own beside it.",
+    "features": [
+     "Private cabana",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/casuarina-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Jacaranda Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Garden view"
+    ],
+    "lede": "A fresh, bright garden room with an adjoining cabana.",
+    "features": [
+     "Private cabana",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/jacaranda-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Bougainvillea Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Garden view"
+    ],
+    "lede": "A warm garden room with an adjoining cabana.",
+    "features": [
+     "Private cabana",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/bougainvillea-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Royal Poinciana Suite",
+    "sleeps": null,
+    "facts": [
+     "King bed and a full-size sleeper sofa",
+     "Garden view"
+    ],
+    "lede": "A garden suite with a separate sitting area that can sleep extra guests.",
+    "features": [
+     "Private cabana",
+     "Separate sitting area",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/royal-poinciana-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/royal-poinciana-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Canna Lily Suite",
+    "sleeps": 6,
+    "facts": [
+     "Two bedrooms and two baths",
+     "Garden view"
+    ],
+    "lede": "The suite for a family or two couples, with a living room and a wet bar.",
+    "features": [
+     "Private cabana",
+     "Living room with a wet bar",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/canna-lily-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/canna-lily-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Desert Rose Suite",
+    "sleeps": null,
+    "facts": [
+     "One bedroom with its own bath",
+     "Ocean view from the living room"
+    ],
+    "lede": "A light living room and a balcony set among the palms.",
+    "features": [
+     "Furnished balcony",
+     "Living room",
+     "Walk-in shower",
+     "Bathrobes and Molton Brown products",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/desert-rose-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/desert-rose-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Rock House Villa",
+    "sleeps": null,
+    "facts": [
+     "Four bedrooms"
+    ],
+    "lede": "Light and coastal, with a dining nook for long breakfasts.",
+    "features": [
+     "Dining nook",
+     "Kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/rooms/villa-2"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

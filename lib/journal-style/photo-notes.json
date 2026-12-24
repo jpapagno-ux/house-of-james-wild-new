@@ -34466,5 +34466,57 @@
     "section": "exterior"
    }
   }
+ },
+ "the-dunmore": {
+  "describe": {
+   "hero": {
+    "alt": "Paddleboarding off The Dunmore, Harbour Island, from the air",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Snorkeling in clear water off Harbour Island, from the air",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "Hilltop Cottage at The Dunmore, Harbour Island",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Seaside dining at the Clubhouse, The Dunmore",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "Sitting Pretty, a beach house at The Dunmore",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "The pickleball courts at The Dunmore",
+    "section": "experiences"
+   }
+  }
+ },
+ "rock-house-harbour-island": {
+  "describe": {
+   "hero": {
+    "alt": "The pool at Rock House, Harbour Island, with loungers and umbrellas",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "The bay seen from the Satin Leaf Room at Rock House, Harbour Island",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Flowers and the bay from the Desert Rose Suite balcony, Rock House",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The pool and private cabanas at Rock House, Harbour Island",
+    "section": "pool"
+   },
+   "g4": {
+    "alt": "The terrace of the Plumeria Room at Rock House",
+    "section": "exterior"
+   }
+  }
  }
 }

@@ -245,15 +245,11 @@
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff8ba",
-   "slug": "ambergris-caye",
-   "name": "Ambergris Caye",
+   "slug": "ambergris-cay",
+   "name": "Ambergris Cay, Turks and Caicos",
    "country": "Turks and Caicos",
-   "missing": [
-    "hero_photo",
-    "stay_copy",
-    "coordinates"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff8bb",
@@ -1254,13 +1250,10 @@
   {
    "stay_id": "6a89a1aa4b2593a674df7997",
    "slug": "casa-musica",
-   "name": "Casa Musica - Antigua",
+   "name": "Casa Musica, Antigua",
    "country": "Antigua & Barbuda",
-   "missing": [
-    "stay_copy",
-    "coordinates"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6afd877da1a15915eca3c1e9",
@@ -3583,14 +3576,10 @@
   {
    "stay_id": "6a85bfb37f6eb35689bff942",
    "slug": "le-toiny",
-   "name": "Le Toiny",
+   "name": "Le Toiny, St Barths",
    "country": "St Barths",
-   "missing": [
-    "hero_photo",
-    "stay_copy",
-    "coordinates"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff943",

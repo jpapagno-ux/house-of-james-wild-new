@@ -69,3 +69,11 @@ test("expect cards: every stay is on the template, every photograph named is des
     assert.doesNotMatch(e.also ?? "", /[\u2013\u2014]/);
   }
 });
+
+// Rock House went live on the old layout because its slug was missing from pages.json (found 24 Dec 2026).
+test("every template stay is on the page list, so it renders the locked layout", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (f: string) => JSON.parse(readFileSync(new URL(`../lib/journal-style/${f}`, import.meta.url), "utf8"));
+  const pages = new Set([...(read("pages.json").stays as string[]), ...(read("reserves.json").reserves as string[])]);
+  for (const slug of read("template-stays.json").stays as string[]) assert.ok(pages.has(slug), `${slug} is missing from pages.json`);
+});

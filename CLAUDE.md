@@ -164,7 +164,8 @@
   or rate sheet, and build the room cards from the brand's own site. Replace any room name carried over from the old site. A key requirement for every stay, villa and lodge site wide (James, 30 Nov 2026): each room card carries the brand's own photographs, copied to Cloudinary (`jwco/stays/<stay>/rooms/`) with the source kept in `room-photo-sources.json`; a room with none prints "Photo coming soon". Check `room-library.json` on main before filing: another chat may already have the names and prices.
 - One stay at a time (James, 28 Nov 2026): finish a stay in full, James reviews it, then one email to the partner for what
   is still missing. No piecemeal roll-outs across regions.
-- New stays join by adding their slug to that file and an introduction to `intros.json` (`tests/journal-style.test.ts`
+- New stays join by adding their slug to that file, to `lib/journal-style/pages.json` (without it the page renders the
+  old layout) and an introduction to `intros.json` (`tests/journal-style.test.ts`
   fails without one). Change the template only when James asks.
 - No postcard, no colour wash on card photographs (James, 17 Dec 2026: "wasted space"; "get rid of the photo tints and the red photo tints"): the "A card from the house" postcard is removed from every stay page and from the country pages; do not add it back. Record cards (`components/hub/ToneCard.tsx`) show the photograph clean, with only a low ink fade behind the name, on a white body; the pathway shows in the top tab, the dot, the eyebrow and the arrow only.
 - No vertical lines (James, 23 Nov 2026: "I do not want any vertical lines on the site anywhere"): no accent bar beside

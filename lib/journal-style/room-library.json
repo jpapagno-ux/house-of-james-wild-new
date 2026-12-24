@@ -22928,5 +22928,232 @@
     "plungePool": false
    }
   ]
+ },
+ "the-other-side": {
+  "rooms": [
+   {
+    "name": "Tents",
+    "sleeps": null,
+    "facts": [
+     "Three",
+     "About 800 sq ft, with a 300 sq ft bath house",
+     "Four-poster bed"
+    ],
+    "lede": "On the water's edge, with a large four-poster bed, two loveseats and a separate bath house with an outdoor bathtub and a wide shower.",
+    "features": [
+     "Outdoor bathtub",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Shacks",
+    "sleeps": null,
+    "facts": [
+     "Three",
+     "About 700 sq ft"
+    ],
+    "lede": "Thatched cottages on the hill above the private beach, each with a sundeck looking over the harbour.",
+    "features": [
+     "Sundeck with a harbour view",
+     "Walk-in closet",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/rooms/shacks-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/rooms/shacks-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sheds",
+    "sleeps": null,
+    "facts": [
+     "Three",
+     "About 850 sq ft"
+    ],
+    "lede": "The highest rooms on the property, with tall transparent gable ends that let the view in, a sofa, a desk and a bathtub.",
+    "features": [
+     "Bathtub",
+     "Sofa and desk",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Huts",
+    "sleeps": null,
+    "facts": [
+     "Three",
+     "About 400 sq ft"
+    ],
+    "lede": "The smallest and closest to the water: a sitting room with a day bed for a child, a bedroom behind, and a private back porch.",
+    "features": [
+     "Outdoor bathtub and indoor to outdoor shower",
+     "Day bed for a child",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/rooms/huts-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/rooms/huts-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-farm": {
+  "rooms": [
+   {
+    "name": "Large Cottages",
+    "sleeps": null,
+    "facts": [
+     "Eight",
+     "King bed",
+     "Room for two children on rollaway beds"
+    ],
+    "lede": "One big open room under thatch, with a clawfoot bathtub in the middle of it, two loveseats and a front veranda with a desk, sofa and table.",
+    "features": [
+     "Clawfoot bathtub",
+     "Front veranda",
+     "Air conditioning",
+     "WiFi",
+     "Coffee machine and kettle"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/rooms/large-cottages-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Small Cottages",
+    "sleeps": null,
+    "facts": [
+     "Four",
+     "Two twin beds or a king",
+     "Bedroom of about 400 sq ft"
+    ],
+    "lede": "A lighter version of the same idea, with double sinks and wardrobes, and two outdoor sitting areas, one with a clawfoot tub.",
+    "features": [
+     "Outdoor clawfoot tub",
+     "Two outdoor lounges",
+     "Air conditioning",
+     "WiFi",
+     "Coffee machine and kettle"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/rooms/small-cottages-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/rooms/small-cottages-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-ocean-view": {
+  "rooms": [
+   {
+    "name": "Tent Cottages",
+    "sleeps": null,
+    "facts": [
+     "Two: Marley and Tree-trunk"
+    ],
+    "lede": "Tented cabins above the pink sand with the best ocean views in the house. Two tall palms grow up through the roof of Tree-trunk.",
+    "features": [
+     "Ocean view",
+     "Mini-fridge",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/rooms/tent-cottages-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/rooms/tent-cottages-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beach Shacks",
+    "sleeps": null,
+    "facts": [
+     "Pip's, Boys and Kitchen",
+     "From about 350 to 800 sq ft"
+    ],
+    "lede": "Bathing houses from the 1950s and 60s, now cottages on the beach. Pip's is the largest, with an outdoor bathtub.",
+    "features": [
+     "On the beach",
+     "Outdoor bathtub at Pip's",
+     "Mini-fridge",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/rooms/beach-shacks-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/rooms/beach-shacks-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Terrace Suites",
+    "sleeps": null,
+    "facts": [
+     "Two",
+     "Day bed for a child"
+    ],
+    "lede": "Spacious suites under the main terrace, with a large walk-in shower and two sinks.",
+    "features": [
+     "Walk-in shower",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Main House Ocean View Rooms",
+    "sleeps": null,
+    "facts": [
+     "Two",
+     "King bed"
+    ],
+    "lede": "In the 1950s beach house itself, looking out to the ocean. They can hear the restaurant at mealtimes.",
+    "features": [
+     "Ocean view",
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/rooms/main-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Little Rooms",
+    "sleeps": null,
+    "facts": [
+     "Two",
+     "King bed"
+    ],
+    "lede": "Small and simple, under the terrace and a few steps from the beach.",
+    "features": [
+     "Air conditioning",
+     "WiFi",
+     "Nespresso machine"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

@@ -34414,5 +34414,57 @@
     "section": "dining"
    }
   }
+ },
+ "the-other-side": {
+  "describe": {
+   "hero": {
+    "alt": "The Other Side from the air, on the bay across from Harbour Island, Eleuthera",
+    "section": "exterior"
+   }
+  }
+ },
+ "the-farm": {
+  "describe": {
+   "hero": {
+    "alt": "The Farm from the air, North Eleuthera",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The pool in the orchard at The Farm, Eleuthera",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "The pool at The Farm, Eleuthera",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "Runner beans growing in the garden at The Farm, Eleuthera",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "Coconut salad at The Farm, Eleuthera",
+    "section": "dining"
+   }
+  }
+ },
+ "the-ocean-view": {
+  "describe": {
+   "hero": {
+    "alt": "The Ocean View on Harbour Island, The Bahamas",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Pink sand and turquoise water below The Ocean View, Harbour Island",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "Coconut palms swaying at The Ocean View, Harbour Island",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The Ocean View, a home and a hotel, Harbour Island",
+    "section": "exterior"
+   }
+  }
  }
 }

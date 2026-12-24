@@ -33830,7 +33830,7 @@
     "Couples and honeymoons",
     "Families"
    ],
-   "status": "unclassified",
+   "status": "founder_vetted",
    "statusDate": null,
    "coords": {
     "lat": 17.8995,
@@ -33838,7 +33838,7 @@
    },
    "airport": null,
    "airportDirections": null,
-   "founderNote": null,
+   "founderNote": "Founder favorite (James, 24 Dec 2026): his favorite place on St Barths.",
    "rooms": {
     "paras": [
      "Junior, Spirit, Duplex Spirit, Signature and Signature Family Suites, and a Two-Bedroom Villa of two pavilions around a terrace and pool. A Spirit and Duplex can be taken together as one pavilion for up to six guests."
@@ -60960,6 +60960,107 @@
    "placeSlug": null
   },
   {
+   "slug": "the-farm",
+   "name": "The Farm, Eleuthera",
+   "ledgerId": "STY-2026-951407",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "lodge",
+   "tagline": "Twelve thatched cottages in a working garden, a short walk from the beach on Eleuthera",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-farm/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Food lovers"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.4775,
+    "lng": -76.65
+   },
+   "airport": "North Eleuthera Airport (ELH)",
+   "airportDirections": "Fly into North Eleuthera (ELH). The Farm is a 4 minute walk from The Other Side, which is about 15 minutes from the airport by road.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Twelve thatched cottages, eight large and four small, half on the pool side and half on the garden side. All have air conditioning, WiFi, a coffee machine and a kettle."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "The beach and paddleboards at The Other Side, a 4 minute walk away.",
+     "A rental jeep and a day on Eleuthera's beaches, blue holes and settlements.",
+     "A walk through the garden beds before dinner."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "A freshwater pool in the orchard and an air-conditioned gym.",
+     "Continental breakfast included, a light lunch, dinner on some evenings, and a long-table brunch on Sundays.",
+     "A small bar, and power from the farm's own solar array."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Dinner grew a few steps from the table, and the sea is over the hill."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Farm is part small hotel and part working farm, just inland from The Other Side and across the bay from Harbour Island. More than two hundred garden beds feed the kitchen, the chickens have the run of the place, and twelve thatched cottages sit between the orchard pool and the vegetables."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into North Eleuthera (ELH). The Farm sits beside The Other Side, about 15 minutes from the airport by road.",
+    "signature_experiences": "The Sunday long table, the orchard pool, a jeep day across Eleuthera.",
+    "who_its_for": "Couples, families with younger children, and anyone who likes to see where dinner came from."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does The Farm have?",
+     "a": "Twelve thatched cottages: eight large and four small."
+    },
+    {
+     "q": "Is breakfast included at The Farm?",
+     "a": "Yes, a continental breakfast. Lunch is light, dinner is served on some evenings, and there is a long-table brunch on Sundays."
+    },
+    {
+     "q": "Is The Farm on the beach?",
+     "a": "No, it is just inland. The beach and paddleboards at its sister hotel, The Other Side, are a 4 minute walk away."
+    },
+    {
+     "q": "Can children stay at The Farm?",
+     "a": "The large cottages have room for two children on rollaway beds."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [
+    "6ae69740f2dd7e9b4c5ede59"
+   ],
+   "placeSlug": null
+  },
+  {
    "slug": "the-hide-safari-camp",
    "name": "The Hide Safari Camp",
    "ledgerId": "STY-2026-000297",
@@ -61924,6 +62025,205 @@
     "stays"
    ],
    "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-ocean-view",
+   "name": "The Ocean View, Harbour Island",
+   "ledgerId": "STY-2026-676271",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A family beach house turned twelve room hotel, on the pink sand of Harbour Island",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-ocean-view/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Beach days"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.501,
+    "lng": -76.632
+   },
+   "airport": "North Eleuthera Airport (ELH)",
+   "airportDirections": "From North Eleuthera (ELH) it is a 5 minute taxi to the port, a 5 minute water taxi to Harbour Island and a 2 minute taxi to the hotel.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Twelve rooms: two tent cottages and four beach shacks along the sand, and six rooms in the main house, built in the 1950s. All have air conditioning, WiFi and a coffee machine."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Horseback riding and scuba diving",
+     "Boat trips to empty beaches, and swimming with rays",
+     "Dunmore Town on foot or by golf cart"
+    ]
+   },
+   "features": {
+    "paras": [
+     "Pink Sands Beach at the door.",
+     "Breakfast, lunch and dinner under the tents, a simple Bahamian menu with local fish and vegetables from the family's own farm across the bay.",
+     "A concierge who can arrange private transfers."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Sunrise from a tent cottage on the pink sand, framed by old coconut palms."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Ocean View stands at the end of Court Street, right on the pink sand and a few minutes' walk from Dunmore Town. The same family has kept it for about fifty years, and it is still more house than hotel: twelve rooms, no two alike, and a table under the tents above the beach."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into North Eleuthera (ELH), or by way of Nassau. A 5 minute taxi, a 5 minute water taxi and a 2 minute taxi bring you to the door.",
+    "signature_experiences": "Sunrise on Pink Sands Beach, dinner under the tents, a boat day to an empty beach.",
+    "who_its_for": "Couples and families who prefer a beach house to a resort."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does The Ocean View have?",
+     "a": "Twelve: two tent cottages, four beach shacks and six rooms in the main house."
+    },
+    {
+     "q": "Is The Ocean View on Pink Sands Beach?",
+     "a": "Yes. It stands directly on the beach, at the end of Court Street on Harbour Island."
+    },
+    {
+     "q": "How do you get to The Ocean View?",
+     "a": "From North Eleuthera (ELH), take a 5 minute taxi to the port, a 5 minute water taxi to Harbour Island and a 2 minute taxi to the hotel."
+    },
+    {
+     "q": "Which rooms are quietest?",
+     "a": "The tent cottages and beach shacks. The main house rooms can hear the restaurant at mealtimes."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-other-side",
+   "name": "The Other Side, Eleuthera",
+   "ledgerId": "STY-2026-549191",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Twelve solar-powered tents, huts, sheds and shacks on the bay across from Harbour Island",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-other-side/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Slow days by the water"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.4795,
+    "lng": -76.648
+   },
+   "airport": "North Eleuthera Airport (ELH)",
+   "airportDirections": "Fly into North Eleuthera (ELH). It is a 5 minute taxi to the port and an 8 minute boat ride, or 15 minutes all the way by road.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Twelve rooms in four sets of three. The Tents and Huts stand along the water; the Shacks and Sheds are up the hill above the private beach. All have air conditioning, WiFi and a view of the sea."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Paddleboarding in the calm bay among turtles and rays.",
+     "Day trips across Eleuthera to blue holes, caves, surf breaks and small settlements.",
+     "Harbour Island and its pink sand, a few minutes away by boat."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "A private beach and an ocean water pool.",
+     "An open-air restaurant for breakfast, lunch and dinner under the coconut palms, with fish from local boats and vegetables from the hotel's own garden.",
+     "Power from the sun. No televisions and no phones in the rooms."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Harbour Island is close enough for dinner and far enough that you do not hear it."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Other Side is a small, off-grid hotel in Bottom Harbour, on the quieter shore of Eleuthera and a few minutes by boat from Harbour Island. It began as a family camping spot and still feels like one: twelve rooms, a private beach, an ocean water pool, and nothing on the walls to watch."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into North Eleuthera (ELH) from Miami, Atlanta or Fort Lauderdale, or by way of Nassau. A 5 minute taxi and an 8 minute boat ride bring you to the beach; by road it is about 15 minutes.",
+    "signature_experiences": "Paddleboarding with turtles, lunch under the palms, the boat over to Harbour Island, blue holes and caves on Eleuthera.",
+    "who_its_for": "Couples and families who like their comfort simple and the sea close."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does The Other Side have?",
+     "a": "Twelve, in four sets of three: Tents, Huts, Shacks and Sheds."
+    },
+    {
+     "q": "How do you get to The Other Side?",
+     "a": "Fly into North Eleuthera (ELH). It is a 5 minute taxi to the port and an 8 minute boat ride, or about 15 minutes by road if you would rather not take the boat."
+    },
+    {
+     "q": "Is there air conditioning and WiFi?",
+     "a": "Yes, in every room, though the internet comes and goes. There are no televisions or phones."
+    },
+    {
+     "q": "Can you visit Harbour Island from The Other Side?",
+     "a": "Yes. It is 7 to 8 minutes across the bay by boat."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [
+    "6ae69740f2dd7e9b4c5ede59"
+   ],
    "placeSlug": null
   },
   {

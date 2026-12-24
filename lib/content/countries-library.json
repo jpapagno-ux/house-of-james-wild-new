@@ -807,12 +807,16 @@
    ],
    "airports": [
     [
+     "North Eleuthera Airport (ELH)",
+     "Serves 3 stays in the Ledger here"
+    ],
+    [
      "Exuma International Airport (GGT)",
      "Serves 1 stay in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "GGT",
+   "flyInto": "ELH · GGT",
    "bestShort": "Nov–May",
    "atlasName": "Bahamas"
   },

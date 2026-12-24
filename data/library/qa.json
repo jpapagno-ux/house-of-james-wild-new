@@ -6012,14 +6012,10 @@
   {
    "stay_id": "6a9d4861056c71a19e0353f9",
    "slug": "the-farm",
-   "name": "The Farm",
+   "name": "The Farm, Eleuthera",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff9d8",
@@ -6068,14 +6064,10 @@
   {
    "stay_id": "6a9d4861056c71a19e0353f7",
    "slug": "the-ocean-view",
-   "name": "The Ocean View",
+   "name": "The Ocean View, Harbour Island",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff9db",
@@ -6088,14 +6080,10 @@
   {
    "stay_id": "6a9d4861056c71a19e0353f8",
    "slug": "the-other-side",
-   "name": "The Other Side",
+   "name": "The Other Side, Eleuthera",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6ae8ed8ba6295b5316ea6ce8",

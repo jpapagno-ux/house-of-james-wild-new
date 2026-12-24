@@ -4846,15 +4846,11 @@
   },
   {
    "stay_id": "6a9d46027650cc04166342da",
-   "slug": "rock-house",
-   "name": "Rock House",
+   "slug": "rock-house-harbour-island",
+   "name": "Rock House, Harbour Island",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6b2aa28fd22fbea73bf5c121",
@@ -6000,14 +5996,10 @@
   {
    "stay_id": "6a9d46027650cc04166342dc",
    "slug": "the-dunmore",
-   "name": "The Dunmore",
+   "name": "The Dunmore, Harbour Island",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a9d4861056c71a19e0353f9",

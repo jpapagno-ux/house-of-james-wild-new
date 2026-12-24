@@ -47777,6 +47777,112 @@
    "placeSlug": null
   },
   {
+   "slug": "rock-house-harbour-island",
+   "name": "Rock House, Harbour Island",
+   "ledgerId": "STY-2026-988826",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Ten rooms on the sunset side of Harbour Island, each with a name of its own",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/rock-house-harbour-island/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Food lovers",
+    "Walking into town"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.4995,
+    "lng": -76.639
+   },
+   "airport": "North Eleuthera Airport (ELH)",
+   "airportDirections": "Fly into North Eleuthera (ELH), then take a taxi to the dock and a water taxi to Harbour Island. The hotel is on Bay Street, near the main marina.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Rooms in the main guest house look over the bay or the pool; garden rooms come with a private cabana by the water. The suites add a living room, and a four bedroom villa takes a family or a group of friends."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Pink Sands Beach, with attendants, umbrellas, chairs and a cooler from the hotel.",
+     "Snorkeling, and boat days to the out islands.",
+     "Horseback riding on the pink sand, and Dunmore Town on foot."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "A pool lined with private cabanas.",
+     "Continental breakfast by the pool each morning, included.",
+     "Dinner on the bayfront terrace at sunset, at the Chef's Table or beside the pool.",
+     "Live music in the courtyard on Saturday evenings, and yoga by appointment."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "A cabana of your own by the pool, and the bay turning gold over dinner."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Rock House stands on Bay Street, on the side of Harbour Island that watches the sun go down. It was a private home in the 1940s, then a bed and breakfast, and it is still small: ten rooms and suites around a pool with its own cabanas, a few steps from Dunmore Town."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into North Eleuthera (ELH). A taxi and a water taxi bring you to Harbour Island; the hotel is on Bay Street, close to the main marina.",
+    "signature_experiences": "Sunset dinner on the terrace, an afternoon in your own cabana, Saturday music in the courtyard.",
+    "who_its_for": "Couples who like to be in town, and small groups who take a suite or the villa."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does Rock House have?",
+     "a": "Ten rooms and suites, each decorated differently. A four bedroom villa is also listed."
+    },
+    {
+     "q": "Is Rock House on Pink Sands Beach?",
+     "a": "No, it is on the bay side of Harbour Island. The hotel looks after its guests on Pink Sands Beach with attendants, umbrellas, chairs and towels."
+    },
+    {
+     "q": "Is breakfast included at Rock House?",
+     "a": "Yes, a continental breakfast served by the pool each day. Cooked dishes can be ordered from the menu."
+    },
+    {
+     "q": "Which rooms have a private cabana?",
+     "a": "The Casuarina, Jacaranda and Bougainvillea rooms, and the Royal Poinciana and Canna Lily suites."
+    },
+    {
+     "q": "Which room suits a family?",
+     "a": "The Canna Lily Suite has two bedrooms and two baths and sleeps up to six. The villa has four bedrooms."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [
+    "6ae69740f2dd7e9b4c5ede59"
+   ],
+   "placeSlug": null
+  },
+  {
    "slug": "rosewood-phuket",
    "name": "Rosewood Phuket",
    "ledgerId": "STY-2026-000585",
@@ -60956,6 +61062,112 @@
    "arrivalHubIds": [
     "6ae697537191ebcc71e7962d",
     "6ae69753394cca909a47cc77"
+   ],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-dunmore",
+   "name": "The Dunmore, Harbour Island",
+   "ledgerId": "STY-2026-642770",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Nineteen cottages and a handful of beach houses on the pink sand of Harbour Island",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-dunmore/g5"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Groups and house parties"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.499,
+    "lng": -76.6315
+   },
+   "airport": "North Eleuthera Airport (ELH)",
+   "airportDirections": "From North Eleuthera (ELH) it is a 5 minute taxi to Three Island Dock and a 5 minute water taxi to Harbour Island, where the hotel's staff or a local driver meet you.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Nineteen cottages, from garden rooms for two to a hilltop cottage with its own pool, and private beach residences of four and five bedrooms. The rooms are rattan, white linen and coral pink; coffee comes to the door at sunrise."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Snorkeling, paddleboarding, kayaking and boogie boarding from the beach.",
+     "Horseback riding on the sand.",
+     "Boat days to nearby islands and empty beaches, and scuba diving."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "The Clubhouse, for breakfast, lunch and dinner above the ocean, with poolside tables and private dinners by the sea.",
+     "Tennis, pickleball and padel courts, with instruction.",
+     "An open-air fitness pavilion with a sauna and cold plunge, and massage by the pool or on your terrace."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Many of the team have been here for decades, and so have many of the guests."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Dunmore began as an invitation-only beach club in the 1960s and still behaves a little like one. Whitewashed cottages and a few private houses stand among palms and bougainvillea on Harbour Island's pink sand, with the Clubhouse at the center of it all and Dunmore Town a short golf cart ride away."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into North Eleuthera (ELH) from Florida, Atlanta, Charlotte or Nassau. A 5 minute taxi and a 5 minute water taxi bring you to Harbour Island. The hotel can arrange shared or private transfers.",
+    "signature_experiences": "Sunrise coffee on the patio, long lunches at the Clubhouse, a private beach day by boat.",
+    "who_its_for": "Couples in a garden cottage, and families or friends sharing a beach house."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does The Dunmore have?",
+     "a": "The hotel counts 19 cottages, with private beach residences of four and five bedrooms alongside them."
+    },
+    {
+     "q": "When is The Dunmore open?",
+     "a": "The hotel closes each year from August 16 to October 31. December to April is the busiest season."
+    },
+    {
+     "q": "How do you get to The Dunmore?",
+     "a": "Fly into North Eleuthera (ELH), then take a 5 minute taxi to the dock and a 5 minute water taxi to Harbour Island."
+    },
+    {
+     "q": "Is The Dunmore good for families?",
+     "a": "Yes. Coconut and Hilltop cottages have twin beds for children, the residences sleep eight to ten, and the hotel offers early dining times and babysitting."
+    },
+    {
+     "q": "Do you need a golf cart on Harbour Island?",
+     "a": "The island is walkable, but most people get around by golf cart. The hotel can arrange one in advance."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [
+    "6ae69740f2dd7e9b4c5ede59"
    ],
    "placeSlug": null
   },

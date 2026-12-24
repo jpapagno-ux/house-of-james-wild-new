@@ -22088,7 +22088,7 @@
      "Complimentary laundry service"
     ],
     "photos": [],
-    "plungePool": true
+    "plungePool": false
    },
    {
     "name": "Signature Beachfront Pool Villas",
@@ -22108,7 +22108,7 @@
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/belmond-cap-juluca/rooms/signature-beachfront-pool-villas-2",
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/belmond-cap-juluca/rooms/signature-beachfront-pool-villas-3"
     ],
-    "plungePool": true
+    "plungePool": false
    }
   ]
  },
@@ -22300,7 +22300,7 @@
      "King bed"
     ],
     "photos": [],
-    "plungePool": true
+    "plungePool": false
    },
    {
     "name": "Moon Sanctuaries",
@@ -22316,7 +22316,7 @@
      "King bed"
     ],
     "photos": [],
-    "plungePool": true
+    "plungePool": false
    },
    {
     "name": "Sun Sanctuaries",
@@ -22332,7 +22332,7 @@
      "King bed"
     ],
     "photos": [],
-    "plungePool": true
+    "plungePool": false
    },
    {
     "name": "Galaxy Sanctuaries",
@@ -22349,7 +22349,7 @@
      "King bed"
     ],
     "photos": [],
-    "plungePool": true
+    "plungePool": false
    }
   ]
  },
@@ -22458,7 +22458,7 @@
     "photos": [
      "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/st-lucia/sugar-beach-viceroy/rooms/residences-1"
     ],
-    "plungePool": true
+    "plungePool": false
    },
    {
     "name": "Four Bedroom Beachfront Collection",
@@ -22656,7 +22656,7 @@
      "Shower and standalone tub"
     ],
     "photos": [],
-    "plungePool": true
+    "plungePool": false
    },
    {
     "name": "Ocean View Ridge One and Two Bedroom",
@@ -22687,7 +22687,7 @@
      "Standalone soaking tub in each bathroom"
     ],
     "photos": [],
-    "plungePool": true
+    "plungePool": false
    },
    {
     "name": "Reserve Villas",
@@ -22703,7 +22703,229 @@
      "California king beds"
     ],
     "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "le-toiny": {
+  "rooms": [
+   {
+    "name": "Junior Suite",
+    "sleeps": null,
+    "facts": [
+     "Private heated pool"
+    ],
+    "lede": "Refined interiors and a large terrace with a private pool and partial ocean views.",
+    "features": [],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-toiny/rooms/junior-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Spirit Suite",
+    "sleeps": null,
+    "facts": [
+     "68 m² (732 sq ft) indoors, 98 m² (1,055 sq ft) in all",
+     "Pool 3 by 5.5 m (10 by 18 ft)"
+    ],
+    "lede": "All on one level, with a private terrace that runs from the living room and the bedroom to a heated pool and the ocean view.",
+    "features": [
+     "Private heated pool",
+     "Bathtub and separate shower",
+     "Air conditioning",
+     "Separate dressing room",
+     "Pets welcome"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-toiny/rooms/spirit-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Duplex Spirit Suite",
+    "sleeps": null,
+    "facts": [
+     "96 m² (1,033 sq ft) indoors, 136 m² (1,464 sq ft) in all",
+     "Pool 3 by 5.5 m (10 by 18 ft)"
+    ],
+    "lede": "Two levels: an open living room with kitchenette onto the terrace and pool, and a bedroom above with its own balcony over Toiny Bay.",
+    "features": [
+     "Private pool",
+     "Kitchenette and dining area",
+     "Private balcony",
+     "Air conditioning",
+     "Separate dressing room",
+     "Pets welcome"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-toiny/rooms/duplex-spirit-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Signature Suite",
+    "sleeps": null,
+    "facts": [
+     "63 m² (678 sq ft) indoors, 103 m² (1,100 sq ft) in all",
+     "Pool 3 by 6 m (10 by 20 ft)"
+    ],
+    "lede": "Completely secluded, with full-height glass doors that open onto the Caribbean Sea and sliding partitions between the living room and bedroom.",
+    "features": [
+     "Private pool",
+     "Kitchenette",
+     "One suite accessible for reduced mobility",
+     "Air conditioning",
+     "Separate dressing room",
+     "Pets welcome"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-toiny/rooms/signature-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Signature Family Suite",
+    "sleeps": 4,
+    "facts": [
+     "63 m² (678 sq ft) indoors, 103 m² (1,100 sq ft) in all"
+    ],
+    "lede": "Made for families: a sliding door separates the parents' bedroom from the living area, with a private pool and ocean views.",
+    "features": [
+     "Private pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-toiny/rooms/signature-family-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two-Bedroom Villa",
+    "sleeps": null,
+    "facts": [
+     "2 bedrooms",
+     "131 m² (1,410 sq ft) indoors, 160 m² (1,722 sq ft) in all"
+    ],
+    "lede": "Two pavilions around a large terrace and pool, with a balcony off the main bedroom looking over the Caribbean Sea.",
+    "features": [
+     "Large private pool",
+     "Living room, dining area and kitchenette"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/le-toiny/rooms/two-bedroom-villa-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "casa-musica": {
+  "rooms": [
+   {
+    "name": "The Villa",
+    "sleeps": null,
+    "facts": [
+     "Five bedrooms",
+     "Taken as one house"
+    ],
+    "lede": "Five air-conditioned bedrooms, each with wooden sliding doors that open onto a terrace with ocean and harbour views.",
+    "features": [
+     "Infinity-edged pool with swim jets and jacuzzi",
+     "Outdoor kitchen with pizza oven",
+     "Gym, massage table and infrared sauna",
+     "Wi-Fi throughout the bedrooms"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/casa-musica/rooms/bedrooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/casa-musica/rooms/bedrooms-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "ambergris-cay": {
+  "rooms": [
+   {
+    "name": "Beachfront Bungalow",
+    "sleeps": 2,
+    "facts": [
+     "1 king bed",
+     "1,600 sq ft (148 m²)"
+    ],
+    "lede": "Directly on the sand and designed for two, with a private heated pool and an outdoor shower.",
+    "features": [
+     "Private heated pool",
+     "Outdoor shower",
+     "Island host and golf cart"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ambergris-cay/rooms/beachfront-bungalow-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Waterside Bungalow",
+    "sleeps": 3,
+    "facts": [
+     "1 king bed",
+     "1,600 sq ft (148 m²)"
+    ],
+    "lede": "New, on the calm side of the island, with a shaded terrace that opens onto the water and a kayak and paddleboard waiting at the shore.",
+    "features": [
+     "Private heated plunge pool",
+     "Kayak and paddleboard at the shore",
+     "Outdoor rain shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ambergris-cay/rooms/waterside-bungalows-1"
+    ],
     "plungePool": true
+   },
+   {
+    "name": "Waterside Two Bedroom Bungalow",
+    "sleeps": null,
+    "facts": [
+     "1 king bed and 2 twin beds",
+     "2,257 sq ft (210 m²)"
+    ],
+    "lede": "The two bedroom Waterside Bungalow, for a family or two couples together.",
+    "features": [
+     "Private heated plunge pool",
+     "Kayak and paddleboard at the shore"
+    ],
+    "photos": [],
+    "plungePool": true
+   },
+   {
+    "name": "Sunset Point Two Bedroom Bungalow",
+    "sleeps": 5,
+    "facts": [
+     "King bed, and 2 twins or a king",
+     "2,890 sq ft (268 m²)"
+    ],
+    "lede": "A beachfront bungalow with a wrap-around veranda and a private heated infinity pool.",
+    "features": [
+     "Private heated infinity pool",
+     "Wrap-around veranda",
+     "Outdoor showers"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Private Villas",
+    "sleeps": null,
+    "facts": [
+     "Three, four, five, six and eleven bedrooms"
+    ],
+    "lede": "Privately owned oceanfront homes across the island, from three bedroom Neptune, Poseidon and Tidecrest to the eleven bedroom Dream Estate, which sleeps 22.",
+    "features": [
+     "Private chef and butler in Dream Away, Dream Pavilion and Dream Estate"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ambergris-cay/rooms/villas-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ambergris-cay/rooms/dream-estate-1"
+    ],
+    "plungePool": false
    }
   ]
  }

@@ -137,6 +137,10 @@ export const STAY_FILMS: Record<string, WideFilm> = {
     credit: "Film courtesy of Awasi",
     hero: true,
   },
+  // The brands' own films, 720p, from letoiny.com, casamusica.ag and ambergriscay.com (24 Dec 2026).
+  "le-toiny": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,w_1280/jwco/stays/le-toiny/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,w_960/jwco/stays/le-toiny/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1280/jwco/stays/le-toiny/film.jpg`, title: "Le Toiny, St Barths", credit: "Film courtesy of Hotel Le Toiny", hero: true },
+  "casa-musica": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,w_1280/jwco/stays/casa-musica/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,w_960/jwco/stays/casa-musica/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1280/jwco/stays/casa-musica/film.jpg`, title: "Casa Musica, Antigua", credit: "Film courtesy of Casa Musica", hero: true },
+  "ambergris-cay": { kind: "mp4", src: `${CLD}/q_auto:good,vc_auto,w_1280/jwco/stays/ambergris-cay/film.mp4`, srcMobile: `${CLD}/q_auto,vc_auto,w_960/jwco/stays/ambergris-cay/film.mp4`, poster: `${CLD}/so_2,q_auto,f_jpg,w_1280/jwco/stays/ambergris-cay/film.jpg`, title: "Ambergris Cay, Turks and Caicos", credit: "Film courtesy of Ambergris Cay", hero: true },
   // Salterra's own resort film (20 s, 4K) from salterra.com (13 Nov 2026).
   salterra: {
     kind: "mp4",

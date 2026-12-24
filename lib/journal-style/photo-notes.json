@@ -34354,5 +34354,65 @@
     "section": "pool"
    }
   }
+ },
+ "le-toiny": {
+  "describe": {
+   "hero": {
+    "alt": "Le Toiny, St Barths",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Le Toiny, St Barths",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The Beach Club at Le Toiny, St Barths",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "The beach at Le Toiny, St Barths",
+    "section": "pool"
+   },
+   "g4": {
+    "alt": "La Table restaurant at Le Toiny, St Barths",
+    "section": "dining"
+   }
+  }
+ },
+ "casa-musica": {
+  "describe": {
+   "hero": {
+    "alt": "The view from the terrace at Casa Musica above Falmouth Harbour, Antigua",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The pool at Casa Musica, Antigua",
+    "section": "pool"
+   }
+  }
+ },
+ "ambergris-cay": {
+  "describe": {
+   "hero": {
+    "alt": "Ambergris Cay from the air, Turks and Caicos",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "On the water at Ambergris Cay, Turks and Caicos",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "Sunset at Ambergris Cay, Turks and Caicos",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The beachfront bungalows at Ambergris Cay from the air",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "Dining at Ambergris Cay, Turks and Caicos",
+    "section": "dining"
+   }
+  }
  }
 }

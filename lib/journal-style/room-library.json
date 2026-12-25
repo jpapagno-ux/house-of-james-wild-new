@@ -24830,5 +24830,601 @@
     "plungePool": false
    }
   ]
+ },
+ "bitter-end-yacht-club": {
+  "rooms": [
+   {
+    "name": "Beach Bungalows",
+    "sleeps": null,
+    "facts": [
+     "975 sq ft",
+     "King bed or two twins"
+    ],
+    "lede": "On Pelican Beach, steps from the water, with a wraparound terrace and the whole North Sound in view.",
+    "features": [
+     "Outdoor shower",
+     "Wraparound terrace",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/rooms/beach-bungalows-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/rooms/beach-bungalows-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Marina Lofts",
+    "sleeps": null,
+    "facts": [
+     "1,200 sq ft on two stories",
+     "California king bed, a daybed and a trundle"
+    ],
+    "lede": "Built out over the sea like an old sail loft, with a terrace on each floor and a private dock.",
+    "features": [
+     "Direct access to the water",
+     "Lounge for children",
+     "Private terrace",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/rooms/marina-lofts-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/rooms/marina-lofts-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Marina House",
+    "sleeps": null,
+    "facts": [
+     "500 sq ft each",
+     "Four rooms, each with a king bed and a daybed"
+    ],
+    "lede": "Four timber rooms above the anchorage, taken one at a time or as a house.",
+    "features": [
+     "Shared seaside pavilion",
+     "Private terrace",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/rooms/marina-house-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/rooms/marina-house-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "rosewood-little-dix-bay": {
+  "rooms": [
+   {
+    "name": "Beach Front Cottage",
+    "sleeps": null,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Six sided cottages in pairs, a short stroll from the water, with a patio facing the sea.",
+    "features": [
+     "Furnished patio",
+     "Indoor and garden showers",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/beach-front-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Cottage",
+    "sleeps": null,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Near the beach in groups of four, some of them adjoining, which suits families.",
+    "features": [
+     "Furnished patio",
+     "Rain shower",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/ocean-view-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Junior Suite",
+    "sleeps": null,
+    "facts": [
+     "King bed; a queen version is also offered"
+    ],
+    "lede": "An oversized bedroom in the gardens, with a large outdoor living area and the ocean beyond.",
+    "features": [
+     "Soaking tub",
+     "Indoor and garden showers",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/ocean-view-junior-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "One-Bedroom Suite",
+    "sleeps": null,
+    "facts": [
+     "Separate bedroom and living room"
+    ],
+    "lede": "Close to the sand, opening to a double patio with the sea in front.",
+    "features": [
+     "Double patio",
+     "Indoor and garden showers",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/one-bedroom-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Tree House Suite",
+    "sleeps": null,
+    "facts": [
+     "Beachfront, raised among the palms"
+    ],
+    "lede": "A tribute to the stilt houses of 1964, with a terrace that wraps around it and a garden patio below.",
+    "features": [
+     "Wraparound terrace",
+     "Soaking tub",
+     "Indoor and outdoor showers",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/tree-house-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/tree-house-suite-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "One-Bedroom Pool Suite",
+    "sleeps": null,
+    "facts": [
+     "Separate lounge"
+    ],
+    "lede": "At the west end of the resort, with a plunge pool on a private patio over the ocean.",
+    "features": [
+     "Private plunge pool",
+     "Indoor and outdoor showers",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/one-bedroom-pool-suite-1"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Grand One-Bedroom Pool Suite",
+    "sleeps": null,
+    "facts": [
+     "Bedroom and living room"
+    ],
+    "lede": "The old six sided beach house, drawn again, with a terrace and a plunge pool among the sea grapes.",
+    "features": [
+     "Private plunge pool",
+     "Soaking tub",
+     "Indoor and outdoor showers",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/grand-one-bedroom-pool-suite-1"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Rosewood Two-Bedroom Suite",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms, two baths"
+    ],
+    "lede": "Steps from the beach, with the feel of a house and a patio that leads to the sand.",
+    "features": [
+     "Direct beach access",
+     "Soaking tubs",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/two-bedroom-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Columbus House",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": "Beside the beach, with a big terrace for dinner outside and a private pool.",
+    "features": [
+     "Private pool",
+     "Full kitchen",
+     "Direct beach access",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/columbus-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Laurance House",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms, three and a half baths"
+    ],
+    "lede": "Three oversized bedrooms, a terrace with a pool and a dining gazebo, and views over the resort to the sea.",
+    "features": [
+     "Private pool",
+     "Full kitchen",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/laurance-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Affection",
+    "sleeps": 10,
+    "facts": [
+     "Three bedrooms, three baths"
+    ],
+    "lede": "On Dover Hill, made for families, and it joins with Villa Beloved next door for six bedrooms.",
+    "features": [
+     "Private pool",
+     "Ocean views",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/villa-affection-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Beloved",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms, three baths"
+    ],
+    "lede": "A hillside villa with a private terrace and pool, next door to Villa Affection.",
+    "features": [
+     "Private pool",
+     "Ocean views",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/villa-beloved-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Innocence",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms"
+    ],
+    "lede": "High on the hillside, with two bedrooms and the living room open to a long terrace.",
+    "features": [
+     "Private heated pool",
+     "Ocean views",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/villa-innocence-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Candor",
+    "sleeps": null,
+    "facts": [
+     "Four bedrooms, four baths"
+    ],
+    "lede": "Room for families and small groups, with a wide view over the resort and the sea.",
+    "features": [
+     "Private pool",
+     "Outdoor showers and soaking tubs",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/villa-candor-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Joy",
+    "sleeps": null,
+    "facts": [
+     "Four bedrooms, four and a half baths"
+    ],
+    "lede": "On Dover Hill, the quietest part of the resort, with a dining pavilion and a barbecue.",
+    "features": [
+     "Private pool",
+     "Outdoor showers",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/villa-joy-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Katsura",
+    "sleeps": null,
+    "facts": [
+     "23,500 sq ft on 2.74 acres",
+     "Five bedrooms, ten and a half baths"
+    ],
+    "lede": "Three pavilions in a Japanese spirit, around a swimming pool set in a rock garden.",
+    "features": [
+     "Swimming pool and heated pool",
+     "Golf cart during your stay",
+     "Breakfast and one dinner in the villa",
+     "Butler"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/villa-katsura-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/rooms/villa-katsura-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "long-bay-beach-resort": {
+  "rooms": [
+   {
+    "name": "Indigo Rhythm Villa",
+    "sleeps": 4,
+    "facts": [
+     "3,600 sq ft",
+     "Two bedrooms, two baths"
+    ],
+    "lede": "New for this season: a hillside villa with glass doors, a wide terrace and a heated pool in the garden.",
+    "features": [
+     "Private heated pool",
+     "Full kitchen",
+     "Outdoor shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/indigo-rhythm-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/indigo-rhythm-villa-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Oceanfront Presidential Suite",
+    "sleeps": 6,
+    "facts": [
+     "2,651 sq ft",
+     "Three bedrooms, three baths"
+    ],
+    "lede": "Several decks above the sea, with a pool, a jacuzzi and a kitchen for long stays.",
+    "features": [
+     "Private pool and jacuzzi",
+     "Full kitchen",
+     "Outdoor shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/presidential-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Beach House",
+    "sleeps": 4,
+    "facts": [
+     "1,820 sq ft"
+    ],
+    "lede": "A house on the beach with white rooms that open straight to the sea.",
+    "features": [
+     "Beachfront",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/beach-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beachside Villas",
+    "sleeps": 2,
+    "facts": [
+     "881 sq ft",
+     "King bed"
+    ],
+    "lede": "Stone, wood and wicker a few steps from the sand, with a plunge pool on the terrace.",
+    "features": [
+     "Private plunge pool",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/beachside-villas-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/beachside-villas-2"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Oceanfront Suites",
+    "sleeps": 2,
+    "facts": [
+     "800 sq ft",
+     "Ground floor"
+    ],
+    "lede": "The door opens to a pergola, and the pergola opens to the beach.",
+    "features": [
+     "Private pergola",
+     "Direct beach access",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/oceanfront-suites-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Oceanview Suites",
+    "sleeps": 2,
+    "facts": [
+     "560 sq ft"
+    ],
+    "lede": "Above the shoreline, with a balcony for coffee and the whole of Long Bay below.",
+    "features": [
+     "Private balcony",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/oceanview-suites-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Hillside Rooms",
+    "sleeps": 2,
+    "facts": [
+     "520 sq ft"
+    ],
+    "lede": "On the green slope behind the beach: quiet, simple and a short walk to everything.",
+    "features": [
+     "Private balcony",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/rooms/hillside-rooms-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "white-bay-villas": {
+  "rooms": [
+   {
+    "name": "Palm Villa",
+    "sleeps": null,
+    "facts": [
+     "Sleeps ten or more",
+     "Five bedrooms, five baths"
+    ],
+    "lede": "The first house here, built as the owner's home, with living and sleeping wings among the fruit trees.",
+    "features": [
+     "Two full kitchens",
+     "A private path to White Bay",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/rooms/palm-villa-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sunset Villa East",
+    "sleeps": 4,
+    "facts": [
+     "Two bedrooms, two baths"
+    ],
+    "lede": "Set into the hillside with three patios, looking across to Tortola, St. John and St. Thomas.",
+    "features": [
+     "Three patios",
+     "Full kitchen",
+     "Barbecue",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/rooms/sunset-villa-east-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sunset Villa West",
+    "sleeps": 2,
+    "facts": [
+     "One bedroom, queen bed"
+    ],
+    "lede": "The one couples ask for, with high ceilings and the evening light.",
+    "features": [
+     "Full kitchen",
+     "Barbecue",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/rooms/sunset-villa-west-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Hideaway",
+    "sleeps": 6,
+    "facts": [
+     "Three bedrooms, two baths"
+    ],
+    "lede": "A fenced compound of its own, where pets are welcome.",
+    "features": [
+     "Pet friendly",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Hillside Villas",
+    "sleeps": 5,
+    "facts": [
+     "Four villas",
+     "Two bedrooms, two baths"
+    ],
+    "lede": "High above White Bay, with bedrooms on separate levels and a double hammock on the patio.",
+    "features": [
+     "Patio with a double hammock",
+     "Full kitchen",
+     "Barbecue",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/rooms/hillside-villas-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Paradise Villas",
+    "sleeps": 4,
+    "facts": [
+     "Eight villas",
+     "One bedroom, a king bed and a queen sofa bed"
+    ],
+    "lede": "A small neighborhood on top of the hill, looking over the beach and the visiting yachts.",
+    "features": [
+     "Full kitchen",
+     "Barbecue",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/rooms/paradise-villas-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Seaside Cottages",
+    "sleeps": 3,
+    "facts": [
+     "Three cottages",
+     "One bedroom, one bath"
+    ],
+    "lede": "The closest to the beach, tucked into the trees.",
+    "features": [
+     "Full kitchen",
+     "Barbecue",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/rooms/seaside-cottages-1"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

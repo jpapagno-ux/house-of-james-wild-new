@@ -34774,5 +34774,97 @@
     "section": "exterior"
    }
   }
+ },
+ "bitter-end-yacht-club": {
+  "describe": {
+   "hero": {
+    "alt": "Beach Bungalows on Pelican Beach, Bitter End Yacht Club",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Boats at anchor in the North Sound, from the air",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Marina House above the water, Bitter End Yacht Club",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "A table by the harbor at Bitter End Yacht Club",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "The North Sound at the end of the day",
+    "section": "exterior"
+   }
+  }
+ },
+ "rosewood-little-dix-bay": {
+  "describe": {
+   "hero": {
+    "alt": "Little Dix Bay from above, Virgin Gorda",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The crescent beach at Rosewood Little Dix Bay",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The pool beside the Pavilion, Rosewood Little Dix Bay",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "Evening on the Pavilion terrace, Rosewood Little Dix Bay",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "The dock at Rosewood Little Dix Bay, Virgin Gorda",
+    "section": "exterior"
+   }
+  }
+ },
+ "long-bay-beach-resort": {
+  "describe": {
+   "hero": {
+    "alt": "Long Bay Beach Resort from the sea, Tortola",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Long Bay Beach from the air, Tortola",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Two paddleboarders off Long Bay, Tortola",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Tables above the beach at Long Bay Beach Resort",
+    "section": "dining"
+   }
+  }
+ },
+ "white-bay-villas": {
+  "describe": {
+   "hero": {
+    "alt": "White Bay from above Palm Villa, Jost Van Dyke",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "White Bay Beach, Jost Van Dyke",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Loungers at the White Bay Beach Club, Jost Van Dyke",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The deck at Alice's Restaurant, White Bay",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "Kayaks on White Bay Beach, Jost Van Dyke",
+    "section": "exterior"
+   }
+  }
  }
 }

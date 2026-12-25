@@ -1132,6 +1132,111 @@
    "placeSlug": null
   },
   {
+   "slug": "abaco-inn",
+   "name": "Abaco Inn, Elbow Cay",
+   "ledgerId": "STY-2026-302893",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "An old fishing retreat between the Atlantic and the Sea of Abaco",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Arriving by boat",
+    "Families",
+    "Fishing and surf"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 26.513486,
+    "lng": -76.971734
+   },
+   "airport": "Marsh Harbour Airport (MHH)",
+   "airportDirections": "Fly into Marsh Harbour (MHH), then take a ferry to Hope Town, about a mile from the inn, or a private charter to the inn's own dock.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Four Ocean-view Rooms, eight cottages with kitchenettes, the Hill Top Cottage on its own rise, and thirteen Sunset Point villas of one to four bedrooms, rented by the week."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Reef snorkeling, wreck diving and island hopping around the Abacos",
+     "Deep-sea fishing and bonefishing; the kitchen will cook your catch",
+     "Surfing, sailing, and cycling into Hope Town"
+    ]
+   },
+   "features": {
+    "paras": [
+     "A restaurant and bar with a deck over the water, for breakfast, lunch and dinner, with fish caught locally.",
+     "A pool, there since the 1960s.",
+     "Free dockage with every stay for boats up to 50 feet."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Sunrise over the Atlantic and sunset over the Sea of Abaco, without leaving the inn."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Abaco Inn sits on a narrow strip of Elbow Cay with the Atlantic on one side and the Sea of Abaco on the other. It was built as a fishing retreat in the 1950s, became the Fin and Tonic in the 1960s, and has kept the easy manner of both. Hope Town and its striped lighthouse are a golf cart ride away."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Marsh Harbour (MHH) from Florida, Atlanta, North Carolina or Nassau. A ferry runs to Hope Town, about a mile from the inn; a private charter can bring you to the dock.",
+    "signature_experiences": "Your own catch for dinner, a golf cart into Hope Town, sunset from the deck.",
+    "who_its_for": "Boaters, anglers and families who like an inn more than a resort."
+   },
+   "faqs": [
+    {
+     "q": "Where is Abaco Inn?",
+     "a": "On Elbow Cay in the Abacos, about a mile from Hope Town, between the Atlantic Ocean and the Sea of Abaco."
+    },
+    {
+     "q": "How do you get to Abaco Inn?",
+     "a": "Fly into Marsh Harbour (MHH), then take a ferry to Hope Town or a private charter straight to the inn's dock."
+    },
+    {
+     "q": "Can you arrive at Abaco Inn by boat?",
+     "a": "Yes. Dockage is free with every stay for boats up to 50 feet. Reserve the space in advance."
+    },
+    {
+     "q": "What is the difference between the rooms, cottages and villas?",
+     "a": "The four Ocean-view Rooms are the smallest. The eight cottages add a living room and kitchenette. The Sunset Point villas have one to four bedrooms and are rented by the week."
+    },
+    {
+     "q": "Do any villas have a pool?",
+     "a": "Yes, three of them: Southport, Lazy Dayz and Shoal Time."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [
+    "6ae697404d37a9db788f25b5"
+   ],
+   "placeSlug": null
+  },
+  {
    "slug": "acro-suites",
    "name": "Acro Suites",
    "ledgerId": "STY-2026-000572",
@@ -20353,6 +20458,111 @@
    "placeSlug": null
   },
   {
+   "slug": "french-leave-resort",
+   "name": "French Leave Resort, Eleuthera",
+   "ledgerId": "STY-2026-679778",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Twenty Bahamian villas on the harbor at Governor's Harbour, Eleuthera",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Arriving by boat"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.2018,
+    "lng": -76.2462
+   },
+   "airport": "Governor's Harbour Airport (GHB)",
+   "airportDirections": "Governor's Harbour Airport (GHB) is about 14 miles away, a 15 minute drive.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Villas of one and two bedrooms, each with a covered deck, and the four bedroom Royal Island House with a pool of its own. The larger villas have full kitchens."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "French Leave Beach by the resort's own shuttle, with lunch packed from 1648.",
+     "Kayaks, paddleboards and snorkel gear.",
+     "Fishing, snorkeling and diving charters, boat rental, and surf on the Atlantic side."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "1648, the waterfront restaurant, for breakfast, lunch and dinner, with poolside and in-villa dining.",
+     "A pool and hot tub over the harbor, and a fitness center.",
+     "A marina with a pier and docks."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Sunset from the pool deck, with Cupid's Cay across the water."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "French Leave Resort is a village of twenty villas on the water at Governor's Harbour, halfway down Eleuthera and well placed for the whole island. The harbor, the marina and the pool are at the door, and a shuttle runs through the day to French Leave Beach and its pink sand."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Governor's Harbour (GHB) from Miami or Nassau; the resort is a 15 minute drive. North Eleuthera (ELH) has more flights and is about 64 miles away.",
+    "signature_experiences": "A pink sand day at French Leave Beach, dinner over the harbor, a boat out of the marina.",
+    "who_its_for": "Couples and families who want room to spread out, and anyone exploring all of Eleuthera."
+   },
+   "faqs": [
+    {
+     "q": "How many villas does French Leave Resort have?",
+     "a": "Twenty, from one bedroom villas to the four bedroom Royal Island House."
+    },
+    {
+     "q": "Is French Leave Resort on the beach?",
+     "a": "It is on the harbor. The pink sand of French Leave Beach is reached by the resort's complimentary shuttle, which runs through the day."
+    },
+    {
+     "q": "Which airport is closest to French Leave Resort?",
+     "a": "Governor's Harbour Airport (GHB), a 15 minute drive away."
+    },
+    {
+     "q": "Is there a restaurant at French Leave Resort?",
+     "a": "Yes. 1648 serves breakfast, lunch and dinner on the water. It has closed for a break from mid August to mid October, so ask us before booking those weeks."
+    },
+    {
+     "q": "Which villa suits a family or group?",
+     "a": "The two bedroom oceanfront villas have a full kitchen, and Royal Island House has four bedrooms and a private pool."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [
+    "6ae697405eac75b4be91fb4d"
+   ],
+   "placeSlug": null
+  },
+  {
    "slug": "fulton-lane-inn",
    "name": "Fulton Lane Inn",
    "ledgerId": "STY-2026-000797",
@@ -28166,6 +28376,110 @@
     "classifiedBy": "James Papagno (approved 2 Nov 2026)",
     "classifiedAt": "2026-11-02"
    },
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "kamalame-cay",
+   "name": "Kamalame Cay, Andros",
+   "ledgerId": "STY-2026-273675",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A 96 acre private island beside the Andros Barrier Reef",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Diving and the reef"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 24.8456609,
+    "lng": -77.8952499
+   },
+   "airport": "Fresh Creek Airport, Andros",
+   "airportDirections": "Fly from Nassau to Fresh Creek or San Andros, then take a taxi to the cay's crossing. A seaplane can land beside the cay.",
+   "founderNote": "Some islands you inspect. Kamalame you feel: the crossing, the reef at your doorstep, dinner under the palms with sand still between your toes. It does one thing, completely, and I have kept it in the ledger for exactly that.",
+   "rooms": {
+    "paras": [
+     "Bungalows and cottages for two along the sand, and a collection of villas from one to four bedrooms, each with a name and a character of its own."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Diving and snorkeling on the Andros Barrier Reef",
+     "Fishing on the flats and offshore",
+     "Kayaks, paddleboards and snorkel gear, included"
+    ]
+   },
+   "features": {
+    "paras": [
+     "The Great House, for meals indoors or on a sand-floor terrace, with menus that change every day.",
+     "A freshwater pool, a tennis court and the Tiki Bar.",
+     "The overwater spa.",
+     "Breakfast baskets, afternoon cookies and a golf cart, all part of the stay."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "A massage over the water, and a beach long enough to have to yourself."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Kamalame Cay is a private island of 96 acres off Andros, with the barrier reef just offshore and three miles of beach. You are given a golf cart on arrival, breakfast comes to the door in a basket, and the only overwater spa in the Bahamas stands at the end of its own walkway."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Nassau, then take a short flight to Fresh Creek or San Andros on Andros and a taxi on to the cay. Private charters and seaplanes can also be arranged.",
+    "signature_experiences": "A day on the barrier reef, the overwater spa, dinner with your feet in the sand.",
+    "who_its_for": "Couples in a beach bungalow, and families or friends who fill a villa."
+   },
+   "faqs": [
+    {
+     "q": "Where is Kamalame Cay?",
+     "a": "It is a private island of 96 acres off the coast of Andros in the Bahamas, beside the Andros Barrier Reef."
+    },
+    {
+     "q": "When is Kamalame Cay closed?",
+     "a": "The island closes each year in September and October. It sometimes reopens in the last week of October."
+    },
+    {
+     "q": "What is included at Kamalame Cay?",
+     "a": "A daily breakfast basket, a golf cart, and use of the pool, beach, tennis court, kayaks, paddleboards and snorkel gear. Other meals can be taken a la carte or on an all-inclusive plan."
+    },
+    {
+     "q": "How do you get to Kamalame Cay?",
+     "a": "Fly to Nassau, then on to Fresh Creek or San Andros, and continue by taxi. Charters and seaplanes can be arranged."
+    },
+    {
+     "q": "Is there a minimum stay at Christmas?",
+     "a": "Yes, five nights over Christmas and New Year."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
    "volumes": [
     "stays"
    ],
@@ -62530,6 +62844,111 @@
     "stays"
    ],
    "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-potlatch-club",
+   "name": "The Potlatch Club, Eleuthera",
+   "ledgerId": "STY-2026-131698",
+   "country": "Bahamas",
+   "countrySlug": "bahamas",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Eleven suites, cottages and villas on the pink sand near Governor's Harbour",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Food lovers",
+    "Quiet"
+   ],
+   "status": "founder_visited",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.183,
+    "lng": -76.215
+   },
+   "airport": "Governor's Harbour Airport (GHB)",
+   "airportDirections": "Governor's Harbour Airport (GHB) is about a 15 minute drive away.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Coral stone floors, white walls, high ceilings and work by Bahamian artists. Three Garden Suites, cottages in the garden or above the beach, and two villas: Pink Sands House for two, and the four bedroom Pineapple House."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Paddleboards and kayaks from the beach, and a glass-bottomed boat out to the reef.",
+     "Boat trips, snorkeling and fishing arranged by the hotel.",
+     "Governor's Harbour and the quieter beaches of Eleuthera."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "The Fig Tree restaurant, for breakfast, lunch and dinner, with a terrace under an old banyan fig.",
+     "The Sand Bar, beside a crescent pool above the beach.",
+     "Two pools, a spa and a gym."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "A hammock in a gazebo, a pink beach below it, and very few other people."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Potlatch Club opened in 1967, fell quiet in the 1980s and was taken back by the jungle. Bruce Loshusan and Hans Febles found it in 2016 and brought it back: six cottages, two villas and three garden suites on twelve acres of gardens above a pink sand beach. The hotel holds a Michelin Key in the Michelin Guide 2025."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into Governor's Harbour Airport (GHB), about a 15 minute drive from the club on Old Banks Road.",
+    "signature_experiences": "Sunrise from a beachfront veranda, lunch under the fig tree, the glass-bottomed boat to the reef.",
+    "who_its_for": "Couples who want quiet and good food, and families who take the Pineapple House."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does The Potlatch Club have?",
+     "a": "Eleven: three Garden Suites, six cottages and two villas."
+    },
+    {
+     "q": "Is The Potlatch Club on the beach?",
+     "a": "Yes, it stands above a pink sand beach on the Atlantic side of Eleuthera."
+    },
+    {
+     "q": "Is there a minimum stay at The Potlatch Club?",
+     "a": "Yes, three nights."
+    },
+    {
+     "q": "Which rooms suit a family?",
+     "a": "The Pineapple House sleeps eight and has a private pool. Two of the Garden Suites connect."
+    },
+    {
+     "q": "Does The Potlatch Club have an accessible room?",
+     "a": "Yes. One Garden Suite is designed for guests with limited mobility and has a roll-in shower."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [
+    "6ae697405eac75b4be91fb4d"
+   ],
    "placeSlug": null
   },
   {

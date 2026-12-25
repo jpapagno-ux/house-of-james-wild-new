@@ -811,12 +811,16 @@
      "Serves 5 stays in the Ledger here"
     ],
     [
-     "Exuma International Airport (GGT)",
+     "Governor's Harbour Airport (GHB)",
+     "Serves 2 stays in the Ledger here"
+    ],
+    [
+     "Marsh Harbour Airport (MHH)",
      "Serves 1 stay in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "ELH · GGT",
+   "flyInto": "ELH · GHB",
    "bestShort": "Nov–May",
    "atlasName": "Bahamas"
   },

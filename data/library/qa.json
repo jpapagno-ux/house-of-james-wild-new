@@ -27,14 +27,10 @@
   {
    "stay_id": "6a9d46027650cc04166342d9",
    "slug": "abaco-inn",
-   "name": "Abaco Inn",
+   "name": "Abaco Inn, Elbow Cay",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6ae86a86abf66f88c2c86516",
@@ -2203,13 +2199,10 @@
   {
    "stay_id": "6a9d46027650cc04166342d7",
    "slug": "french-leave-resort",
-   "name": "French Leave Resort",
+   "name": "French Leave Resort, Eleuthera",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6b15b34f4b689df5d6fcfa1c",
@@ -3067,14 +3060,10 @@
   {
    "stay_id": "6a9d4861056c71a19e0353f6",
    "slug": "kamalame-cay",
-   "name": "Kamalame Cay",
+   "name": "Kamalame Cay, Andros",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff92c",
@@ -6102,14 +6091,10 @@
   {
    "stay_id": "6a9d46027650cc04166342db",
    "slug": "the-potlatch-club",
-   "name": "The Potlatch Club",
+   "name": "The Potlatch Club, Eleuthera",
    "country": "Bahamas",
-   "missing": [
-    "coming_soon",
-    "coordinates",
-    "own_photos"
-   ],
-   "released": false
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a85bfb37f6eb35689bff9dd",

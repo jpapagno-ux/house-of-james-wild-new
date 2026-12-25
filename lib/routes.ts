@@ -252,6 +252,7 @@ export const BUILT: string[] = [
 // BEGIN GENERATED STAYS (scripts/export-stays.py rewrites this list)
 export const STAY_SLUGS: string[] = [
   "7132-hotel",
+  "abaco-inn",
   "acro-suites",
   "aguas-arriba-lodge",
   "aguas-claras",
@@ -445,6 +446,7 @@ export const STAY_SLUGS: string[] = [
   "fogo-island-inn",
   "forestis",
   "four-seasons-tented-camp-golden-triangle",
+  "french-leave-resort",
   "fulton-lane-inn",
   "futangue-hotel-spa",
   "gaia-riverlodge",
@@ -520,6 +522,7 @@ export const STAY_SLUGS: string[] = [
   "kaaba-luum-mexico",
   "kaia-koh-phangan",
   "kalinaw-resort",
+  "kamalame-cay",
   "kamalaya-koh-samui",
   "kapari-natural-resort",
   "katikies-santorini",
@@ -819,6 +822,7 @@ export const STAY_SLUGS: string[] = [
   "the-ocean-view",
   "the-other-side",
   "the-place-firenze",
+  "the-potlatch-club",
   "the-retreat-at-blue-lagoon",
   "the-retreat-rwanda",
   "the-sarojin",

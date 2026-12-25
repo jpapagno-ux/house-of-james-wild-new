@@ -24121,5 +24121,401 @@
     "plungePool": false
    }
   ]
+ },
+ "estate-lindholm": {
+  "rooms": [
+   {
+    "name": "Sarah's Fancy",
+    "sleeps": 2,
+    "facts": [
+     "Four: Congo, Francis, Hart and Waterlemon",
+     "King bed"
+    ],
+    "lede": "The renovated building at the front edge of the property, with the national park below and the harbor beyond.",
+    "features": [
+     "Private balcony",
+     "Wet bar with a fridge and coffee maker",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/rooms/sarahs-fancy-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/rooms/sarahs-fancy-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Plantation Cottage",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "The oldest room, in the gardens: 18th century walls 18 inches thick, and the Morrisette family's first home here.",
+    "features": [
+     "18th century stone, brick and coral walls",
+     "Wet bar with a fridge and coffee maker",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/rooms/plantation-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Rooms",
+    "sleeps": 2,
+    "facts": [
+     "Two: Salomon and Haulover",
+     "Queen or king bed"
+    ],
+    "lede": "Three floors up, with the widest views on the property. Salomon's balcony wraps around the corner.",
+    "features": [
+     "Third floor",
+     "Private balcony",
+     "Wet bar with a fridge and coffee maker",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/rooms/ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Harbor View Rooms",
+    "sleeps": 3,
+    "facts": [
+     "Eight",
+     "Queen bed; two add a twin bed"
+    ],
+    "lede": "Rooms on the second floor and by the pool, looking over Cruz Bay to the lights of St. Thomas.",
+    "features": [
+     "Private balcony",
+     "Wet bar with a fridge and coffee maker",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/rooms/harbor-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Garden View Rooms",
+    "sleeps": 2,
+    "facts": [
+     "Six",
+     "Queen bed"
+    ],
+    "lede": "The quiet side, among the tropical gardens, with glimpses of the islands.",
+    "features": [
+     "Private balcony",
+     "Wet bar with a fridge and coffee maker",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/rooms/garden-view-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "gallows-point-resort": {
+  "rooms": [
+   {
+    "name": "Ocean View Upper",
+    "sleeps": 5,
+    "facts": [
+     "One bedroom",
+     "One and a half baths"
+    ],
+    "lede": "The bedroom is in a loft, the living room opens to a balcony, and Pillsbury Sound is straight ahead.",
+    "features": [
+     "Balcony",
+     "Full kitchen",
+     "Queen sleeper sofa in the living room",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/rooms/ocean-view-upper-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/rooms/ocean-view-upper-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Lower",
+    "sleeps": 5,
+    "facts": [
+     "One bedroom"
+    ],
+    "lede": "At garden level and close to the water, with a sunken living room and a patio facing the ocean.",
+    "features": [
+     "Patio",
+     "Full kitchen",
+     "Queen sleeper sofa in the living room",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/rooms/ocean-view-lower-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Harbor View Upper",
+    "sleeps": 5,
+    "facts": [
+     "One bedroom",
+     "One and a half baths"
+    ],
+    "lede": "The same loft layout, turned to Cruz Bay harbor and its boats.",
+    "features": [
+     "Balcony",
+     "Full kitchen",
+     "Queen sleeper sofa in the living room",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/rooms/harbor-view-upper-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Harbor View Lower",
+    "sleeps": 5,
+    "facts": [
+     "One bedroom",
+     "One bath"
+    ],
+    "lede": "On the ground floor, with a sunken living room and a patio on the harbor side.",
+    "features": [
+     "Patio",
+     "Full kitchen",
+     "Queen sleeper sofa in the living room",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/rooms/harbor-view-lower-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-buccaneer": {
+  "rooms": [
+   {
+    "name": "Luxury Beachside Doubloons",
+    "sleeps": null,
+    "facts": [
+     "800 sq ft",
+     "One king or two queen beds"
+    ],
+    "lede": "The rooms closest to the sand, with a wide balcony or patio on the beach.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/luxury-beachside-doubloons-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Oceanfront",
+    "sleeps": null,
+    "facts": [
+     "575 sq ft",
+     "One king or two queen beds"
+    ],
+    "lede": "On the water, with a terrace for the sunset.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/deluxe-oceanfront-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Oceanfront Garden View",
+    "sleeps": null,
+    "facts": [
+     "575 sq ft",
+     "One king or two queen beds"
+    ],
+    "lede": "The same size and shoreline setting, looking into the gardens.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/deluxe-oceanfront-garden-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury Ocean View",
+    "sleeps": null,
+    "facts": [
+     "500 sq ft",
+     "One king or two queen beds"
+    ],
+    "lede": "A larger ocean view room for two or a small family.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/luxury-ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Ocean View",
+    "sleeps": null,
+    "facts": [
+     "450 sq ft",
+     "One king or two queen beds"
+    ],
+    "lede": "A simple, comfortable room with the sea in view.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/deluxe-ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Great House Ocean View",
+    "sleeps": null,
+    "facts": [
+     "380 sq ft",
+     "One king or two queen beds"
+    ],
+    "lede": "In the main house on the hill, with the view that comes with the height.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/great-house-ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Great House Mountain View",
+    "sleeps": null,
+    "facts": [
+     "325 sq ft",
+     "One king or two queen beds"
+    ],
+    "lede": "The smallest room, in the main house, facing the green hills.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/great-house-mountain-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Great House Suite",
+    "sleeps": null,
+    "facts": [
+     "800 sq ft",
+     "One bedroom, a king bed and a daybed"
+    ],
+    "lede": "A suite in the main house with a separate sitting room.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/great-house-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Family Cottage Suite",
+    "sleeps": null,
+    "facts": [
+     "485 sq ft",
+     "Two bedrooms: a king, and two twins with a trundle"
+    ],
+    "lede": "Made for parents and children, with a room of their own for the young ones.",
+    "features": [
+     "Children's room",
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/family-cottage-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Frigate Suite",
+    "sleeps": null,
+    "facts": [
+     "1,100 sq ft",
+     "One bedroom, a king bed and two daybeds"
+    ],
+    "lede": "A large one bedroom suite with space to sit and to sleep extra guests.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/frigate-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ficus Suite",
+    "sleeps": null,
+    "facts": [
+     "1,400 sq ft",
+     "Two bedrooms, two king beds and two sofa beds"
+    ],
+    "lede": "The largest suite in the resort, with a terrace.",
+    "features": [
+     "Balcony or patio",
+     "Coffee maker and small fridge",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/ficus-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Beach House at Whistle Point",
+    "sleeps": null,
+    "facts": [
+     "Six bedrooms",
+     "A main house, two cottages and a master suite"
+    ],
+    "lede": "A compound on its own point above Whistle Beach, with the resort a short walk away and a rental car included.",
+    "features": [
+     "Private pool",
+     "Full kitchen",
+     "Rental car included"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/rooms/beach-house-1"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

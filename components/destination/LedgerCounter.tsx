@@ -35,7 +35,8 @@ export default function LedgerCounter({ place, counts }: { place: string; counts
   const [go, setGo] = useState<boolean | null>(null);
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (reduce || !ref.current) return;
+    if (reduce) { setGo(null); return; } // Reduce Motion: show the final figures, never the armed zero
+    if (!ref.current) return;
     const el = ref.current;
     const r = el.getBoundingClientRect();
     if (r.top < window.innerHeight && r.bottom > 0) { setGo(false); requestAnimationFrame(() => requestAnimationFrame(() => setGo(true))); return; }

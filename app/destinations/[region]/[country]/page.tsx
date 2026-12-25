@@ -272,7 +272,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
   const doors: Door[] = siblings.filter((x) => x.slug !== c.slug).map((x) => ({ name: x.name, href: `/destinations/${c.region}/${x.slug}`, image: x.image, line: x.line, stays: x.stays, coming: x.coming }));
   const answer = coming
     ? `${c.name} is on the James Wild & Co map ahead of its stays: the house is vetting them now, and each will be filed under a permanent Ledger ID when it is approved.${c.months.length ? ` ${c.months.map((m) => `${m.area}: best ${monthsText(m.months)}`).join("; ")}.` : c.bestShort !== "Ask James" ? ` Best months: ${undash(c.bestShort)}.` : ""}${airports.length ? ` Fly into ${airports.map((a) => a[0]).join(" or ")}.` : ""} James plans ${c.name} now: the route, the season and the right coast for your dates.`
-    : `${c.name} has ${all.length} live ${all.length === 1 ? "stay" : "stays"} in the James Wild & Co Ledger, ${pages.length} with ${pages.length === 1 ? "its" : "their"} own page, each vetted in person or by a named partner and filed under a permanent Ledger ID.${c.months.length ? ` ${c.months.map((m) => `${m.area}: best ${monthsText(m.months)}`).join("; ")}.` : c.bestShort !== "Ask James" ? ` Best months: ${undash(c.bestShort)}.` : ""}${hubs.length ? ` Fly into ${hubs.filter((h) => h.kind === "airport").slice(0, 3).map(hubLabel).join(" or ")}.` : c.airports.length ? ` Fly into ${c.airports.map((a) => a[0]).join(" or ")}.` : ""}${journeys.length ? ` The house has drawn ${journeys.length} ${journeys.length === 1 ? "route" : "routes"} here.` : ""} Plan it with James or an advisor who knows the ground.`;
+    : `${c.name} has ${all.length} live ${all.length === 1 ? "stay" : "stays"} in the James Wild & Co Ledger, ${pages.length} with ${pages.length === 1 ? "its" : "their"} own page, each vetted by the house and filed under a permanent Ledger ID.${c.months.length ? ` ${c.months.map((m) => `${m.area}: best ${monthsText(m.months)}`).join("; ")}.` : c.bestShort !== "Ask James" ? ` Best months: ${undash(c.bestShort)}.` : ""}${hubs.length ? ` Fly into ${hubs.filter((h) => h.kind === "airport").slice(0, 3).map(hubLabel).join(" or ")}.` : c.airports.length ? ` Fly into ${c.airports.map((a) => a[0]).join(" or ")}.` : ""}${journeys.length ? ` The house has drawn ${journeys.length} ${journeys.length === 1 ? "route" : "routes"} here.` : ""} Plan it with James or an advisor who knows the ground.`;
   const chapters: [string, string][] = coming ? [["The map", "the-map"], ["Stays", "stays"], ...(c.story.length ? [["The story", "story"] as [string, string]] : []), ["When to go", "when"], ["Plan", "plan"]] : [["The map", "the-map"], ...(c.compass ? [["Compass", "compass"] as [string, string]] : []), ...(live ? [["Live rates", "live-rates"] as [string, string]] : []), ["Choose your way", "choose"], ["When to go", "when"], ["Plan", "plan"]];
   return (
     <div className={c.region === "europe" ? "theme-vol-europe theme-vol-europe-page contents" : "contents"}>
@@ -318,8 +318,8 @@ export default async function CountryPage({ params }: { params: Promise<{ region
         <div className="max-w-ledger mx-auto px-5 md:px-10">
           <div className="pt-6"><Breadcrumbs trail={[{ name: "Home", path: "/" }, { name: "Destinations", path: "/destinations" }, { name: c.regionName, path: `/destinations/${c.region}` }, { name: c.name, path }]} /></div>
 
-          <Reveal className="pt-8 grid md:grid-cols-[1.4fr_1fr] gap-10 items-start">
-            <div>
+          <Reveal className="pt-8 grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10 items-start">
+            <div className="min-w-0">
               <AnswerBlock>{answer}</AnswerBlock>
               {/* Theme chips: the region's Wild Pathways (never a volume colour) */}
               {(REGION_PATHWAYS[c.region] ?? []).length > 0 && <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Pathways">{(REGION_PATHWAYS[c.region] ?? []).map((k) => pathway(k)).filter((x) => !!x).map((x) => <li key={x!.id}><PathwayChip pathway={x!} href={!GUARD_ON || isBuilt(`/pathways/${x!.key}`) ? `/pathways/${x!.key}` : undefined} /></li>)}</ul>}
@@ -329,7 +329,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
               {/* The three instruments, one line (James, 3 Nov 2026): Read the Compass · Open the Atlas · Ask Iggi */}
               <InstrumentsStrip atlasHref="#the-map" className="mt-6" />
             </div>
-            <div className="md:pt-8 space-y-8">
+            <div className="min-w-0 md:pt-8 space-y-8">
               {COUNTRY_NOTES[c.slug] && <PlaceNote place={c.name} note={COUNTRY_NOTES[c.slug]} />}
               <p className="text-[16px] leading-relaxed ledger-muted">{c.leading}</p>
               {/* The advisor's light touch, up top (2 Nov 2026); the full "Who plans it" block stays below. */}

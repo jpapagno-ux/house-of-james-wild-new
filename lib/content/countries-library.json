@@ -6981,16 +6981,20 @@
    "months": [],
    "airports": [
     [
+     "Beef Island (EIS)",
+     "Serves 3 stays in the Ledger here"
+    ],
+    [
      "St. Thomas (STT)",
      "Serves 2 stays in the Ledger here"
     ],
     [
-     "St. Croix (STX)",
+     "Virgin Gorda Airport (VIJ)",
      "Serves 1 stay in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "STT · STX",
+   "flyInto": "EIS · STT",
    "bestShort": "Ask James",
    "atlasName": "British Virgin Is."
   },

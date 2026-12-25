@@ -356,6 +356,14 @@
    "released": true
   },
   {
+   "stay_id": "6b2ed3920b466593c817702f",
+   "slug": "anegada-beach-club",
+   "name": "Anegada Beach Club, British Virgin Islands",
+   "country": "Virgin Islands",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6ae35291e4936c8e22e4dc32",
    "slug": "angama-amboseli",
    "name": "Angama Amboseli",
@@ -1576,6 +1584,14 @@
    "released": true
   },
   {
+   "stay_id": "6b2ed3920b466593c817702e",
+   "slug": "cooper-island-beach-club",
+   "name": "Cooper Island Beach Club, British Virgin Islands",
+   "country": "Virgin Islands",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8f0",
    "slug": "coot-club",
    "name": "Coot Club",
@@ -2416,6 +2432,14 @@
    "slug": "grootbos-private-nature-reserve",
    "name": "Grootbos Private Nature Reserve",
    "country": "South Africa",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b2ed3920b466593c817702d",
+   "slug": "guana-island",
+   "name": "Guana Island, British Virgin Islands",
+   "country": "Virgin Islands",
    "missing": [],
    "released": true
   },
@@ -4904,6 +4928,14 @@
    "slug": "rubondo-island-camp-asilia",
    "name": "Rubondo Island Camp by Asilia",
    "country": "Tanzania",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b2ed3920b466593c8177030",
+   "slug": "saba-rock",
+   "name": "Saba Rock, British Virgin Islands",
+   "country": "Virgin Islands",
    "missing": [],
    "released": true
   },

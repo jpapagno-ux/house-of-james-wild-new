@@ -4602,6 +4602,110 @@
    "placeSlug": null
   },
   {
+   "slug": "anegada-beach-club",
+   "name": "Anegada Beach Club, British Virgin Islands",
+   "ledgerId": "STY-2026-000693",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Thatched palapas in the dunes, lobster for lunch and flamingos down the road",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/g5"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Kitesurfers",
+    "Families"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.7457,
+    "lng": -64.3793
+   },
+   "airport": "Terrance B. Lettsome International Airport, Beef Island (EIS)",
+   "airportDirections": "Fly to Beef Island (EIS), then continue to Anegada by public ferry from Road Town, private boat, charter flight or helicopter.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Palapa Retreats stand on the dunes, beachfront or just behind, and one has two bathtubs side by side on its own deck. The poolside hotel rooms have air conditioning, and a king and a twin room join as a family suite."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Kitesurfing and paddleboard lessons at the school on the property, November through June, when the wind allows.",
+     "Bonefishing with an island guide.",
+     "A boat trip around Anegada to see the flamingos and the conch shell mounds, with time to snorkel."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "An outdoor pool, and a spa",
+     "Free WiFi",
+     "Solar energy in use across the property"
+    ]
+   },
+   "onlyHere": [
+    "A sunset from one of two bathtubs, side by side on a deck above the dunes."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Anegada Beach Club puts you up in the dunes, in open air palapas with thatched roofs, a king bed and a hammock on the deck, looking straight at the water. There are simple air conditioned rooms by the pool too, a restaurant that serves the island's lobster, and a kitesurfing school on the beach."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Beef Island, Tortola (EIS). Public ferries run from Road Town on Monday, Wednesday, Friday and Sunday. Private boats, charter flights and a helicopter are also possible, and the club has its own helipad.",
+    "signature_experiences": "A kite lesson, lobster by the pool, the flamingos, a hammock until dark.",
+    "who_its_for": "Couples who like the breeze and the sound of the sea, kitesurfers, and easygoing families."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Anegada Beach Club?",
+     "a": "Fly to Beef Island, Tortola (EIS), then take the ferry from Road Town, which runs on Monday, Wednesday, Friday and Sunday. You can also come by private boat, charter flight or helicopter. Check the ferry times with us before you book flights."
+    },
+    {
+     "q": "Do the palapas have air conditioning?",
+     "a": "The palapas are open air. The hotel rooms by the pool have air conditioning."
+    },
+    {
+     "q": "Can you learn to kitesurf at Anegada Beach Club?",
+     "a": "Yes. The school on the property teaches all levels from November through June, depending on the wind."
+    },
+    {
+     "q": "Is Anegada Beach Club good for families?",
+     "a": "Yes. The Family Suite sleeps six in a king room and a twin room with a door between them, and the two bedroom Surfside Palapa also sleeps six."
+    },
+    {
+     "q": "Where do you eat at Anegada Beach Club?",
+     "a": "At the poolside restaurant, for breakfast, lunch and dinner. Reserve dinner by 5 pm."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "angama-amboseli",
    "name": "Angama Amboseli",
    "ledgerId": "STY-2026-000458",
@@ -14363,6 +14467,110 @@
    "placeSlug": null
   },
   {
+   "slug": "cooper-island-beach-club",
+   "name": "Cooper Island Beach Club, British Virgin Islands",
+   "ledgerId": "STY-2026-000695",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Eight rooms on the beach, a rum bar and a brewery run on sunshine",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Sailors",
+    "Divers"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.3855,
+    "lng": -64.5135
+   },
+   "airport": "Terrance B. Lettsome International Airport, Beef Island (EIS)",
+   "airportDirections": "Fly to Beef Island (EIS), then go by road to Road Harbour (JOMA) Marina in Road Town, where the club's boat collects overnight guests by arrangement.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Eight beachfront rooms with recycled teak furniture and balconies on the Sir Francis Drake Channel. They are cooled by fans and the breeze, not air conditioning. Pairs of rooms connect across the balcony, and the Premium Rooms sit at the quiet edge of the resort."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Diving and snorkeling with Sail Caribbean Divers.",
+     "Kayaks and paddleboards on Manchioneel Bay.",
+     "A day under sail with a captain, or island hopping by powerboat, arranged ahead."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A restaurant steps from the sea, and the Coffee Box from early morning",
+     "A Rum Bar with one of the largest selections in the Virgin Islands",
+     "A solar powered microbrewery, and a beer flight to try it all",
+     "A boutique, and Sail Caribbean Divers on the beach"
+    ]
+   },
+   "onlyHere": [
+    "One dollar from every Turtle IPA sold goes to sea turtle conservation in the British Virgin Islands."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Cooper Island Beach Club is a family owned place on the sandy northwest shore of its island. It is off the grid, making its own power and water, and it brews its own beer too. Yachts come in for the afternoon and the evening. Eight rooms among the palms are for the people who stay."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Beef Island, Tortola (EIS). The club's boat collects overnight guests from Road Harbour (JOMA) Marina in Road Town. Book the crossing ahead; there is no public ferry.",
+    "signature_experiences": "Coffee on the beach before the yachts wake, a dive, a flight of island beer, sunset at the Rum Bar.",
+    "who_its_for": "Couples, divers and anyone who has sailed past and wished they could stay the night."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Cooper Island Beach Club?",
+     "a": "Fly to Beef Island, Tortola (EIS), then take the club's boat from Road Harbour (JOMA) Marina in Road Town. Crossings are for overnight guests and must be arranged ahead."
+    },
+    {
+     "q": "How many rooms does Cooper Island Beach Club have?",
+     "a": "Eight beachfront guest rooms. Two rooms can be joined across the balcony to make a two bedroom, two bathroom suite."
+    },
+    {
+     "q": "Do the rooms have air conditioning?",
+     "a": "No. The rooms are fan cooled, with screened doors and windows that let the sea breeze through."
+    },
+    {
+     "q": "Is there a minimum stay at Cooper Island Beach Club?",
+     "a": "Yes, three nights on the packages the club publishes."
+    },
+    {
+     "q": "When is Cooper Island Beach Club closed?",
+     "a": "It takes a long break in late summer and autumn. In 2026 the hotel closed from 25 July to 7 November. Ask us for the 2027 dates."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "coot-club",
    "name": "Coot Club",
    "ledgerId": "STY-2026-000065",
@@ -22495,6 +22703,110 @@
    "arrivalHubIds": [
     "6ae697512f7e87b5a5f5986c"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "guana-island",
+   "name": "Guana Island, British Virgin Islands",
+   "ledgerId": "STY-2026-000694",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A private island of 850 acres, seven beaches and 18 rooms and villas",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/g5"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Walkers and naturalists",
+    "Families"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.4735,
+    "lng": -64.574
+   },
+   "airport": "Terrance B. Lettsome International Airport, Beef Island (EIS)",
+   "airportDirections": "The island's greeter meets you at Beef Island. The marina is two minutes by road, then it is 10 minutes by private boat.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Sea View Cottages sit along the ridge, each with its own terrace. Three villas have private pools: Jost, the largest, Harbour, and North Beach, which has the Atlantic side to itself."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A walk to the 806 foot summit of Sugarloaf Mountain",
+     "Kayaks, paddleboards, small sailboats and snorkel gear at White Bay",
+     "A picnic at a beach reached only by boat"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "All meals, house wines and spirits, and snacks, included",
+     "The Hibiscus Spa, steps from White Bay Beach",
+     "Tennis, croquet and a beach bar"
+    ]
+   },
+   "onlyHere": [
+    "The rock iguana, brought back here from eight adults in 1983 to more than 300."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Guana has taken guests since the 1930s, when Beth and Louis Bigelow opened a small hotel on the foundations of an 18th century Quaker estate. Today 18 rooms and villas share 850 acres, seven beaches and 12 miles of trails, and almost all of the island is left wild. Only registered guests may come ashore."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Beef Island (EIS) by way of Miami, San Juan, St. Thomas or Antigua. The island's boat takes you across in 10 minutes. The transfer is charged separately.",
+    "signature_experiences": "A morning on the trails, an afternoon on White Bay Beach, cocktails in the living room before dinner on the terrace.",
+    "who_its_for": "Couples and families who want quiet, long walks and a beach with nobody on it."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Guana Island?",
+     "a": "Fly to Beef Island, Tortola (EIS). A greeter meets you, the marina is a two minute drive, and the private boat takes 10 minutes."
+    },
+    {
+     "q": "What is included in a stay at Guana Island?",
+     "a": "Breakfast, lunch and dinner, wine and spirits other than champagne and reserve bottles, snacks, and fruit from the orchard. Spa treatments, motorized watersports, excursions and transfers are extra."
+    },
+    {
+     "q": "How many rooms does Guana Island have?",
+     "a": "18 rooms and villas on 850 acres."
+    },
+    {
+     "q": "Are children welcome on Guana Island?",
+     "a": "Yes, children of all ages. The island limits their number in the winter months and sets aside a separate beach area."
+    },
+    {
+     "q": "Is there a swimming pool on Guana Island?",
+     "a": "There is no shared pool. The three villas and two of the Sea View Cottages have private pools."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -49035,6 +49347,110 @@
    "arrivalHubIds": [
     "6ae6975973c2698559d5d403"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "saba-rock",
+   "name": "Saba Rock, British Virgin Islands",
+   "ledgerId": "STY-2026-000696",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Ten rooms on a one acre island in the middle of the North Sound",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/saba-rock/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/saba-rock/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/saba-rock/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/saba-rock/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/saba-rock/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Sailors",
+    "Kiteboarders"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.503,
+    "lng": -64.3578
+   },
+   "airport": "Virgin Gorda Airport (VIJ)",
+   "airportDirections": "From Virgin Gorda Airport take a taxi to Gun Creek, about 20 minutes, then the resort's free ferry, 10 minutes.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Guest rooms of 530 to 538 square feet have a king bed and a private balcony. The Starfish, Seahorse and Turtle suites run from 1,200 to 3,000 square feet with their terraces, and look across the whole of the North Sound."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Kiteboarding, winging and e-foiling with the watersports team based on the island.",
+     "Kayaks and snorkeling, and diving or SNUBA with local partners.",
+     "Island tours by boat."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A restaurant for breakfast, lunch and dinner, and a sunset bar",
+     "A spa studio",
+     "A marina with slips and moorings, and a helipad",
+     "A small private beach, and hammocks on the back deck"
+    ]
+   },
+   "onlyHere": [
+    "The tarpon feeding, every day at 5 pm."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Saba Rock is one acre of island in the North Sound of Virgin Gorda. The diver Bert Kilbride made his base here in the 1960s and opened the Pirates' Pub, and sailors have been tying up ever since. Rebuilt with pieces saved from the original, it now has ten rooms and suites, a restaurant, two bars and a marina."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Virgin Gorda (VIJ) or Beef Island, Tortola (EIS) by way of St. Thomas or San Juan. From Virgin Gorda Airport it is about 20 minutes by taxi to Gun Creek, then 10 minutes on the resort's free ferry.",
+    "signature_experiences": "The tarpon at five, a kite lesson on the Sound, dinner with the yachts at anchor.",
+    "who_its_for": "Sailors who want a night ashore, kiteboarders, and couples who like company nearby."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Saba Rock?",
+     "a": "From Virgin Gorda Airport, take a taxi to Gun Creek, about 20 minutes. The resort's ferry is free for guests and takes 10 minutes. Helicopters can land on the island."
+    },
+    {
+     "q": "How many rooms does Saba Rock have?",
+     "a": "Ten, from guest rooms of about 530 square feet to suites of up to 3,000 square feet with their terraces."
+    },
+    {
+     "q": "What time is the tarpon feeding at Saba Rock?",
+     "a": "Every day at 5 pm."
+    },
+    {
+     "q": "Can you kiteboard at Saba Rock?",
+     "a": "Yes. A watersports team based on the island offers kiteboarding, winging and e-foiling."
+    },
+    {
+     "q": "Can friends or families book rooms together at Saba Rock?",
+     "a": "Yes. Two guest rooms adjoin, and the suites take up to four people."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {

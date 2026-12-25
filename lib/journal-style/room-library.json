@@ -23520,5 +23520,606 @@
     "plungePool": false
    }
   ]
+ },
+ "french-leave-resort": {
+  "rooms": [
+   {
+    "name": "One Bedroom, Partial Ocean View",
+    "sleeps": null,
+    "facts": [
+     "King bed and a sofa bed"
+    ],
+    "lede": "A villa with a tray ceiling, a sitting area and a covered deck with a view across to the water.",
+    "features": [
+     "Covered deck",
+     "Air conditioning and WiFi",
+     "Daily housekeeping"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/rooms/partial-ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "One Bedroom, Oceanfront",
+    "sleeps": null,
+    "facts": [
+     "King bed and a sofa bed"
+    ],
+    "lede": "The same layout in front of the water, with the best view from the windows and the deck.",
+    "features": [
+     "Covered deck",
+     "Air conditioning and WiFi",
+     "Daily housekeeping"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/rooms/oceanfront-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Premium One Bedroom, Oceanfront",
+    "sleeps": null,
+    "facts": [
+     "King bed",
+     "Separate living room"
+    ],
+    "lede": "French doors open from the bedroom to a living room and a full kitchen, with a veranda over the harbor.",
+    "features": [
+     "Full kitchen",
+     "Washer and dryer",
+     "Covered deck",
+     "Air conditioning and WiFi",
+     "Daily housekeeping"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/rooms/premium-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom, Oceanfront",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms, each with its own bath",
+     "King or queen beds"
+    ],
+    "lede": "Two bedrooms either side of a living room, and a deck looking to Governor's Harbour and Cupid's Cay.",
+    "features": [
+     "Full kitchen",
+     "Washer and dryer",
+     "Covered deck",
+     "Air conditioning and WiFi",
+     "Daily housekeeping"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/rooms/two-bedroom-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Royal Island House",
+    "sleeps": null,
+    "facts": [
+     "Four bedrooms and four baths",
+     "King beds"
+    ],
+    "lede": "A whole oceanfront house, for keeping everyone together, with a pool of its own.",
+    "features": [
+     "Private pool",
+     "Full kitchen",
+     "Washer and dryer",
+     "Covered deck",
+     "Air conditioning and WiFi",
+     "Daily housekeeping"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/g4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/rooms/royal-island-house-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/french-leave-resort/g3"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-potlatch-club": {
+  "rooms": [
+   {
+    "name": "Garden Suites",
+    "sleeps": 4,
+    "facts": [
+     "Three",
+     "690 sq ft",
+     "King bed"
+    ],
+    "lede": "Close to the Clubhouse, with a writing table, a marble bath and a veranda over the gardens. Two connect for a family.",
+    "features": [
+     "Walk-in shower",
+     "Private veranda",
+     "Kitchenette",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/rooms/garden-suites-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Garden-view Cottages",
+    "sleeps": 2,
+    "facts": [
+     "712 sq ft",
+     "King bed"
+    ],
+    "lede": "Set back in the tropical gardens near the Fig Tree and the Sand Bar, with two chairs on the veranda.",
+    "features": [
+     "Marble bath with a walk-in shower",
+     "Private veranda",
+     "Kitchenette",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/rooms/garden-view-cottages-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beachfront Cottages",
+    "sleeps": 2,
+    "facts": [
+     "712 sq ft",
+     "King bed"
+    ],
+    "lede": "A few steps from the pink sand, with a small garden leading to a gazebo and a hammock.",
+    "features": [
+     "Gazebo with a hammock",
+     "Marble bath with a walk-in shower",
+     "Private veranda",
+     "Kitchenette",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/rooms/beachfront-cottages-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/rooms/beachfront-cottages-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Pink Sands House",
+    "sleeps": 2,
+    "facts": [
+     "1,200 sq ft",
+     "One bedroom"
+    ],
+    "lede": "The honeymoon villa, with a pink bedroom, a rattan four-poster made in Indonesia and a living and dining room.",
+    "features": [
+     "Two verandas and a private garden",
+     "Kitchen",
+     "Gazebo with a hammock"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/rooms/pink-sands-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Pineapple House",
+    "sleeps": 8,
+    "facts": [
+     "3,500 sq ft",
+     "Four bedrooms, each with its own bath"
+    ],
+    "lede": "A family villa screened by greenery, with a kitchen made for private dinners and doors that fold back to the pool terrace and the sea.",
+    "features": [
+     "Private pool",
+     "Professional kitchen",
+     "Private access and parking"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/rooms/pineapple-house-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/the-potlatch-club/rooms/pineapple-house-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "kamalame-cay": {
+  "rooms": [
+   {
+    "name": "Beach Bungalow",
+    "sleeps": 2,
+    "facts": [
+     "660 sq ft",
+     "King bed"
+    ],
+    "lede": "A small house to itself on the north shore, all whitewashed wood and linen, under a 16 foot ceiling.",
+    "features": [
+     "Outdoor shower",
+     "Private veranda",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/beach-bungalow-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "South Beach Cottage",
+    "sleeps": 2,
+    "facts": [
+     "800 sq ft",
+     "King bed"
+    ],
+    "lede": "One of six, raised above the sand so the sunrise and the sunset both reach the veranda.",
+    "features": [
+     "Private veranda",
+     "Wet bar",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/south-beach-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "North Beach Cottage",
+    "sleeps": 2,
+    "facts": [
+     "800 sq ft",
+     "King bed"
+    ],
+    "lede": "One of five at the quiet northern end, with a soaking tub outdoors facing the sea.",
+    "features": [
+     "Outdoor soaking tub",
+     "Private veranda",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/north-beach-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Cottage Suite",
+    "sleeps": 3,
+    "facts": [
+     "700 sq ft",
+     "King or twin beds"
+    ],
+    "lede": "Limestone and timber, with French doors all around and a tub that looks at the sea.",
+    "features": [
+     "Sea view soaking tub",
+     "Wide verandas",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/cottage-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Blue Fields",
+    "sleeps": 4,
+    "facts": [
+     "1,700 sq ft",
+     "One or two bedrooms"
+    ],
+    "lede": "Twin bungalows on a 60 foot veranda, set up as a bedroom and a living room or as two bedrooms.",
+    "features": [
+     "Outdoor showers",
+     "60 foot veranda",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/blue-fields-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Rock House Cottage",
+    "sleeps": 4,
+    "facts": [
+     "1,100 sq ft",
+     "King bed and a sleeping nook"
+    ],
+    "lede": "A one bedroom cottage with the sea in every window and the first private plunge pool on the island.",
+    "features": [
+     "Private plunge pool",
+     "Outdoor shower",
+     "Full kitchen",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/rock-house-1"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Rose Apple Cottage",
+    "sleeps": 4,
+    "facts": [
+     "1,400 sq ft",
+     "Two bedrooms"
+    ],
+    "lede": "High above the beach, with one deck for the morning sun and another for the evening.",
+    "features": [
+     "East and west facing decks",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/g4",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/rose-apple-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Alamanda Cottage",
+    "sleeps": 4,
+    "facts": [
+     "2,200 sq ft",
+     "Two bedrooms and three baths"
+    ],
+    "lede": "A beach house in a tropical garden, with a full kitchen that opens to a furnished terrace.",
+    "features": [
+     "Two outdoor showers",
+     "Two soaking tubs",
+     "Full kitchen",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/alamanda-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Driftwood Villa",
+    "sleeps": 6,
+    "facts": [
+     "1,900 sq ft",
+     "Two bedrooms"
+    ],
+    "lede": "Hammocks and loungers in front, a living room in the middle, and a bedroom on each side with its own entrance.",
+    "features": [
+     "Outdoor showers",
+     "Full kitchen",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/driftwood-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Indigo Palm Villa",
+    "sleeps": 6,
+    "facts": [
+     "1,400 sq ft",
+     "Two bedrooms and two sleeping nooks"
+    ],
+    "lede": "Two king suites, and two curtained nooks in the hallway that children will claim first.",
+    "features": [
+     "Outdoor showers",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/indigo-palm-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Blue Coral Cottage",
+    "sleeps": 5,
+    "facts": [
+     "1,400 sq ft",
+     "Two bedrooms"
+    ],
+    "lede": "A bright cottage a few steps from the water, with raised decks to the east and the west.",
+    "features": [
+     "East and west facing decks",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/blue-coral-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Blue Winged Teal Cottage",
+    "sleeps": 5,
+    "facts": [
+     "1,400 sq ft",
+     "Two bedrooms"
+    ],
+    "lede": "A neighbor to Blue Coral in spirit: vaulted ceilings, plenty of light, and a deck on either side.",
+    "features": [
+     "East and west facing decks",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/blue-winged-teal-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sip Sip Villa",
+    "sleeps": 12,
+    "facts": [
+     "4,600 sq ft",
+     "Four bedrooms"
+    ],
+    "lede": "The most modern of the villas, all on one level and made for company, with 2,100 square feet of decks on the ocean.",
+    "features": [
+     "Indoor wet bar",
+     "Bunk room",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/sip-sip-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Magnolia Villa",
+    "sleeps": 8,
+    "facts": [
+     "4,750 sq ft",
+     "Three or four bedrooms"
+    ],
+    "lede": "West Indies style under 20 foot ceilings, opening to a beachfront terrace among the coconut palms.",
+    "features": [
+     "Beachfront terrace",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/magnolia-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Buttonwoods Villa",
+    "sleeps": 8,
+    "facts": [
+     "3,600 sq ft",
+     "Three or four bedrooms"
+    ],
+    "lede": "The most private villa on the island, wrapped in gardens, with 2,500 square feet of beachfront terraces.",
+    "features": [
+     "Beachfront terraces",
+     "Breakfast basket each morning",
+     "Minibar and Nespresso machine",
+     "Air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/kamalame-cay/rooms/buttonwoods-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "abaco-inn": {
+  "rooms": [
+   {
+    "name": "Ocean-view Rooms",
+    "sleeps": 2,
+    "facts": [
+     "Four",
+     "Queen bed"
+    ],
+    "lede": "Small, simple rooms for two, each with a porch and a pair of Adirondack chairs.",
+    "features": [
+     "Porch with Adirondack chairs",
+     "Air conditioning and ceiling fans",
+     "Mini fridge"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/rooms/ocean-view-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Cottages",
+    "sleeps": 4,
+    "facts": [
+     "King bed and a queen sleeper sofa"
+    ],
+    "lede": "A bedroom, a living room and a kitchenette, with a deck that faces the sea.",
+    "features": [
+     "Living room with a queen sleeper sofa",
+     "Kitchenette",
+     "Private deck",
+     "Air conditioning and ceiling fans",
+     "Mini fridge"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/rooms/ocean-view-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Harbour View Cottages",
+    "sleeps": 4,
+    "facts": [
+     "King bed and a queen sleeper sofa"
+    ],
+    "lede": "The same layout, looking over the harbor and the boats coming and going.",
+    "features": [
+     "Living room with a queen sleeper sofa",
+     "Kitchenette",
+     "Private deck",
+     "Air conditioning and ceiling fans",
+     "Mini fridge"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/rooms/harbour-view-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Hill Top Cottage",
+    "sleeps": 2,
+    "facts": [
+     "One bedroom",
+     "King bed"
+    ],
+    "lede": "The newest cottage, on the highest point of the inn, with a porch on its own grassy rise above the Atlantic.",
+    "features": [
+     "Private porch",
+     "Living area and kitchenette",
+     "Air conditioning and ceiling fans",
+     "Mini fridge"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/rooms/hill-top-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sunset Point Villas",
+    "sleeps": null,
+    "facts": [
+     "Thirteen",
+     "One to four bedrooms",
+     "Rented by the week"
+    ],
+    "lede": "Bahamian style villas on the water, no two alike. Three have a pool, and several have a private dock.",
+    "features": [
+     "Water views",
+     "Traditional Bahamian style"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/rooms/sunset-point-villas-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bahamas/abaco-inn/rooms/sunset-point-villas-2"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

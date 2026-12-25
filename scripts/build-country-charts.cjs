@@ -9,14 +9,16 @@ const FEATS50 = feature(topo, topo.objects.countries).features;
 // Small islands framed close (Ibiza) draw from the 1:10m stock, as the region insets do; at 1:50m the coast is a polygon.
 const topo10 = require("world-atlas/countries-10m.json");
 const FEATS10 = feature(topo10, topo10.objects.countries).features;
-const FINE = new Set(["spain-ibiza", "spain-isla-mallorca"]);
+const FINE = new Set(["spain-ibiza", "spain-isla-mallorca", "virgin-islands"]);
+// One destination, two flags (25 Dec 2026): the Virgin Islands page sells the US and the British islands, so both are drawn as the place itself.
+const ALSO = { "virgin-islands": ["U.S. Virgin Is."] };
 const countries = require("../lib/content/countries-library.json").countries;
 const stays = require("../lib/content/stays.json").stays;
 
 const W = 1000;
 // Hand-set frames where the stays sit in one corner of a scattered country (Society Islands, not the Marquesas).
 // Ibiza: the island, not the whole of Spain.
-const FRAME = { tahiti: [-152.4, -18.0, -147.4, -14.6], "spain-ibiza": [1.05, 38.75, 1.85, 39.2], "spain-isla-mallorca": [2.25, 39.22, 3.55, 40.02],
+const FRAME = { tahiti: [-152.4, -18.0, -147.4, -14.6], "spain-ibiza": [1.05, 38.75, 1.85, 39.2], "spain-isla-mallorca": [2.25, 39.22, 3.55, 40.02], "virgin-islands": [-65.12, 17.64, -64.22, 18.78],
   // Alaska (19 Nov 2026): no stays yet, so the chart frames the coast the UnCruise voyages sail, Dutch Harbor to Ketchikan.
   alaska: [-168.5, 52.5, -129.5, 64.5] };
 // Place names drawn on a country's chart (lat, lng, text; the text starts at the point). Set by hand,
@@ -40,7 +42,9 @@ const shift = (wrap) => (ring) => (wrap ? ring.map(([x, y]) => [x < 0 ? x + 360 
 const out = {};
 for (const c of countries) {
   const FEATS = FINE.has(c.slug) ? FEATS10 : FEATS50;
-  const f = FEATS.find((x) => x.properties.name === c.atlasName);
+  const own = [c.atlasName, ...(ALSO[c.slug] || [])];
+  const parts = FEATS.filter((x) => own.includes(x.properties.name));
+  const f = parts.length < 2 ? parts[0] : { ...parts[0], geometry: { type: "MultiPolygon", coordinates: parts.flatMap((x) => polysOf(x.geometry)) } };
   if (!f) { console.log("no geometry", c.slug, c.atlasName); continue; }
   let wrap = false;
   let polys = polysOf(f.geometry);
@@ -96,7 +100,7 @@ for (const c of countries) {
   const geomPath = (g) => polysOf(g).map((poly) => poly.map(ringPath).join("")).join("");
   const neighbors = [], nlabels = [];
   for (const g of FEATS) {
-    if (g === f) continue;
+    if (own.includes(g.properties.name)) continue;
     const d = geomPath(g.geometry); if (!d) continue;
     neighbors.push({ name: g.properties.name, d });
     const big = polysOf(g.geometry).map((p) => S(p[0])).filter((r) => inside(ringBox(r))).sort((a, b) => area(b) - area(a))[0];

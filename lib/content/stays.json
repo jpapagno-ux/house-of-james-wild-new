@@ -8281,6 +8281,108 @@
    "placeSlug": null
   },
   {
+   "slug": "bitter-end-yacht-club",
+   "name": "Bitter End Yacht Club, Virgin Gorda",
+   "ledgerId": "STY-2026-000699",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A family's harbor since 1969, built by sailors on the North Sound",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/bitter-end-yacht-club/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Sailors",
+    "Families",
+    "Water sports"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.4993,
+    "lng": -64.3576
+   },
+   "airport": "Virgin Gorda Airport (VIJ)",
+   "airportDirections": "From Virgin Gorda Airport (VIJ), about 15 minutes by taxi to Gun Creek, then the resort's free ferry, 7 to 10 minutes.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Beach Bungalows stand on Pelican Beach with wraparound terraces. The two story Marina Lofts hang over the sea with their own dock. Marina House has four rooms looking down on the anchorage, booked one by one or all together."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Hobie Cats, kayaks, paddleboards and windsurfers, included for guests staying in the rooms, with the regattas and the weekly program.",
+     "Guided snorkel trips, sunset sails and private lessons, at extra cost."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "The Clubhouse, serving dinner by the water since 1969",
+     "The Quarterdeck, a mariner's library and a bar for the sunset",
+     "The Market, for a picnic or a galley"
+    ]
+   },
+   "onlyHere": [
+    "A place on the start line of the resort's own regatta, included with your room."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Hokin family sailed into the North Sound aboard their ketch Alianora in 1969, and bought the property in 1973, when it was a few cottages and a bar. It is still the family's place and still built around boats, with a protected anchorage, a clubhouse and a small number of rooms on the shore and above the water."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "From Virgin Gorda Airport (VIJ), take a taxi to Gun Creek, about 15 minutes, then the resort's free ferry, 7 to 10 minutes. From Beef Island, Tortola (EIS), the resort can send its own boat, or you can take the public ferry to Spanish Town and go on by taxi to Gun Creek.",
+    "signature_experiences": "A Hobie Cat before breakfast, a snorkel on the reef, a sundowner at The Quarterdeck.",
+    "who_its_for": "Sailors, families who want everyone on the water, and anyone who likes a harbor view."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Bitter End Yacht Club?",
+     "a": "From Virgin Gorda Airport (VIJ), take a taxi to Gun Creek, about 15 minutes. The resort's free ferry crosses in 7 to 10 minutes. A private boat transfer from Beef Island, Tortola (EIS), can be arranged."
+    },
+    {
+     "q": "Do you need a boat to stay at Bitter End Yacht Club?",
+     "a": "No. There are Beach Bungalows, Marina Lofts and Marina House rooms on shore."
+    },
+    {
+     "q": "Are water sports included at Bitter End Yacht Club?",
+     "a": "For guests in the rooms, the Hobie Cats, kayaks, paddleboards and windsurfers are included, with the regattas and the weekly program. Guided snorkel trips, sunset sails and private lessons cost extra."
+    },
+    {
+     "q": "What kinds of rooms does Bitter End Yacht Club have?",
+     "a": "Beach Bungalows of 975 square feet, two story Marina Lofts of 1,200 square feet, and four Marina House rooms of 500 square feet."
+    },
+    {
+     "q": "Which room is best for a family?",
+     "a": "The Marina Lofts have a lounge with a daybed and trundle for children. Marina House can be taken as a whole."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "blancaneaux-lodge",
    "name": "Blancaneaux Lodge",
    "ledgerId": "STY-2026-827152",
@@ -36682,6 +36784,109 @@
    "placeSlug": null
   },
   {
+   "slug": "long-bay-beach-resort",
+   "name": "Long Bay Beach Resort, Tortola",
+   "ledgerId": "STY-2026-000698",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A mile of white sand at the west end of Tortola, with an old rum distillery for a dining room",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/long-bay-beach-resort/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Beach days",
+    "Wellness"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.3975,
+    "lng": -64.6815
+   },
+   "airport": "Terrance B. Lettsome International Airport, Beef Island (EIS)",
+   "airportDirections": "About 45 minutes by taxi from Beef Island (EIS), or 10 minutes from the West End ferry terminal if you arrive by way of St. Thomas.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Oceanfront Suites have a pergola and open to the sand. Oceanview Suites sit above them, and Hillside Rooms look out from the green slope behind. Beachside Villas have a plunge pool, and three larger houses have the space for a family or a group."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Snorkel gear, paddleboards and surfboards to use, included",
+     "Smuggler's Cove, five minutes by car, for calm water and snorkeling",
+     "Sage Mountain National Park, about 15 minutes away",
+     "Island hopping by private boat, arranged ahead"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Johnny's Beach Bar, and a swim up bar at the pool",
+     "The Cure day spa, with yoga, mat pilates and sound baths",
+     "Tennis and pickleball courts, and a gym"
+    ]
+   },
+   "onlyHere": [
+    "Dinner in an 18th century rum distillery, on the beach."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Long Bay has been a Tortola address since the late 1960s, and has been rebuilt with local materials where it could be. It has 38 rooms, suites and villas on 52 acres, a mile of white sand in front, and a restaurant in an 18th century rum distillery on the beach."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Beef Island (EIS), then about 45 minutes by taxi. Or fly to St. Thomas (STT) and take a ferry or water taxi to West End, 10 minutes from the resort.",
+    "signature_experiences": "A long walk on the sand, a morning at Smuggler's Cove, sushi upstairs as the light goes.",
+    "who_its_for": "Couples first, and families who take a villa or a house."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Long Bay Beach Resort?",
+     "a": "It is about 45 minutes by taxi from Beef Island airport (EIS). If you fly to St. Thomas, take a ferry or water taxi to West End, which is 10 minutes away."
+    },
+    {
+     "q": "Can you swim at Long Bay?",
+     "a": "Yes, when the sea is calm. The shoreline is rocky in places, so bring water shoes. For very calm water, Smuggler's Cove is five minutes by car."
+    },
+    {
+     "q": "How many rooms does Long Bay Beach Resort have?",
+     "a": "38, from Hillside Rooms to Beachside Villas, the Beach House and the Indigo Rhythm Villa."
+    },
+    {
+     "q": "Are children welcome at Long Bay Beach Resort?",
+     "a": "Yes. Families are welcome, and the houses and villas suit them best. Babysitting can be arranged."
+    },
+    {
+     "q": "What is included at the beach?",
+     "a": "Towels, loungers, cabanas, snorkel gear, surfboards and paddleboards."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "beckon-longitude-131",
    "name": "Longitude 131°",
    "ledgerId": "STY-2026-000039",
@@ -48708,6 +48913,109 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "rosewood-little-dix-bay",
+   "name": "Rosewood Little Dix Bay, Virgin Gorda",
+   "ledgerId": "STY-2026-000697",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Laurance Rockefeller's crescent bay of 1964, still the quiet side of Virgin Gorda",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/rosewood-little-dix-bay/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Families",
+    "Villas for a group"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.463,
+    "lng": -64.436
+   },
+   "airport": "Virgin Gorda Airport (VIJ)",
+   "airportDirections": "Five minutes by car from Virgin Gorda Airport (VIJ), or 20 minutes on the resort's boat from Beef Island, Tortola (EIS).",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Cottages and suites sit along the beach and in the gardens, some with their own plunge pool. The Tree House Suites recall the stilt houses of 1964. On the hill and by the sea are private villas and houses, up to the five bedroom Villa Katsura."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Snorkeling and swimming with turtles in the calm water of the bay",
+     "A morning hike to the lookouts",
+     "A sunset sail"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Sense, the resort's spa",
+     "Pools, tennis and pickleball, and a fitness center",
+     "A butler with every room"
+    ]
+   },
+   "onlyHere": [
+    "A bottle of wine that was aged under the sea, just offshore."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Laurance Rockefeller opened Little Dix Bay in 1964 and drew it to fit the land: low cottages and tree houses behind a crescent beach, with green hills at the back and a reef in front. The rooms have been renovated since, and the idea has held. Every stay comes with a butler, and turtles swim in the shallows."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Five minutes by car from Virgin Gorda Airport (VIJ). From Beef Island, Tortola (EIS), the resort's boat takes 20 minutes, at extra cost. From St. Thomas (STT) it is about an hour by boat.",
+    "signature_experiences": "Turtles before breakfast, a beach drop with a picnic, dinner at Sugar Mill with sand underfoot.",
+    "who_its_for": "Couples who want quiet and service, and families or friends taking a villa."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Rosewood Little Dix Bay?",
+     "a": "It is five minutes by car from Virgin Gorda Airport (VIJ). From Beef Island, Tortola (EIS), the resort's boat takes 20 minutes and is charged separately."
+    },
+    {
+     "q": "Is Rosewood Little Dix Bay all inclusive?",
+     "a": "No. The rate covers your room and some non-motorized water sports. Dining, the spa and island trips are separate."
+    },
+    {
+     "q": "Which rooms have a private pool?",
+     "a": "The One-Bedroom Pool Suite and the Grand One-Bedroom Pool Suite have a plunge pool. The private villas and houses have their own pools."
+    },
+    {
+     "q": "Are the villas on the beach?",
+     "a": "Columbus House has direct access to the beach. The hillside villas are above the resort with ocean views, not on the sand."
+    },
+    {
+     "q": "When did Little Dix Bay open?",
+     "a": "In 1964. It was founded by Laurance Rockefeller."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -69070,6 +69378,110 @@
    "facts": {},
    "faqs": [],
    "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "white-bay-villas",
+   "name": "White Bay Villas, Jost Van Dyke",
+   "ledgerId": "STY-2026-000708",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Nineteen villas and cottages above the white sand of Jost Van Dyke",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/white-bay-villas/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Families",
+    "Groups of friends",
+    "Couples"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.4415,
+    "lng": -64.759
+   },
+   "airport": "Terrance B. Lettsome International Airport, Beef Island (EIS)",
+   "airportDirections": "Fly to Beef Island, Tortola (EIS), or St. Thomas (STT), then take a ferry or private water taxi to Jost Van Dyke.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Seaside Cottages are the closest to the beach. Hillside and Paradise Villas look over the whole bay. The Sunset Villas face the evening, and Palm Villa, built as the owner's own home, has five bedrooms among fruit trees."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Swimming, snorkeling, paddleboarding and kayaking off White Bay Beach",
+     "The beach bars of Jost Van Dyke",
+     "The Bubbly Pool, a natural rock pool where the waves come in as foam",
+     "Day trips by boat to Tortola, Virgin Gorda and Anegada"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "The White Bay Beach Club, free for guests",
+     "Alice's Restaurant and Bar on the beach, open from noon to 9 pm",
+     "Groceries ordered ahead and waiting at your villa"
+    ]
+   },
+   "onlyHere": [
+    "Fruit picked from the garden at Palm Villa."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "White Bay Villas looks down on the beach that brings the boats to Jost Van Dyke. It is a collection of 19 villas and cottages for two people or a whole family party, each with its own kitchen and a view, and a private beach club on the sand below with a wood fired oven and power from the sun."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Beef Island, Tortola (EIS), or St. Thomas (STT), and take a ferry or private water taxi. If you fly to St. Thomas and plan to catch the last ferry, land by 3 pm. A valid passport is required.",
+    "signature_experiences": "Pizza from the beach club oven, a hammock over the bay, sunset from your own patio.",
+    "who_its_for": "Families and friends who like to cook some nights and walk to the beach."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to White Bay Villas?",
+     "a": "Fly to Tortola (EIS) or St. Thomas (STT), then take a ferry or private water taxi to Jost Van Dyke. For the last ferry from St. Thomas, plan to land by 3 pm."
+    },
+    {
+     "q": "Do the villas have air conditioning and kitchens?",
+     "a": "Yes. The villas and cottages have air conditioning and a fully equipped kitchen."
+    },
+    {
+     "q": "How many people can stay at White Bay Villas?",
+     "a": "Up to 83, across 19 villas and cottages. The largest, Palm Villa, sleeps ten or more."
+    },
+    {
+     "q": "Can groceries be delivered before we arrive?",
+     "a": "Yes. Order ahead and they are delivered to your villa before you get there."
+    },
+    {
+     "q": "Is there a restaurant at White Bay Villas?",
+     "a": "Alice's Restaurant and Bar is at the private beach club on White Bay, open from noon to 9 pm."
+    }
+   ],
+   "reviewed": true,
    "reserveChild": false,
    "parentSlug": null,
    "engine": null,

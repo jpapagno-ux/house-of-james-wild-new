@@ -957,6 +957,14 @@
    "released": true
   },
   {
+   "stay_id": "6b2ed85e64dcb035885d8dc6",
+   "slug": "bitter-end-yacht-club",
+   "name": "Bitter End Yacht Club, Virgin Gorda",
+   "country": "Virgin Islands",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a9c3ddc48b7e640309dbc19",
    "slug": "blancaneaux-lodge",
    "name": "Blancaneaux Lodge",
@@ -3824,6 +3832,14 @@
    "released": true
   },
   {
+   "stay_id": "6b2ed85e64dcb035885d8dc8",
+   "slug": "long-bay-beach-resort",
+   "name": "Long Bay Beach Resort, Tortola",
+   "country": "Virgin Islands",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6b0305736bc386f080df7814",
    "slug": "luna-volcan",
    "name": "Luna Volcán Adventure Spa",
@@ -4886,6 +4902,14 @@
    "slug": "rock-house-turks-and-caicos",
    "name": "Rock House, Turks and Caicos",
    "country": "Turks and Caicos",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b2ed85e64dcb035885d8dc7",
+   "slug": "rosewood-little-dix-bay",
+   "name": "Rosewood Little Dix Bay, Virgin Gorda",
+   "country": "Virgin Islands",
    "missing": [],
    "released": true
   },
@@ -6669,6 +6693,14 @@
    "missing": [
     "coordinates"
    ],
+   "released": true
+  },
+  {
+   "stay_id": "6b2ed85e64dcb035885d8dc9",
+   "slug": "white-bay-villas",
+   "name": "White Bay Villas, Jost Van Dyke",
+   "country": "Virgin Islands",
+   "missing": [],
    "released": true
   },
   {

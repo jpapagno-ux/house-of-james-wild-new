@@ -6982,19 +6982,19 @@
    "airports": [
     [
      "Beef Island (EIS)",
+     "Serves 5 stays in the Ledger here"
+    ],
+    [
+     "Virgin Gorda Airport (VIJ)",
      "Serves 3 stays in the Ledger here"
     ],
     [
      "St. Thomas (STT)",
      "Serves 2 stays in the Ledger here"
-    ],
-    [
-     "Virgin Gorda Airport (VIJ)",
-     "Serves 1 stay in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "EIS · STT",
+   "flyInto": "EIS · VIJ",
    "bestShort": "Ask James",
    "atlasName": "British Virgin Is."
   },

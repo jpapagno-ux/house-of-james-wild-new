@@ -1932,6 +1932,14 @@
    "released": false
   },
   {
+   "stay_id": "6b2e9b33541770594e71baaf",
+   "slug": "estate-lindholm",
+   "name": "Estate Lindholm, St. John",
+   "country": "Virgin Islands",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff904",
    "slug": "etosha-mountain-lodge",
    "name": "Etosha Mountain Lodge",
@@ -2263,6 +2271,14 @@
    "missing": [
     "coordinates"
    ],
+   "released": true
+  },
+  {
+   "stay_id": "6b2e9b33541770594e71bab0",
+   "slug": "gallows-point-resort",
+   "name": "Gallows Point Resort, St. John",
+   "country": "Virgin Islands",
+   "missing": [],
    "released": true
   },
   {
@@ -5942,6 +5958,14 @@
    "slug": "the-brando-tetiaroa",
    "name": "The Brando, Tetiaroa",
    "country": "French Polynesia (Tahiti)",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b2e9b33541770594e71bab1",
+   "slug": "the-buccaneer",
+   "name": "The Buccaneer, St. Croix",
+   "country": "Virgin Islands",
    "missing": [],
    "released": true
   },

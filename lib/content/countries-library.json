@@ -173,7 +173,7 @@
    "transfers": [],
    "flyInto": "ANU",
    "bestShort": "Ask James",
-   "atlasName": "Antigua & Barbuda"
+   "atlasName": "Antigua and Barb."
   },
   {
    "slug": "argentina",
@@ -5392,7 +5392,9 @@
    "transfers": [],
    "flyInto": "CHS",
    "bestShort": "Ask James",
-   "atlasName": "South Carolina"
+   "atlasName": "United States of America",
+   "useStays": true,
+   "chartLabel": "South Carolina"
   },
   {
    "slug": "spain",
@@ -5975,7 +5977,7 @@
    "transfers": [],
    "flyInto": "UVF",
    "bestShort": "Dec–Apr",
-   "atlasName": "St Lucia"
+   "atlasName": "Saint Lucia"
   },
   {
    "slug": "switzerland",
@@ -6923,6 +6925,74 @@
    "flyInto": "CXR · SGN",
    "bestShort": "Dec–Apr",
    "atlasName": "Vietnam"
+  },
+  {
+   "slug": "virgin-islands",
+   "name": "Virgin Islands",
+   "region": "caribbean-mexico",
+   "regionName": "Caribbean & Mexico",
+   "ledgerId": "DST-2026-000062",
+   "subtitle": "St. John, St. Croix and the islands between",
+   "leading": "Two flags and dozens of islands, close enough to see one from the next. In the US Virgin Islands, more than half of St. John is national park and St. Croix keeps its old Danish towns; across the water, the British Virgin Islands are best met by boat. The trade winds are steady, the swimming is easy, and US citizens need no passport for the American side.",
+   "hero": {
+    "src": "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b/68681192553c6e38007c6a55_VI%20SailViewHero.jpg",
+    "alt": "Virgin Islands, Caribbean & Mexico"
+   },
+   "story": [
+    {
+     "eyebrow": "St. John, St. Croix and the islands between",
+     "title": "Choose an island, then go and see the others",
+     "blocks": [
+      {
+       "p": "St. John is the quiet one: green hills, a national park that covers more than half the island, and beaches you walk to. Cruz Bay is its small harbor town, with the ferries, the restaurants and the sunset."
+      },
+      {
+       "p": "St. Croix is larger and lies apart to the south, with sugar mills, the harbor at Christiansted and Buck Island offshore."
+      },
+      {
+       "p": "The British Virgin Islands begin just across the channel. Tortola, Jost Van Dyke and Virgin Gorda can be reached by ferry or on a day's sail; bring a passport for that side."
+      }
+     ],
+     "image": {
+      "src": "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b/6a690d3b7a19530bd5445aa2_Island%20Hoping.jpg",
+      "alt": "Virgin Islands: Choose an island, then go and see the others"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "Beaches, trails and a boat for the day",
+     "blocks": [
+      {
+       "p": "Come for snorkeling straight off the beach, short hikes that end at the water, and a day under sail between the islands. Couples do well here, and so do families with children old enough to snorkel."
+      },
+      {
+       "p": "We plan the island, the stay and the boat together, so that the crossings fit the flights."
+      }
+     ],
+     "image": {
+      "src": "https://cdn.prod.website-files.com/679d1c7de0254ea4d176361b/6a690d368f6b85f2770d6f28_Paddle-Boarding.jpg",
+      "alt": "Virgin Islands: Beaches, trails and a boat for the day"
+     }
+    }
+   ],
+   "facts": [],
+   "faqs": [],
+   "contentStatus": "none",
+   "months": [],
+   "airports": [
+    [
+     "St. Thomas (STT)",
+     "Serves 2 stays in the Ledger here"
+    ],
+    [
+     "St. Croix (STX)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "STT · STX",
+   "bestShort": "Ask James",
+   "atlasName": "British Virgin Is."
   },
   {
    "slug": "wyoming",

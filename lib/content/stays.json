@@ -18293,6 +18293,107 @@
    "placeSlug": null
   },
   {
+   "slug": "estate-lindholm",
+   "name": "Estate Lindholm, St. John",
+   "ledgerId": "STY-2026-000691",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Twenty-one rooms among Danish ruins, on the hill above Cruz Bay",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/estate-lindholm/g2"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Walkers",
+    "Adults only"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.3349,
+    "lng": -64.7975
+   },
+   "airport": "Cyril E. King Airport, St. Thomas (STT)",
+   "airportDirections": "Fly into St. Thomas (STT), then take the ferry to Cruz Bay. The inn is on the hillside above the harbor.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Twenty-one rooms, each with a private balcony and a wet bar. Most look over the harbor to St. Thomas; a few sit in the garden. The Plantation Cottage keeps its 18 inch walls of stone, brick and cut coral."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Honeymoon and Salomon beaches, a short hike away on national park trails.",
+     "Snorkeling, diving, sailing and sea kayaking, arranged from Cruz Bay.",
+     "Day trips by ferry to St. Thomas and the British Virgin Islands."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A pool that looks over the harbor to St. Thomas",
+     "Continental breakfast each morning, and an honor bar",
+     "Beach chairs, towels, floats and a cooler to take with you"
+    ]
+   },
+   "onlyHere": [
+    "A beach you walk to through the park, and dinner in town without a car."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Estate Lindholm is a small, adults-only inn set among restored Danish ruins, on land settled in the 1720s. The Morrisette family has lived here since 1950 and still runs it. Virgin Islands National Park begins at the edge of the property, and Cruz Bay is a walk down the hill."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into St. Thomas (STT) and take the ferry to Cruz Bay on St. John. The inn is just above town.",
+    "signature_experiences": "The trail to Honeymoon Beach, sunset over St. Thomas from your balcony, dinner in Cruz Bay.",
+    "who_its_for": "Couples and independent travelers who want a small place near town and trail."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does Estate Lindholm have?",
+     "a": "Twenty-one, each with a private balcony, a wet bar and air conditioning."
+    },
+    {
+     "q": "Is Estate Lindholm adults only?",
+     "a": "Yes. Guests must be 18 or older."
+    },
+    {
+     "q": "Can you walk to the beach from Estate Lindholm?",
+     "a": "Yes. Honeymoon and Salomon beaches are a short hike away along national park trails."
+    },
+    {
+     "q": "Do you need a car at Estate Lindholm?",
+     "a": "Not for town or the main beaches: Cruz Bay is within walking distance and taxis are easy to find. A rental helps for the remote beaches."
+    },
+    {
+     "q": "Is breakfast included at Estate Lindholm?",
+     "a": "Yes, a continental breakfast."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "etosha-mountain-lodge",
    "name": "Etosha Mountain Lodge",
    "ledgerId": "STY-2026-000085",
@@ -20936,6 +21037,107 @@
     "classifiedBy": "James Papagno (approved 2 Nov 2026, drafted by Claude)",
     "classifiedAt": "2026-11-02"
    },
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "gallows-point-resort",
+   "name": "Gallows Point Resort, St. John",
+   "ledgerId": "STY-2026-000690",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "One bedroom suites on a private point, five minutes' walk from Cruz Bay",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/gallows-point-resort/g2"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Longer stays",
+    "Snorkeling"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 18.329,
+    "lng": -64.7985
+   },
+   "airport": "Cyril E. King Airport, St. Thomas (STT)",
+   "airportDirections": "Fly into St. Thomas (STT), then take the ferry to Cruz Bay. The resort's shuttle meets you at the ferry terminal.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "One bedroom suites in four kinds: ocean or harbor view, upper or lower level. Upper suites put the bedroom in a loft; lower ones open to a patio. Each sleeps up to five."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Snorkeling on the reef around the point, a few steps from the suites",
+     "The beaches and trails of Virgin Islands National Park",
+     "Charter boats, car rental and massages, arranged by the concierge"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "An oceanfront pool and jacuzzi, and a fitness center",
+     "Ocean 362, the restaurant and open-air bar, for dinner over the water",
+     "A shuttle to and from the ferry"
+    ]
+   },
+   "onlyHere": [
+    "A swim off the point in the morning and the sunset over St. Thomas at night."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Gallows Point has five acres of its own, a green peninsula with the harbor on one side and Pillsbury Sound on the other. Every suite has a full kitchen, a living room and a terrace or balcony on the water, and the town of Cruz Bay is a five minute walk away."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into St. Thomas (STT) and take the ferry to Cruz Bay. The resort runs a complimentary shuttle from the ferry terminal.",
+    "signature_experiences": "Snorkeling off the point, coffee on the terrace, dinner at Ocean 362.",
+    "who_its_for": "Couples and small families with older children who like a kitchen and their own space."
+   },
+   "faqs": [
+    {
+     "q": "Are children welcome at Gallows Point Resort?",
+     "a": "Yes, from the age of five."
+    },
+    {
+     "q": "How far is Gallows Point Resort from Cruz Bay?",
+     "a": "About a five minute walk."
+    },
+    {
+     "q": "Do the suites have kitchens?",
+     "a": "Yes. Every suite is a one bedroom with a full kitchen, a living room and a queen sleeper sofa."
+    },
+    {
+     "q": "Does Gallows Point Resort close during the year?",
+     "a": "It closes in part each September for maintenance. A few suites stay open, with fewer services, and the restaurant closes for the month."
+    },
+    {
+     "q": "How do you get to Gallows Point Resort?",
+     "a": "Fly into St. Thomas, take the ferry to Cruz Bay, and the resort's shuttle will meet you."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
    "volumes": [
     "stays"
    ],
@@ -61377,6 +61579,109 @@
     "6ae697537191ebcc71e7962d",
     "6ae69753394cca909a47cc77"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-buccaneer",
+   "name": "The Buccaneer, St. Croix",
+   "ledgerId": "STY-2026-000692",
+   "country": "Virgin Islands",
+   "countrySlug": "virgin-islands",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A family's resort since 1947, with three beaches and a sugar mill from 1733",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/usvi/the-buccaneer/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Families",
+    "Golf and tennis",
+    "Groups and celebrations"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 17.7565,
+    "lng": -64.673
+   },
+   "airport": "Henry E. Rohlsen Airport, St. Croix (STX)",
+   "airportDirections": "Fly into St. Croix (STX) and continue by road to the east side of Christiansted harbor.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Rooms in the hilltop Great House, along the ocean or right on the beach, each with a balcony or patio. Family Cottage Suites have a children's room, and the six bedroom Beach House takes a whole party."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Snorkel gear, kayaks and paddleboards at the beach, included.",
+     "Mermaid Beach for company, Grotto Beach for a book, and Whistle Beach over the hill for quiet.",
+     "A Kids' Camp, included in the stay."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Beauregard's on the Beach, for sushi, tacos, seafood and live music",
+     "Two pools, a spa and a fitness center",
+     "An 18 hole golf course above the sea, and eight tennis courts"
+    ]
+   },
+   "onlyHere": [
+    "Breakfast above Christiansted harbor, on an estate that dates to 1653."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Armstrong family opened The Buccaneer in 1947 with eleven rooms in a restored Danish Great House, and it has stayed in the family. It now has 131 rooms on 340 acres of St. Croix, with three beaches, an 18 hole golf course and a sugar mill from 1733, looking across the water to Christiansted."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly into St. Croix (STX). US citizens arriving from the mainland or Puerto Rico do not need a passport.",
+    "signature_experiences": "Golf along the shore at Grotto Beach, a morning's snorkeling, dinner beside the old sugar mill.",
+    "who_its_for": "Families across three generations, golfers, and wedding parties."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does The Buccaneer have?",
+     "a": "131, from Great House rooms to beachfront rooms, suites and a six bedroom Beach House."
+    },
+    {
+     "q": "Do US citizens need a passport for St. Croix?",
+     "a": "Not when they travel from the US mainland or Puerto Rico. The resort advises bringing a birth certificate with a raised seal and a government photo ID."
+    },
+    {
+     "q": "What is included in a stay at The Buccaneer?",
+     "a": "Most stays include a full buffet breakfast, snorkel gear, kayaks and paddleboards, beach and pool loungers, WiFi, parking and the Kids' Camp."
+    },
+    {
+     "q": "Does The Buccaneer have golf and tennis?",
+     "a": "Yes, an 18 hole course above the Caribbean and eight tennis courts."
+    },
+    {
+     "q": "Are dogs allowed at The Buccaneer?",
+     "a": "Small dogs are welcome with approval in advance and a daily fee. They are not allowed on the beaches, by the pools or in the restaurants."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {

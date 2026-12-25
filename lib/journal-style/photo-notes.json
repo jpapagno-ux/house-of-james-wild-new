@@ -34614,5 +34614,61 @@
     "section": "experiences"
    }
   }
+ },
+ "estate-lindholm": {
+  "describe": {
+   "hero": {
+    "alt": "Cruz Bay seen from Estate Lindholm, St. John",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Estate Lindholm, St. John, US Virgin Islands",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Green hillside and clear blue water, St. John",
+    "section": "exterior"
+   }
+  }
+ },
+ "gallows-point-resort": {
+  "describe": {
+   "hero": {
+    "alt": "Gallows Point Resort, Cruz Bay, St. John",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The oceanfront pool at Gallows Point Resort, St. John",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "Ocean 362, the restaurant at Gallows Point Resort",
+    "section": "dining"
+   }
+  }
+ },
+ "the-buccaneer": {
+  "describe": {
+   "hero": {
+    "alt": "Grotto Beach at The Buccaneer, St. Croix",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The front entrance to the Great House at The Buccaneer, St. Croix",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The Mermaid Restaurant on the beach at The Buccaneer",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "A cabana on Mermaid Beach at The Buccaneer, St. Croix",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The beachfront pool at The Buccaneer, St. Croix",
+    "section": "pool"
+   }
+  }
  }
 }

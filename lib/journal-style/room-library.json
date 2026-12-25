@@ -24517,5 +24517,318 @@
     "plungePool": false
    }
   ]
+ },
+ "guana-island": {
+  "rooms": [
+   {
+    "name": "Sea View Cottages",
+    "sleeps": 2,
+    "facts": [
+     "About 500 sq ft",
+     "King bed, or two twins"
+    ],
+    "lede": "Stone and louvres on the ridge, with a private terrace over the Caribbean, the Atlantic or both.",
+    "features": [
+     "Private terrace",
+     "Two of the cottages have a private pool",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/sea-view-cottages-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/sea-view-cottages-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Jost Villa",
+    "sleeps": null,
+    "facts": [
+     "5,000 sq ft",
+     "Three king bedrooms, three and a half baths"
+    ],
+    "lede": "The largest villa, set into the mountainside, with both seas in view from the infinity pool. Taken with one, two or three bedrooms.",
+    "features": [
+     "Infinity pool and jacuzzi",
+     "Private golf cart",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/jost-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/jost-villa-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Harbour Villa",
+    "sleeps": null,
+    "facts": [
+     "1,288 sq ft",
+     "Three bedrooms, two baths"
+    ],
+    "lede": "On the ridge, with wide terraces and an infinity pool. Taken with one, two or three bedrooms.",
+    "features": [
+     "Infinity pool and jacuzzi",
+     "Kitchenette",
+     "Private golf cart",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/harbour-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/harbour-villa-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "North Beach Villa",
+    "sleeps": null,
+    "facts": [
+     "870 sq ft",
+     "Two king bedrooms, two baths"
+    ],
+    "lede": "The only place to stay on North Beach, tucked into the dune on the Atlantic side.",
+    "features": [
+     "Private pool",
+     "Kitchenette",
+     "Private golf cart",
+     "Air conditioning and WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/north-beach-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/guana-island/rooms/north-beach-villa-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "cooper-island-beach-club": {
+  "rooms": [
+   {
+    "name": "Guest Rooms",
+    "sleeps": 2,
+    "facts": [
+     "Beachfront",
+     "Eight rooms in all"
+    ],
+    "lede": "Bright, open rooms among the palms, with a balcony on the Sir Francis Drake Channel.",
+    "features": [
+     "Private balcony",
+     "Fan cooled, no air conditioning",
+     "A connecting door makes a two bedroom suite"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/rooms/guest-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/rooms/guest-rooms-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Rooms",
+    "sleeps": 2,
+    "facts": [
+     "At the quiet edge of the resort"
+    ],
+    "lede": "The best views on the property, and more space and privacy. Room 12 has its own deck.",
+    "features": [
+     "Robes and slippers",
+     "Binoculars",
+     "Fan cooled, no air conditioning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/rooms/premium-rooms-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/cooper-island-beach-club/rooms/premium-rooms-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "anegada-beach-club": {
+  "rooms": [
+   {
+    "name": "Beachfront Palapa Retreat",
+    "sleeps": 3,
+    "facts": [
+     "Open air",
+     "King bed and a sofa that makes a twin"
+    ],
+    "lede": "On top of the dunes, with the ocean in view from the bed, the bathroom and the deck.",
+    "features": [
+     "Deck over the dunes",
+     "Coffee maker and ice chest",
+     "WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/beachfront-palapa-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beachfront Palapa Retreat with Bathtub Deck",
+    "sleeps": 3,
+    "facts": [
+     "Open air",
+     "King bed and a sofa that makes a twin"
+    ],
+    "lede": "The same setting, with an extra deck and two bathtubs side by side for the sunset.",
+    "features": [
+     "Second deck with two bathtubs",
+     "Deck over the dunes",
+     "Coffee maker and ice chest",
+     "WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/bathtub-deck-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/bathtub-deck-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Palapa Retreat",
+    "sleeps": 3,
+    "facts": [
+     "Open air",
+     "King bed and a sofa that makes a twin"
+    ],
+    "lede": "Just behind the beachfront palapas, with the water still in view from the bed.",
+    "features": [
+     "Deck over the dunes",
+     "Coffee maker and ice chest",
+     "WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/ocean-view-palapa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/ocean-view-palapa-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Surfside Palapa Retreat, Two Bedroom",
+    "sleeps": 6,
+    "facts": [
+     "Open air",
+     "Two palapas, each with a king bed and a sofa that makes a twin"
+    ],
+    "lede": "Two palapas set high and joined by a shared deck.",
+    "features": [
+     "Deck over the dunes",
+     "Coffee maker and ice chest",
+     "WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/surfside-two-bedroom-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/surfside-two-bedroom-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Surfside Palapa Retreat",
+    "sleeps": 3,
+    "facts": [
+     "Open air",
+     "King bed and a sofa that makes a twin"
+    ],
+    "lede": "The private one, at the far end of the property, with its own way in and room to park.",
+    "features": [
+     "Deck over the dunes",
+     "Coffee maker and ice chest",
+     "WiFi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/surfside-palapa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/anegada-beach-club/rooms/surfside-palapa-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "King Hotel Room",
+    "sleeps": 2,
+    "facts": [
+     "Poolside",
+     "King bed"
+    ],
+    "lede": "A simple, cool room by the pool. Rooms on the second level are reached by stairs.",
+    "features": [
+     "Outdoor deck",
+     "Air conditioning and ceiling fan",
+     "Coffee maker and mini refrigerator"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Twin Hotel Room",
+    "sleeps": 3,
+    "facts": [
+     "Poolside",
+     "Two twin beds"
+    ],
+    "lede": "The King Hotel Room with two twin beds.",
+    "features": [
+     "Outdoor deck",
+     "Air conditioning and ceiling fan",
+     "Coffee maker and mini refrigerator"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Family Suite",
+    "sleeps": 6,
+    "facts": [
+     "Second level, reached by stairs",
+     "A king room and a twin room, two baths"
+    ],
+    "lede": "Two rooms with a door between them, each with its own bathroom and deck.",
+    "features": [
+     "Outdoor deck",
+     "Air conditioning and ceiling fan",
+     "Coffee maker and mini refrigerator"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "saba-rock": {
+  "rooms": [
+   {
+    "name": "Guest Rooms",
+    "sleeps": 2,
+    "facts": [
+     "530 to 538 sq ft",
+     "King bed"
+    ],
+    "lede": "Jewel colors, surfboards on the wall and a private balcony on the water. Two of the rooms adjoin.",
+    "features": [
+     "Private balcony",
+     "Air conditioning and WiFi",
+     "Minibar and coffee machine",
+     "Frette linen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/saba-rock/rooms/guest-rooms-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Starfish, Seahorse and Turtle Suites",
+    "sleeps": 4,
+    "facts": [
+     "1,200 to 3,000 sq ft with the terrace",
+     "King bed and a queen sofa bed"
+    ],
+    "lede": "The feel of an apartment, with a living room, a dining area and a terrace on the North Sound.",
+    "features": [
+     "Large private terrace",
+     "Bathtub and shower",
+     "Air conditioning and WiFi",
+     "Minibar and coffee machine",
+     "Frette linen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/bvi/saba-rock/rooms/suites-1"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

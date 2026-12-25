@@ -34670,5 +34670,109 @@
     "section": "pool"
    }
   }
+ },
+ "guana-island": {
+  "describe": {
+   "hero": {
+    "alt": "A white sand beach reached only by boat, Guana Island",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "White Bay Beach, Guana Island",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "A hiker above the sea on Guana Island",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The stone dining terrace at the clubhouse, Guana Island",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "The cottages on the ridge of Guana Island, seen from the sea",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "A tortoise on Guana Island",
+    "section": "experiences"
+   }
+  }
+ },
+ "cooper-island-beach-club": {
+  "describe": {
+   "hero": {
+    "alt": "Manchioneel Bay from Cooper Island Beach Club",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Rooms above the beach at Cooper Island Beach Club",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Yachts at sunset off the dock, Cooper Island",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "A flight of beers from the Cooper Island microbrewery",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "Loungers under the palms at Cooper Island Beach Club",
+    "section": "exterior"
+   }
+  }
+ },
+ "anegada-beach-club": {
+  "describe": {
+   "hero": {
+    "alt": "A palapa in the dunes at Anegada Beach Club",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Sunset on the beach, Anegada",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The pool under the palms at Anegada Beach Club",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "The poolside restaurant at Anegada Beach Club",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "Two kitesurfers off Anegada",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "A palapa lit at dusk, Anegada Beach Club",
+    "section": "exterior"
+   }
+  }
+ },
+ "saba-rock": {
+  "describe": {
+   "hero": {
+    "alt": "Saba Rock in the North Sound, Virgin Gorda",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Saba Rock from the air, North Sound",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The whole of Saba Rock, with a kite beyond",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Lunch by the water at Saba Rock",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "Kiteboarding off Saba Rock",
+    "section": "exterior"
+   }
+  }
  }
 }

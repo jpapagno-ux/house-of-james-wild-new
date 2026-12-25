@@ -34518,5 +34518,101 @@
     "section": "exterior"
    }
   }
+ },
+ "french-leave-resort": {
+  "describe": {
+   "hero": {
+    "alt": "The pool deck at sunset, French Leave Resort, Eleuthera",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "The harbor view from 1648, the restaurant at French Leave Resort",
+    "section": "dining"
+   },
+   "g2": {
+    "alt": "Beachside dining at French Leave Resort, Eleuthera",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "The private pool at Royal Island House, French Leave Resort",
+    "section": "pool"
+   },
+   "g4": {
+    "alt": "Royal Island House at French Leave Resort, Eleuthera",
+    "section": "exterior"
+   }
+  }
+ },
+ "the-potlatch-club": {
+  "describe": {
+   "hero": {
+    "alt": "The Potlatch Club from the air, above its pink sand beach on Eleuthera",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A walk on the beach at The Potlatch Club, Eleuthera",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "The Sand Bar at The Potlatch Club",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "The Clubhouse at The Potlatch Club, Eleuthera",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "The Fig Tree restaurant at The Potlatch Club",
+    "section": "dining"
+   }
+  }
+ },
+ "kamalame-cay": {
+  "describe": {
+   "hero": {
+    "alt": "A deck with chairs above the ocean at Kamalame Cay, Andros",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The beach at Kamalame Cay, Andros",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Palms on South Beach, Kamalame Cay",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The overwater spa at Kamalame Cay",
+    "section": "experiences"
+   },
+   "g4": {
+    "alt": "Rose Apple cottage among the trees above the beach, Kamalame Cay",
+    "section": "exterior"
+   }
+  }
+ },
+ "abaco-inn": {
+  "describe": {
+   "hero": {
+    "alt": "Abaco Inn from the air, between two seas on Elbow Cay",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Hope Town and its red and white striped lighthouse from the air, Elbow Cay",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "The pool at Abaco Inn with the ocean beyond",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "The restaurant patio at Abaco Inn, looking to the ocean",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "Tahiti Beach at sunset, Elbow Cay",
+    "section": "experiences"
+   }
+  }
  }
 }

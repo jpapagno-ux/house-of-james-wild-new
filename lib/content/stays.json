@@ -9277,6 +9277,109 @@
    "placeSlug": null
   },
   {
+   "slug": "bungalows-key-largo",
+   "name": "Bungalows Key Largo",
+   "ledgerId": "STY-2026-000817",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Bungalows with an outdoor tub, by the bay in Key Largo",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "All inclusive",
+    "Easy to reach"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.099,
+    "lng": -80.437
+   },
+   "airport": "Miami International Airport (MIA)",
+   "airportDirections": "Fly to Miami and drive south on the Overseas Highway to Key Largo.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Waterfront Bungalows face the sunset. Garden Bungalows, with a king bed or two queens, sit among the palms and flowers."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A sail on Florida Bay",
+     "Kayaking and paddleboarding from the beach",
+     "Yoga in the morning"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Five restaurants, with meals and drinks included",
+     "The Zen Pool and the Sunset Pool",
+     "Kayaks, paddleboards, snorkel gear and bicycles",
+     "The Zen Garden Spa and group yoga"
+    ]
+   },
+   "onlyHere": [
+    "A bath outdoors while the sun goes down over the bay."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Bungalows Key Largo is an all inclusive resort for adults of 21 and over, with 1,000 feet of shoreline on the bay side. Every guest has a bungalow of their own, with a veranda, an outdoor soaking tub and an outdoor shower. Meals and drinks are part of the rate."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Drive from Miami to Key Largo on the Overseas Highway.",
+    "signature_experiences": "Sunset from the tub, supper by the water, a sail on the bay.",
+    "who_its_for": "Couples who want one price and no planning."
+   },
+   "faqs": [
+    {
+     "q": "Is Bungalows Key Largo adults only?",
+     "a": "Yes. Every guest must be 21 or over."
+    },
+    {
+     "q": "What is included?",
+     "a": "Meals at the restaurants, drinks, kayaks, paddleboards, snorkel gear, bicycles on the property, yoga classes and transport within five miles. Tips are not included, and one restaurant adds a fee on stays of fewer than four nights."
+    },
+    {
+     "q": "How big are the bungalows?",
+     "a": "About 900 square feet, counting the outdoor space, for up to four adults."
+    },
+    {
+     "q": "Which bungalows have the sunset?",
+     "a": "The Waterfront Bungalows, along the shoreline."
+    },
+    {
+     "q": "How do you get there?",
+     "a": "By car from Miami, on the Overseas Highway."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "busuanga-bay-lodge",
    "name": "Busuanga\nBay Lodge",
    "ledgerId": "STY-2026-000615",
@@ -36410,6 +36513,108 @@
    "placeSlug": null
   },
   {
+   "slug": "little-palm-island",
+   "name": "Little Palm Island, Florida Keys",
+   "ledgerId": "STY-2026-000816",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Thirty thatched suites on an island with no road to it",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/g2"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Divers and anglers",
+    "Quiet"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 24.6238,
+    "lng": -81.403
+   },
+   "airport": "Key West International Airport (EYW)",
+   "airportDirections": "Drive to the Welcome Station on Little Torch Key, then cross on the resort's own motor yacht. A seaplane or your own boat also works.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Island Escape and Island Romance Suites are about 550 square feet. The Island Grand and Island Premier Suites are around 1,000, with an outdoor copper tub and a fire pit on a private patch of beach."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Fishing in the backcountry, offshore and on the reef",
+     "A seaplane day to the Dry Tortugas",
+     "A sunset cruise"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "The Dining Room and the Palapa Bar",
+     "A lagoon pool and a quiet beach",
+     "Kayaks, paddleboards and small Boston Whalers for guests",
+     "A marina with room for your own boat"
+    ]
+   },
+   "onlyHere": [
+    "An evening with no phone in the room and no road off the island."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Little Palm Island is a private island in the Lower Keys that you reach only by boat or seaplane. There are 30 thatched suites in 15 buildings, never more than 60 guests, and no phones or televisions in the rooms. It is for adults of 18 and over."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "By the resort's motor yacht from its Welcome Station on Little Torch Key, by seaplane, or on your own boat.",
+    "signature_experiences": "Looe Key Reef in the morning, a hammock in the afternoon, dinner by the water.",
+    "who_its_for": "Couples who want to be hard to reach."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Little Palm Island?",
+     "a": "By the resort's motor yacht from Little Torch Key, by seaplane, or on your own boat to the private marina."
+    },
+    {
+     "q": "Is Little Palm Island adults only?",
+     "a": "Yes. Guests are 18 and over."
+    },
+    {
+     "q": "How many people stay on the island?",
+     "a": "No more than 60, in 30 suites."
+    },
+    {
+     "q": "Do the rooms have television or phones?",
+     "a": "No. That is the point of the place."
+    },
+    {
+     "q": "Can you dive or snorkel?",
+     "a": "Yes. Guided trips go to Looe Key Reef, usually at 10 am and 2 pm, when the weather allows."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "little-tubu-camp",
    "name": "Little Tubu Camp",
    "ledgerId": "STY-2026-000343",
@@ -49386,80 +49591,6 @@
    "placeSlug": null
   },
   {
-   "slug": "rock-house-turks-and-caicos",
-   "name": "Rock House, Turks and Caicos",
-   "ledgerId": "STY-2026-000090",
-   "country": "Turks and Caicos",
-   "countrySlug": "turks-caicos",
-   "regionSlug": "caribbean-mexico",
-   "misfiled": null,
-   "category": "resort",
-   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
-   "quote": null,
-   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
-   "gallery": [
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
-   ],
-   "bestMonths": null,
-   "bestMonthsNote": null,
-   "bestFor": [
-    "Couples and honeymoons",
-    "Families",
-    "Multi-generational groups"
-   ],
-   "status": "unclassified",
-   "statusDate": null,
-   "coords": {
-    "lat": 21.803,
-    "lng": -72.234
-   },
-   "airport": "Providenciales International Airport (PLS)",
-   "airportDirections": null,
-   "founderNote": null,
-   "rooms": {
-    "paras": [
-     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
-     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
-    ],
-    "items": []
-   },
-   "experiences": {
-    "paras": [],
-    "items": []
-   },
-   "features": {
-    "paras": [
-     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
-     "A jetty that runs 100 feet out into the protected water.",
-     "Suites with private terraces and ocean views, some with their own pool."
-    ],
-    "items": []
-   },
-   "onlyHere": [
-    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
-   ],
-   "why": [
-    {
-     "title": null,
-     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
-    }
-   ],
-   "facts": {},
-   "faqs": [],
-   "reviewed": false,
-   "reserveChild": false,
-   "parentSlug": null,
-   "engine": null,
-   "pathway": null,
-   "volumes": [
-    "stays"
-   ],
-   "arrivalHubIds": [],
-   "placeSlug": null
-  },
-  {
    "slug": "rock-house-harbour-island",
    "name": "Rock House, Harbour Island",
    "ledgerId": "STY-2026-988826",
@@ -49563,6 +49694,80 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "rock-house-turks-and-caicos",
+   "name": "Rock House, Turks and Caicos",
+   "ledgerId": "STY-2026-000090",
+   "country": "Turks and Caicos",
+   "countrySlug": "turks-caicos",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Multi-generational groups"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 21.803,
+    "lng": -72.234
+   },
+   "airport": "Providenciales International Airport (PLS)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
+     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
+     "A jetty that runs 100 feet out into the protected water.",
+     "Suites with private terraces and ocean views, some with their own pool."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
+    }
+   ],
+   "facts": {},
+   "faqs": [],
+   "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -63099,6 +63304,109 @@
    "placeSlug": null
   },
   {
+   "slug": "the-brazilian-court",
+   "name": "The Brazilian Court, Palm Beach",
+   "ledgerId": "STY-2026-000743",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Two courtyards, a quiet pool and Café Boulud, near Worth Avenue",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Food lovers",
+    "Couples",
+    "Palm Beach in style"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 26.7033,
+    "lng": -80.0385
+   },
+   "airport": "Palm Beach International Airport (PBI)",
+   "airportDirections": "Fly to Palm Beach International (PBI). The hotel is a short drive away, across the bridge.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Wisteria and Palma guestrooms are about 400 square feet, some with a terrace. Suites have one, two or three bedrooms, and the Lanai Suites open to the pool."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A cruise on the Palm Beach waterways",
+     "Chairs and umbrellas set out for you on the town beach",
+     "Worth Avenue on foot"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Café Boulud, indoors and in the courtyard",
+     "A two hour cruise on BC ONE, the hotel's motor yacht, with every stay",
+     "A pool, a hot tub and a gym open all day and night",
+     "Bicycles, and a car to the beach"
+    ]
+   },
+   "onlyHere": [
+    "Supper at Café Boulud, then a walk of one minute to bed."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Brazilian Court is a Spanish Colonial hotel of 80 rooms, built around two courtyards with fountains and palms. It keeps the feel of the 1920s. Daniel Boulud's Café Boulud is on the ground floor, the beach is two blocks away, and Worth Avenue is a walk."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Palm Beach International (PBI), then a short drive.",
+    "signature_experiences": "Lunch in the courtyard, the yacht at the end of the day, a swim before breakfast.",
+    "who_its_for": "Couples and friends who like a town with very good food."
+   },
+   "faqs": [
+    {
+     "q": "How far is The Brazilian Court from the beach?",
+     "a": "Two blocks. The hotel sets up chairs and umbrellas, and a car can take you."
+    },
+    {
+     "q": "Is Café Boulud in the hotel?",
+     "a": "Yes. Daniel Boulud's restaurant serves indoors, in the courtyard and to the rooms."
+    },
+    {
+     "q": "What comes with the stay?",
+     "a": "A two hour cruise on the hotel's yacht, bicycles and the beach setup."
+    },
+    {
+     "q": "How many rooms are there?",
+     "a": "Eighty, from guestrooms of about 400 square feet to suites with three bedrooms."
+    },
+    {
+     "q": "Can you walk to Worth Avenue?",
+     "a": "Yes, it is close to the hotel."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "the-buccaneer",
    "name": "The Buccaneer, St. Croix",
    "ledgerId": "STY-2026-000692",
@@ -63188,6 +63496,109 @@
     {
      "q": "Are dogs allowed at The Buccaneer?",
      "a": "Small dogs are welcome with approval in advance and a daily fee. They are not allowed on the beaches, by the pools or in the restaurants."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-collector-inn",
+   "name": "The Collector Inn, St. Augustine",
+   "ledgerId": "STY-2026-000813",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Nine historic houses on one block of the oldest city in the country",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-collector-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-collector-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-collector-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-collector-inn/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "History lovers",
+    "Couples",
+    "A long weekend"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 29.8898,
+    "lng": -81.3135
+   },
+   "airport": "Jacksonville International Airport (JAX)",
+   "airportDirections": "Fly to Jacksonville (JAX), then drive to St. Augustine.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "No two rooms are alike. Guestrooms and suites have a kitchenette and a rain shower, and one suite has two bedrooms."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A tour of the nine houses and their history",
+     "St. Augustine's old streets on foot or by bicycle",
+     "A drink by the fire in the courtyard"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Continental breakfast every day, included",
+     "A pool, gardens and fire pits",
+     "The Well, for cocktails and small plates",
+     "Bicycles to borrow"
+    ]
+   },
+   "onlyHere": [
+    "A different house, and a different century, every few steps."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Collector Inn is nine historic houses around a courtyard, all on one square block at the edge of St. Augustine's old district. There are 30 rooms, brick paths, fountains and fire pits, and a bar called The Well. Guests are 16 and over."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Jacksonville (JAX), then drive to St. Augustine.",
+    "signature_experiences": "The house tour, a bicycle through the old city, a cocktail at The Well.",
+    "who_its_for": "Couples and curious people on a long weekend."
+   },
+   "faqs": [
+    {
+     "q": "Is The Collector Inn adults only?",
+     "a": "Guests must be 16 or over, and the person checking in must be at least 25."
+    },
+    {
+     "q": "Is breakfast included?",
+     "a": "Yes, a continental breakfast every day."
+    },
+    {
+     "q": "Can you walk to the old city?",
+     "a": "Yes. The inn is at the edge of the historic district, and bicycles are free to use."
+    },
+    {
+     "q": "How many rooms are there?",
+     "a": "Thirty, in nine historic houses."
+    },
+    {
+     "q": "Are there extra fees?",
+     "a": "A US$25 amenity fee each night, and US$25 a night for valet parking."
     }
    ],
    "reviewed": true,
@@ -63406,6 +63817,213 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-gardens-hotel",
+   "name": "The Gardens Hotel, Key West",
+   "ledgerId": "STY-2026-000814",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "One woman's tropical garden, with a hotel inside it",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-gardens-hotel/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-gardens-hotel/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-gardens-hotel/g2"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Gardeners",
+    "Quiet in Old Town"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 24.5556,
+    "lng": -81.8017
+   },
+   "airport": "Key West International Airport (EYW)",
+   "airportDirections": "Fly to Key West (EYW). The hotel is in Old Town, a short walk from Duval Street.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Historic Rooms are upstairs in the Peggy Mills house. Garden, Courtyard and Treetop rooms sit among the planting, and there are cottages, a Carriage House over the pool, and a Master Suite with its own deck."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A slow morning in the garden",
+     "Duval Street, galleries and restaurants on foot",
+     "A glass of wine before dinner without leaving the gate"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Breakfast cooked to order, included",
+     "Heated pools in the garden",
+     "The d'vine Wine Gallery",
+     "No resort fee"
+    ]
+   },
+   "onlyHere": [
+    "The garden Peggy Mills began in 1930."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Gardens Hotel is a private house from the 1800s in Old Town. In 1930 Peggy Mills bought it and began the garden that gives the place its name: palms, shaded brick paths and quiet corners behind a gate. Guests are 16 and over, and Duval Street is a short walk away."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Key West (EYW), then a short drive to Angela Street.",
+    "signature_experiences": "Breakfast outside, a swim under the palms, a glass at the wine gallery.",
+    "who_its_for": "Couples who like a gate between them and Duval Street."
+   },
+   "faqs": [
+    {
+     "q": "Is The Gardens Hotel adults only?",
+     "a": "It welcomes guests of 16 and over."
+    },
+    {
+     "q": "Is breakfast included?",
+     "a": "Yes, made to order, from 8:30 to 10:30 am."
+    },
+    {
+     "q": "How far is Duval Street?",
+     "a": "A short walk. The hotel is at 526 Angela Street in Old Town."
+    },
+    {
+     "q": "Can you bring a dog?",
+     "a": "Dogs up to 20 pounds may stay in the Poolside Cottage and Cottage 3, for US$100 a night each."
+    },
+    {
+     "q": "Is there a resort fee?",
+     "a": "No. Parking is US$30 a night, first come, first served."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "gasparilla-inn",
+   "name": "The Gasparilla Inn, Boca Grande",
+   "ledgerId": "STY-2026-000815",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "The grand old inn of Boca Grande, open to guests since 1913",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Families",
+    "Golf and tennis",
+    "Old Florida"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 26.752,
+    "lng": -82.2609
+   },
+   "airport": "Southwest Florida International Airport, Fort Myers (RSW)",
+   "airportDirections": "Fly to Fort Myers (RSW) or Sarasota (SRQ), then drive to Gasparilla Island.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Rooms and suites in the Inn are close to the dining room and the front porch. The cottages nearby have a private door, and some have a glassed lanai. There are villas and beach cottages for a whole family."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A round of golf beside the water",
+     "A day at the Beach Club",
+     "Fishing and kayaking around Gasparilla Island",
+     "Croquet on the lawn before supper"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "The Dining Room, the Pink Elephant, BZ's and a bakery",
+     "A Beach Club with a pool, a spa and a gym",
+     "A Pete Dye golf course, tennis and croquet",
+     "Kayaks, boats and fishing charters"
+    ]
+   },
+   "onlyHere": [
+    "Croquet, wicker and a dining room that has not lost its manners."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Gasparilla Inn began in 1911 as a hotel of 20 rooms on a quiet island off the Gulf Coast, and has welcomed guests under its own name since 1913. It is all white columns, wicker and green carpet, with a golf course on the water, a beach club, and cottages you can walk home to."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Fort Myers (RSW) or Sarasota (SRQ), then drive to Boca Grande.",
+    "signature_experiences": "Golf by the water, the Beach Club pool, supper in the Dining Room.",
+    "who_its_for": "Families of three generations, golfers, and anyone who misses old Florida."
+   },
+   "faqs": [
+    {
+     "q": "What does The Gasparilla Inn cost in 2027?",
+     "a": "The inn publishes 2027 rates from US$515 a night for a Standard Guest Room in spring, May 1 to July 4, and from US$700 in the winter season, to April 30. Tax and a 15% daily service charge are extra."
+    },
+    {
+     "q": "How old is the inn?",
+     "a": "It opened as a small hotel in 1911 and has welcomed guests as The Gasparilla Inn since 1913."
+    },
+    {
+     "q": "Is there golf?",
+     "a": "Yes, a Pete Dye course beside the water, along with tennis and croquet."
+    },
+    {
+     "q": "Is it good for families?",
+     "a": "Yes. Cottage rooms connect, and there are villas and beach cottages with two to four bedrooms."
+    },
+    {
+     "q": "Is the inn on the beach?",
+     "a": "The inn is in the middle of Boca Grande. Its Beach Club, with a pool, is on the Gulf."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -63987,6 +64605,107 @@
    "arrivalHubIds": [
     "6ae6973f891b1fc1ca20a54e"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-marquesa",
+   "name": "The Marquesa Hotel, Key West",
+   "ledgerId": "STY-2026-000744",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Old Key West houses around three hidden pools",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-marquesa/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-marquesa/g1"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Old houses",
+    "Food lovers"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 24.5577,
+    "lng": -81.7995
+   },
+   "airport": "Key West International Airport (EYW)",
+   "airportDirections": "Fly to Key West (EYW). The hotel is in Old Town, a short drive away.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Rooms run from the Classic Guestrooms upstairs in the old house to garden cottages, junior suites and premium suites with a porch over the pool."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Old Town on foot, with its porches and picket fences",
+     "A long dinner at Café Marquesa",
+     "An afternoon by the pool with a book from the parlor"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Café Marquesa, on the corner of the old building",
+     "Three pools in hidden courtyards",
+     "Iced tea and cookies in the parlor each afternoon",
+     "A daily amenity fee applies"
+    ]
+   },
+   "onlyHere": [
+    "A house the fire of 1886 missed by 20 feet."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Marquesa is a group of old houses on Fleming Street in Old Town. James Haskins built the first in 1884, and the great fire of 1886 stopped 20 feet short of it. Two Key West builders, Richard Manley and Erik deBoer, brought it back to life and opened it as a hotel in 1988. Three pools are tucked into the courtyards."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Key West (EYW), then a short drive to Fleming Street.",
+    "signature_experiences": "Dinner at Café Marquesa, a swim in a courtyard, a walk through Old Town.",
+    "who_its_for": "Couples who want Key West without the noise."
+   },
+   "faqs": [
+    {
+     "q": "Where is The Marquesa Hotel?",
+     "a": "At 600 Fleming Street in Old Town, Key West."
+    },
+    {
+     "q": "How old is the building?",
+     "a": "The first house dates from 1884. It opened as a hotel in 1988."
+    },
+    {
+     "q": "How many pools are there?",
+     "a": "Three, in courtyards between the houses."
+    },
+    {
+     "q": "Is there a restaurant?",
+     "a": "Yes. Café Marquesa is in the main building."
+    },
+    {
+     "q": "Are there extra fees?",
+     "a": "The hotel charges an amenity fee of US$60 a room each day plus tax, and US$45 plus tax for valet parking."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {

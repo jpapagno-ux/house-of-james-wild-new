@@ -1051,6 +1051,14 @@
    "released": true
   },
   {
+   "stay_id": "6b36bd8b6891ba5a8cbf402b",
+   "slug": "bungalows-key-largo",
+   "name": "Bungalows Key Largo",
+   "country": "Florida",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6ae8ed8ba6295b5316ea6ceb",
    "slug": "busuanga-bay-lodge",
    "name": "Busuanga Bay Lodge",
@@ -2310,6 +2318,14 @@
    "slug": "gallows-point-resort",
    "name": "Gallows Point Resort, St. John",
    "country": "Virgin Islands",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b36bd8b6891ba5a8cbf402e",
+   "slug": "gasparilla-inn",
+   "name": "The Gasparilla Inn, Boca Grande",
+   "country": "Florida",
    "missing": [],
    "released": true
   },
@@ -3763,6 +3779,14 @@
    "released": true
   },
   {
+   "stay_id": "6b36bd8b6891ba5a8cbf402a",
+   "slug": "little-palm-island",
+   "name": "Little Palm Island, Florida Keys",
+   "country": "Florida",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6b1aaad225b216fcedc5a2d4",
    "slug": "little-pipe-cay",
    "name": "Little Pipe Cay",
@@ -3876,7 +3900,9 @@
    "slug": "luna-volcan",
    "name": "Luna Volcán Adventure Spa",
    "country": "Ecuador & Galapagos",
-   "missing": [],
+   "missing": [
+    "correct_hero_photo"
+   ],
    "released": true
   },
   {
@@ -6070,6 +6096,14 @@
    "released": true
   },
   {
+   "stay_id": "6b36bd8b6891ba5a8cbf4030",
+   "slug": "the-brazilian-court",
+   "name": "The Brazilian Court, Palm Beach",
+   "country": "Florida",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6b2e9b33541770594e71bab1",
    "slug": "the-buccaneer",
    "name": "The Buccaneer, St. Croix",
@@ -6089,6 +6123,14 @@
     "coordinates"
    ],
    "released": false
+  },
+  {
+   "stay_id": "6b36bd8b6891ba5a8cbf402f",
+   "slug": "the-collector-inn",
+   "name": "The Collector Inn, St. Augustine",
+   "country": "Florida",
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6a9d46027650cc04166342d8",
@@ -6131,6 +6173,14 @@
    "released": true
   },
   {
+   "stay_id": "6b36bd8b6891ba5a8cbf402d",
+   "slug": "the-gardens-hotel",
+   "name": "The Gardens Hotel, Key West",
+   "country": "Florida",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff9d8",
    "slug": "the-hide-safari-camp",
    "name": "The Hide Safari Camp",
@@ -6154,6 +6204,14 @@
    "missing": [
     "coordinates"
    ],
+   "released": true
+  },
+  {
+   "stay_id": "6b36bd8b6891ba5a8cbf402c",
+   "slug": "the-marquesa",
+   "name": "The Marquesa Hotel, Key West",
+   "country": "Florida",
+   "missing": [],
    "released": true
   },
   {

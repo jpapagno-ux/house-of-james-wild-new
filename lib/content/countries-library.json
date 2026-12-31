@@ -2666,6 +2666,106 @@
    "atlasName": "Fiji"
   },
   {
+   "slug": "florida",
+   "name": "Florida",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2026-000017",
+   "subtitle": "The Keys, the Gulf islands and the old towns",
+   "leading": "Florida is long, and it changes as you go south. St. Augustine keeps its old streets in the northeast, Palm Beach has its courtyards and Worth Avenue, the Gulf Coast has quiet islands like Gasparilla, and the Keys run out to Key West with reef on one side and flats on the other.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/hero",
+    "alt": "Florida, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "The Keys, the Gulf islands and the old towns",
+     "title": "Start with the water you like best",
+     "blocks": [
+      {
+       "p": "The Keys are for boats, reef and long lunches. Key Largo is closest to Miami, Little Palm Island lies in the Lower Keys, and Key West is at the end of the road."
+      },
+      {
+       "p": "On the Gulf side, Boca Grande sits on Gasparilla Island, with white sand, fishing and golf beside the water."
+      },
+      {
+       "p": "Palm Beach and St. Augustine are towns to walk in, one for its courtyards and restaurants, the other for its history."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/g1",
+      "alt": "Florida: Start with the water you like best"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "A few nights, or a whole coast",
+     "blocks": [
+      {
+       "p": "Florida suits a short escape as well as it suits a long drive. Couples do well in the Keys, and families of three generations settle in at Boca Grande."
+      },
+      {
+       "p": "We can join two or three of these places into one trip, and put you on a boat for part of it."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/g4",
+      "alt": "Florida: A few nights, or a whole coast"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Miami (MIA) or Key West (EYW) for the Keys, Fort Myers (RSW) for Boca Grande, Palm Beach (PBI), or Jacksonville (JAX) for St. Augustine."
+    ],
+    [
+     "Who it suits",
+     "Couples, families, anglers and anyone who wants the sea without a passport."
+    ],
+    [
+     "Signature experiences",
+     "Looe Key Reef, Old Town Key West, golf by the water at Boca Grande."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Which part of Florida is best for a quiet stay?",
+     "a": "The Lower Keys and Gasparilla Island. Little Palm Island has no road to it, and Boca Grande is a small island town on the Gulf."
+    },
+    {
+     "q": "Which airport is best for the Florida Keys?",
+     "a": "Miami (MIA) for Key Largo, and Key West (EYW) for the Lower Keys and Key West itself."
+    },
+    {
+     "q": "Which Florida stays are for adults only?",
+     "a": "Little Palm Island takes guests of 18 and over, Bungalows Key Largo 21 and over, and The Gardens Hotel and The Collector Inn 16 and over."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Key West International Airport (EYW)",
+     "Serves 3 stays in the Ledger here"
+    ],
+    [
+     "Miami International Airport (MIA)",
+     "Serves 1 stay in the Ledger here"
+    ],
+    [
+     "Palm Beach International Airport (PBI)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "EYW · MIA",
+   "bestShort": "Ask James",
+   "atlasName": "United States of America",
+   "useStays": true,
+   "chartLabel": "Florida"
+  },
+  {
    "slug": "france",
    "name": "France",
    "region": "europe",

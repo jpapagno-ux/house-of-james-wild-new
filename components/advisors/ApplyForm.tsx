@@ -71,7 +71,7 @@ export default function ApplyForm() {
 
       <fieldset className="space-y-5">
         <legend className="ledger-display text-[1.45rem]">02 · What you know first-hand</legend>
-        <p className="text-[15.5px] ledger-muted -mt-2 max-w-xl">The Ledger is built on places people have slept in, walked or sailed. Yours count the same way.</p>
+        <p className="text-[15.5px] ledger-muted -mt-2 max-w-xl">Tell us the places you have slept in, walked or sailed yourself. They count here.</p>
         <div><label htmlFor="countries" className={label}>Countries and places you have been, as an advisor or a traveller</label><textarea id="countries" rows={3} className={field} value={f.countries} onChange={(e) => set("countries", e.target.value)} placeholder="Botswana (Okavango, 2023), Ireland's west coast, the Galápagos on a small ship…" {...aria("countries")} />{err("countries")}</div>
         <div>
           <p className={label} id="paths-label">Which Wild Pathways do you carry? <span className="ledger-muted normal-case tracking-normal">(the kinds of journey you know best)</span></p>

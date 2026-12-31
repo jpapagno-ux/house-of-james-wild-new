@@ -23,7 +23,7 @@ export const metadata = buildMetadata({
 
 const FAQS = [
   { q: "What is The Bearing?", a: "The Bearing is six questions every James Wild & Co advisor answers when they join, and confirms on their desk: the Wild Pathways they carry, the countries they know first-hand, the volumes they plan, their specialties, who they plan for and the languages they plan in. You answer the same six, and the house shows you who shares your answers." },
-  { q: "Why does a first-hand place count most?", a: "Because the house is built on places people have slept in, walked or sailed. An advisor who has marked a stay or a ship in your country on the Ledger knows it in a way a brochure cannot." },
+  { q: "Why does a first-hand place count most?", a: "Because time on the ground counts. An advisor who has marked a stay or a ship in your country on the Ledger knows it in a way a brochure cannot." },
   { q: "What if I don't know where to go yet?", a: "Leave the place blank. The match reads the kind of journey you are drawn to and who is travelling, and the advisor you choose will help you find the place." },
   { q: "Is my answer saved?", a: "Not on this page. When you choose Plan with an advisor, your answers travel with your enquiry so the advisor starts where you left off." },
 ];

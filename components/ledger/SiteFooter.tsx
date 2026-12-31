@@ -55,7 +55,7 @@ export function HouseInvitation() {
         <div>
           <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-house">Talk to the house</p>
           <h2 id="house-invitation-heading" className="font-display font-normal text-[3.2rem] md:text-[4.6rem] lg:text-[92px] leading-[0.95] tracking-[-0.01em] mt-4" style={{ color: "#1A1816" }}>James knows a place.</h2>
-          <p className="mt-6 text-[16.5px] max-w-xl leading-relaxed" style={{ color: "#6B635A" }}>Forty-four years on the road, written into one Ledger. Six volumes. Nothing listed that hasn&rsquo;t been slept in, walked or sailed, and a named advisor for every journey.</p>
+          <p className="mt-6 text-[16.5px] max-w-xl leading-relaxed" style={{ color: "#6B635A" }}>Forty-four years on the road, written into one Ledger. Six volumes. Nothing listed that hasn&rsquo;t been vetted by the house, and a named advisor for every journey.</p>
           <div className="mt-8 flex flex-wrap items-center gap-x-10 gap-y-6">
             {/* THE SEAL: the signature moment, used once on the site (button family, James 2 Nov 2026). */}
             <Link href={PLAN_CTA.href} className="jw-seal-cta" data-event="seal_plan_click">

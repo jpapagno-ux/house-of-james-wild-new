@@ -55,7 +55,7 @@ const MISTAKES_DRAFT: { avoid: string; quip: string }[] = [
   { avoid: "Changing hotels every night.", quip: "That isn't a trip. It's a check-in tour." },
   { avoid: "Packing for the big plane when the small one takes you in.", quip: "Bush planes weigh your bag, and they mean it." },
   { avoid: "Filling every hour.", quip: "The sighting you remember happens in the hour you didn't book." },
-  { avoid: "Trusting the brochure photo.", quip: "Which is why everything in the Ledger has been slept in first." },
+  { avoid: "Trusting the brochure photo.", quip: "Which is why everything in the Ledger is vetted by the house first." },
 ];
 // The five, with the punchlines James picked, then the ten more he marked "Use it" (Voice Bank, 11 Nov 2026).
 export const MISTAKES: { avoid: string; quip: string }[] = [
@@ -77,7 +77,7 @@ export const ABOUT = {
     ["Every entry", "Vetted by the house"],
   ] as [string, string][],
   answer:
-    "James Wild & Co is a founder-led travel house that has been exploring and designing journeys since 1982. Every stay, safari camp, family residence, small ship and overland route in its Ledger has been walked, sailed or slept in first, then filed under a permanent ID. It serves travellers directly and the advisors who plan for them.",
+    "James Wild & Co is a founder-led travel house that has been exploring and designing journeys since 1982. Every stay, safari camp, family residence, small ship and overland route in its Ledger is vetted by the house, then filed under a permanent ID. It serves travellers directly and the advisors who plan for them.",
   why: {
     eyebrow: "Why we're still going",
     title: "Because the Map Never Runs Out",
@@ -105,7 +105,7 @@ export const ABOUT = {
       "The Ledger is the house's answer. Every stay is vetted by the house, every rate re-checked at enquiry, and every entry filed under its own permanent ID. None is recycled when a property changes hands.",
     ],
   },
-  jamesNote: "Forty-four years of boots on the ground. Everything in this Ledger I have walked, sailed or slept in myself, or sent someone I trust to do it for me. That's the whole of the standard.",
+  jamesNote: "Forty-four years of boots on the ground. Everything in this Ledger is vetted by the house, and where I have walked, sailed or slept in it myself, the page says so. That's the whole of the standard.",
   faqs: [
     { q: "Is James Wild & Co the same house as Wild Earth Stays?", a: "Yes. The same founder, the same portfolio and the same standard, continued under the James Wild & Co name, with the Ledger as its record. Wild Earth Stays lives on as a volume of the house." },
     { q: "How long has James been designing travel?", a: "James has been exploring since 1982, when he first surfed Eleuthera in the Bahamas and friends asked him to take them back: his first journey designed. He has designed safaris since 2011." },
@@ -113,7 +113,7 @@ export const ABOUT = {
     { q: "What is James Wild's travel philosophy?", a: "Go someplace new and leave room for what's around the corner. Plan the bones of a journey, the flights, the transfers and the stays worth booking early, and leave space for whims, open days and the side road nobody put on the itinerary." },
     { q: "Can a James Wild itinerary include unplanned days?", a: "Yes, if you want them. Ask for open days and they stay open, with a short list of ideas from James rather than a schedule." },
     { q: "Can you plan a trip at the last minute?", a: "Often, yes. The house calls lodges and captains directly, and good rooms do come free close to the date. Availability depends on the place and the season, so call as soon as the whim strikes." },
-    { q: "How does a stay get into the Ledger?", a: "It is walked, sailed or slept in first, by James or someone he trusts, then filed under its own permanent ID, whether it's a stay, a reserve, a residence, a vessel or a route. Nothing is added on a brochure's word." },
+    { q: "How does a stay get into the Ledger?", a: "It is vetted by the house first, then filed under its own permanent ID, whether it's a stay, a reserve, a residence, a vessel or a route. Nothing is added on a brochure's word." },
   ],
 };
 
@@ -169,7 +169,7 @@ export const FOUNDER = {
   jamesNote: "I don't take orders for trips. I design journeys I'd take myself, and I have, since 1982.",
   faqs: [
     { q: "Who is James Wild?", a: "James Wild is the founder and Chief Expedition Officer of James Wild & Co; his name is James Papagno. He has explored and designed journeys since 1982 and designed safaris since 2011, and every stay is vetted by the house." },
-    { q: "Has James been to the places he recommends?", a: "Everything in the Ledger has been walked, sailed or slept in by James or by someone he trusts. Where James went himself, the entry carries his founder mark and the year." },
+    { q: "Has James been to the places he recommends?", a: "Not to all of them. Everything in the Ledger is vetted by the house. Where James went himself, the entry carries his founder mark, with the year where one is filed." },
     { q: "What are James's credentials?", a: "He has been an IATAN member since 1990, is a member of CLIA and is a PADI-certified diver. The house is a registered Florida Seller of Travel (ST45327) and holds IATA number 10783883." },
     { q: "Can I plan a trip with James directly?", a: "Yes. Start at Plan with James, or take the Compass and send your reading. If you already work with a travel advisor, the house works with them." },
   ],

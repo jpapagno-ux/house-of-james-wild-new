@@ -27,7 +27,7 @@ export const LEDGER = {
   ] as [string, string][],
   steps: [
     { n: "01", title: "Heard of", line: "A tip from a guide, a host, an advisor or a long dinner. It goes on James's list, not in the Ledger." },
-    { n: "02", title: "Walked, sailed or slept in", line: "James goes himself, or a partner he trusts goes and reports back. The visit is dated." },
+    { n: "02", title: "Vetted by the house", line: "The house checks the place, its rooms and its facts at the source. Where James has been himself, the entry says so." },
     { n: "03", title: "Filed", line: "It earns a permanent Ledger ID, a mark that says how the house knows it, and notes on who it suits and what to avoid." },
     { n: "04", title: "Kept honest", line: "Rates are re-checked at every enquiry. Marks are never upgraded on anyone's say-so, and an ID is never reused when a place changes hands." },
   ],
@@ -66,7 +66,7 @@ export const LEDGER = {
   // James's struck words and his reasons, as he marked them in the Voice Bank (11 Nov 2026)
   struck: Array.from({ length: 12 }, (_, i) => CHOSEN[`bz-${String(i + 1).padStart(2, "0")}`]).filter(Boolean).map((x) => { const [word, why] = x.split(" | "); return { word, why }; }),
   folio: "Under the Ledger sits the Traveller Folio: each journey gets its own Folio ID, so the house travels with you along the way. Bookings, confirmations and live updates on the road come from myfolio@jameswildco.com under that ID, and you come home to a digital folio of the trip, kept on your own shelf for years.",
-  jamesNote: "If I haven't slept in it, sailed it or walked it, or sent someone I'd trust with my own family, it isn't in the Ledger. That's not a policy. It's just how I've always done it.",
+  jamesNote: "If the house hasn't vetted it, it isn't in the Ledger. Where I've been myself, the page says so. Where I haven't, it says that too.",
   faqs: [
     { q: "What is the James Wild & Co Ledger?", a: "The house's record of every stay, reserve, residence, vessel and route it recommends. Each entry has a permanent Ledger ID and a dated mark showing how the house knows it: stayed, inspected, named a founder favourite, or vetted through a named partner." },
     { q: "Has James personally been everywhere in the Ledger?", a: "No, and the Ledger says so. Where James has been in person, the entry is marked Founder vetted, with the year where it is recorded; his favourites are marked Founder favorite; every other entry is House vetted. Nothing carries a founder mark without a recorded visit." },

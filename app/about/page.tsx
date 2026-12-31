@@ -19,7 +19,7 @@ import { graph, ids, organization } from "@/lib/schema";
 const PATH = "/about";
 export const metadata = buildMetadata({
   title: "About James Wild & Co: Exploring Since 1982, Still Going",
-  description: "A founder-led travel house exploring since 1982. Every stay, camp, ship and route in the Ledger is walked, sailed or slept in first. Here's why James is still going.",
+  description: "A founder-led travel house exploring since 1982. Every stay, camp, ship and route in the Ledger is vetted by the house. Here's why James is still going.",
   path: PATH,
   image: IMG.elephants,
   noindex: false /* approved by James, 28 Oct 2026 */,

@@ -25426,5 +25426,776 @@
     "plungePool": false
    }
   ]
+ },
+ "skinopi-lodge": {
+  "rooms": [
+   {
+    "name": "Herb Villas",
+    "sleeps": 2,
+    "facts": [
+     "Three villas: Kapari, Anemone and Thymari",
+     "30 sq m each"
+    ],
+    "lede": "The smallest and simplest, each with a terrace that looks across the bay.",
+    "features": [
+     "Outdoor kitchen",
+     "Indoor and outdoor showers"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/rooms/herb-villas-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Almyra",
+    "sleeps": 3,
+    "facts": [
+     "42 sq m"
+    ],
+    "lede": "Glass doors slide away and the terrace becomes the living room.",
+    "features": [
+     "Outdoor kitchen",
+     "Indoor and outdoor showers"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/rooms/villa-almyra-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Elies",
+    "sleeps": 3,
+    "facts": [
+     "42 sq m"
+    ],
+    "lede": "Named for the olive trees that shade its terrace.",
+    "features": [
+     "Outdoor kitchen",
+     "Indoor and outdoor showers"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/rooms/villa-elies-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Levanda",
+    "sleeps": 4,
+    "facts": [
+     "65 sq m",
+     "Three adults, or two adults and two children"
+    ],
+    "lede": "A small family house in the wild grass, with a proper living room.",
+    "features": [
+     "Outdoor kitchen",
+     "Indoor and outdoor showers"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/rooms/villa-levanda-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Villa Skinos",
+    "sleeps": 5,
+    "facts": [
+     "80 to 85 sq m, two baths",
+     "Four adults, or two adults and three children"
+    ],
+    "lede": "The largest of the seven, with room for a family or two couples.",
+    "features": [
+     "Outdoor kitchen",
+     "Indoor and outdoor showers"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/rooms/villa-skinos-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "voaara-madagascar": {
+  "rooms": [
+   {
+    "name": "Beach Bungalow",
+    "sleeps": 2,
+    "facts": [
+     "60 sq m"
+    ],
+    "lede": "For two, with a terrace open to the beach.",
+    "features": [
+     "Full board",
+     "Outdoor terrace"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/rooms/beach-bungalow-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 1425,
+     "currency": "EUR",
+     "basis": "per night, full board · up to 2 guests · 2027 · 10% service and tourism tax extra"
+    }
+   },
+   {
+    "name": "Deluxe Beach Bungalow",
+    "sleeps": 3,
+    "facts": [
+     "Four bungalows",
+     "90 sq m each"
+    ],
+    "lede": "More space under a high thatched roof, facing the water.",
+    "features": [
+     "Full board",
+     "Outdoor terrace"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/rooms/deluxe-beach-bungalow-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 1755,
+     "currency": "EUR",
+     "basis": "per night, full board · up to 3 guests · 2027 · 10% service and tourism tax extra"
+    }
+   },
+   {
+    "name": "Two Bedroom Terrace Bungalow",
+    "sleeps": 4,
+    "facts": [
+     "150 sq m"
+    ],
+    "lede": "Two bedrooms that share a shaded terrace in the garden.",
+    "features": [
+     "Full board",
+     "Shared terrace"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/rooms/two-bedroom-terrace-bungalow-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 2645,
+     "currency": "EUR",
+     "basis": "per night, full board · up to 4 guests · 2027 · 10% service and tourism tax extra"
+    }
+   },
+   {
+    "name": "Two Bedroom Beach Loft",
+    "sleeps": 5,
+    "facts": [
+     "175 sq m"
+    ],
+    "lede": "A house on two levels, with a long terrace toward the sea.",
+    "features": [
+     "Full board",
+     "Outdoor terrace"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/rooms/two-bedroom-beach-loft-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 3295,
+     "currency": "EUR",
+     "basis": "per night, full board · up to 5 guests · 2027 · 10% service and tourism tax extra"
+    }
+   },
+   {
+    "name": "Three Bedroom Pool Beach Villa",
+    "sleeps": 8,
+    "facts": [
+     "375 sq m"
+    ],
+    "lede": "The only villa: a pool, a big open living room and three bedrooms by the beach.",
+    "features": [
+     "Full board",
+     "Private pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/rooms/three-bedroom-pool-villa-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/rooms/three-bedroom-pool-villa-2"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 4395,
+     "currency": "EUR",
+     "basis": "per night, full board · up to 8 guests · 2027 · 10% service and tourism tax extra"
+    }
+   }
+  ]
+ },
+ "ocama": {
+  "rooms": [
+   {
+    "name": "Casa Tanama",
+    "sleeps": 3,
+    "facts": [
+     "One bedroom and a study"
+    ],
+    "lede": "The one for a couple, or a couple with one child.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-tanama-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casa Bagua",
+    "sleeps": 4,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": "Set in the forest with the bay beyond.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-bagua-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casa Turey",
+    "sleeps": 4,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": "Three open levels wrapped in green.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-turey-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casa Guama",
+    "sleeps": 4,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": "A pool at the edge of the trees, with terraces above.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-guama-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casa Ana",
+    "sleeps": 4,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": "On the hillside among the palms.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-ana-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casa Guada",
+    "sleeps": 4,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": "A planted roof and a long wooden deck beside the pool.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-guada-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casa Bajacú",
+    "sleeps": 6,
+    "facts": [
+     "Three bedrooms"
+    ],
+    "lede": "Room for two families, with a garden around it.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-bajacu-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Casa Kachi",
+    "sleeps": 6,
+    "facts": [
+     "Three bedrooms"
+    ],
+    "lede": "Three bedrooms, and a pool that looks out over the bay.",
+    "features": [
+     "Private infinity pool",
+     "Full kitchen",
+     "Three levels"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/rooms/casa-kachi-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "perma-serifos": {
+  "rooms": [
+   {
+    "name": "P Suite",
+    "sleeps": 2,
+    "facts": [
+     "22 sq m"
+    ],
+    "lede": "The smallest room, with stone, linen and the sea in the window.",
+    "features": [
+     "Sea view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/rooms/p-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "E Suite",
+    "sleeps": 2,
+    "facts": [
+     "25 sq m"
+    ],
+    "lede": "The bed faces a wide opening, and the opening faces the Aegean.",
+    "features": [
+     "Terrace"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/rooms/e-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "R Residence",
+    "sleeps": 3,
+    "facts": [
+     "50 sq m"
+    ],
+    "lede": "A small house for three with its own water and shade.",
+    "features": [
+     "Swimming pool",
+     "Patio",
+     "Outdoor kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/rooms/r-residence-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "M Residence",
+    "sleeps": 4,
+    "facts": [
+     "50 sq m"
+    ],
+    "lede": "The residence that sleeps four, for a family with older children.",
+    "features": [
+     "Swimming pool",
+     "Patio",
+     "Outdoor kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/rooms/m-residence-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "A Residence",
+    "sleeps": 3,
+    "facts": [
+     "50 sq m"
+    ],
+    "lede": "Its terrace is the photograph at the top of this page.",
+    "features": [
+     "Swimming pool",
+     "Patio",
+     "Outdoor kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/hero"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "hotel-las-islas": {
+  "rooms": [
+   {
+    "name": "Treetop Bungalows",
+    "sleeps": null,
+    "facts": [
+     "70 to 80 sq m",
+     "8 or 12 meters up"
+    ],
+    "lede": "Up in the canopy with the birds, with a jacuzzi on the deck.",
+    "features": [
+     "Jacuzzi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/treetop-bungalows-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sea Level Bungalow with Private Pool",
+    "sleeps": null,
+    "facts": [
+     "70 to 80 sq m"
+    ],
+    "lede": "Down among the trees, with a pool of its own.",
+    "features": [
+     "Private pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/sea-level-pool-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Sea Level Bungalow with Access to the Sea",
+    "sleeps": null,
+    "facts": [
+     "Only one"
+    ],
+    "lede": "The one with its own way into the water.",
+    "features": [
+     "Direct access to the sea"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/sea-access-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Grand Treetop Bungalow",
+    "sleeps": null,
+    "facts": [
+     "One bedroom, separate living room",
+     "Deck 12 meters up"
+    ],
+    "lede": "The highest deck in the forest, with a living room behind it.",
+    "features": [
+     "Jacuzzi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/grand-treetop-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Grand Treetop Bungalow with Pool and Jacuzzi",
+    "sleeps": null,
+    "facts": [
+     "8 meters up"
+    ],
+    "lede": "A swimming pool in the treetops.",
+    "features": [
+     "Private pool",
+     "Jacuzzi"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/grand-treetop-pool-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Grand Sea Level Bungalow with Private Pool",
+    "sleeps": 4,
+    "facts": [
+     "Separate living room"
+    ],
+    "lede": "Deck, pool and mangrove, with space for four.",
+    "features": [
+     "Private pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/grand-sea-level-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Grand Family Bungalow with Private Pool",
+    "sleeps": 4,
+    "facts": [
+     "Two floors"
+    ],
+    "lede": "A family house in the trees, with everyone under one thatched roof.",
+    "features": [
+     "Private pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/grand-family-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Isleta Bungalows",
+    "sleeps": null,
+    "facts": [
+     "Ten bungalows on the hotel's own island",
+     "83 sq m each"
+    ],
+    "lede": "On the small island offshore, for the ones who want sand first.",
+    "features": [
+     "Private pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/rooms/isleta-bungalows-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "wickaninnish-inn": {
+  "rooms": [
+   {
+    "name": "Pointe South Deluxe",
+    "sleeps": null,
+    "facts": [
+     "The Pointe Building",
+     "King bed",
+     "420 sq ft"
+    ],
+    "lede": "On the rocky point, with the surf below the window.",
+    "features": [
+     "The Pointe Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/pointe-south-deluxe-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Pointe West Deluxe",
+    "sleeps": null,
+    "facts": [
+     "The Pointe Building",
+     "King bed or two queens",
+     "420 sq ft"
+    ],
+    "lede": "Facing west, for the evening and the weather coming in.",
+    "features": [
+     "The Pointe Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/pointe-west-deluxe-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Premier Room",
+    "sleeps": null,
+    "facts": [
+     "The Pointe Building",
+     "470 sq ft"
+    ],
+    "lede": "A little larger, with the ocean filling the window.",
+    "features": [
+     "The Pointe Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/premier-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beach Deluxe Rooms",
+    "sleeps": null,
+    "facts": [
+     "The Beach Building",
+     "605 sq ft"
+    ],
+    "lede": "Larger rooms in the building beside Chesterman Beach.",
+    "features": [
+     "The Beach Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/beach-deluxe-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beachcomber Suite",
+    "sleeps": null,
+    "facts": [
+     "The Beach Building",
+     "850 sq ft"
+    ],
+    "lede": "A suite for longer stays by the beach.",
+    "features": [
+     "The Beach Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/beachcomber-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Frank Island Suite",
+    "sleeps": null,
+    "facts": [
+     "The Beach Building",
+     "850 sq ft"
+    ],
+    "lede": "Named for the island off the beach.",
+    "features": [
+     "The Beach Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/frank-island-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Canopy Suite",
+    "sleeps": null,
+    "facts": [
+     "The Beach Building",
+     "929 sq ft"
+    ],
+    "lede": "High ceilings, a four poster bed and a fireplace.",
+    "features": [
+     "The Beach Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/canopy-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Chesterman Loft Suite",
+    "sleeps": null,
+    "facts": [
+     "The Beach Building",
+     "1,150 sq ft"
+    ],
+    "lede": "The largest of the suites, at the top of the list for a long stay.",
+    "features": [
+     "The Beach Building"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/rooms/chesterman-loft-suite-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "lodge-at-pine-cove": {
+  "rooms": [
+   {
+    "name": "Studio Cottages",
+    "sleeps": 2,
+    "facts": [
+     "Five cottages: Radisson, Hopkins, Brébeuf, Filles du Roi and Spizzirri"
+    ],
+    "lede": "One room, a kitchen to eat in and the pines outside.",
+    "features": [
+     "Breakfast hamper"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/rooms/studio-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 235,
+     "currency": "CAD",
+     "basis": "per night, breakfast included · for two · lowest 2027 rate, June 1 to 15 · before 13% tax"
+    }
+   },
+   {
+    "name": "One Bedroom Cottages",
+    "sleeps": 2,
+    "facts": [
+     "Five cottages, king bed",
+     "Des Groseilliers and David Thompson have copper soaking tubs"
+    ],
+    "lede": "For a weekend, or five quiet nights.",
+    "features": [
+     "Breakfast hamper"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/rooms/one-bedroom-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 426,
+     "currency": "CAD",
+     "basis": "per night, breakfast included · for two · lowest 2027 rate, June 1 to 15 · before 13% tax"
+    }
+   },
+   {
+    "name": "Two Bedroom Cottages",
+    "sleeps": null,
+    "facts": [
+     "Toni Harting, Charlotte, Dokis, Recollet, Henry, Pond, Paul Kane and Mackenzie"
+    ],
+    "lede": "Two bedrooms, and many with a screened porch over the water.",
+    "features": [
+     "Breakfast hamper"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/rooms/two-bedroom-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 407,
+     "currency": "CAD",
+     "basis": "per night, breakfast included · for two · lowest 2027 rate, June 1 to 15 · before 13% tax"
+    }
+   },
+   {
+    "name": "Three Bedroom Cottages",
+    "sleeps": null,
+    "facts": [
+     "Champlain and HBC"
+    ],
+    "lede": "The two largest, for families and friends.",
+    "features": [
+     "Breakfast hamper"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/rooms/three-bedroom-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/rooms/three-bedroom-2"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 682,
+     "currency": "CAD",
+     "basis": "per night, breakfast included · for four · lowest 2027 rate, June 1 to 15 · before 13% tax"
+    }
+   }
+  ]
  }
 }

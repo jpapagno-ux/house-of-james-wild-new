@@ -34866,5 +34866,165 @@
     "section": "exterior"
    }
   }
+ },
+ "skinopi-lodge": {
+  "describe": {
+   "hero": {
+    "alt": "Villa Levanda in the wild grass at Skinopi Lodge, Milos",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Colored boat houses across the water, Milos",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "The Bay of Milos in evening light, from Skinopi Lodge",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Breakfast outside at Skinopi Lodge, Milos",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "An outdoor kitchen above the bay at Skinopi Lodge",
+    "section": "dining"
+   }
+  }
+ },
+ "voaara-madagascar": {
+  "describe": {
+   "hero": {
+    "alt": "The villa pool above the beach at Voaara Madagascar",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "Le Grill, under the trees by the beach at Voaara Madagascar",
+    "section": "dining"
+   },
+   "g2": {
+    "alt": "The resort boat off Île Sainte-Marie, Madagascar",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "A humpback whale off Île Sainte-Marie, Madagascar",
+    "section": "experiences"
+   },
+   "g4": {
+    "alt": "A bungalow among the palms at Voaara Madagascar",
+    "section": "exterior"
+   }
+  }
+ },
+ "ocama": {
+  "describe": {
+   "hero": {
+    "alt": "A villa in the forest above Rincón Bay, Ocama",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A forest backed beach on the Samaná Peninsula",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "A table laid above the bay in an Ocama villa",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "A humpback whale's tail in the waters of Samaná",
+    "section": "experiences"
+   },
+   "g4": {
+    "alt": "A villa terrace in the trees at Ocama",
+    "section": "exterior"
+   }
+  }
+ },
+ "perma-serifos": {
+  "describe": {
+   "hero": {
+    "alt": "A terrace above the Aegean at Perma Serifos",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Water and stone at Perma Serifos",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "A bay on Serifos, Greece",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "A village square on Serifos, Greece",
+    "section": "experiences"
+   }
+  }
+ },
+ "hotel-las-islas": {
+  "describe": {
+   "hero": {
+    "alt": "Thatched bungalows above the beach at Hotel Las Islas, Barú",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A bungalow and pool in the treetops, Hotel Las Islas",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "A shaded lounge open to the Caribbean, Hotel Las Islas",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Forest and sea on the Barú coast from the air",
+    "section": "exterior"
+   },
+   "g4": {
+    "alt": "A Caribbean plate at Hotel Las Islas",
+    "section": "dining"
+   }
+  }
+ },
+ "wickaninnish-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The Wickaninnish Inn on its rocky point beside Chesterman Beach, Tofino",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Storm waves in front of the Wickaninnish Inn, Tofino",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "Brunch over the water at The Pointe Restaurant, Wickaninnish Inn",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "A double rainbow over the coast at Tofino",
+    "section": "exterior"
+   }
+  }
+ },
+ "lodge-at-pine-cove": {
+  "describe": {
+   "hero": {
+    "alt": "The footbridge at Lodge at Pine Cove after sunset, French River",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A cottage in the pines at Lodge at Pine Cove",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Low sun over the water at Lodge at Pine Cove",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "The bar in the main lodge, Lodge at Pine Cove",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "The islands and channels of the French River from the air",
+    "section": "experiences"
+   }
+  }
  }
 }

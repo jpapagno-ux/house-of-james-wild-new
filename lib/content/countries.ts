@@ -148,3 +148,6 @@ const HAND_ALL: CountryData[] = [...HAND, ...HOUSE_CARDS];
 export const COUNTRIES: CountryData[] = [...HAND_ALL.map((h) => ({ ...h, ledgerId: h.ledgerId ?? FROM_LIBRARY.find((c) => c.slug === h.slug)?.ledgerId ?? null })), ...FROM_LIBRARY.filter((c) => !HAND_ALL.some((h) => h.slug === c.slug))].map(withHouseHero);
 
 export const countryBySlug = (region: string, slug: string) => COUNTRIES.find((c) => c.region === region && c.slug === slug);
+
+/** "the Virgin Islands", "the Bahamas": names that take the article in a sentence. */
+export const withThe = (name: string) => (/^(Virgin Islands|Bahamas|Maldives|Seychelles|Philippines|Turks and Caicos|Dominican Republic|Netherlands)/.test(name) ? `the ${name}` : name);

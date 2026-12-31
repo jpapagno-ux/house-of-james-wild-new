@@ -120,7 +120,7 @@ export default function JournalStayPage({ slug, sample, preview = false, reserve
   const libRow = (l: (typeof v.lib.rooms)[number]) => ({ facts: l.facts, lede: l.lede, features: l.features, flag: l.plungePool ? "Plunge pool" : undefined, photo: l.photos[0] ? { url: l.photos[0], alt: `${l.name} at ${s.name}${s.country ? `, ${s.country}` : ""}` } : null });
   const roomRows = rates
     ? rates.rooms.map((r) => { const l = v.lib.find(r.name); const x = l ? libRow(l) : null; return { name: r.name, sleeps: r.sleeps, list: money(r.list), now: r.now < r.list ? money(r.now) : null, ...(x ?? {}), photo: r.photo ?? x?.photo ?? null, action: <PickRoom slug={s.slug} room={r.name} reserveHref="#reserve" /> }; })
-    : v.lib.rooms.map((l) => ({ name: l.name, sleeps: l.sleeps, list: l.from ? money(l.from.amount) : null, now: null, basis: l.from?.basis, ...libRow(l), action: <PickRoom slug={s.slug} room={l.name} reserveHref="#reserve" /> }));
+    : v.lib.rooms.map((l) => ({ name: l.name, sleeps: l.sleeps, list: l.from ? money(l.from.amount, l.from.currency) : null, now: null, basis: l.from?.basis, ...libRow(l), action: <PickRoom slug={s.slug} room={l.name} reserveHref="#reserve" /> }));
   // Stage 10: the reserve's lodges first, then its private residences; a residence is quoted for exclusive use, so its
   // card carries no per person figure. Each card leads with the photograph chosen by eye in reserves.json, else the lodge's own.
   const cardShots = ((RESERVE_PAGES.cards as Record<string, Record<string, { url: string; alt: string }>>)[reserve?.slug ?? ""]) ?? {};

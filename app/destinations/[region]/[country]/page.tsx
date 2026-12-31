@@ -53,7 +53,7 @@ import { GUARD_ON, isBuilt } from "@/lib/routes";
 import { volumeInk } from "@/lib/volumes";
 import { undash } from "@/lib/content/ships/types";
 import { guidesFor } from "@/lib/content/field-guides";
-import { COUNTRIES, countryBySlug } from "@/lib/content/countries";
+import { COUNTRIES, countryBySlug, withThe } from "@/lib/content/countries";
 import { GUIDES, placeGuides } from "@/lib/content/guides";
 import GuidePage from "@/components/destination/GuidePage";
 import FrenchPolynesia from "@/components/destination/FrenchPolynesia";
@@ -333,7 +333,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
               {COUNTRY_NOTES[c.slug] && <PlaceNote place={c.name} note={COUNTRY_NOTES[c.slug]} />}
               <p className="text-[16px] leading-relaxed ledger-muted">{c.leading}</p>
               {/* The advisor's light touch, up top (2 Nov 2026); the full "Who plans it" block stays below. */}
-              <AdvisorChip where={{ countrySlug: c.slug, regionSlug: c.region }} place={c.name} />
+              <AdvisorChip where={{ countrySlug: c.slug, regionSlug: c.region }} place={withThe(c.name)} />
             </div>
           </Reveal>
 
@@ -341,7 +341,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-6">
               <div>
                 <p className="ledger-eyebrow ledger-crimson">{coming ? `The chart of ${c.name} · stays being filed` : `The Ledger in ${c.name} · ${all.length} filed`}</p>
-                <h2 id="map-heading" className="ledger-display text-[1.75rem] md:text-4xl mt-2">Where We&rsquo;d Send You in {c.name}</h2>
+                <h2 id="map-heading" className="ledger-display text-[1.75rem] md:text-4xl mt-2">Where We&rsquo;d Send You in {withThe(c.name)}</h2>
               </div>
               <p className="text-[16px] ledger-muted max-w-md">{coming ? "The places the house plans around. Stays will be pinned here as each one is vetted and filed; until then, James plans the route with you." : "Every pin is a place in the Ledger. Open any entry for its full page; the rest can be planned with James."}</p>
             </div>
@@ -368,7 +368,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
           {coming && (
             <section id="stays" style={{ borderTopColor: volumeInk("stays") }} className="mt-16 md:mt-24 border-t-2 pt-8 md:pt-10 grid lg:grid-cols-[1.2fr_1fr] gap-8 lg:gap-14 items-end" aria-labelledby="stays-heading">
               <div>
-                <p className="ledger-eyebrow" style={{ color: volumeInk("stays") }}>Stays in {c.name} · coming soon</p>
+                <p className="ledger-eyebrow" style={{ color: volumeInk("stays") }}>Stays in {withThe(c.name)} · coming soon</p>
                 <h2 id="stays-heading" className="ledger-display text-[1.75rem] md:text-4xl mt-2 leading-tight">The Stays Are Being Vetted. The Trip Can Start Now.</h2>
                 <p className="mt-4 text-[16px] leading-relaxed max-w-2xl">Every stay the house files is vetted by the house before it earns a Ledger ID, so {c.name}&rsquo;s stays arrive one at a time. James plans {c.name} today: which coast suits your month, how the days fall, and where to sleep.</p>
               </div>
@@ -408,7 +408,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
           {/* Every stay filed here, by name: the index under the tabs (and every stay page linked for search) */}
           {!coming && <section id="stays" style={{ borderTopColor: volumeInk(c.region === "europe" ? "europe" : "stays") }} className="mt-16 md:mt-24 border-t-2 pt-8 md:pt-10" aria-labelledby="stays-heading">
             <p className="ledger-eyebrow" style={{ color: volumeInk(c.region === "europe" ? "europe" : "stays") }}>From the Ledger · {pages.length} stays with their own page</p>
-            <h2 id="stays-heading" className="ledger-display text-[1.6rem] md:text-3xl mt-2">Every Stay Filed in {c.name}</h2>
+            <h2 id="stays-heading" className="ledger-display text-[1.6rem] md:text-3xl mt-2">Every Stay Filed in {withThe(c.name)}</h2>
             <ul className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-2.5">{pages.map((s) => <li key={s.slug}><Link href={recordHref("stay", s.slug)} className="ledger-display text-[1.1rem] hover:ledger-crimson">{s.name}</Link>{s.ledgerId && <span className="ml-2 font-mono text-[11px] ledger-muted">{s.ledgerId}</span>}</li>)}</ul>
           </section>}
 
@@ -423,7 +423,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
           {(COUNTRY_FIELD_NOTES[c.slug] ?? []).length > 0 && (
             <section id="field-notes" className="mt-16 md:mt-24 border-t ledger-rule pt-8" aria-labelledby="field-notes-heading">
               <p className="ledger-eyebrow ledger-crimson">From the field</p>
-              <h2 id="field-notes-heading" className="ledger-display text-[1.75rem] md:text-4xl mt-2 mb-8">What Lives in {c.name}?</h2>
+              <h2 id="field-notes-heading" className="ledger-display text-[1.75rem] md:text-4xl mt-2 mb-8">What Lives in {withThe(c.name)}?</h2>
               <FieldNoteSet notes={COUNTRY_FIELD_NOTES[c.slug].map((id) => FIELD_NOTES[id])} />
             </section>
           )}
@@ -451,10 +451,10 @@ export default async function CountryPage({ params }: { params: Promise<{ region
 
           {sketchForCountry(c.slug) && <SketchPlate s={sketchForCountry(c.slug)!} />}
           <WhenToGo place={c.name} rows={c.months} airports={airports} transfers={transfers} ledger={hubs.length > 0} />
-          <WhoPlans where={{ countrySlug: c.slug, regionSlug: c.region }} place={c.name} />
+          <WhoPlans where={{ countrySlug: c.slug, regionSlug: c.region }} place={withThe(c.name)} />
           {IGGI_ON && <IggiPanel ctx={{ entityType: "destination", entitySlug: c.slug, countrySlug: c.slug, regionSlug: c.region, ledgerId: c.ledgerId ?? null, sourcePage: path, volume: c.region === "europe" ? "europe" : "stays" }} heading={`Ask Iggi about ${c.name}`} />}
           {c.faqs.length > 0 && <FaqBlock faqs={c.faqs} title={`${c.name}, answered`} />}
-          <PlanBand place={c.name} compassHref={c.compass ? "#compass" : "/compass"} where={{ countrySlug: c.slug }} />
+          <PlanBand place={withThe(c.name)} compassHref={c.compass ? "#compass" : "/compass"} where={{ countrySlug: c.slug }} />
           <Doors id="also" eyebrow={`Also in ${c.regionName}`} title={`Beyond ${c.name}`} doors={doors} />
         </div>
       </main>

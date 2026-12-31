@@ -23,7 +23,7 @@ import RATE_HOLDS from "./rate-holds.json";
 import ROOM_LIBRARY from "./room-library.json";
 import ROOM_SOURCES from "./room-photo-sources.json";
 
-export type LibraryRoom = { name: string; sleeps: number | null; facts: string[]; lede: string | null; features: string[]; photos: string[]; plungePool: boolean; /** a price the hotel publishes on its own site, shown only at James's request (21 Nov 2026); never a rate-card figure */ from?: { amount: number; basis: string } };
+export type LibraryRoom = { name: string; sleeps: number | null; facts: string[]; lede: string | null; features: string[]; photos: string[]; plungePool: boolean; /** a price the hotel publishes on its own site, shown only at James's request (21 Nov 2026); never a rate-card figure */ from?: { amount: number; basis: string; /** the currency the hotel prints; US dollars when absent */ currency?: PrintedCurrency } };
 const LIB = ROOM_LIBRARY as unknown as Record<string, { rooms: LibraryRoom[]; aliases?: Record<string, string>; ratesNote?: string } | string>;
 const normRoom = (n: string) => n.toLowerCase().replace(/\btwo\b/g, "2").replace(/\bone\b/g, "1").replace(/\b(suites|suite|rooms|room|the)\b/g, "").replace(/[^a-z0-9]/g, "");
 /** The library's rooms for a stay, and the library room that a rate-card room name refers to. */
@@ -85,8 +85,10 @@ export function span(from: string, to: string): string {
   return fy === ty && fm === tm ? `${Number(from.split("-")[2])} to ${day(to)}` : `${day(from)} to ${day(to)}`;
 }
 /** US$360, US$445.50: two decimals only when the figure has cents. */
-export function money(n: number): string {
-  return `US$${n.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;
+export type PrintedCurrency = "USD" | "EUR" | "CAD";
+const SIGN: Record<PrintedCurrency, string> = { USD: "US$", EUR: "€", CAD: "CA$" };
+export function money(n: number, currency: PrintedCurrency = "USD"): string {
+  return `${SIGN[currency]}${n.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;
 }
 export const pct = (rate: number) => `${Math.round(rate * 1000) / 10}%`;
 

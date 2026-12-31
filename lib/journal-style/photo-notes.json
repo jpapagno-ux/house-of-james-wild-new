@@ -35265,5 +35265,89 @@
     "section": "exterior"
    }
   }
+ },
+ "the-moorings-village": {
+  "describe": {
+   "hero": {
+    "alt": "Leaning palms and a hammock on the beach, The Moorings Village, Islamorada",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The dock at dusk, The Moorings Village",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The pool among the palms from the air, The Moorings Village",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "A cottage in the palm grove in late light, The Moorings Village",
+    "section": "exterior"
+   }
+  }
+ },
+ "casa-morada": {
+  "describe": {
+   "hero": {
+    "alt": "The bridge to the private island at Casa Morada, Islamorada",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The bay at sunset from a deck, Casa Morada",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Chairs in the garden grotto, Casa Morada",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The skipjack Sol Sister under sail, Casa Morada",
+    "section": "experiences"
+   }
+  }
+ },
+ "sunset-key-cottages": {
+  "describe": {
+   "hero": {
+    "alt": "The beach and pier at Sunset Key from the air, Key West",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Sunset Key from the water at dusk",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Tables under the palms at Latitudes, Sunset Key",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "The pool from above, Sunset Key Cottages",
+    "section": "pool"
+   },
+   "g4": {
+    "alt": "The beach at Sunset Key",
+    "section": "exterior"
+   }
+  }
+ },
+ "cabbage-key": {
+  "describe": {
+   "hero": {
+    "alt": "The Cabbage Key Inn on its shell mound, Pine Island Sound",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Two guests at the end of a dock, Cabbage Key",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "Pine Island Sound from a cottage deck, Cabbage Key",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The patio and porch of the inn, Cabbage Key",
+    "section": "exterior"
+   }
+  }
  }
 }

@@ -27456,5 +27456,426 @@
     "plungePool": false
    }
   ]
+ },
+ "the-moorings-village": {
+  "rooms": [
+   {
+    "name": "Maroni Cottage",
+    "sleeps": 2,
+    "facts": [
+     "One bedroom"
+    ],
+    "lede": "A large sitting room and a bedroom that opens to the deck and the sea air.",
+    "features": [
+     "Furnished porch",
+     "Ocean view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/rooms/maroni-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Calypso Cottage",
+    "sleeps": 2,
+    "facts": [
+     "One bedroom"
+    ],
+    "lede": "French doors from floor to ceiling, a few steps from the sand.",
+    "features": [
+     "Wraparound deck",
+     "Some accessible features"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/rooms/calypso-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Tree House Cottage",
+    "sleeps": null,
+    "facts": [
+     "One bedroom, queen bed",
+     "Sleeper sofa"
+    ],
+    "lede": "A front porch and a back patio, for a couple or a small family.",
+    "features": [
+     "Full kitchen",
+     "Porch and patio"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/rooms/tree-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Orchid Cottage",
+    "sleeps": null,
+    "facts": [
+     "One bedroom, queen bed",
+     "Sleeper sofa"
+    ],
+    "lede": "Close to the beach, with a deep bath for the end of the day.",
+    "features": [
+     "Full kitchen",
+     "Soaking tub"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/rooms/orchid-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "North and South Cottages",
+    "sleeps": 2,
+    "facts": [
+     "Two cottages side by side, sold separately",
+     "King bed"
+    ],
+    "lede": "Newly renovated, with orchids in the trees outside.",
+    "features": [
+     "Wooden patio",
+     "Coffee station"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/rooms/south-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Banyan House",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms"
+    ],
+    "lede": "A veranda facing the Atlantic, a few steps from the sand.",
+    "features": [
+     "Furnished veranda",
+     "Ocean view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/rooms/banyan-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Blue Charlotte House",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms",
+     "6,000 sq ft"
+    ],
+    "lede": "The big house, with a grand staircase and a veranda over the beach.",
+    "features": [
+     "18 meter private pool",
+     "Chef's kitchen",
+     "Private office"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/rooms/blue-charlotte-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "casa-morada": {
+  "rooms": [
+   {
+    "name": "Garden Suites, First Floor",
+    "sleeps": null,
+    "facts": [
+     "465 to 470 sq ft",
+     "King bed",
+     "Sea Turtle, Wildflower, Barefoot, Hideaway and Sweet Mango"
+    ],
+    "lede": "A sitting room that opens to a patio in the garden.",
+    "features": [
+     "Private patio",
+     "Separate living area",
+     "Outdoor shower in two"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/rooms/sweet-mango-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Garden Suites, Second Floor",
+    "sleeps": null,
+    "facts": [
+     "465 to 470 sq ft",
+     "King bed",
+     "Coconut Palm, Twilight, Gumbo Limbo, Moon, Wild Water and Jungles"
+    ],
+    "lede": "Up among the leaves, most with a screened patio.",
+    "features": [
+     "Screened patio or sundeck",
+     "Separate living area",
+     "Soaking tub in three"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/rooms/coconut-palm-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/rooms/moon-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Manatee Suite",
+    "sleeps": 2,
+    "facts": [
+     "485 sq ft",
+     "King bed"
+    ],
+    "lede": "A day bed outdoors, close to the water.",
+    "features": [
+     "Ocean view",
+     "Outdoor seating"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/rooms/manatee-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Starfish and Shangri La Suites",
+    "sleeps": null,
+    "facts": [
+     "445 and 475 sq ft",
+     "Queen bed in Starfish, king in Shangri La"
+    ],
+    "lede": "Two smaller rooms with a big view.",
+    "features": [
+     "Ocean view",
+     "Soaking tub"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Sun Suite",
+    "sleeps": 3,
+    "facts": [
+     "510 sq ft",
+     "King bed"
+    ],
+    "lede": "Room for a third guest, with the sea outside.",
+    "features": [
+     "Ocean view",
+     "Outdoor seating"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Iguana Suite",
+    "sleeps": 2,
+    "facts": [
+     "555 sq ft",
+     "King bed"
+    ],
+    "lede": "The largest suite, with a wide living room.",
+    "features": [
+     "Ocean view",
+     "Soaking tub"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/rooms/iguana-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/rooms/iguana-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "sunset-key-cottages": {
+  "rooms": [
+   {
+    "name": "One Bedroom Cottage",
+    "sleeps": null,
+    "facts": [
+     "700 sq ft",
+     "King bed"
+    ],
+    "lede": "For a couple. There are not many, so ask early.",
+    "features": [
+     "Kitchen or kitchenette",
+     "Breakfast basket each morning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/rooms/one-bedroom-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Cottage",
+    "sleeps": null,
+    "facts": [
+     "1,200 sq ft",
+     "Two kings, or a king and two queens"
+    ],
+    "lede": "Open living and dining, with a veranda around the outside.",
+    "features": [
+     "Kitchen or kitchenette",
+     "Breakfast basket each morning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/rooms/two-bedroom-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Three Bedroom Cottage",
+    "sleeps": null,
+    "facts": [
+     "1,500 sq ft, on two floors"
+    ],
+    "lede": "A family house with balconies.",
+    "features": [
+     "Kitchen or kitchenette",
+     "Breakfast basket each morning"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/rooms/three-bedroom-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Four Bedroom Cottage",
+    "sleeps": null,
+    "facts": [
+     "2,500 sq ft",
+     "Four king beds"
+    ],
+    "lede": "The largest, facing the water, with a plunge pool of its own.",
+    "features": [
+     "Kitchen or kitchenette",
+     "Breakfast basket each morning",
+     "Private plunge pool"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/rooms/four-bedroom-1"
+    ],
+    "plungePool": true
+   }
+  ]
+ },
+ "cabbage-key": {
+  "rooms": [
+   {
+    "name": "The Historic Inn",
+    "sleeps": null,
+    "facts": [
+     "Six rooms",
+     "Private bath"
+    ],
+    "lede": "Original wood floors, just down the hall from the bar and the restaurant.",
+    "features": [
+     "Air conditioning",
+     "No phone in the room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/rooms/inn-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Dollhouse Cottage",
+    "sleeps": 2,
+    "facts": [
+     "One bedroom, king bed"
+    ],
+    "lede": "Built as a playhouse for the Rinehart children. Now the honeymoon suite.",
+    "features": [
+     "Private dock",
+     "Screened porch"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/rooms/dollhouse-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Tarpon Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms, queen beds"
+    ],
+    "lede": "A fishing outpost from the 1930s, built for the New York Aquarium to study tarpon.",
+    "features": [
+     "Private dock",
+     "Screened porch",
+     "Full kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/rooms/tarpon-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Cabbage Patch Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms, two baths",
+     "King and queen beds"
+    ],
+    "lede": "Cedar walls and a porch all the way around.",
+    "features": [
+     "Private dock",
+     "Full kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/rooms/cabbage-patch-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Blue Heron Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms and a loft"
+    ],
+    "lede": "On stilts, with a screened porch above the marina.",
+    "features": [
+     "Full kitchen",
+     "Marina view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/rooms/blue-heron-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Snook Cottage",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms, two baths"
+    ],
+    "lede": "On its own piece of land across a canal.",
+    "features": [
+     "Private dock",
+     "Full kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/rooms/snook-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Harborview Cottage",
+    "sleeps": null,
+    "facts": [
+     "Four bedrooms, three baths"
+    ],
+    "lede": "Two floors for a big family. The stairs are outdoors, so not for small children.",
+    "features": [
+     "Private dock",
+     "Sundeck",
+     "Full kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/rooms/harborview-1"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }

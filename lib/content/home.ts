@@ -41,7 +41,7 @@ export const HOME = {
       { h1: "Meet Iggi, your live companion.", sub: "Iggi helps you plan, book and journey: ask anything, any hour, and Iggi brings in your advisor when it matters.", cta: { label: "Ask Iggi", href: "/plan/iggi" } },
       { h1: "A journal that travels with you.", sub: "Your Folio keeps every stay, transfer and note in one place, follows you on the road, and keeps your own pages too.", cta: { label: "See how it works", href: "/how-the-house-works" } },
       { h1: "Small ships to the far reefs.", sub: "Phinisis in Raja Ampat, sailing ships in Polynesia, expedition ships to the ice. Every one in the Ledger.", cta: { label: "See this volume", href: "/voyages" } },
-      { h1: "Africa, camp by camp.", sub: "Safaris James has slept in, from the Okavango to the Serengeti, planned by the advisors who know them.", cta: { label: "See this volume", href: "/safaris" } },
+      { h1: "Africa, camp by camp.", sub: "Safaris vetted by the house, from the Okavango to the Serengeti, planned by the advisors who know them.", cta: { label: "See this volume", href: "/safaris" } },
     ],
     loop: {
       mp4: `${HOME_CDN}/691cb223d3a2dde99dc01c54_Wes-Webloop-Regrade-Felixstudios-02_LQ_mp4.mp4`,

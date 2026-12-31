@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!a) return {};
   return buildMetadata({
     title: `${a.name}, ${a.role} at James Wild & Co`,
-    description: `${a.intro ?? ""} Plan your journey with ${a.firstName} from the Ledger of places James has vetted in person.`.trim(),
+    description: `${a.intro ?? ""} Plan your journey with ${a.firstName} from the Ledger of places vetted by the house.`.trim(),
     path: `/advisors/${a.slug}`,
     image: a.portrait ?? undefined,
     noindex: true,
@@ -48,7 +48,7 @@ export default async function AdvisorPage({ params }: { params: Promise<{ slug: 
   const others = ADVISORS.filter((x) => x.slug !== a.slug && (x.portrait || x.bio.length));
   const dnaPlaces = (a.dna?.countries ?? []).map((c) => COUNTRIES.find((x) => x.slug === c)?.name ?? c.replace(/-/g, " ").replace(/\b\w/g, (ch) => ch.toUpperCase()));
   const dnaPaths = (a.dna?.pathways ?? []).map((p) => PATHWAYS[p as PathwayId]?.name ?? p);
-  const answer = `${a.name} (${a.ledgerId}) is a ${a.role.toLowerCase()} with James Wild & Co, the founder-led travel house exploring since 1982. ${a.intro ?? ""}${dnaPlaces.length ? ` ${a.firstName} knows ${dnaPlaces.join(", ")}.` : ""}${dnaPaths.length ? ` Journeys ${a.firstName} plans: ${dnaPaths.join(", ")}.` : ""}${a.dna?.matchNote ? ` In ${a.firstName}'s words: "${a.dna.matchNote}"` : ""} ${a.firstName} plans from the Ledger of stays, camps, ships and routes James has vetted in person, and you can start planning with ${a.firstName} directly.`;
+  const answer = `${a.name} (${a.ledgerId}) is a ${a.role.toLowerCase()} with James Wild & Co, the founder-led travel house exploring since 1982. ${a.intro ?? ""}${dnaPlaces.length ? ` ${a.firstName} knows ${dnaPlaces.join(", ")}.` : ""}${dnaPaths.length ? ` Journeys ${a.firstName} plans: ${dnaPaths.join(", ")}.` : ""}${a.dna?.matchNote ? ` In ${a.firstName}'s words: "${a.dna.matchNote}"` : ""} ${a.firstName} plans from the Ledger of stays, camps, ships and routes vetted by the house, and you can start planning with ${a.firstName} directly.`;
   return (
     <>
       <SiteHeader />

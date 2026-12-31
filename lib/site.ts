@@ -15,7 +15,7 @@ export const SITE = {
   url: "https://www.jameswildco.com",
   locale: "en_US",
   description:
-    "A founder-led travel house exploring since 1982. Every safari camp, stay, family residence, small-ship voyage and overland route is vetted in person and filed in the Ledger.",
+    "A founder-led travel house exploring since 1982. Every safari camp, stay, family residence, small-ship voyage and overland route is vetted by the house and filed in the Ledger.",
   founder: {
     name: "James Papagno",
     alternateName: "James",
@@ -75,7 +75,7 @@ export const VOLUMES: MegaMenu[] = [
     label: "Stays",
     href: "/stays",
     tone: volumeLeather("stays"),
-    intro: "Lodges, camps, islands and houses James has vetted in person.",
+    intro: "Lodges, camps, islands and houses, vetted by the house.",
     browse: [
       { label: "By land", href: "/stays?by=land" },
       { label: "By water", href: "/stays?by=water" },

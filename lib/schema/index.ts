@@ -47,7 +47,7 @@ export function founder(): Thing {
     name: SITE.founder.name,
     alternateName: SITE.founder.alternateName,
     jobTitle: SITE.founder.jobTitle,
-    description: `Founder of James Wild & Co: ${FOUNDER_YEARS} years on the road, exploring since ${SITE.exploringSince}, designing journeys since ${SITE.designingSince}, sailing since ${SITE.sailingSince} and advising on safaris since ${SITE.safariSince}. Every stay, safari camp, voyage and route in the Ledger is vetted in person.`,
+    description: `Founder of James Wild & Co: ${FOUNDER_YEARS} years on the road, exploring since ${SITE.exploringSince}, designing journeys since ${SITE.designingSince}, sailing since ${SITE.sailingSince} and advising on safaris since ${SITE.safariSince}. Every stay, safari camp, voyage and route in the Ledger is vetted by the house.`,
     knowsAbout: ["Luxury safari planning", "Small-ship and phinisi voyages", "Raja Ampat", "Komodo National Park", "Costa Rica", "Botswana", "South Africa", "Scuba diving", "Surf travel", "Family and multigenerational travel"],
     worksFor: { "@id": ids.house },
     url: absoluteUrl("/about/founder"),

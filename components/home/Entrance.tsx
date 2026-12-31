@@ -23,7 +23,7 @@ export function CountedBand() {
   const advisors = ADVISORS.filter((a) => a.portrait || a.bio.length).length;
   const cells: [string, string | number, string][] = [
     ["Years exploring", 44, "since 1982"],
-    ["Stays", LEDGER_COUNTS.stays, "vetted in person"],
+    ["Stays", LEDGER_COUNTS.stays, "vetted by the house"],
     ["Vessels", LEDGER_COUNTS.vessels, "small ships only"],
     ["Journeys", LEDGER_COUNTS.journeys, "routes and voyages"],
     ["Countries", countries, "ten regions"],

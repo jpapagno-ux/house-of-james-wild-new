@@ -430,7 +430,7 @@ export const TEAM = {
   title: "The People Behind Your Journey",
   subtitle: "A small house, on purpose. Pick the person you'd enjoy planning with, or tell us the trip and we'll make the introduction.",
   answer:
-    "James Wild & Co is a small, founder-led team. Founder James Papagno and the house's advisors plan journeys from the Ledger of stays, camps, ships and routes James has vetted in person. You can choose an advisor yourself or ask the house to match you, and if you already have a travel advisor, the house works with them.",
+    "James Wild & Co is a small, founder-led team. Founder James Papagno and the house's advisors plan journeys from the Ledger of stays, camps, ships and routes vetted by the house. You can choose an advisor yourself or ask the house to match you, and if you already have a travel advisor, the house works with them.",
   match: {
     title: "Not sure who to choose?",
     line: "Tell us a little about the trip. We'll introduce you to the person best placed to plan it.",
@@ -447,7 +447,7 @@ export const TEAM = {
     cta: { label: "Become a James Wild & Co advisor", href: "/for-advisors" },
   },
   faqs: [
-    { q: "Who will plan my trip?", a: "James or one of the house's advisors, chosen by you or matched by the house to the kind of journey you're after. Every advisor plans from the same Ledger of places James has vetted in person." },
+    { q: "Who will plan my trip?", a: "James or one of the house's advisors, chosen by you or matched by the house to the kind of journey you're after. Every advisor plans from the same Ledger of places vetted by the house." },
     { q: "Can I ask for James himself?", a: "Yes. Say so on the planning form and the house will tell you straight whether he can take the journey on, or who on the team he'd hand it to." },
     { q: "I'm a travel advisor. Can I join James Wild & Co?", a: "Yes. The house is a wholesaler and a hybrid host agency and welcomes new advisors, experienced or just starting. Start at For Advisors to see how training, the Ledger and booking work." },
     { q: "I already have a travel advisor. Can I still book with you?", a: "Yes. The house works with outside advisors, and yours can plan directly from the Ledger." },

@@ -20,7 +20,7 @@ export default async function WelcomePage() {
     <section>
       <p className="ledger-eyebrow text-house">My Folio</p>
       <h1 className="ledger-display text-[2.2rem] md:text-[3rem] leading-[1.08] mt-2">{profile?.first_name ? `Welcome, ${profile.first_name}` : "Welcome to your Folio"}</h1>
-      <p className="mt-4 text-[17px] max-w-2xl ledger-muted leading-relaxed">Your Folio is your shelf at the house: the places worth returning to, the journeys you are shaping, and the trips the house has confirmed for you. Every place on it was vetted in person before it was offered to you.</p>
+      <p className="mt-4 text-[17px] max-w-2xl ledger-muted leading-relaxed">Your Folio is your shelf at the house: the places worth returning to, the journeys you are shaping, and the trips the house has confirmed for you. Every place on it was vetted by the house before it was offered to you.</p>
       <ol className="mt-10 grid gap-6 md:grid-cols-2">
         {steps.map((s) => (
           <li key={s.n} className="border ledger-rule p-6 flex flex-col">

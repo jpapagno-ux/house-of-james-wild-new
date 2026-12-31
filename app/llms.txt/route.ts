@@ -34,7 +34,7 @@ export function GET() {
     `${SITE.name} (${SITE.homeOf}) is led by ${SITE.founder.name}, ${SITE.founder.jobTitle}: exploring since ${SITE.exploringSince}, designing journeys since ${SITE.designingSince}, safari advisor since ${SITE.safariSince}. Based in ${SITE.address.locality}, Florida. ${SITE.credentials.map((c) => `${c.label} ${c.value}`).join(", ")}.`,
     "",
     "## The Ledger standard",
-    "- Every stay, camp, residence, ship and route is vetted in person before it is filed.",
+    "- Every stay, camp, residence, ship and route is vetted by the house before it is filed.",
     "- Each record carries a permanent Ledger ID, issued once and never reused or renumbered.",
     "- Founder marks (\"Founder vetted · year\") appear only where James has been in person. Every stay carries one of three labels: Founder favorite, Founder vetted or House vetted. I Know the Host is worn on a host's portrait; Pencilled means awaiting a visit.",
     "- The house is advisor-led and advisor-built: a named advisor with an ADV number carries every journey from first call to Folio. James is the house default.",

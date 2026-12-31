@@ -33,7 +33,7 @@ export default function StaysPathwaysPreview() {
     <>
       <SiteHeader />
       <HubShell name="Stays" path="/stays" eyebrow={volumeEyebrow("stays")} title="Stays James Has Vetted, by Land and by Water" intro={V.intro} browse={V.browse}
-        answer={`James Wild & Co's Stays volume holds ${LEDGER_COUNTS.stays} live stays: safari lodges, island hideaways, mountain and desert retreats and city houses, each vetted in person or by a named partner and filed in the Ledger under a permanent ID. Eight Wild Pathways cut across them: editorial collections by setting and intention, so one stay can sit on several.`}
+        answer={`James Wild & Co's Stays volume holds ${LEDGER_COUNTS.stays} live stays: safari lodges, island hideaways, mountain and desert retreats and city houses, each vetted by the house and filed in the Ledger under a permanent ID. Eight Wild Pathways cut across them: editorial collections by setting and intention, so one stay can sit on several.`}
         filling="Pathway classifications fill from the Ledger as James approves each record's primary and secondary pathways." closeTitle="Not sure which pathway is yours?">
 
         <div className="mt-8"><PreviewNote>Preview, 30 Oct 2026. Pathway cards use Ledger photographs chosen for the preview; the five featured stays carry draft classifications from <code>pathway-map.json</code> awaiting James&rsquo;s review. Nothing here is on the live Stays page.</PreviewNote></div>

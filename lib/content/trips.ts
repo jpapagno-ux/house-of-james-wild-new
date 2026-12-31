@@ -74,7 +74,7 @@ export type Trip = {
   proof?: string;
   /** How to get there: flights and helicopters first where a stay states them, then the legs between stays. */
   getThere?: { eyebrow: string; title: string; intro: string; points: [string, string][] };
-  /** The line under the summary in place of "Vetted in person by James Wild", for a route whose stays he has not all visited. */
+  /** The line under the summary in place of "Vetted by the house", for a route whose stays he has not all visited. */
   vettedLine?: string;
   /** Why the route suits a first visit to the destination. */
   firstTime?: { eyebrow: string; title: string; intro: string; points: [string, string][] };

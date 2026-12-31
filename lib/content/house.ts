@@ -18,7 +18,7 @@ export const LEDGER = {
   eyebrow: "The House · The Ledger",
   title: "The Ledger: How James Vets Every Stay, Ship and Route",
   subtitle: "Ledgered, not crowded. Nothing gets in on a brochure's word, and nothing gets a mark it hasn't earned.",
-  answer: `The Ledger is James Wild & Co's record of every stay, safari reserve, family residence, vessel and route it recommends. Each entry is vetted in person or through a named partner, filed under a permanent Ledger ID that's never reused, and carries one dated mark saying exactly how the house knows it. It holds ${LEDGER_COUNTS.stays} live stays, ${LEDGER_COUNTS.vessels} vessels and ${LEDGER_COUNTS.journeys} journeys.`,
+  answer: `The Ledger is James Wild & Co's record of every stay, safari reserve, family residence, vessel and route it recommends. Each entry is vetted by the house, filed under a permanent Ledger ID that's never reused, and carries one dated mark saying exactly how the house knows it. It holds ${LEDGER_COUNTS.stays} live stays, ${LEDGER_COUNTS.vessels} vessels and ${LEDGER_COUNTS.journeys} journeys.`,
   counts: [
     [String(LEDGER_COUNTS.stays), "live stays"],
     [String(LEDGER_COUNTS.vessels), "vessels"],
@@ -99,7 +99,7 @@ export const FOR_ADVISORS = {
   ],
   compare: [
     ["Training", "Onboarding videos and a starter course", "The founder's method: vetting, seasons, routes and the slow-travel thinking behind them"],
-    ["What you sell", "Inventory anyone in the network can quote", "The Ledger: entries vetted in person or by named partners, each with a permanent ID"],
+    ["What you sell", "Inventory anyone in the network can quote", "The Ledger: entries vetted by the house, each with a permanent ID"],
     ["Your standing", "You sell under a marketplace brand", "Your clients travel on provenance, with James's marks to show for it"],
     ["The people", "A large network of strangers", "A small desk trained to one standard, known by name"],
   ] as [string, string, string][],

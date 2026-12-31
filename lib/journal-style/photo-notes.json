@@ -16944,9 +16944,16 @@
    "lodge-331": {
     "alt": "The Sashwa lounge",
     "section": "dining"
+   },
+   "river": {
+    "alt": "The Olifants River from the bank at Sashwa",
+    "section": "exterior"
+   },
+   "yoga-deck": {
+    "alt": "Yoga on the deck beside the river, Sashwa",
+    "section": "experiences"
    }
-  },
-  "extra": []
+  }
  },
  "singita-boulders": {
   "describe": {
@@ -35023,6 +35030,110 @@
    },
    "g4": {
     "alt": "The islands and channels of the French River from the air",
+    "section": "experiences"
+   }
+  }
+ },
+ "fogo-island-inn": {
+  "describe": {
+   "hero": {
+    "alt": "Fogo Island Inn above the grass and rock at Joe Batt's Arm",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Fogo Island Inn on the rocks above the North Atlantic",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Two guests in an open boat near an iceberg off Fogo Island",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "The dining room at sunset, Fogo Island Inn",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "A rooftop hot tub over the Atlantic, Fogo Island Inn",
+    "section": "pool"
+   }
+  }
+ },
+ "manshausen": {
+  "describe": {
+   "g4": {
+    "alt": "The Sea Cabins and their boardwalk at dusk, Manshausen",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "Two young sea eagles on the rocks in Steigen",
+    "section": "experiences"
+   }
+  }
+ },
+ "the-arctic-hideaway": {
+  "describe": {
+   "g4": {
+    "alt": "Fleinvær from the air, with the harbor and the Hideaway",
+    "section": "exterior"
+   },
+   "g5": {
+    "alt": "The long table in the Kitchen House, The Arctic Hideaway",
+    "section": "dining"
+   },
+   "g6": {
+    "alt": "Northern lights over a lit cabin on the hill, The Arctic Hideaway",
+    "section": "exterior"
+   },
+   "g7": {
+    "alt": "Guests around a fire on the deck at sunset, The Arctic Hideaway",
+    "section": "experiences"
+   }
+  }
+ },
+ "cobblers-cove": {
+  "describe": {
+   "hero": {
+    "alt": "Cobblers Cove and its reef from above, Barbados",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Terrace tables by the sea under striped umbrellas, Cobblers Cove",
+    "section": "dining"
+   },
+   "g2": {
+    "alt": "The pink Great House in its gardens, Cobblers Cove",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The restaurant by lamplight, Cobblers Cove",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "Two swimmers in clear water off Cobblers Cove, Barbados",
+    "section": "experiences"
+   }
+  }
+ },
+ "little-arches": {
+  "describe": {
+   "hero": {
+    "alt": "The pool deck and arches at twilight, Little Arches, Barbados",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "The white sand of Enterprise Beach, Barbados",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The pool and the ochre walls of Little Arches",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "A table at Café Luna at dusk, over the sea",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "A catamaran on clear water off Barbados",
     "section": "experiences"
    }
   }

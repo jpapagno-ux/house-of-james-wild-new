@@ -26197,5 +26197,614 @@
     }
    }
   ]
+ },
+ "fogo-island-inn": {
+  "rooms": [
+   {
+    "name": "Labrador Room, First Floor",
+    "sleeps": 2,
+    "facts": [
+     "343 sq ft"
+    ],
+    "lede": "Closest to the rocks. One room here is accessible.",
+    "features": [
+     "King bed or two twins",
+     "Handmade furniture and quilts"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/labrador-1-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Labrador Room, Second Floor",
+    "sleeps": 2,
+    "facts": [
+     "343 sq ft"
+    ],
+    "lede": "A quiet room at the height the seabirds fly.",
+    "features": [
+     "King bed or two twins",
+     "Handmade furniture and quilts"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/labrador-2-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Labrador Room, Third Floor",
+    "sleeps": 2,
+    "facts": [
+     "343 sq ft"
+    ],
+    "lede": "Looks over the rooftop rocks or the back shore.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/labrador-3-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Newfoundland Room, Third Floor",
+    "sleeps": 2,
+    "facts": [
+     "412 sq ft"
+    ],
+    "lede": "A larger room on the horizon, with a bath and a shower.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/newfoundland-3-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Newfoundland Room, Fourth Floor",
+    "sleeps": 2,
+    "facts": [
+     "412 sq ft"
+    ],
+    "lede": "The highest rooms, with the rooftop lounge at the door for the stars.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/newfoundland-4-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Fogo Island Loft Suite",
+    "sleeps": 2,
+    "facts": [
+     "600 sq ft on two floors"
+    ],
+    "lede": "A sitting room below and a bed above, both facing the ocean.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts",
+     "Freestanding bath"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/loft-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Fogo Island Family Suite, Ocean View",
+    "sleeps": 4,
+    "facts": [
+     "600 to 619 sq ft"
+    ],
+    "lede": "Two sleeping areas and one long run of windows.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/family-ocean-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Fogo Island Family Suite, Dual Ensuite",
+    "sleeps": 4,
+    "facts": [
+     "600 to 619 sq ft"
+    ],
+    "lede": "Two bathrooms, and a view over the inn's own rooftop.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/family-dual-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Fogo Island Family Loft Suite",
+    "sleeps": 5,
+    "facts": [
+     "835 sq ft on two floors"
+    ],
+    "lede": "Two bedrooms and a sofa bed, for a family or friends.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts",
+     "Freestanding bath"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/family-loft-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Fogo Island Sunset Suite",
+    "sleeps": 2,
+    "facts": [
+     "663 sq ft, a corner suite"
+    ],
+    "lede": "Faces west to Fogo Head, with a bath at the window.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts",
+     "Freestanding bath"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/sunset-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Fogo Island Sunrise Suite",
+    "sleeps": 2,
+    "facts": [
+     "764 sq ft, a corner suite"
+    ],
+    "lede": "Faces east, over the boats going in and out of Joe Batt's Arm.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts",
+     "Freestanding bath"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/sunrise-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Flat Earth Suite",
+    "sleeps": 3,
+    "facts": [
+     "1,100 sq ft on two floors"
+    ],
+    "lede": "The largest suite, looking north, east and south.",
+    "features": [
+     "Wood stove",
+     "Handmade furniture and quilts",
+     "Dining table and sofa bed"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/rooms/flat-earth-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "manshausen": {
+  "rooms": [
+   {
+    "name": "Sea Cabins",
+    "sleeps": null,
+    "facts": [
+     "Seven cabins",
+     "A second bedroom with a 140 cm bed and a bunk below"
+    ],
+    "lede": "Low on the rocks, with glass from floor to ceiling and a patio outside.",
+    "features": [
+     "Private patio",
+     "Small kitchen",
+     "No television"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/manshausen/rooms/sea-cabins-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/manshausen/rooms/sea-cabins-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "The Towers",
+    "sleeps": 2,
+    "facts": [
+     "Two towers, named Amundsen and Nansen",
+     "Double bed on the upper floor"
+    ],
+    "lede": "On the end of the old stone pier, with the bed under a glass roof.",
+    "features": [
+     "Glass roof over the bed",
+     "Desk facing the morning sun",
+     "No television"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/manshausen/rooms/towers-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/manshausen/rooms/towers-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-arctic-hideaway": {
+  "rooms": [
+   {
+    "name": "Private Sleeping Cabins",
+    "sleeps": null,
+    "facts": [
+     "Some have a desk, and those are reached by a ladder",
+     "The hosts choose the cabin after you book"
+    ],
+    "lede": "Small and simple: a bed, a window and the sea. Bathrooms and the kitchen are shared.",
+    "features": [
+     "Meals and pantry included",
+     "Shared sauna, studio and kitchen"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/the-arctic-hideaway/rooms/sleeping-cabin-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "sashwa": {
+  "rooms": [
+   {
+    "name": "Standard Suites",
+    "sleeps": 2,
+    "facts": [
+     "Two suites: Seedpod and Baobab"
+    ],
+    "lede": "The simplest two, and the ones with no extra charge for traveling alone.",
+    "features": [
+     "Meals and activities included"
+    ],
+    "photos": [],
+    "plungePool": false,
+    "from": {
+     "amount": 6650,
+     "currency": "ZAR",
+     "basis": "per person sharing, per night · meals, drives and yoga included · January 2027 to July 2028"
+    }
+   },
+   {
+    "name": "Garden Suites",
+    "sleeps": 2,
+    "facts": [
+     "Five suites: Bee Eater, Carmine, Rock Fig, Dung Beetle and Aardvark"
+    ],
+    "lede": "In the garden with the birds, some of them round, under thatch.",
+    "features": [
+     "Rain shower",
+     "Private deck",
+     "Yoga mats"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/rooms/garden-suite-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 8700,
+     "currency": "ZAR",
+     "basis": "per person sharing, per night · meals, drives and yoga included · January 2027 to July 2028"
+    }
+   },
+   {
+    "name": "Luxury Garden Suites",
+    "sleeps": 2,
+    "facts": [
+     "Two suites: Butterfly and Lioness"
+    ],
+    "lede": "High thatched ceilings, warm colors and a freestanding bath.",
+    "features": [
+     "Private deck",
+     "Yoga mats",
+     "Freestanding bath"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/rooms/luxury-garden-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 10200,
+     "currency": "ZAR",
+     "basis": "per person sharing, per night · meals, drives and yoga included · January 2027 to July 2028"
+    }
+   },
+   {
+    "name": "Luxury Riverfront Suites",
+    "sleeps": 2,
+    "facts": [
+     "Two suites: Owl and Sunbird"
+    ],
+    "lede": "The river, seen through a great fever tree.",
+    "features": [
+     "Rain shower",
+     "Private deck",
+     "Yoga mats"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/rooms/luxury-riverfront-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 10200,
+     "currency": "ZAR",
+     "basis": "per person sharing, per night · meals, drives and yoga included · January 2027 to July 2028"
+    }
+   },
+   {
+    "name": "Premier Riverfront Suite",
+    "sleeps": 2,
+    "facts": [
+     "One suite: Eagle"
+    ],
+    "lede": "On the bank itself, with the view both ways along the river.",
+    "features": [
+     "Private deck",
+     "Yoga mats",
+     "Freestanding bath"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/rooms/premier-riverfront-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/rooms/premier-riverfront-2"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 12300,
+     "currency": "ZAR",
+     "basis": "per person sharing, per night · meals, drives and yoga included · January 2027 to July 2028"
+    }
+   }
+  ]
+ },
+ "cobblers-cove": {
+  "rooms": [
+   {
+    "name": "Upper Circle Suites",
+    "sleeps": null,
+    "facts": [
+     "Garden view",
+     "Ground or first floor"
+    ],
+    "lede": "Set in the gardens, with a sitting room that opens to the veranda.",
+    "features": [
+     "Private veranda",
+     "Sitting room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/rooms/upper-circle-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Royal Circle Suites",
+    "sleeps": null,
+    "facts": [
+     "Around the Great House",
+     "Ground or first floor"
+    ],
+    "lede": "Closer to the middle of things, looking through the garden to the sea. Six of them have a bath.",
+    "features": [
+     "Private veranda",
+     "Sitting room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/rooms/royal-circle-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean Front Suites",
+    "sleeps": null,
+    "facts": [
+     "A few steps from the beach",
+     "King bed or twins"
+    ],
+    "lede": "The sea fills the shutters, and the beach is just below.",
+    "features": [
+     "Private veranda",
+     "Sitting room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/rooms/ocean-front-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Suites",
+    "sleeps": null,
+    "facts": [
+     "Two suites, about 1,300 sq ft",
+     "Two bedrooms, two baths"
+    ],
+    "lede": "For friends or a family, moments from the pool and the bar.",
+    "features": [
+     "Private veranda",
+     "Sitting room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/rooms/two-bedroom-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Mile & A Quarter Suite",
+    "sleeps": 2,
+    "facts": [
+     "First floor, by its own staircase",
+     "Four poster bed"
+    ],
+    "lede": "Set apart from the rest, with a wide veranda to the west and the bay below.",
+    "features": [
+     "Private veranda",
+     "Bath and shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/rooms/mile-and-a-quarter-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Colleton at the Great House",
+    "sleeps": 2,
+    "facts": [
+     "First floor of the Great House",
+     "Four poster bed"
+    ],
+    "lede": "A grand old room with a terrace and a plunge pool over the sea.",
+    "features": [
+     "Private plunge pool",
+     "Terrace",
+     "Bath and double shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/rooms/colleton-1"
+    ],
+    "plungePool": true
+   },
+   {
+    "name": "Camelot at the Great House",
+    "sleeps": 2,
+    "facts": [
+     "1,380 sq ft on two floors",
+     "Four poster bed"
+    ],
+    "lede": "The sea from the bed, a terrace, and a rooftop that is yours alone.",
+    "features": [
+     "Private rooftop",
+     "Terrace",
+     "Bath and shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/rooms/camelot-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "little-arches": {
+  "rooms": [
+   {
+    "name": "Garden Room with Sitting Pool",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "A small, quiet room with a sitting pool in the garden kept for its guests.",
+    "features": [
+     "Garden sitting pool",
+     "Walk in shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/rooms/garden-room-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 310,
+     "basis": "per night, one or two guests · summer, April 16 to October 20, 2027 · before VAT, service and levy"
+    }
+   },
+   {
+    "name": "Poolside Deluxe",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Partial ocean view"
+    ],
+    "lede": "Beside the pool, with a balcony and a slice of sea.",
+    "features": [
+     "Balcony",
+     "Walk in shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/rooms/poolside-deluxe-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 310,
+     "basis": "per night, one or two guests · summer, April 16 to October 20, 2027 · before VAT, service and levy"
+    }
+   },
+   {
+    "name": "Ocean Deluxe",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Each one a different size"
+    ],
+    "lede": "The sea at the window. Some have a sofa bed.",
+    "features": [
+     "Ocean view",
+     "Walk in shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/rooms/ocean-deluxe-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 360,
+     "basis": "per night, one or two guests · summer, April 16 to October 20, 2027 · before VAT, service and levy"
+    }
+   },
+   {
+    "name": "Garden Junior Suite with Whirlpool",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "A deck under a pergola with a large whirlpool.",
+    "features": [
+     "Whirlpool on the deck",
+     "Walk in shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/rooms/garden-junior-suite-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 395,
+     "basis": "per night, one or two guests · summer, April 16 to October 20, 2027 · before VAT, service and levy"
+    }
+   },
+   {
+    "name": "Luxury Ocean Suite",
+    "sleeps": 2,
+    "facts": [
+     "Four suites",
+     "King bed, full kitchen"
+    ],
+    "lede": "A terracotta terrace, a plunge pool and the ocean in front.",
+    "features": [
+     "Private plunge pool",
+     "Full kitchen",
+     "Ocean view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/rooms/luxury-ocean-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/rooms/luxury-ocean-suite-2"
+    ],
+    "plungePool": true,
+    "from": {
+     "amount": 485,
+     "basis": "per night, one or two guests · summer, April 16 to October 20, 2027 · before VAT, service and levy"
+    }
+   }
+  ]
  }
 }

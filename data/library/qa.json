@@ -2627,6 +2627,14 @@
    "released": true
   },
   {
+   "stay_id": "6b3686f48f9bf3b1edfac0a7",
+   "slug": "hotel-las-islas",
+   "name": "Hotel Las Islas, Barú",
+   "country": "Colombia",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6ae8ed8ba6295b5316ea6ce7",
    "slug": "hotel-okura-manila",
    "name": "Hotel Okura Manila",
@@ -3778,6 +3786,14 @@
    "released": false
   },
   {
+   "stay_id": "6b3686f48f9bf3b1edfac0ab",
+   "slug": "lodge-at-pine-cove",
+   "name": "Lodge at Pine Cove, French River",
+   "country": "Canada",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff94c",
    "slug": "lodge-lorien",
    "name": "Lodge Lorien",
@@ -3891,9 +3907,7 @@
    "slug": "manshausen",
    "name": "Manshausen",
    "country": "Norway",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {
@@ -4431,6 +4445,14 @@
    "released": true
   },
   {
+   "stay_id": "6b3686f48f9bf3b1edfac0a9",
+   "slug": "ocama",
+   "name": "Ocama, Samaná Peninsula",
+   "country": "Dominican Republic",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a89a1a6004cd660a76d8650",
    "slug": "ocean-nova-cruise",
    "name": "Cruise Aboard the Ocean Nova",
@@ -4705,6 +4727,14 @@
    "missing": [
     "coordinates"
    ],
+   "released": true
+  },
+  {
+   "stay_id": "6b3686f48f9bf3b1edfac0a8",
+   "slug": "perma-serifos",
+   "name": "Perma Serifos, Serifos",
+   "country": "Greece",
+   "missing": [],
    "released": true
   },
   {
@@ -5660,6 +5690,14 @@
    "slug": "six-senses-zil-pasyon",
    "name": "Six Senses Zil Pasyon",
    "country": "Seychelles",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b3686f48f9bf3b1edfac0a5",
+   "slug": "skinopi-lodge",
+   "name": "Skinopi Lodge, Milos",
+   "country": "Greece",
    "missing": [],
    "released": true
   },
@@ -6686,6 +6724,14 @@
    "released": true
   },
   {
+   "stay_id": "6b3686f48f9bf3b1edfac0a6",
+   "slug": "voaara-madagascar",
+   "name": "Voaara Madagascar, Île Sainte-Marie",
+   "country": "Madagascar",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6aef21ca56d0bf7f5bb759a9",
    "slug": "vomo-island",
    "name": "VOMO Island",
@@ -6721,6 +6767,14 @@
    "missing": [
     "coordinates"
    ],
+   "released": true
+  },
+  {
+   "stay_id": "6b3686f48f9bf3b1edfac0aa",
+   "slug": "wickaninnish-inn",
+   "name": "Wickaninnish Inn, Tofino",
+   "country": "Canada",
+   "missing": [],
    "released": true
   },
   {

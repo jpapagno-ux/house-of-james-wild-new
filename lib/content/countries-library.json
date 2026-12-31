@@ -1639,7 +1639,7 @@
    "region": "usa-canada",
    "regionName": "USA & Canada",
    "ledgerId": "DST-2026-000064",
-   "subtitle": "3 vetted stays",
+   "subtitle": "5 vetted stays",
    "leading": "Expansive wilderness stretches across mountains, forests, lakes, and coastline. The landscape feels both powerful and serene, shaped by shifting seasons and abundant nature. Stays offer immersion in rugged beauty, from alpine lodges to lakeside retreats. Experience glacier fed rivers, hike forested trails, or witness wildlife in untouched environments. Canada invites deep breaths, quiet awe, and a renewed connection to the natural world.",
    "hero": {
     "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/c_limit,w_2560/q_auto:good/f_jpg/wildco/canada/clayoquot/firepit-twilight",
@@ -1672,7 +1672,7 @@
    "airports": [
     [
      "Tofino-Long Beach Airport (YAZ)",
-     "Serves 2 stays in the Ledger here"
+     "Serves 3 stays in the Ledger here"
     ],
     [
      "Vancouver International Airport (YVR)",
@@ -1831,6 +1831,92 @@
    "flyInto": "PUQ · PNT",
    "bestShort": "Oct–Apr",
    "atlasName": "Chile"
+  },
+  {
+   "slug": "colombia",
+   "name": "Colombia",
+   "region": "south-america",
+   "regionName": "South America",
+   "ledgerId": "DST-2026-000122",
+   "subtitle": "Cartagena, Barú and the Rosario Islands",
+   "leading": "Colombia has two coasts, the Caribbean and the Pacific, with the Andes and the Amazon between them. We begin on the Caribbean side, at Cartagena, where the walled city meets the water and the Barú peninsula and the Rosario Islands lie a boat ride away.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/g1",
+    "alt": "Colombia, South America"
+   },
+   "story": [
+    {
+     "eyebrow": "Cartagena, Barú and the Rosario Islands",
+     "title": "A walled city, then the islands",
+     "blocks": [
+      {
+       "p": "Cartagena is the way in. Its old walls, balconies and squares are best early and late, when the heat eases."
+      },
+      {
+       "p": "From the harbor a boat takes about 45 minutes to the Barú peninsula, where mangroves and dry forest run down to the sea."
+      },
+      {
+       "p": "Offshore is the Corales del Rosario national park, 28 islands with one of the larger reefs in the Caribbean Sea."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/g3",
+      "alt": "Colombia: A walled city, then the islands"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "City nights and quiet water",
+     "blocks": [
+      {
+       "p": "Come for a few nights of music and food in the city, then a few more in the trees by the sea. The two are close enough to share one trip without another flight."
+      },
+      {
+       "p": "It suits couples, and families whose children like boats, snorkeling and stars."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/g2",
+      "alt": "Colombia: City nights and quiet water"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Rafael Núñez International Airport, Cartagena (CTG), then go on by boat, car or helicopter."
+    ],
+    [
+     "Who it suits",
+     "Couples and families who want a city and the sea in one trip."
+    ],
+    [
+     "Signature experiences",
+     "Cartagena at dusk, snorkeling in the Rosario Islands, a night among the mangroves."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Where should a first trip to Colombia's Caribbean coast begin?",
+     "a": "In Cartagena. Spend a few nights in the old city, then take the boat to the Barú peninsula, about 45 minutes away."
+    },
+    {
+     "q": "Which airport serves Cartagena and Barú?",
+     "a": "Rafael Núñez International Airport in Cartagena (CTG). Hotel Las Islas on Barú is about 90 minutes from it by road, or 18 minutes by helicopter."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Cartagena (CTG)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "CTG",
+   "bestShort": "Ask James",
+   "atlasName": "Colombia"
   },
   {
    "slug": "croatia",
@@ -2067,6 +2153,92 @@
    "flyInto": "DOM",
    "bestShort": "Dec–May",
    "atlasName": "Dominica"
+  },
+  {
+   "slug": "dominican-republic",
+   "name": "Dominican Republic",
+   "region": "caribbean-mexico",
+   "regionName": "Caribbean & Mexico",
+   "ledgerId": "DST-2026-000109",
+   "subtitle": "The Samaná Peninsula",
+   "leading": "The Dominican Republic shares the island of Hispaniola with Haiti. We look to its green northeast corner, the Samaná Peninsula, where forested hills drop to small beaches and humpback whales come into the bay each winter.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/hero",
+    "alt": "Dominican Republic, Caribbean & Mexico"
+   },
+   "story": [
+    {
+     "eyebrow": "The Samaná Peninsula",
+     "title": "Hills, small beaches and whales",
+     "blocks": [
+      {
+       "p": "Samaná is the quiet side of the country. The hills are green, the roads are narrow, and the beaches around Las Galeras and Rincón Bay are often reached on foot or by boat."
+      },
+      {
+       "p": "From December to April, humpback whales gather in these waters."
+      },
+      {
+       "p": "The nearest airport is Samaná El Catey. Santo Domingo is about three hours away by road."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/g1",
+      "alt": "Dominican Republic: Hills, small beaches and whales"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "A house in the hills, and time",
+     "blocks": [
+      {
+       "p": "Come here to take a house rather than a room: a pool, a kitchen, a cook when you want one, and a path down to the beach."
+      },
+      {
+       "p": "It suits couples, two families traveling together, and anyone who would rather hear the forest than a band."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/g4",
+      "alt": "Dominican Republic: A house in the hills, and time"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Samaná El Catey (AZS), Santo Domingo (SDQ) or Punta Cana (PUJ), then go on by road."
+    ],
+    [
+     "Who it suits",
+     "Couples, families and friends who like to have their own house."
+    ],
+    [
+     "Signature experiences",
+     "Whale season in Samaná, a walk to a small beach, dinner cooked at the villa."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When can you see humpback whales in Samaná?",
+     "a": "From December to April, when they gather in the waters around the peninsula."
+    },
+    {
+     "q": "Which airport is best for the Samaná Peninsula?",
+     "a": "Samaná El Catey (AZS) is the closest. Ocama, near Las Galeras, is about 90 minutes from it by road, 3 hours from Santo Domingo (SDQ) and 4 to 5 hours from Punta Cana (PUJ)."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Samaná El Catey International Airport (AZS)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "AZS",
+   "bestShort": "Ask James",
+   "atlasName": "Dominican Rep."
   },
   {
    "slug": "ecuador-galapagos",
@@ -2547,20 +2719,20 @@
    "months": [],
    "airports": [
     [
-     "Kalamata (KLX)",
-     "Serves 2 stays in the Ledger here"
-    ],
-    [
      "Athens (ATH)",
+     "Serves 3 stays in the Ledger here"
+    ],
+    [
+     "Milos (MLO)",
      "Serves 2 stays in the Ledger here"
     ],
     [
-     "Santorini (JTR)",
+     "Kalamata (KLX)",
      "Serves 2 stays in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "KLX · ATH",
+   "flyInto": "ATH · MLO",
    "bestShort": "Ask James",
    "atlasName": "Greece"
   },

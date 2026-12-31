@@ -24671,6 +24671,111 @@
    "placeSlug": null
   },
   {
+   "slug": "hotel-las-islas",
+   "name": "Hotel Las Islas, Barú",
+   "ledgerId": "STY-2026-000740",
+   "country": "Colombia",
+   "countrySlug": "colombia",
+   "regionSlug": "south-america",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Bungalows in the treetops and at the sea's edge, a boat ride from Cartagena",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/hotel-las-islas/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Families",
+    "Birds and stars"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 10.163173,
+    "lng": -75.654603
+   },
+   "airport": "Rafael Núñez International Airport, Cartagena (CTG)",
+   "airportDirections": "About 45 minutes by boat from the San Sebastián del Pastelillo dock in Cartagena, 90 minutes by road from the airport, or 18 minutes by helicopter.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Treetop bungalows stand 8 or 12 meters up, some with a jacuzzi. Sea level bungalows have a private pool. The Grand Family Bungalow is on two floors, and ten more bungalows are on Isleta, the hotel's own small island."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Snorkeling and kayaking from Isleta",
+     "A night tour to see bioluminescent plankton near Cholón",
+     "A cooking class with a cook from Barú",
+     "A flight over the Rosario Islands by helicopter"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Buffet breakfast at Tía Coco",
+     "An astronomy tour",
+     "The boat to Isleta, kayaks, paddleboards and snorkeling gear",
+     "The Niña Daniela Spa and Las Guacas restaurant"
+    ]
+   },
+   "onlyHere": [
+    "A bungalow 12 meters up in the trees with the Caribbean in view."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Hotel Las Islas stands in the dry forest and mangroves of Barú, about 45 minutes by boat from Cartagena. It says it was built without cutting down a single tree, so some bungalows sit up in the canopy and others down by the water. The pools are salt water, and the hotel plants mangroves and restores coral."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Cartagena (CTG). From the city dock it is about 45 minutes by boat; by road from the airport, about 90 minutes; by helicopter, 18.",
+    "signature_experiences": "A night in the canopy, glowing plankton after dark, a morning on Isleta.",
+    "who_its_for": "Couples and families who want the islands after a few nights in Cartagena."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Hotel Las Islas from Cartagena?",
+     "a": "By boat from the San Sebastián del Pastelillo dock, about 45 minutes. By road from the airport it is about 90 minutes, and by helicopter 18 minutes."
+    },
+    {
+     "q": "What is included in the stay?",
+     "a": "Buffet breakfast, an astronomy tour, the boat to Isleta, snorkeling gear, kayaks and paddleboards."
+    },
+    {
+     "q": "Do the bungalows have private pools?",
+     "a": "The sea level bungalows, the Isleta bungalows and several of the Grand Bungalows do. Treetop bungalows are chosen for the height, some with a jacuzzi."
+    },
+    {
+     "q": "Is Hotel Las Islas good for families?",
+     "a": "Yes. The Grand Family Bungalow has two floors, sleeps four and has its own pool."
+    },
+    {
+     "q": "What does the hotel do for the reef and forest?",
+     "a": "It plants mangroves, works on coral restoration, and says no trees were cut down to build it."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "hotel-okura-manila",
    "name": "Hotel Okura\nManila",
    "ledgerId": "STY-2026-000611",
@@ -36326,6 +36431,111 @@
    "placeSlug": null
   },
   {
+   "slug": "lodge-at-pine-cove",
+   "name": "Lodge at Pine Cove, French River",
+   "ledgerId": "STY-2026-000727",
+   "country": "Canada",
+   "countrySlug": "canada",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "lodge",
+   "tagline": "Twenty cottages in the pines where the road meets the French River",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/lodge-at-pine-cove/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Paddlers",
+    "Couples",
+    "Families"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 46.0942421,
+    "lng": -80.2289158
+   },
+   "airport": "Toronto Pearson International Airport (YYZ)",
+   "airportDirections": "Drive north from Toronto, a few hours by road. The lodge is where the road ends and the river begins.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Cottages run from studios for two to three bedrooms. Many have a screened porch over the water, and some have a copper soaking tub. A breakfast hamper comes to the door each morning."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Kayaking and canoeing among the islands and channels",
+     "Swimming from about the middle of June",
+     "A boat tour on the history of the river",
+     "A picnic at a waterfall or on an island"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Breakfast delivered to your cottage",
+     "A dining room and bar in the main lodge",
+     "Kayaks on hand, or bring your own",
+     "Some cottages take pets"
+    ]
+   },
+   "onlyHere": [
+    "A picnic on an island in the French River with nobody else on it."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Lodge at Pine Cove has 20 cottages in the pines on the French River, an old canoe route of the Ojibwa and later of the fur trade. Its owner, Alex, used to come here to paddle and camp. In 1999 he bought a run down fishing lodge on the bay and rebuilt it, cottage by cottage."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "By car from Toronto, a few hours to the north. The lodge is on Highway 528A at Noelville.",
+    "signature_experiences": "Breakfast on the porch, an afternoon in a canoe, a soak in a copper tub.",
+    "who_its_for": "Paddlers, couples and families who want a cabin with good food nearby."
+   },
+   "faqs": [
+    {
+     "q": "When is Lodge at Pine Cove open?",
+     "a": "From the middle of May to October. The 2027 season runs from May 16 to October 22, with a two night minimum and three nights on long weekends."
+    },
+    {
+     "q": "What does Lodge at Pine Cove cost?",
+     "a": "The lodge publishes rates in Canadian dollars. Studio cottages start at CA$235 a night for two in early June, and one bedroom cottages at CA$426, before 13% tax."
+    },
+    {
+     "q": "Is breakfast included?",
+     "a": "Yes. A continental breakfast hamper is delivered to your cottage each morning."
+    },
+    {
+     "q": "Can you bring a dog?",
+     "a": "Some cottages take pets, for CA$50 a night, by arrangement."
+    },
+    {
+     "q": "When is the river warm enough to swim?",
+     "a": "Usually from about the middle of June. By early July the water is around 23 to 24 degrees Celsius."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "loire-valley-lodges",
    "name": "Loire Valley Lodges",
    "ledgerId": "STY-2026-000714",
@@ -37461,7 +37671,10 @@
    ],
    "status": "unclassified",
    "statusDate": null,
-   "coords": null,
+   "coords": {
+    "lat": 67.83605,
+    "lng": 14.77437
+   },
    "airport": "Bodø",
    "airportDirections": "SAS and Norwegian fly to Bodø several times a day. The express boat terminal in Bodø city centre is a 15 minute walk from the airport; the boat to Nordskot takes 1.5 hours, and Manshausen collects guests by shuttle boat. A helicopter can land on the island from Bodø Airport.",
    "founderNote": null,
@@ -44682,6 +44895,113 @@
    "placeSlug": null
   },
   {
+   "slug": "ocama",
+   "name": "Ocama, Samaná Peninsula",
+   "ledgerId": "STY-2026-000719",
+   "country": "Dominican Republic",
+   "countrySlug": "dominican-republic",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Eight villas in the forest above Rincón Bay",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/ocama/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Families",
+    "Whale season"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 19.282097,
+    "lng": -69.22612
+   },
+   "airport": "Samaná El Catey International Airport (AZS)",
+   "airportDirections": "About 90 minutes by road from Samaná El Catey (AZS), 3 hours from Santo Domingo (SDQ) and 4 to 5 hours from Punta Cana (PUJ). There is a private helipad.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [],
+    "items": [
+     "Casa Tanama has one bedroom and a study",
+     "Bagua, Turey, Guama, Ana and Guada have two bedrooms",
+     "Bajacú and Kachi have three",
+     "All are on three levels with a private infinity pool"
+    ]
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A walk of 6 to 15 minutes to Playa del Amor",
+     "Humpback whales, December to April",
+     "Rincón Bay and the beaches around Las Galeras"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A private infinity pool and a full kitchen in every villa",
+     "Meals by chef Fierro Pérez Castillo",
+     "The Kai Pavilion, for gatherings and yoga",
+     "A private helipad"
+    ]
+   },
+   "onlyHere": [
+    "A name that asks you to listen, and a forest worth listening to."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Ocama is eight villas on 35 acres of forested hillside above Rincón Bay. Its founder, Mark Andrus, spent nine months traveling with a backpack before he found the place. The name is a Taíno word that means to listen, and each villa has its own pool, kitchen and view."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Samaná El Catey (AZS), about 90 minutes by road. The last 2 km are unpaved, so come in a high clearance vehicle.",
+    "signature_experiences": "A swim above the treetops, the walk to Playa del Amor, whales in season.",
+    "who_its_for": "Couples, and families or friends who like a house of their own."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Ocama?",
+     "a": "The closest airport is Samaná El Catey (AZS), about 90 minutes by road. Santo Domingo (SDQ) is 3 hours away and Punta Cana (PUJ) 4 to 5. The last 2 km are unpaved."
+    },
+    {
+     "q": "Does every villa have a pool?",
+     "a": "Yes. All eight have a private infinity pool and a full kitchen."
+    },
+    {
+     "q": "Can you walk to a beach?",
+     "a": "Yes. Playa del Amor is 6 to 15 minutes on foot, depending on the villa."
+    },
+    {
+     "q": "When is whale season?",
+     "a": "December to April, when humpback whales come to the waters around Samaná."
+    },
+    {
+     "q": "How many people does a villa sleep?",
+     "a": "From three in Casa Tanama to six in Casa Bajacú and Casa Kachi."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "octant-douro",
    "name": "Octant Douro",
    "ledgerId": "STY-2026-000687",
@@ -47399,6 +47719,110 @@
    "placeSlug": "cyclades"
   },
   {
+   "slug": "perma-serifos",
+   "name": "Perma Serifos, Serifos",
+   "ledgerId": "STY-2026-000718",
+   "country": "Greece",
+   "countrySlug": "greece",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Five rooms of stone and sea above Lia, on Serifos",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/perma-serifos/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Quiet",
+    "Yoga and retreats"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 37.133,
+    "lng": 24.524
+   },
+   "airport": "Athens International Airport (ATH)",
+   "airportDirections": "The ferry from the ports of Athens takes 2 to 2.5 hours to Livadi, which is 2.5 km from the hotel. By helicopter from Athens it is 30 minutes.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "The rooms are called P, E, R, M and A. P and E are suites for two. R, M and A are residences of 50 square meters, each with a swimming pool, a patio and an outdoor kitchen."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Yoga and sound sessions",
+     "Pottery",
+     "Lia beach, 300 meters away on a rough path",
+     "Chora, the hilltop town, 3 km away",
+     "A boat to Sifnos, about half an hour"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A swimming pool, patio and outdoor kitchen in each residence",
+     "Reclaimed stone and planting that belongs to the island",
+     "Massage on request"
+    ]
+   },
+   "onlyHere": [
+    "Five rooms, each one named for a letter of PERMA."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Perma Serifos has five suites and residences in a sheltered fold of the hills near Lia beach, designed by Mold Architects in reclaimed stone. The name comes from the psychologist Martin Seligman's PERMA model of wellbeing. It is for adults, and children of 12 and over."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Athens (ATH), then take the ferry to Serifos, 2 to 2.5 hours. The port at Livadi is 2.5 km from the hotel.",
+    "signature_experiences": "Morning yoga, a swim at Lia, dinner up in Chora.",
+    "who_its_for": "Couples and small retreats who want stillness and good design."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Perma Serifos?",
+     "a": "By ferry from the ports of Athens, 2 to 2.5 hours, to Livadi. The hotel is 2.5 km from the port. A helicopter from Athens takes 30 minutes."
+    },
+    {
+     "q": "Does Perma Serifos take children?",
+     "a": "It takes adults, and children aged 12 and over."
+    },
+    {
+     "q": "How many rooms are there?",
+     "a": "Five: two suites for two people, and three residences that sleep three or four."
+    },
+    {
+     "q": "Do the rooms have pools?",
+     "a": "The three residences, R, M and A, each have a swimming pool, a patio and an outdoor kitchen."
+    },
+    {
+     "q": "Which beach is closest?",
+     "a": "Kolibithra is about 150 meters away and Lia about 300, both on rough paths. Agios Sostis is 1 km away."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "phinda-homestead-by-and-beyond",
    "name": "Phinda Homestead by &Beyond",
    "ledgerId": "STY-2026-426662",
@@ -48736,80 +49160,6 @@
    "placeSlug": null
   },
   {
-   "slug": "rock-house-turks-and-caicos",
-   "name": "Rock House, Turks and Caicos",
-   "ledgerId": "STY-2026-000090",
-   "country": "Turks and Caicos",
-   "countrySlug": "turks-caicos",
-   "regionSlug": "caribbean-mexico",
-   "misfiled": null,
-   "category": "resort",
-   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
-   "quote": null,
-   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
-   "gallery": [
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
-   ],
-   "bestMonths": null,
-   "bestMonthsNote": null,
-   "bestFor": [
-    "Couples and honeymoons",
-    "Families",
-    "Multi-generational groups"
-   ],
-   "status": "unclassified",
-   "statusDate": null,
-   "coords": {
-    "lat": 21.803,
-    "lng": -72.234
-   },
-   "airport": "Providenciales International Airport (PLS)",
-   "airportDirections": null,
-   "founderNote": null,
-   "rooms": {
-    "paras": [
-     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
-     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
-    ],
-    "items": []
-   },
-   "experiences": {
-    "paras": [],
-    "items": []
-   },
-   "features": {
-    "paras": [
-     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
-     "A jetty that runs 100 feet out into the protected water.",
-     "Suites with private terraces and ocean views, some with their own pool."
-    ],
-    "items": []
-   },
-   "onlyHere": [
-    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
-   ],
-   "why": [
-    {
-     "title": null,
-     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
-    }
-   ],
-   "facts": {},
-   "faqs": [],
-   "reviewed": false,
-   "reserveChild": false,
-   "parentSlug": null,
-   "engine": null,
-   "pathway": null,
-   "volumes": [
-    "stays"
-   ],
-   "arrivalHubIds": [],
-   "placeSlug": null
-  },
-  {
    "slug": "rock-house-harbour-island",
    "name": "Rock House, Harbour Island",
    "ledgerId": "STY-2026-988826",
@@ -48913,6 +49263,80 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "rock-house-turks-and-caicos",
+   "name": "Rock House, Turks and Caicos",
+   "ledgerId": "STY-2026-000090",
+   "country": "Turks and Caicos",
+   "countrySlug": "turks-caicos",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Multi-generational groups"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 21.803,
+    "lng": -72.234
+   },
+   "airport": "Providenciales International Airport (PLS)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
+     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
+     "A jetty that runs 100 feet out into the protected water.",
+     "Suites with private terraces and ocean views, some with their own pool."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
+    }
+   ],
+   "facts": {},
+   "faqs": [],
+   "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -58011,6 +58435,110 @@
     "6ae69750d7c7888a53a4972d",
     "6ae6975022b9348d6fa6b246"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "skinopi-lodge",
+   "name": "Skinopi Lodge, Milos",
+   "ledgerId": "STY-2026-000729",
+   "country": "Greece",
+   "countrySlug": "greece",
+   "regionSlug": "europe",
+   "misfiled": null,
+   "category": "lodge",
+   "tagline": "Seven stone villas in the wild grass above the Bay of Milos",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/skinopi-lodge/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Small families",
+    "Swimmers"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 36.727995,
+    "lng": 24.426512
+   },
+   "airport": "Milos Island National Airport (MLO)",
+   "airportDirections": "Fly from Athens to Milos in about 20 minutes, or take a ferry of one to five hours. The lodge can arrange the transfer.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "The three Herb Villas, Kapari, Anemone and Thymari, are for two. Almyra and Elies sleep three. Levanda has room for a small family, and Skinos, the largest, has two baths."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A boat day to Kleftiko and Sykia",
+     "The islands of Polyegos and Kimolos",
+     "Swimming over the warm springs that rise offshore"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Outdoor kitchens facing the bay",
+     "Indoor and outdoor showers",
+     "A deck for swimming off the rocks",
+     "A breakfast basket, on request"
+    ]
+   },
+   "onlyHere": [
+    "Villas drawn from the syrmata, the fishermen's boat houses of Milos."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Skinopi Lodge is seven stone villas on nine acres of wild coast, beside the fishing village it is named for. The design takes its lead from the syrmata, the boat houses the fishermen of Milos built at the water's edge. Kitchens and showers are outdoors, and a deck by the sea is where the day tends to go."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly from Athens to Milos (MLO), about 20 minutes, or take the ferry, one to five hours. A four wheel drive is advised for the island's rougher roads.",
+    "signature_experiences": "A swim from the deck, dinner cooked outdoors, a boat day to Kleftiko.",
+    "who_its_for": "Couples and small families who like to cook, swim and be left alone."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Skinopi Lodge?",
+     "a": "Fly from Athens to Milos (MLO), about 20 minutes, or take a ferry, which runs from one to five hours. The lodge can arrange the transfer."
+    },
+    {
+     "q": "When is Skinopi Lodge open?",
+     "a": "From May to October, with a three night minimum."
+    },
+    {
+     "q": "How many villas are there?",
+     "a": "Seven: three Herb Villas for two people, then Almyra, Elies, Levanda and Skinos, which are larger."
+    },
+    {
+     "q": "Do the villas have kitchens?",
+     "a": "Yes. Each has an outdoor kitchen, and a breakfast basket can be ordered."
+    },
+    {
+     "q": "Do you need a car on Milos?",
+     "a": "It helps. A four wheel drive is advised for reaching the beaches on rougher roads."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -69389,6 +69917,110 @@
    "placeSlug": null
   },
   {
+   "slug": "voaara-madagascar",
+   "name": "Voaara Madagascar, Île Sainte-Marie",
+   "ledgerId": "STY-2026-000709",
+   "country": "Madagascar",
+   "countrySlug": "madagascar",
+   "regionSlug": "africa",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "Seven bungalows and one villa on a mile of empty beach",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/voaara-madagascar/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Whale season",
+    "Couples",
+    "Families"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": -16.83,
+    "lng": 49.945
+   },
+   "airport": "Sainte Marie Airport (SMS)",
+   "airportDirections": "Fly to Antananarivo (TNR), then to Sainte Marie (SMS). The resort is about an hour away by car or boat. Charters can be arranged.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "The Beach Bungalow and the four Deluxe Beach Bungalows face the water. The Beach Loft and the Terrace Bungalow have two bedrooms each, and the Pool Beach Villa has three."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Whale watching by boat, June to September",
+     "Snorkeling and paddleboarding from the beach",
+     "Biking and hiking on the island",
+     "Surfing"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Full board, at La Plage by Sarrion and Le Grill",
+     "An outdoor cinema and stargazing",
+     "Part of the profits goes to local causes"
+    ]
+   },
+   "onlyHere": [
+    "Humpback whales off your own beach in the southern winter."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Voaara opened in 2025 on the northwest coast of Île Sainte-Marie, with 100 acres and a beach of 1.5 kilometers for seven bungalows and one villa. Philippe Kjellgren, who spent his career finding hotels for other people, built it with his wife Vi. From June to September, humpback whales pass offshore."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Antananarivo (TNR), connect to Sainte Marie (SMS), then about an hour by car or boat.",
+    "signature_experiences": "A morning with the whales, lunch under the trees at Le Grill, a film outdoors.",
+    "who_its_for": "Couples and families who want a wild beach with very few people on it."
+   },
+   "faqs": [
+    {
+     "q": "When is whale season at Voaara Madagascar?",
+     "a": "June to September, when humpback whales pass Île Sainte-Marie. Whale watching trips are an extra."
+    },
+    {
+     "q": "How do you get to Voaara Madagascar?",
+     "a": "Fly to Antananarivo (TNR), then to Sainte Marie (SMS). The resort is about an hour from there by car or boat."
+    },
+    {
+     "q": "What is included in the rate?",
+     "a": "Full board, snorkeling, paddleboarding, surfing, biking, hiking, yoga, stargazing and the outdoor cinema. A discretionary service charge of 10% and a small tourism tax are extra."
+    },
+    {
+     "q": "How many rooms does Voaara Madagascar have?",
+     "a": "Seven bungalows and one three bedroom villa with a pool."
+    },
+    {
+     "q": "What does Voaara Madagascar cost in 2027?",
+     "a": "The hotel publishes 2027 rates from €1,425 a night, full board, for two in the Beach Bungalow. The three bedroom villa is from €4,395 for eight."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "white-bay-villas",
    "name": "White Bay Villas, Jost Van Dyke",
    "ledgerId": "STY-2026-000708",
@@ -69650,6 +70282,109 @@
     "classifiedBy": "James Papagno (18 Nov 2026 request, drafted by Claude)",
     "classifiedAt": "2026-11-18"
    },
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "wickaninnish-inn",
+   "name": "Wickaninnish Inn, Tofino",
+   "ledgerId": "STY-2026-000728",
+   "country": "Canada",
+   "countrySlug": "canada",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A family inn on the rocks, where people come for the storms",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/wickaninnish-inn/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Storm watching",
+    "Couples",
+    "Food and wine"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 49.124,
+    "lng": -125.899
+   },
+   "airport": "Tofino Long Beach Airport (YAZ)",
+   "airportDirections": "Fly to Tofino Long Beach Airport (YAZ), or take a ferry to Nanaimo and drive about 3 hours. From Victoria it is about 4 hours and 40 minutes by road.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "The Pointe Building is closest to the rocks and the waves. The Beach Building faces Chesterman Beach and has the larger rooms and suites, up to the Chesterman Loft Suite."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Winter storm watching",
+     "Chesterman Beach at low tide",
+     "Rainforest trails and Pacific Rim National Park"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "The Pointe Restaurant, above the water, and On the Rocks Bar",
+     "The Driftwood Café",
+     "Ancient Cedars Spa",
+     "The old carving shed of Henry Nolla, by the beach"
+    ]
+   },
+   "onlyHere": [
+    "Dinner at The Pointe while the waves break on the rocks below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Wickaninnish Inn stands on a rocky point at the north end of Chesterman Beach, with the Pacific in front and rainforest behind. The McDiarmid family came to Tofino in the 1950s, dreamed of an inn here for some 40 years, and opened it in 1996. It has 75 rooms and is a member of Relais & Châteaux."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Tofino (YAZ), or cross by ferry from Vancouver to Nanaimo and drive about 3 hours.",
+    "signature_experiences": "A storm from your window, dinner at The Pointe, a walk to the carving shed.",
+    "who_its_for": "Couples and food lovers who like weather as much as sun."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to the Wickaninnish Inn?",
+     "a": "Fly to Tofino Long Beach Airport (YAZ), or take a ferry from Vancouver to Nanaimo and drive about 3 hours. From Victoria the drive is about 4 hours and 40 minutes."
+    },
+    {
+     "q": "Is the Wickaninnish Inn open all year?",
+     "a": "It closes for a winter break. In 2027 it is closed from January 2 until noon on February 12."
+    },
+    {
+     "q": "Who owns the Wickaninnish Inn?",
+     "a": "The McDiarmid family founded it, and Charles McDiarmid leads it today."
+    },
+    {
+     "q": "What is the difference between the two buildings?",
+     "a": "The Pointe Building sits on the rocks above the waves. The Beach Building faces Chesterman Beach and has larger rooms and suites."
+    },
+    {
+     "q": "How many rooms does the inn have?",
+     "a": "75, across the Pointe and Beach buildings."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
    "volumes": [
     "stays"
    ],

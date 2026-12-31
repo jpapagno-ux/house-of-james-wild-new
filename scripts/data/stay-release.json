@@ -2717,6 +2717,34 @@
   {
    "slug": "white-bay-villas",
    "batch": "2026-12-25 library sync"
+  },
+  {
+   "slug": "hotel-las-islas",
+   "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "lodge-at-pine-cove",
+   "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "ocama",
+   "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "perma-serifos",
+   "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "skinopi-lodge",
+   "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "voaara-madagascar",
+   "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "wickaninnish-inn",
+   "batch": "2026-12-31 library sync"
   }
  ]
 }

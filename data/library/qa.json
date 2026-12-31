@@ -1488,6 +1488,14 @@
    "released": true
   },
   {
+   "stay_id": "6b36ba063051f4937b2eeee8",
+   "slug": "cobblers-cove",
+   "name": "Cobblers Cove, Barbados",
+   "country": "Barbados",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8ed",
    "slug": "coco-costa-rica",
    "name": "Coco Costa Rica",
@@ -3747,6 +3755,14 @@
    "released": true
   },
   {
+   "stay_id": "6b36ba063051f4937b2eeee9",
+   "slug": "little-arches",
+   "name": "Little Arches, Barbados",
+   "country": "Barbados",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6b1aaad225b216fcedc5a2d4",
    "slug": "little-pipe-cay",
    "name": "Little Pipe Cay",
@@ -4732,7 +4748,7 @@
   {
    "stay_id": "6b3686f48f9bf3b1edfac0a8",
    "slug": "perma-serifos",
-   "name": "Perma Serifos, Serifos",
+   "name": "Perma Serifos, Cyclades",
    "country": "Greece",
    "missing": [],
    "released": true
@@ -6006,9 +6022,7 @@
    "slug": "the-arctic-hideaway",
    "name": "The Arctic Hideaway",
    "country": "Norway",
-   "missing": [
-    "coordinates"
-   ],
+   "missing": [],
    "released": true
   },
   {

@@ -13957,6 +13957,111 @@
    "placeSlug": null
   },
   {
+   "slug": "cobblers-cove",
+   "name": "Cobblers Cove, Barbados",
+   "ledgerId": "STY-2026-000741",
+   "country": "Barbados",
+   "countrySlug": "barbados",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Forty suites around a pink Great House on the west coast of Barbados",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Long lunches",
+    "Water sports"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 13.242139,
+    "lng": -59.644236
+   },
+   "airport": "Grantley Adams International Airport (BGI)",
+   "airportDirections": "Fly to Grantley Adams (BGI), then travel by road up the west coast to Speightstown.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Forty suites, each with its own veranda and sitting room. Upper Circle suites are in the garden, Royal Circle around the Great House, and Ocean Front a few steps from the beach. Camelot and Colleton are inside the Great House itself."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A boat trip each day, to swim with turtles or water ski",
+     "Pontoon fishing and tube rides, at extra cost",
+     "A walk through the gardens with the gardeners",
+     "Yoga, Pilates and Latin dance"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A restaurant by the sea, open for breakfast, lunch and dinner",
+     "Afternoon tea every day at four",
+     "A tennis court, a gym and the Sea Moon Salon",
+     "Paddleboards, kayaks, snorkels and small sailboats to borrow"
+    ]
+   },
+   "onlyHere": [
+    "Tea at four in the garden of a pink castle by the sea."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Cobblers Cove is a small hotel around a pink Great House, built in the 1940s of coral stone and steel from the old island railway. One family has owned it since 1968, and Hugh and Sam Godsal look after it today. Sam designs the rooms with island carpenters, potters and weavers. The gardens are known across the island."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Grantley Adams (BGI), then by road to Speightstown on the west coast.",
+    "signature_experiences": "A swim with turtles, a long lunch by the water, tea in the garden.",
+    "who_its_for": "Couples who like old Caribbean style and being known by name."
+   },
+   "faqs": [
+    {
+     "q": "Is Cobblers Cove adults only?",
+     "a": "Children under 12 are not accepted for most of the year. Families of all ages are welcome over Christmas, December 17 to January 7."
+    },
+    {
+     "q": "How many suites are there?",
+     "a": "Forty, each with a private veranda and a sitting room."
+    },
+    {
+     "q": "What water sports are included?",
+     "a": "Water skiing, boat rides, turtle swims, paddleboards, kayaks, snorkels and small sailboats. Fishing and tube rides cost extra."
+    },
+    {
+     "q": "Who owns Cobblers Cove?",
+     "a": "A family has owned it since 1968. Hugh and Sam Godsal look after it today."
+    },
+    {
+     "q": "Is there a dress code?",
+     "a": "Evenings in the restaurant are elegant, with long trousers for men. The outside terrace is more relaxed."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "coco-costa-rica",
    "name": "Coco Costa Rica",
    "ledgerId": "STY-2026-000062",
@@ -20571,61 +20676,65 @@
    "regionSlug": "usa-canada",
    "misfiled": null,
    "category": "hotel",
-   "tagline": "Luxury at the edge of the world, rooted in community and nature.",
+   "tagline": "Twenty nine rooms on stilts above the North Atlantic, owned for the good of the island",
    "quote": "Come here not to escape life, but to reconnect with what matters most.",
-   "hero": "https://media.base44.com/images/public/6a7932161e9318dca1f24474/3d514b77e_fac54ab07_6a4fc4fcbae134de73acac08_Fogo_20Island_20Inn.jpg",
-   "gallery": [],
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/fogo-island-inn/g4"
+   ],
    "bestMonths": "June - October",
    "bestMonthsNote": "Summer and early autumn offer the most comfortable temperatures, whale sightings, iceberg viewing opportunities, hiking conditions, and long daylight hours. September and October provide spectacular coastal scenery with fewer visitors.",
-   "bestFor": [],
+   "bestFor": [
+    "Icebergs and northern lights",
+    "Couples",
+    "Design and craft"
+   ],
    "status": "unclassified",
    "statusDate": null,
    "coords": {
-    "lat": 49.6768,
-    "lng": -54.1693
+    "lat": 49.730521,
+    "lng": -54.178327
    },
-   "airport": "ander International Airport (YQX), Primary Arrival Airport.",
-   "airportDirections": "Gander International Airport (YQX)\nApproximate travel:\n1 hour drive to ferry terminal\nFerry crossing to Fogo Island\nAdditional drive to the Inn\nTotal journey: approximately 2.5–3 hours.",
+   "airport": "Gander International Airport (YQX)",
+   "airportDirections": "From Gander it is an hour by road to the ferry at Farewell, then 45 minutes across to Fogo Island. Charter planes and helicopters can land on the island.",
    "founderNote": null,
    "rooms": {
-    "paras": [],
-    "items": [
-     "Oceanfront Guest Rooms",
-     "Corner Rooms",
-     "Large Suites",
-     "Signature Ocean View Rooms"
-    ]
+    "paras": [
+     "All 29 rooms and suites face the ocean through floor to ceiling windows. The Newfoundland and Labrador Rooms are for two. The family suites and lofts sleep up to five, and the Flat Earth Suite fills two floors."
+    ],
+    "items": []
    },
    "experiences": {
     "paras": [],
     "items": [
-     "Island Orientation",
-     "Kayaking",
-     "Hiking",
-     "Wildlife Excursions",
-     "Bushcraft",
-     "Rooftop Hot Tubs"
+     "Icebergs, best from April to June",
+     "Northern lights on some long nights, late September to early April",
+     "Hiking, kayaking and bushcraft",
+     "Boat trips and fishing with people from the island"
     ]
    },
    "features": {
     "paras": [],
     "items": [
-     "Floor-to-ceiling ocean views",
-     "29 one-of-a-kind rooms",
-     "All-inclusive hospitality",
-     "Rooftop wood-fired saunas",
-     "Hot tubs overlooking the Atlantic",
-     "Contemporary art gallery",
-     "Cinema",
-     "Heritage library",
-     "Locally inspired cuisine",
-     "Regenerative tourism model"
+     "Breakfast, lunch and supper, and all drinks without alcohol",
+     "Wood fired saunas and hot tubs on the roof",
+     "A cinema, a library and an art gallery",
+     "An orientation with someone who lives on the island",
+     "Bicycles, hiking gear and guided walks"
     ]
    },
    "onlyHere": [
-    "There are luxury hotels, and then there are places that change the way you see the world. Fogo Island Inn sits on the rugged edge of Newfoundland where ocean, culture, and community intertwine. Here, every meal, every conversation, and every view tells a story that has been shaped by generations living alongside the North Atlantic."
+    "A quilt on your bed sewn by a neighbor, and a window full of ocean."
    ],
-   "why": [],
+   "why": [
+    {
+     "title": null,
+     "body": "Fogo Island Inn stands on the rocks at Joe Batt's Arm, off the northeast coast of Newfoundland. Todd Saunders designed it, and island makers built the furniture and sewed the quilts. It opened in 2013 as part of Shorefast, the charity Zita Cobb founded with two of her brothers, and any surplus goes back to the island."
+    }
+   ],
    "facts": {},
    "faqs": [],
    "reviewed": false,
@@ -36196,6 +36305,111 @@
    "placeSlug": null
   },
   {
+   "slug": "little-arches",
+   "name": "Little Arches, Barbados",
+   "ledgerId": "STY-2026-000742",
+   "country": "Barbados",
+   "countrySlug": "barbados",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Ten rooms and a rooftop restaurant beside Enterprise Beach",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Food lovers",
+    "Good value"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 13.059398,
+    "lng": -59.537972
+   },
+   "airport": "Grantley Adams International Airport (BGI)",
+   "airportDirections": "Five miles from Grantley Adams International Airport (BGI), about 15 minutes by car.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Four Luxury Ocean Suites have a terrace with a private plunge pool. The Garden Junior Suites have a whirlpool on the deck. Ocean Deluxe and Poolside Deluxe rooms look to the sea, and the Garden Room has a sitting pool of its own across the way."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Enterprise Beach, next door, with shade under the casuarina trees",
+     "Surfing at Freights Bay, a quarter of a mile away",
+     "A day on a catamaran with turtles, free on stays of ten nights or more",
+     "The fish market at Oistins"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Café Luna on the roof, open from 8 am to 9 pm for guests",
+     "A pool deck with arches and daybeds",
+     "A beach shuttle three days a week",
+     "Breakfast included on stays of seven nights or more"
+    ]
+   },
+   "onlyHere": [
+    "Dinner on the roof at Café Luna, a few steps from your room."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Little Arches is a hotel of ten rooms on the south coast, next to the white sand of Enterprise Beach. Jacinta McBride has run it since 2002 on a simple idea, fine service at a fair price. Café Luna is on the roof, with the sea in front and Chef Mark de Gruchy in the kitchen."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Grantley Adams (BGI). The hotel is about 15 minutes away by car.",
+    "signature_experiences": "Sunset at Café Luna, a morning on Enterprise Beach, sushi by the pool.",
+    "who_its_for": "Couples who want a small hotel, a good beach and a very good table."
+   },
+   "faqs": [
+    {
+     "q": "Is Little Arches adults only?",
+     "a": "Yes. It takes guests of 16 and over."
+    },
+    {
+     "q": "What does Little Arches cost in 2027?",
+     "a": "The hotel publishes rates from US$310 a night for two in summer, April 16 to October 20, 2027, and from US$450 in winter. VAT, service and a room levy are extra."
+    },
+    {
+     "q": "How far is it from the airport?",
+     "a": "Five miles, about 15 minutes by car."
+    },
+    {
+     "q": "Is it on the beach?",
+     "a": "It is beside Enterprise Beach, also called Miami Beach, on the south coast."
+    },
+    {
+     "q": "Is there a minimum stay?",
+     "a": "Three nights in summer and autumn, five in winter and seven over the holidays."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "little-tubu-camp",
    "name": "Little Tubu Camp",
    "ledgerId": "STY-2026-000343",
@@ -37660,7 +37874,9 @@
    "gallery": [
     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/manshausen/sea-cabin",
     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/manshausen/sauna",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/manshausen/kayaking"
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/manshausen/kayaking",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/manshausen/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/manshausen/g5"
    ],
    "bestMonths": null,
    "bestMonthsNote": null,
@@ -37675,7 +37891,7 @@
     "lat": 67.83605,
     "lng": 14.77437
    },
-   "airport": "Bodø",
+   "airport": "Bodø Airport (BOO)",
    "airportDirections": "SAS and Norwegian fly to Bodø several times a day. The express boat terminal in Bodø city centre is a 15 minute walk from the airport; the boat to Nordskot takes 1.5 hours, and Manshausen collects guests by shuttle boat. A helicopter can land on the island from Bodø Airport.",
    "founderNote": null,
    "rooms": {
@@ -37699,12 +37915,22 @@
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "A restaurant and library in the Main House",
+     "A sauna and hot tub by the seawater pond",
+     "Rowboats for guests",
+     "No television anywhere"
+    ]
    },
    "onlyHere": [
-    "Manshausen was once part of Grøtøy Old Trading Post, the largest trading post in northern Norway for more than 200 years. Its Sea Cabins, designed by Snorre Stinessen for founder Børge Ousland, sit on the rocks with floor to ceiling windows onto the sea and have earned more than 50 architectural awards and nominations."
+    "Two Towers named for Amundsen and Nansen, with a bed under a glass roof."
    ],
-   "why": [],
+   "why": [
+    {
+     "title": null,
+     "body": "Manshausen was once part of the Grøtøy trading post, founded in 1690, where cod fishermen waited for good weather. The polar explorer Børge Ousland bought the island in 2010 and built it with the architect Snorre Stinessen. The Sea Cabins borrow their thinking from boats and tents: small, warm, and almost all window."
+    }
+   ],
    "facts": {},
    "faqs": [],
    "reviewed": false,
@@ -47720,7 +47946,7 @@
   },
   {
    "slug": "perma-serifos",
-   "name": "Perma Serifos, Serifos",
+   "name": "Perma Serifos, Cyclades",
    "ledgerId": "STY-2026-000718",
    "country": "Greece",
    "countrySlug": "greece",
@@ -47745,8 +47971,8 @@
    "status": "unclassified",
    "statusDate": null,
    "coords": {
-    "lat": 37.133,
-    "lng": 24.524
+    "lat": 37.1485,
+    "lng": 24.5295
    },
    "airport": "Athens International Airport (ATH)",
    "airportDirections": "The ferry from the ports of Athens takes 2 to 2.5 hours to Livadi, which is 2.5 km from the hotel. By helicopter from Athens it is 30 minutes.",
@@ -49160,6 +49386,80 @@
    "placeSlug": null
   },
   {
+   "slug": "rock-house-turks-and-caicos",
+   "name": "Rock House, Turks and Caicos",
+   "ledgerId": "STY-2026-000090",
+   "country": "Turks and Caicos",
+   "countrySlug": "turks-caicos",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Multi-generational groups"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 21.803,
+    "lng": -72.234
+   },
+   "airport": "Providenciales International Airport (PLS)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
+     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
+     "A jetty that runs 100 feet out into the protected water.",
+     "Suites with private terraces and ocean views, some with their own pool."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
+    }
+   ],
+   "facts": {},
+   "faqs": [],
+   "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "rock-house-harbour-island",
    "name": "Rock House, Harbour Island",
    "ledgerId": "STY-2026-988826",
@@ -49263,80 +49563,6 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
-   "placeSlug": null
-  },
-  {
-   "slug": "rock-house-turks-and-caicos",
-   "name": "Rock House, Turks and Caicos",
-   "ledgerId": "STY-2026-000090",
-   "country": "Turks and Caicos",
-   "countrySlug": "turks-caicos",
-   "regionSlug": "caribbean-mexico",
-   "misfiled": null,
-   "category": "resort",
-   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
-   "quote": null,
-   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
-   "gallery": [
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
-   ],
-   "bestMonths": null,
-   "bestMonthsNote": null,
-   "bestFor": [
-    "Couples and honeymoons",
-    "Families",
-    "Multi-generational groups"
-   ],
-   "status": "unclassified",
-   "statusDate": null,
-   "coords": {
-    "lat": 21.803,
-    "lng": -72.234
-   },
-   "airport": "Providenciales International Airport (PLS)",
-   "airportDirections": null,
-   "founderNote": null,
-   "rooms": {
-    "paras": [
-     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
-     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
-    ],
-    "items": []
-   },
-   "experiences": {
-    "paras": [],
-    "items": []
-   },
-   "features": {
-    "paras": [
-     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
-     "A jetty that runs 100 feet out into the protected water.",
-     "Suites with private terraces and ocean views, some with their own pool."
-    ],
-    "items": []
-   },
-   "onlyHere": [
-    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
-   ],
-   "why": [
-    {
-     "title": null,
-     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
-    }
-   ],
-   "facts": {},
-   "faqs": [],
-   "reviewed": false,
-   "reserveChild": false,
-   "parentSlug": null,
-   "engine": null,
-   "pathway": null,
-   "volumes": [
-    "stays"
-   ],
-   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -51752,9 +51978,10 @@
    "quote": null,
    "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/lodge-olifants-river",
    "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/river",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/yoga-deck",
     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/suite-1",
     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/lodge-151",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/suite-7",
     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/wildco/south-africa/sashwa-river-of-stars/lodge-331"
    ],
    "bestMonths": "May to September",
@@ -51775,34 +52002,35 @@
    "airportDirections": "Fly into Hoedspruit Eastgate (HDS) from Johannesburg or Cape Town, then a pre-arranged road transfer of about 1 hour 15 to 1 hour 20 minutes.",
    "founderNote": null,
    "rooms": {
-    "paras": [],
+    "paras": [
+     "One Premier Riverfront Suite, two Luxury Riverfront Suites, two Luxury Garden Suites, five Garden Suites and two Standard Suites, each with its own character and a deck."
+    ],
     "items": []
    },
    "experiences": {
     "paras": [],
-    "items": []
+    "items": [
+     "Safari drives and walks with a guide",
+     "Elephants at the river, seen from the deck",
+     "Stargazing, and a bath under the stars at extra cost"
+    ]
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "Three plant based meals a day",
+     "Yoga and meditation every day",
+     "A sauna, gym, pool and art studio",
+     "A hide for watching wildlife"
+    ]
    },
-   "onlyHere": [],
+   "onlyHere": [
+    "A safari with a kitchen that cooks only plants."
+   ],
    "why": [
     {
-     "title": "Place",
-     "body": "The Olifants River cuts through the Greater Kruger, and Sashwa's twelve suites sit on its upper bank, looking down at the water where elephants and hippos come to drink."
-    },
-    {
-     "title": "People",
-     "body": "A safari lodge built around holistic wellness: yoga on the riverbank, meditation, and a kitchen that cooks only plants."
-    },
-    {
-     "title": "Impact",
-     "body": "The lodge describes a philanthropy-led model; nothing is claimed here until we have read the detail."
-    },
-    {
-     "title": "James' note",
-     "body": "I haven't been yet. A plant-based safari sounds like a contradiction until you remember the elephants have been doing it for millions of years. Give it five nights, not three."
+     "title": null,
+     "body": "Sashwa has twelve suites on the bank of the Olifants River, in the Mvuu Game Reserve of the Greater Kruger. The land was a hunting concession until 2020, when Peter Eastwood bought it for the Tanglewood Trust and it was given back to wildlife. Money the lodge makes supports Koru Camp, a community education camp on the same reserve."
     }
    ],
    "facts": {
@@ -51811,7 +52039,28 @@
     "signature_experiences": "Game drives and dawn bush walks; elephants, hippos and lions from the decks; yoga on the riverbank; three plant-based meals a day; the Milky Way at night.",
     "who_its_for": "Couples, solo travellers and small groups who want a safari with yoga, meditation and a plant-based kitchen. Children over 16, or any age on an exclusive booking."
    },
-   "faqs": [],
+   "faqs": [
+    {
+     "q": "Where is Sashwa?",
+     "a": "On the Olifants River in the Mvuu Game Reserve, part of the Greater Kruger. The nearest airport is Hoedspruit Eastgate (HDS), about 1 hour 15 minutes by road."
+    },
+    {
+     "q": "What does Sashwa cost in 2027?",
+     "a": "The lodge publishes rates from R6,650 per person sharing, per night, for January 2027 to July 2028, with meals, drives, yoga and meditation included."
+    },
+    {
+     "q": "Is the food all plant based?",
+     "a": "Yes, three meals a day."
+    },
+    {
+     "q": "What is included?",
+     "a": "Meals, wines from a set list, safari drives, walks when conditions allow, daily yoga and meditation, laundry and the use of the sauna, gym and pool."
+    },
+    {
+     "q": "What does the lodge support?",
+     "a": "Koru Camp, a community education camp on the same reserve."
+    }
+   ],
    "reviewed": true,
    "reserveChild": false,
    "parentSlug": null,
@@ -62106,7 +62355,11 @@
    "gallery": [
     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/the-arctic-hideaway/tiny-houses-snow",
     "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/the-arctic-hideaway/cabins-on-rocks",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/the-arctic-hideaway/cabin-window"
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/jwco/stays/norway/the-arctic-hideaway/cabin-window",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/the-arctic-hideaway/g4",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/the-arctic-hideaway/g5",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/the-arctic-hideaway/g6",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/norway/the-arctic-hideaway/g7"
    ],
    "bestMonths": null,
    "bestMonthsNote": null,
@@ -62117,8 +62370,11 @@
    ],
    "status": "unclassified",
    "statusDate": null,
-   "coords": null,
-   "airport": "Bodø",
+   "coords": {
+    "lat": 67.160253,
+    "lng": 13.766973
+   },
+   "airport": "Bodø Airport (BOO)",
    "airportDirections": "The public express boat runs from Bodø hurtigbåtkai in the city centre to Sørvær hurtigbåtkai on Fleinvær, about an hour (45 minutes to 2.5 hours); tickets are bought on board by card. The island host meets guests at the dock. If a flight lands too late for the boat, stay overnight in Bodø.",
    "founderNote": null,
    "rooms": {
@@ -62141,12 +62397,21 @@
    },
    "features": {
     "paras": [],
-    "items": []
+    "items": [
+     "Breakfast laid out each morning, and dinner usually cooked together",
+     "A wood fired sauna",
+     "An island host who meets your boat"
+    ]
    },
    "onlyHere": [
-    "The Arctic Hideaway began as an artist residency and still hosts artists, writers and researchers alongside private guests. Each guest has a small private sleeping cabin with a sea view, and everyone shares the Kitchen House, Studio House, the raised Tower House Njalla, the Bath House and the sauna."
+    "Dinner cooked with whoever is on the island that week, artists included."
    ],
-   "why": [],
+   "why": [
+    {
+     "title": null,
+     "body": "The Arctic Hideaway began with the search of one person, Håvard Lund, for a place to work. It opened in August 2016 on Sørvær, an island with no cars and no shops. You sleep in your own small cabin and share the rest: a kitchen, a studio, a sauna and a tower with a gable window onto the sea."
+    }
+   ],
    "facts": {},
    "faqs": [],
    "reviewed": false,
@@ -69944,8 +70209,8 @@
    "status": "unclassified",
    "statusDate": null,
    "coords": {
-    "lat": -16.83,
-    "lng": 49.945
+    "lat": -16.768645,
+    "lng": 49.972001
    },
    "airport": "Sainte Marie Airport (SMS)",
    "airportDirections": "Fly to Antananarivo (TNR), then to Sainte Marie (SMS). The resort is about an hour away by car or boat. Charters can be arranged.",
@@ -70315,8 +70580,8 @@
    "status": "unclassified",
    "statusDate": null,
    "coords": {
-    "lat": 49.124,
-    "lng": -125.899
+    "lat": 49.123093,
+    "lng": -125.901402
    },
    "airport": "Tofino Long Beach Airport (YAZ)",
    "airportDirections": "Fly to Tofino Long Beach Airport (YAZ), or take a ferry to Nanaimo and drive about 3 hours. From Victoria it is about 4 hours and 40 minutes by road.",

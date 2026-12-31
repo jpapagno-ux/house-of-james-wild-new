@@ -2745,6 +2745,14 @@
   {
    "slug": "wickaninnish-inn",
    "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "cobblers-cove",
+   "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "little-arches",
+   "batch": "2026-12-31 library sync"
   }
  ]
 }

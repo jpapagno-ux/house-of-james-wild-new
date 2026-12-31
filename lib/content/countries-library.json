@@ -825,6 +825,96 @@
    "atlasName": "Bahamas"
   },
   {
+   "slug": "barbados",
+   "name": "Barbados",
+   "region": "caribbean-mexico",
+   "regionName": "Caribbean & Mexico",
+   "ledgerId": "DST-2026-000123",
+   "subtitle": "The west, the south and the east",
+   "leading": "Barbados is an island of coral stone, the most easterly in the Caribbean. The west coast is calm and made for swimming, the south coast has the breeze and the surf, and the east faces the open Atlantic at Bathsheba.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/g1",
+    "alt": "Barbados, Caribbean & Mexico"
+   },
+   "story": [
+    {
+     "eyebrow": "The west, the south and the east",
+     "title": "One small island, three coasts",
+     "blocks": [
+      {
+       "p": "On the west coast the sea is quiet most mornings. You can swim with turtles, water ski, and be back for a long lunch."
+      },
+      {
+       "p": "The south coast is livelier: white sand at Enterprise Beach, the fish market at Oistins, and surf and kite spots farther along."
+      },
+      {
+       "p": "The east is the wild side. Bathsheba is about 10 miles from the south coast hotels, and the waves come in from the open Atlantic."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/little-arches/g1",
+      "alt": "Barbados: One small island, three coasts"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "Good food, warm water, no hurry",
+     "blocks": [
+      {
+       "p": "Come for small hotels with their owners close by, dinner by the sea, and a drive across the island to see the other coast."
+      },
+      {
+       "p": "It suits couples most of all, and anyone who likes their beach with a proper restaurant behind it."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/barbados/cobblers-cove/g3",
+      "alt": "Barbados: Good food, warm water, no hurry"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Grantley Adams International Airport (BGI), near the south coast."
+    ],
+    [
+     "Who it suits",
+     "Couples, food lovers and swimmers."
+    ],
+    [
+     "Signature experiences",
+     "A swim with turtles off the west coast, Friday at Oistins, the waves at Bathsheba."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Which coast of Barbados is best for swimming?",
+     "a": "The west coast, where the sea is usually calm. The south coast has more breeze and surf, and the east coast faces the open Atlantic."
+    },
+    {
+     "q": "Which airport serves Barbados?",
+     "a": "Grantley Adams International Airport (BGI). Little Arches, on the south coast, is about 15 minutes away by car."
+    },
+    {
+     "q": "What can you see beyond the beach?",
+     "a": "Harrison's Cave, with its caverns and streams, and Bathsheba on the Atlantic side are both an easy day from the hotels."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Grantley Adams International Airport (BGI)",
+     "Serves 2 stays in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "BGI",
+   "bestShort": "Ask James",
+   "atlasName": "Barbados"
+  },
+  {
    "slug": "belize",
    "name": "Belize",
    "region": "central-america",
@@ -4573,12 +4663,16 @@
    "months": [],
    "airports": [
     [
+     "Bodø Airport (BOO)",
+     "Serves 2 stays in the Ledger here"
+    ],
+    [
      "Airport Vigra (AES)",
      "Serves 1 stay in the Ledger here"
     ]
    ],
    "transfers": [],
-   "flyInto": "AES",
+   "flyInto": "BOO · AES",
    "bestShort": "Ask James",
    "atlasName": "Norway"
   },

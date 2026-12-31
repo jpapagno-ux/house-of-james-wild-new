@@ -35137,5 +35137,133 @@
     "section": "experiences"
    }
   }
+ },
+ "little-palm-island": {
+  "describe": {
+   "hero": {
+    "alt": "The dock and the beach at Little Palm Island, Florida Keys",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Little Palm Island from the air",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The Dining Room at Little Palm Island",
+    "section": "dining"
+   }
+  }
+ },
+ "bungalows-key-largo": {
+  "describe": {
+   "hero": {
+    "alt": "Bungalows Key Largo from the air in the evening",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Seats on the dock at dusk, Bungalows Key Largo",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "A catamaran under sail on Florida Bay",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "A waterfront restaurant under the palms, Bungalows Key Largo",
+    "section": "dining"
+   }
+  }
+ },
+ "the-marquesa": {
+  "describe": {
+   "hero": {
+    "alt": "The Marquesa Hotel on Fleming Street, Key West",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Café Marquesa at night, Key West",
+    "section": "dining"
+   }
+  }
+ },
+ "the-gardens-hotel": {
+  "describe": {
+   "hero": {
+    "alt": "The old house behind the palms, The Gardens Hotel, Key West",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The pool in the garden, The Gardens Hotel",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "The Gardens Hotel from Angela Street, Key West",
+    "section": "exterior"
+   }
+  }
+ },
+ "gasparilla-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The Gasparilla Inn and its palms, Boca Grande",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The Beach Club pool, The Gasparilla Inn",
+    "section": "pool"
+   },
+   "g2": {
+    "alt": "The golf course and Gasparilla Island from the air",
+    "section": "experiences"
+   },
+   "g3": {
+    "alt": "The main Dining Room, The Gasparilla Inn",
+    "section": "dining"
+   },
+   "g4": {
+    "alt": "The beach cottages at sunset, The Gasparilla Inn",
+    "section": "exterior"
+   }
+  }
+ },
+ "the-collector-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The pool patio and palms, The Collector Inn, St. Augustine",
+    "section": "pool"
+   },
+   "g1": {
+    "alt": "The nine houses and the pool from the air, The Collector Inn",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "A fire pit in the courtyard at night, The Collector Inn",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Sailboats off St. Augustine at dusk",
+    "section": "experiences"
+   }
+  }
+ },
+ "the-brazilian-court": {
+  "describe": {
+   "hero": {
+    "alt": "The Brazilian Court behind its palms, Palm Beach",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "BC ONE, the hotel's motor yacht, from the air",
+    "section": "experiences"
+   },
+   "g2": {
+    "alt": "The dining room of Café Boulud, Palm Beach",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "The courtyard fountain, The Brazilian Court",
+    "section": "exterior"
+   }
+  }
  }
 }

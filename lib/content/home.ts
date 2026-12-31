@@ -30,12 +30,12 @@ export const HOME = {
 
   hero: {
     eyebrow: "The House of James Wild & Co · Exploring Since 1982",
-    h1: "Go somewhere that's been slept in first.",
+    h1: "Go somewhere the house has vetted first.",
     sub: "Every stay, camp and ship in the Ledger was vetted by the house before it was offered to you. Tell a named advisor where you've always meant to go.",
     // Rotating headlines (James, 18 Nov 2026: "why James Wild & Co and our features ... cool headlines on rotate").
     // The first is the page's own H1 for search; the rest turn every few seconds, each with its own door.
     slides: [
-      { h1: "Go somewhere that's been slept in first.", sub: "Every stay, camp and ship in the Ledger was vetted by the house before it was offered to you. Tell a named advisor where you've always meant to go.", cta: { label: "Enter the Ledger", href: "#volumes" } },
+      { h1: "Go somewhere the house has vetted first.", sub: "Every stay, camp and ship in the Ledger was vetted by the house before it was offered to you. Tell a named advisor where you've always meant to go.", cta: { label: "Enter the Ledger", href: "#volumes" } },
       { h1: "Forty-four years of journeys. One house.", sub: "A modern agency, founder and advisor led. James has designed journeys since 1982; a named advisor plans yours with you.", cta: { label: "Meet the advisors", href: "/advisors" } },
       { h1: "The whole world on one chart.", sub: "The Atlas flies every route, ship and camp in the Ledger, and your itinerary plays out on it day by day.", cta: { label: "Open the Atlas", href: "/voyages#voyages-atlas" } },
       { h1: "Meet Iggi, your live companion.", sub: "Iggi helps you plan, book and journey: ask anything, any hour, and Iggi brings in your advisor when it matters.", cta: { label: "Ask Iggi", href: "/plan/iggi" } },

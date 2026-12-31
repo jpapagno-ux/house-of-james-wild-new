@@ -21,7 +21,7 @@ const GREEN = "#6B635A"; // the advisor ink, Warm Stone text under the House Sta
 /* What travellers get that a booking site can't ---------------------------- */
 export function ForTravellers() {
   const promises: [string, string, string][] = [
-    ["Vetted before you go", "Nothing is listed that hasn't been slept in, walked or sailed. Every entry carries the mark, the year, and a permanent Ledger ID.", "/the-ledger"],
+    ["Vetted before you go", "Nothing is listed that hasn't been vetted by the house. Every entry carries a permanent Ledger ID, and where James has been himself, his mark.", "/the-ledger"],
     ["A named advisor, start to Folio", "One person carries your journey from the first call to the Folio on your shelf. Not a queue, not a form.", "/about/team#advisors"],
     ["Fewer bases, longer stays", "Three nights as standard, and Worth Another Night offers that reward slowing down. Time is the luxury you can't add later.", "/stays/promos"],
     ["Your own advisor is welcome", "Already work with someone? The house plans alongside them, from the same Ledger, at the same rates.", "/for-advisors"],

@@ -56,7 +56,7 @@ export function Stance() {
           <p className="ledger-eyebrow ledger-crimson">The House of James Wild &amp; Co</p>
           <h2 id="stance-heading" className="ledger-h1 mt-3">A house, not a marketplace.</h2>
           <p className="mt-6 text-[18px] md:text-[20px] leading-relaxed max-w-2xl">
-            Forty-four years on the road, written into one Ledger. Nothing is listed that hasn&rsquo;t been slept in, walked or sailed. James vouches for the place. A named advisor vouches for you.
+            Forty-four years on the road, written into one Ledger. Nothing is listed that hasn&rsquo;t been vetted by the house. James vouches for the place. A named advisor vouches for you.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3">
             <span className="ledger-eyebrow !text-[11px]"><span className="inline-block w-2 h-2 rounded-full bg-crimson mr-2 align-middle" />Founder-led</span>

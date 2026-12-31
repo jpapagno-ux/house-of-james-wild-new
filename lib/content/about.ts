@@ -74,7 +74,7 @@ export const ABOUT = {
     ["Exploring since", "1982"],
     ["First journey designed", "1982"],
     ["Safaris since", "2011"],
-    ["Every entry", "Vetted in person"],
+    ["Every entry", "Vetted by the house"],
   ] as [string, string][],
   answer:
     "James Wild & Co is a founder-led travel house that has been exploring and designing journeys since 1982. Every stay, safari camp, family residence, small ship and overland route in its Ledger has been walked, sailed or slept in first, then filed under a permanent ID. It serves travellers directly and the advisors who plan for them.",
@@ -102,7 +102,7 @@ export const ABOUT = {
     title: "Kept for Travellers. Quoted by Advisors.",
     paragraphs: [
       "Two people come to this desk: the traveller planning the journey of a season, and the advisor who has promised them one. Both are owed the same thing: first-hand knowledge, current rates, and a record that holds up when it's quoted.",
-      "The Ledger is the house's answer. Every stay is vetted in person, every rate re-checked at enquiry, and every entry filed under its own permanent ID. None is recycled when a property changes hands.",
+      "The Ledger is the house's answer. Every stay is vetted by the house, every rate re-checked at enquiry, and every entry filed under its own permanent ID. None is recycled when a property changes hands.",
     ],
   },
   jamesNote: "Forty-four years of boots on the ground. Everything in this Ledger I have walked, sailed or slept in myself, or sent someone I trust to do it for me. That's the whole of the standard.",
@@ -130,7 +130,7 @@ export const FOUNDER = {
     ["The field", "Africa since 2011, Antarctica, the Pacific, the Americas"],
   ] as [string, string][],
   answer:
-    "James Wild is the founder and Chief Expedition Officer of James Wild & Co. His name is James Papagno. He has been exploring and designing journeys since 1982, sailing since 1989 and designing safaris since 2011. He is an IATAN member since 1990, a CLIA member and a PADI-certified diver, and he vets the Ledger's stays in person.",
+    "James Wild is the founder and Chief Expedition Officer of James Wild & Co. His name is James Papagno. He has been exploring and designing journeys since 1982, sailing since 1989 and designing safaris since 2011. He is an IATAN member since 1990, a CLIA member and a PADI-certified diver, and every stay in the Ledger is vetted by his house.",
   thesis: {
     eyebrow: "The founder's thesis",
     title: "Why Character Leads, Not the Checklist",
@@ -168,7 +168,7 @@ export const FOUNDER = {
     "The wildest places on Earth don't just exist on maps. They live in our imagination, waiting to be awakened. Travel should challenge us, transform us, and remind us of our place in something far greater.",
   jamesNote: "I don't take orders for trips. I design journeys I'd take myself, and I have, since 1982.",
   faqs: [
-    { q: "Who is James Wild?", a: "James Wild is the founder and Chief Expedition Officer of James Wild & Co; his name is James Papagno. He has explored and designed journeys since 1982 and designed safaris since 2011, and he vets the house's stays in person." },
+    { q: "Who is James Wild?", a: "James Wild is the founder and Chief Expedition Officer of James Wild & Co; his name is James Papagno. He has explored and designed journeys since 1982 and designed safaris since 2011, and every stay is vetted by the house." },
     { q: "Has James been to the places he recommends?", a: "Everything in the Ledger has been walked, sailed or slept in by James or by someone he trusts. Where James went himself, the entry carries his founder mark and the year." },
     { q: "What are James's credentials?", a: "He has been an IATAN member since 1990, is a member of CLIA and is a PADI-certified diver. The house is a registered Florida Seller of Travel (ST45327) and holds IATA number 10783883." },
     { q: "Can I plan a trip with James directly?", a: "Yes. Start at Plan with James, or take the Compass and send your reading. If you already work with a travel advisor, the house works with them." },

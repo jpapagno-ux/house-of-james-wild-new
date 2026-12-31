@@ -15,12 +15,12 @@ import { graph, ids } from "@/lib/schema";
 
 export const metadata = buildMetadata({
   title: "How the House Works: the Compass, the Atlas and Iggi",
-  description: "James Wild & Co runs on a Ledger of places James has vetted in person. Three instruments read it for you: the Compass chooses, the Atlas shows, Iggi explains and hands you to a person. None of them books anything.",
+  description: "James Wild & Co runs on a Ledger of places vetted by the house. Three instruments read it for you: the Compass chooses, the Atlas shows, Iggi explains and hands you to a person. None of them books anything.",
   path: HOW_PATH,
 });
 
 export default function HowTheHouseWorks() {
-  const answer = `James Wild & Co runs on a Ledger: every stay, camp, ship and route James has vetted in person, each with a number. Three instruments read it for you. The Compass chooses: five questions, then the places that fit, each with its reason and its Ledger number. The Atlas shows: every route, ship and camp on one chart that flies. Iggi explains and hands you over: the house's Field Guide answers from the Ledger, cites each record, and names the advisor who should plan the journey. None of them books anything. At the end of each, a person at the house takes it from there.`;
+  const answer = `James Wild & Co runs on a Ledger: every stay, camp, ship and route the house has vetted, each with a number. Three instruments read it for you. The Compass chooses: five questions, then the places that fit, each with its reason and its Ledger number. The Atlas shows: every route, ship and camp on one chart that flies. Iggi explains and hands you over: the house's Field Guide answers from the Ledger, cites each record, and names the advisor who should plan the journey. None of them books anything. At the end of each, a person at the house takes it from there.`;
   return (
     <>
       <SiteHeader />
@@ -30,7 +30,7 @@ export default function HowTheHouseWorks() {
           <header className="max-w-3xl">
             <p className="ledger-eyebrow text-house">The house · how it works</p>
             <h1 className="ledger-display text-[2.3rem] md:text-[3.3rem] leading-[1.08] mt-2">Three instruments, then a person.</h1>
-            <p className="mt-4 text-[18px] md:text-[19px] ledger-muted leading-relaxed">James Wild &amp; Co runs on a Ledger: every stay, camp, ship and route James has vetted in person, each with a number. Three instruments read it for you. None of them books anything. At the end of each, a person at the house takes it from there.</p>
+            <p className="mt-4 text-[18px] md:text-[19px] ledger-muted leading-relaxed">James Wild &amp; Co runs on a Ledger: every stay, camp, ship and route the house has vetted, each with a number. Three instruments read it for you. None of them books anything. At the end of each, a person at the house takes it from there.</p>
           </header>
 
           <div className="mt-10"><AnswerBlock>{answer}</AnswerBlock></div>

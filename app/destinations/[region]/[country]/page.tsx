@@ -370,7 +370,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
               <div>
                 <p className="ledger-eyebrow" style={{ color: volumeInk("stays") }}>Stays in {c.name} · coming soon</p>
                 <h2 id="stays-heading" className="ledger-display text-[1.75rem] md:text-4xl mt-2 leading-tight">The Stays Are Being Vetted. The Trip Can Start Now.</h2>
-                <p className="mt-4 text-[16px] leading-relaxed max-w-2xl">Every stay the house files is checked in person or by a named partner before it earns a Ledger ID, so {c.name}&rsquo;s stays arrive one at a time. James plans {c.name} today: which coast suits your month, how the days fall, and where to sleep.</p>
+                <p className="mt-4 text-[16px] leading-relaxed max-w-2xl">Every stay the house files is vetted by the house before it earns a Ledger ID, so {c.name}&rsquo;s stays arrive one at a time. James plans {c.name} today: which coast suits your month, how the days fall, and where to sleep.</p>
               </div>
               <div className="lg:justify-self-end flex flex-wrap gap-3">
                 <Link href={`/plan?destination=${c.slug}`} className="inline-block bg-crimson hover:bg-crimson-deep text-paper transition-colors px-6 py-3 text-[12px] uppercase tracking-[0.18em]">Plan {c.name} with James</Link>
@@ -416,7 +416,7 @@ export default async function CountryPage({ params }: { params: Promise<{ region
             <Reveal className="mt-20 md:mt-28 max-w-4xl mx-auto text-center">
               <span className="ledger-display text-7xl ledger-crimson leading-none block h-10" aria-hidden="true">&ldquo;</span>
               <blockquote className="ledger-display italic text-2xl md:text-4xl leading-snug">{c.quote.text}</blockquote>
-              <p className="ledger-hand text-3xl ledger-crimson mt-5">— James</p>
+              <p className="ledger-hand text-3xl ledger-crimson mt-5">James</p>
             </Reveal>
           )}
 

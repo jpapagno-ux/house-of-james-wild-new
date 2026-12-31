@@ -131,7 +131,13 @@ const HOUSE_HEROES: Record<string, { id: string; alt: string; caption?: string }
     { id: "jwco/heroes/chile/atacama-desert-chile-volcanic-crater-salt-flat-sunrise-aerial", alt: "Aerial view of a volcanic cinder cone beside a salt flat with volcanoes on the horizon at first light in the Atacama Desert, Chile", caption: "Atacama Desert" },
   ],
 };
-const withHouseHero = (c: CountryData): CountryData => {
+// Closing lines in James's own words, each confirmed by him. Held here so a library sync never drops them.
+const HOUSE_QUOTES: Record<string, string> = {
+  // Confirmed 31 Dec 2026: "Yes it's me".
+  "virgin-islands": "The Virgin Islands remind you that the greatest journeys are often measured not by distance, but by the freedom to follow the sea wherever it leads.",
+};
+const withHouseHero = (c0: CountryData): CountryData => {
+  const c: CountryData = HOUSE_QUOTES[c0.slug] && !c0.quote ? { ...c0, quote: { text: HOUSE_QUOTES[c0.slug], by: "James Papagno, Founder" } } : c0;
   const set = HOUSE_HEROES[c.slug];
   if (!set?.length) return c;
   const [first, ...rest] = set;

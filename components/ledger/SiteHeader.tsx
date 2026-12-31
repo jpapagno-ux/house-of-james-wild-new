@@ -303,11 +303,10 @@ export default function SiteHeader({ overlay = false, tuck = false }: { overlay?
 
       {/* The six volumes, one centred line */}
       <nav aria-label="Main" className={`hidden lg:block border-t ${lt ? "border-white/20" : "ledger-border"}`}>
-        <ul className="max-w-[1400px] mx-auto px-10 h-12 flex items-center justify-center gap-7 xl:gap-9 min-[1440px]:gap-11">
+        <ul className="max-w-[1640px] mx-auto px-8 h-12 flex items-center justify-center gap-7 xl:gap-4 min-[1360px]:gap-6 min-[1440px]:gap-8 min-[1600px]:gap-11">
           {SHOW_DESTINATIONS && <DestinationsMenu light={lt} />}
           {VOLUMES.map((v) => <VolumeMenu key={v.href} v={v} light={lt} />)}
-          {/* The reader's own pages, after a hairline: the Journal and My Folio (18 Nov 2026) */}
-          <li aria-hidden="true" className={`hidden xl:block w-px h-4 ${lt ? "bg-white/35" : "bg-keyline"}`} />
+          {/* The reader's own pages: the Journal and My Folio (18 Nov 2026) */}
           {/* The Bearing: for travellers who don't know where to go or who to plan with (James, 18 Nov 2026) */}
           <li className="hidden xl:block"><Link href="/advisors/match" className={`${mainItem} !opacity-80`}>Find your bearing</Link></li>
           {MAIN_EXTRA.filter((l) => l.href !== "/destinations").map((l) => (

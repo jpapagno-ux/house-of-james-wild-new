@@ -68,7 +68,7 @@ export const ENTRANCES: Record<VolumeKey, Entrance> = {
     eyebrow: eyebrow("stays"),
     title: "Stays",
     summary: [
-      "Lodges, camps, island hideaways and private houses, each vetted in person and bookable at live rates.",
+      "Lodges, camps, island hideaways and private houses, each vetted by the house and bookable at live rates.",
       "Each one is filed in the Ledger under a permanent ID and a last fact-checked date before it is offered to you.",
     ],
     quote: voice("signoff-3", "signoff-3"),

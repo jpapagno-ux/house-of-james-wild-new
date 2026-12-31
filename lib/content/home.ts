@@ -23,19 +23,19 @@ export const HOME = {
   seo: {
     title: "James Wild & Co | Founder-Led Journeys, Stays & Voyages Since 1982",
     description:
-      "A founder-led travel house exploring since 1982. Safaris, stays, family residences and small-ship voyages, each vetted in person and filed in the Ledger.",
+      "A founder-led travel house exploring since 1982. Safaris, stays, family residences and small-ship voyages, each vetted by the house and filed in the Ledger.",
     answer:
-      "James Wild & Co is a founder-led travel house based in Miami, shaped by 44 years of exploring since 1982. Its five volumes (Stays, Safaris, Gatherings, Voyages and Overland) hold only places and routes vetted in person, each filed in the Ledger under a permanent ID. The house plans slower journeys and works alongside your own advisor.",
+      "James Wild & Co is a founder-led travel house based in Miami, shaped by 44 years of exploring since 1982. Its five volumes (Stays, Safaris, Gatherings, Voyages and Overland) hold only places and routes vetted by the house, each filed in the Ledger under a permanent ID. The house plans slower journeys and works alongside your own advisor.",
   },
 
   hero: {
     eyebrow: "The House of James Wild & Co · Exploring Since 1982",
     h1: "Go somewhere that's been slept in first.",
-    sub: "Every stay, camp and ship in the Ledger was vetted in person before it was offered to you. Tell a named advisor where you've always meant to go.",
+    sub: "Every stay, camp and ship in the Ledger was vetted by the house before it was offered to you. Tell a named advisor where you've always meant to go.",
     // Rotating headlines (James, 18 Nov 2026: "why James Wild & Co and our features ... cool headlines on rotate").
     // The first is the page's own H1 for search; the rest turn every few seconds, each with its own door.
     slides: [
-      { h1: "Go somewhere that's been slept in first.", sub: "Every stay, camp and ship in the Ledger was vetted in person before it was offered to you. Tell a named advisor where you've always meant to go.", cta: { label: "Enter the Ledger", href: "#volumes" } },
+      { h1: "Go somewhere that's been slept in first.", sub: "Every stay, camp and ship in the Ledger was vetted by the house before it was offered to you. Tell a named advisor where you've always meant to go.", cta: { label: "Enter the Ledger", href: "#volumes" } },
       { h1: "Forty-four years of journeys. One house.", sub: "A modern agency, founder and advisor led. James has designed journeys since 1982; a named advisor plans yours with you.", cta: { label: "Meet the advisors", href: "/advisors" } },
       { h1: "The whole world on one chart.", sub: "The Atlas flies every route, ship and camp in the Ledger, and your itinerary plays out on it day by day.", cta: { label: "Open the Atlas", href: "/voyages#voyages-atlas" } },
       { h1: "Meet Iggi, your live companion.", sub: "Iggi helps you plan, book and journey: ask anything, any hour, and Iggi brings in your advisor when it matters.", cta: { label: "Ask Iggi", href: "/plan/iggi" } },
@@ -68,7 +68,7 @@ export const HOME = {
       ["Exploring since", "1982, forty-four years in the field"],
       ["Safari advisor since", "2011"],
       ["Six volumes", "Stays · Safaris · Gatherings · Voyages · Overland · Other Europe"],
-      ["The standard", "Vetted in person · Ledger ID · live rates"],
+      ["The standard", "Vetted by the house · Ledger ID · live rates"],
     ] as [string, string][],
     quote: "I don't send anyone somewhere I wouldn't go back to. The Ledger is that list.",
     quoteBy: "James, Founder & Chief Expedition Officer",
@@ -79,7 +79,7 @@ export const HOME = {
   },
 
   volumes: [
-    { key: "stays", name: "Stays", brand: "Home of Wild Earth Stays", path: "/stays", line: "Lodges, island hideaways and private houses, each vetted in person and bookable at live rates.", proof: "Hundreds of stays in the Ledger", image: { url: GETTY("1205839281", 900, 1200), alt: "A traveller standing at the edge of an infinity pool, the water meeting green hills at sunset" } },
+    { key: "stays", name: "Stays", brand: "Home of Wild Earth Stays", path: "/stays", line: "Lodges, island hideaways and private houses, each vetted by the house and bookable at live rates.", proof: "Hundreds of stays in the Ledger", image: { url: GETTY("1205839281", 900, 1200), alt: "A traveller standing at the edge of an infinity pool, the water meeting green hills at sunset" } },
     { key: "safaris", name: "Safaris", brand: "Wild & Co Safaris", path: "/safaris", line: "Africa only: camps and reserves across the safari countries, with the islands of the Indian Ocean as add-ons.", proof: "Safari advisor since 2011", image: { url: GETTY("578876890", 900, 1200), alt: "A hot-air balloon drifting over acacia savanna dotted with grazing herds at sunrise" } },
     { key: "gatherings", name: "Gatherings", brand: "Wild & Co Gatherings", path: "/gatherings", line: "Generational travel: whole houses and resort residences for the family, with adventures planned for every age.", proof: "One roof, every generation", image: { url: GETTY("1363882925", 900, 1200), alt: "Family and friends sharing breakfast on a shaded terrace above the sea" } },
     { key: "voyages", name: "Voyages", brand: "Wild & Co Voyages", path: "/voyages", line: "Small ships and expedition voyages, from Raja Ampat phinisis to the polar collection.", proof: "Sailing since 1989", image: { url: GETTY("1326090846", 900, 1200), alt: "A classic two-masted sailing schooner under full sail on open water" } },
@@ -90,7 +90,7 @@ export const HOME = {
     eyebrow: "The house standard",
     title: "Four Rules Behind Every Entry",
     rules: [
-      ["Vetted in person", "A place earns a founder mark only where James has stayed or inspected it, with the year shown."],
+      ["Vetted by the house", "A place earns a founder mark only where James has stayed or inspected it, with the year shown."],
       ["Filed in the Ledger", "Every stay, camp and vessel carries a permanent Ledger ID and a last fact-checked date."],
       ["Three nights or more", "The house plans fewer bases and longer stays, because time is the luxury you can't add later."],
       ["Your advisor is welcome", "Already work with a travel advisor? The house works alongside them, not around them."],
@@ -190,7 +190,7 @@ export const HOME = {
   },
 
   faqs: [
-    { q: "What is James Wild & Co?", a: "A founder-led travel house based in Miami, Florida, shaped by 44 years of exploring since 1982. It plans safaris, stays, family gatherings, small-ship voyages and overland routes using only places vetted in person and filed in the Ledger." },
+    { q: "What is James Wild & Co?", a: "A founder-led travel house based in Miami, Florida, shaped by 44 years of exploring since 1982. It plans safaris, stays, family gatherings, small-ship voyages and overland routes using only places vetted by the house and filed in the Ledger." },
     { q: "What are the six volumes?", a: "Stays (lodges, hideaways and private houses, home of Wild Earth Stays), Safaris (Africa only, with Indian Ocean island add-ons), Gatherings (generational and family travel), Voyages (small ships and expedition cruises, including the polar collection), Overland (routes James designed, with field notes on what to expect and avoid). Other Europe, the sixth, is the Europe most travellers are never shown: valleys, islands and river towns, often paired with a river cruise."},
     { q: "What is an Overland Expedition?", a: "A land route designed by James, from a guided Botswana safari circuit to a self-drive through Ireland. Each one lists what to expect, what to avoid and every stay on the way, and its stamp shows whether James has travelled it himself and when." },
     { q: "Has James stayed at every property?", a: "No, and the site says so. Every entry is vetted by the house; a founder mark appears only where James has personally been, with the year he was there." },

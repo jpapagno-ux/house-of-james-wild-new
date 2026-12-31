@@ -33,7 +33,7 @@ STAYS = [s for s in STAYS if s["slug"] not in VESSELS and s.get("category") != "
 REGIONS = {r["slug"]: r["name"] for r in json.load(open(ROOT / "lib/content/regions.json"))["regions"]}
 SKIP = {"costa-rica", "south-africa", "indonesia"}
 ATLAS = {"chile": "Chile", "ecuador-galapagos": "Ecuador", "tahiti": "Fr. Polynesia", "spain-ibiza": "Spain", "portugal": "Portugal",
-         "turks-caicos": "Turks and Caicos Is.", "st-barths": "St-Barthélemy", "virgin-islands": "British Virgin Is.", "st-lucia": "Saint Lucia", "antigua-barbuda": "Antigua and Barb.",
+         "turks-caicos": "Turks and Caicos Is.", "st-barths": "St-Barthélemy", "virgin-islands": "British Virgin Is.", "st-lucia": "Saint Lucia", "antigua-barbuda": "Antigua and Barb.", "dominican-republic": "Dominican Rep.",
          # Natural Earth has no England or Scotland, only the United Kingdom (the 19 Nov 2026 sync failed on England's chart).
          "england": "United Kingdom", "scotland": "United Kingdom", "spain-isla-mallorca": "Spain"}
 STATES = {"utah": "Utah", "california": "California", "montana": "Montana", "arizona": "Arizona", "hawaii": "Hawaii", "wyoming": "Wyoming",

@@ -1080,6 +1080,14 @@
    "released": false
   },
   {
+   "stay_id": "6b36c1c49d39b80ae1007583",
+   "slug": "cabbage-key",
+   "name": "Cabbage Key Inn, Pine Island Sound",
+   "country": "Florida",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8de",
    "slug": "caiman-pantanal",
    "name": "Caiman Pantanal",
@@ -1251,6 +1259,14 @@
    "slug": "casa-maya-kaan",
    "name": "Casa Maya Ka'an",
    "country": "Mexico",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b36c1c49d39b80ae1007581",
+   "slug": "casa-morada",
+   "name": "Casa Morada, Islamorada",
+   "country": "Florida",
    "missing": [],
    "released": true
   },
@@ -5903,6 +5919,14 @@
    "released": true
   },
   {
+   "stay_id": "6b36c1c49d39b80ae1007582",
+   "slug": "sunset-key-cottages",
+   "name": "Sunset Key Cottages, Key West",
+   "country": "Florida",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff9cc",
    "slug": "sushi-chuma",
    "name": "Sussi & Chuma Lodge, an A&K Sanctuary",
@@ -6219,6 +6243,14 @@
    "slug": "the-merrion",
    "name": "The Merrion",
    "country": "Ireland",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b36c1c49d39b80ae1007580",
+   "slug": "the-moorings-village",
+   "name": "The Moorings Village, Islamorada",
+   "country": "Florida",
    "missing": [],
    "released": true
   },

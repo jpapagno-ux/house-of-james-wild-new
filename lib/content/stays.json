@@ -10173,6 +10173,108 @@
    "placeSlug": null
   },
   {
+   "slug": "cabbage-key",
+   "name": "Cabbage Key Inn, Pine Island Sound",
+   "ledgerId": "STY-2026-000820",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "An old Florida inn on an island with no cars",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/cabbage-key/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Anglers and boaters",
+    "Old Florida",
+    "Families"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 26.6567,
+    "lng": -82.2224
+   },
+   "airport": "Southwest Florida International Airport, Fort Myers (RSW)",
+   "airportDirections": "Fly to Fort Myers (RSW), take a taxi to Pineland on Pine Island, then a water taxi. Boats must be reserved.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "There are six rooms in the inn, all with the original wood floors, and six cottages, most with a dock of their own. It is simple and comfortable: no phone in the room, and basic television."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Fishing for tarpon, snook and redfish with a local guide",
+     "A boat to Cayo Costa, with six miles of beach and no road to it",
+     "The view west from the water tower at sunset"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A marina, with boats and kayaks to rent",
+     "Nature trails and a water tower to climb",
+     "No pets, to protect the wildlife"
+    ]
+   },
+   "onlyHere": [
+    "Your own dollar bill on the wall, signed and taped."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Cabbage Key is an island in Pine Island Sound with no cars and no paved road. The inn stands on a Calusa shell mound 38 feet high. Alan and Gratia Rinehart finished it as their winter house in 1937, and the present family era began in 1976. The dining room walls are covered in dollar bills left by guests."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Fort Myers (RSW), then a taxi to Pineland and a water taxi to the island.",
+    "signature_experiences": "Lunch under the dollar bills, a day at Cayo Costa, sunset from the water tower.",
+    "who_its_for": "People who like boats, fishing and a place that has not been polished."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Cabbage Key?",
+     "a": "By boat only. Water taxis leave from Pineland on Pine Island and must be reserved."
+    },
+    {
+     "q": "Are there cars on Cabbage Key?",
+     "a": "No, and there is no paved road."
+    },
+    {
+     "q": "How old is the inn?",
+     "a": "It was completed in 1937 as the winter house of Alan and Gratia Rinehart."
+    },
+    {
+     "q": "Is there a store on the island?",
+     "a": "There is no general store, so bring what you need. The restaurant serves breakfast, lunch and dinner."
+    },
+    {
+     "q": "Is there a minimum stay?",
+     "a": "The cottages ask for two nights."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "camp-hwange-muddy-teak",
    "name": "Camp Hwange & Muddy Teak",
    "ledgerId": "STY-2026-000049",
@@ -11692,6 +11794,109 @@
     "6ae6974d2f7e87b5a5f59865",
     "6ae6974d696b4469b6c2b952"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "casa-morada",
+   "name": "Casa Morada, Islamorada",
+   "ledgerId": "STY-2026-000819",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Sixteen suites, a garden by Raymond Jungles and a bridge to a small island",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/casa-morada/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Design lovers",
+    "Sunsets"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 24.9205,
+    "lng": -80.6345
+   },
+   "airport": "Miami International Airport (MIA)",
+   "airportDirections": "Fly to Miami and drive south on the Overseas Highway to Islamorada.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "There are eleven Garden Suites and five Seaview Suites, and no two are the same. All have a separate living area, and many have a patio, a screened porch or a soaking tub."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "A sunset sail on Sol Sister, a 32 foot skipjack built by hand in Maine in 1982.",
+     "Kayaking and paddleboarding on the bay.",
+     "Manatees and dolphins, seen now and then from the shore."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A pool and lounge on the private island",
+     "Kayaks, paddleboards and bicycles for guests",
+     "Yoga on Wednesdays and Sundays",
+     "A garden with a grotto, hammocks and a bocce court"
+    ]
+   },
+   "onlyHere": [
+    "Sunset from Sol Sister, with six guests at most."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Casa Morada was a motel in the 1950s. Today it is a hotel of 16 suites on the bay side of Islamorada, in a garden by the landscape architect Raymond Jungles, who turned a parking lot into a grove with a limestone grotto. A white bridge crosses to the hotel's own small island, where the pool is."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Drive from Miami to Islamorada on the Overseas Highway.",
+    "signature_experiences": "The bridge to the pool, the garden at noon, a sail at sunset.",
+    "who_its_for": "Couples who like a small hotel with a point of view."
+   },
+   "faqs": [
+    {
+     "q": "How many suites does Casa Morada have?",
+     "a": "Sixteen: eleven Garden Suites and five Seaview Suites."
+    },
+    {
+     "q": "Who designed the garden?",
+     "a": "The landscape architect Raymond Jungles."
+    },
+    {
+     "q": "Where is the pool?",
+     "a": "On the hotel's private island, across a short bridge."
+    },
+    {
+     "q": "Can you go sailing?",
+     "a": "Yes. Sol Sister takes up to six guests on a two hour sail, and can be booked privately."
+    },
+    {
+     "q": "What is included?",
+     "a": "Kayaks, paddleboards, bicycles, and yoga on Wednesdays and Sundays."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -49591,6 +49796,80 @@
    "placeSlug": null
   },
   {
+   "slug": "rock-house-turks-and-caicos",
+   "name": "Rock House, Turks and Caicos",
+   "ledgerId": "STY-2026-000090",
+   "country": "Turks and Caicos",
+   "countrySlug": "turks-caicos",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Multi-generational groups"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 21.803,
+    "lng": -72.234
+   },
+   "airport": "Providenciales International Airport (PLS)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
+     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
+     "A jetty that runs 100 feet out into the protected water.",
+     "Suites with private terraces and ocean views, some with their own pool."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
+    }
+   ],
+   "facts": {},
+   "faqs": [],
+   "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "rock-house-harbour-island",
    "name": "Rock House, Harbour Island",
    "ledgerId": "STY-2026-988826",
@@ -49694,80 +49973,6 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
-   "placeSlug": null
-  },
-  {
-   "slug": "rock-house-turks-and-caicos",
-   "name": "Rock House, Turks and Caicos",
-   "ledgerId": "STY-2026-000090",
-   "country": "Turks and Caicos",
-   "countrySlug": "turks-caicos",
-   "regionSlug": "caribbean-mexico",
-   "misfiled": null,
-   "category": "resort",
-   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
-   "quote": null,
-   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
-   "gallery": [
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
-   ],
-   "bestMonths": null,
-   "bestMonthsNote": null,
-   "bestFor": [
-    "Couples and honeymoons",
-    "Families",
-    "Multi-generational groups"
-   ],
-   "status": "unclassified",
-   "statusDate": null,
-   "coords": {
-    "lat": 21.803,
-    "lng": -72.234
-   },
-   "airport": "Providenciales International Airport (PLS)",
-   "airportDirections": null,
-   "founderNote": null,
-   "rooms": {
-    "paras": [
-     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
-     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
-    ],
-    "items": []
-   },
-   "experiences": {
-    "paras": [],
-    "items": []
-   },
-   "features": {
-    "paras": [
-     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
-     "A jetty that runs 100 feet out into the protected water.",
-     "Suites with private terraces and ocean views, some with their own pool."
-    ],
-    "items": []
-   },
-   "onlyHere": [
-    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
-   ],
-   "why": [
-    {
-     "title": null,
-     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
-    }
-   ],
-   "facts": {},
-   "faqs": [],
-   "reviewed": false,
-   "reserveChild": false,
-   "parentSlug": null,
-   "engine": null,
-   "pathway": null,
-   "volumes": [
-    "stays"
-   ],
-   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -60673,6 +60878,110 @@
    "placeSlug": null
   },
   {
+   "slug": "sunset-key-cottages",
+   "name": "Sunset Key Cottages, Key West",
+   "ledgerId": "STY-2026-000821",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A cottage on a private island, seven minutes by ferry from Key West",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/g3",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/sunset-key-cottages/g4"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Families",
+    "Friends",
+    "Beach and town together"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 24.5625,
+    "lng": -81.816
+   },
+   "airport": "Key West International Airport (EYW)",
+   "airportDirections": "Fly to Key West (EYW). The private ferry leaves from Opal Key Resort by Mallory Square and takes about seven minutes.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Cottages have one to four bedrooms, from about 700 to 2,500 square feet, each with a kitchen or kitchenette. The four bedroom cottages have a private plunge pool."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Old Town Key West by ferry",
+     "Tennis, beach volleyball and fishing from the dock in season",
+     "Sailing, parasailing and deep sea fishing from Key West"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Latitudes, for breakfast, lunch and dinner beside the water",
+     "A heated pool with a gentle entry, and Flippers Pool Bar",
+     "A private beach, tennis and a spa",
+     "A daily resort fee applies"
+    ]
+   },
+   "onlyHere": [
+    "The ferry home after supper, with the lights of Key West behind you."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Sunset Key is a private island of 27 acres, seven minutes by ferry from Old Town Key West. You have a cottage with a veranda, a white sand beach and a breakfast basket on the porch each morning. The boat runs through the day and evening, so supper in town is easy."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Key West (EYW), then the resort's ferry from Opal Key Resort, about seven minutes.",
+    "signature_experiences": "Breakfast on the porch, a day on the sand, dinner at Latitudes.",
+    "who_its_for": "Families and friends who want a beach house with a town next door."
+   },
+   "faqs": [
+    {
+     "q": "How do you get to Sunset Key?",
+     "a": "By private ferry from Opal Key Resort near Mallory Square. It takes about seven minutes and is included for guests."
+    },
+    {
+     "q": "Does Sunset Key have a beach?",
+     "a": "Yes, a private white sand beach with loungers and umbrellas for guests."
+    },
+    {
+     "q": "Do the cottages have kitchens?",
+     "a": "Yes, a kitchen or kitchenette, and groceries can be ordered before you arrive."
+    },
+    {
+     "q": "Is there a resort fee?",
+     "a": "Yes, US$250 a day. It includes the breakfast basket, the beach setup, tennis and daily treats."
+    },
+    {
+     "q": "Can you bring a dog?",
+     "a": "Yes, up to two dogs in some cottages, for US$100 a night each."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "sushi-chuma",
    "name": "Sussi & Chuma Lodge, an A&K Sanctuary",
    "ledgerId": "STY-2026-000285",
@@ -64830,6 +65139,109 @@
    ],
    "arrivalHubIds": [],
    "placeSlug": "dublin"
+  },
+  {
+   "slug": "the-moorings-village",
+   "name": "The Moorings Village, Islamorada",
+   "ledgerId": "STY-2026-000818",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "White cottages in a palm grove, on a private beach in Islamorada",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-moorings-village/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Families",
+    "Slow days"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 24.916,
+    "lng": -80.633
+   },
+   "airport": "Miami International Airport (MIA)",
+   "airportDirections": "Fly to Miami and drive south on the Overseas Highway to Islamorada.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Six cottages have one bedroom, for couples and small families. Banyan House and Blue Charlotte House have three bedrooms, and Blue Charlotte has an 18 meter pool of its own."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Diving and snorkeling on the reef and wrecks",
+     "Paddleboards and kayaks",
+     "Islamorada's galleries and shops, close by"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A private beach and a dock on the Atlantic side",
+     "A pool among the palms",
+     "Mayu, a boutique beside the pool",
+     "A daily resort fee applies"
+    ]
+   },
+   "onlyHere": [
+    "The hammock at the end of the dock."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Moorings Village began in 1936 as a private estate, and later became a small fishing resort. Hubert Baudoin bought it in 1987 and built around the trees instead of through them. It is still family owned: white cottages under the palms, a private beach, a dock with a hammock at the end."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Drive from Miami to Islamorada on the Overseas Highway.",
+    "signature_experiences": "A morning on the flats, a swim, an evening on your own porch.",
+    "who_its_for": "Couples and families who want a house and a beach, not a lobby."
+   },
+   "faqs": [
+    {
+     "q": "Is The Moorings Village on the beach?",
+     "a": "Yes. It has a private beach on the Atlantic side of Islamorada, with a dock."
+    },
+    {
+     "q": "How many cottages are there?",
+     "a": "Six cottages with one bedroom, and two houses with three bedrooms."
+    },
+    {
+     "q": "How old is it?",
+     "a": "The estate was built in 1936. The present owner bought it in 1987."
+    },
+    {
+     "q": "Can you fish from here?",
+     "a": "Yes. Bonefish feed on the flats just off the beach, and guides run backcountry and offshore trips."
+    },
+    {
+     "q": "Are there extra fees?",
+     "a": "A US$35 daily resort fee, plus 12.5% tax on the fee and on the cottage rate."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
   },
   {
    "slug": "nami-project",

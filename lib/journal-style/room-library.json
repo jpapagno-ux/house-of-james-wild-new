@@ -26806,5 +26806,655 @@
     }
    }
   ]
+ },
+ "little-palm-island": {
+  "rooms": [
+   {
+    "name": "Island Escape Suite",
+    "sleeps": 2,
+    "facts": [
+     "About 550 sq ft"
+    ],
+    "lede": "Thatch, bamboo and an ocean view, with a shower outdoors.",
+    "features": [
+     "Four poster king bed",
+     "Private deck and hammock",
+     "Outdoor shower"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/rooms/island-escape-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Island Romance Suite",
+    "sleeps": 2,
+    "facts": [
+     "About 550 sq ft"
+    ],
+    "lede": "A wide deck with a lounger for two and a copper tub under the sky.",
+    "features": [
+     "Four poster king bed",
+     "Private deck and hammock",
+     "Outdoor copper tub"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/rooms/island-romance-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Island Grand Suite",
+    "sleeps": 2,
+    "facts": [
+     "About 1,000 sq ft, two bathrooms"
+    ],
+    "lede": "A long deck to the sunset, and a fire pit on your own patch of beach.",
+    "features": [
+     "Four poster king bed",
+     "Private deck and hammock",
+     "Outdoor copper tub",
+     "Private fire pit"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/rooms/island-grand-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Island Premier Suite",
+    "sleeps": 2,
+    "facts": [
+     "About 1,020 sq ft"
+    ],
+    "lede": "The largest on the island, with a separate living room and its own beach.",
+    "features": [
+     "Four poster king bed",
+     "Private deck and hammock",
+     "Outdoor copper tub",
+     "Private fire pit"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/little-palm-island/rooms/island-premier-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "bungalows-key-largo": {
+  "rooms": [
+   {
+    "name": "Garden Bungalow, King Bed",
+    "sleeps": null,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Among palms and flowers, with a tub in its own small garden.",
+    "features": [
+     "Outdoor soaking tub",
+     "Outdoor shower",
+     "All inclusive"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/rooms/garden-king-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Garden Bungalow, Two Queens",
+    "sleeps": 4,
+    "facts": [
+     "900 sq ft indoors and out",
+     "Two queen beds"
+    ],
+    "lede": "The one for two couples or friends.",
+    "features": [
+     "Outdoor soaking tub",
+     "Outdoor shower",
+     "All inclusive"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/rooms/garden-queens-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Waterfront Bungalow",
+    "sleeps": 4,
+    "facts": [
+     "900 sq ft indoors and out",
+     "King bed and a queen sofa bed"
+    ],
+    "lede": "On the shoreline, facing west, with the bath in the best seat.",
+    "features": [
+     "Outdoor soaking tub",
+     "Outdoor shower",
+     "All inclusive"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/rooms/waterfront-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/bungalows-key-largo/rooms/waterfront-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-marquesa": {
+  "rooms": [
+   {
+    "name": "Classic Guestroom",
+    "sleeps": 2,
+    "facts": [
+     "About 263 sq ft"
+    ],
+    "lede": "Upstairs in the old house, with the town outside the window.",
+    "features": [
+     "Second and third floors"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Poolside Classic Guestroom",
+    "sleeps": 2,
+    "facts": [
+     "About 242 sq ft"
+    ],
+    "lede": "Bare feet from the bed to the pool.",
+    "features": [
+     "By the pool"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe Guestroom",
+    "sleeps": 2,
+    "facts": [
+     "About 427 sq ft",
+     "King bed"
+    ],
+    "lede": "More room to spread out, in the middle of the hotel.",
+    "features": [
+     "King bed"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-marquesa/rooms/deluxe-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "414 Balcony Deluxe Guestroom",
+    "sleeps": 2,
+    "facts": [
+     "About 305 sq ft"
+    ],
+    "lede": "A newer room with a porch, in the 414 building.",
+    "features": [
+     "Private balcony"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "414 Garden Cottage",
+    "sleeps": 2,
+    "facts": [
+     "About 217 sq ft"
+    ],
+    "lede": "Small and private, with a big porch in the garden.",
+    "features": [
+     "Private porch"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Junior Suite",
+    "sleeps": 2,
+    "facts": [
+     "About 362 sq ft"
+    ],
+    "lede": "Steps from two of the pools, with a seat outdoors.",
+    "features": [
+     "Outdoor seating"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-marquesa/rooms/junior-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "414 Premier Double Suite",
+    "sleeps": 4,
+    "facts": [
+     "About 466 sq ft",
+     "Two king beds"
+    ],
+    "lede": "For friends traveling together, with a private patio.",
+    "features": [
+     "Private patio"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "414 Bahama Suite",
+    "sleeps": 4,
+    "facts": [
+     "About 508 sq ft"
+    ],
+    "lede": "An open suite with a porch and room to sit.",
+    "features": [
+     "Private porch"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-marquesa/rooms/bahama-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Suites",
+    "sleeps": null,
+    "facts": [
+     "400 to 630 sq ft",
+     "The James Haskin, the Julius Otto, the William Kerr and the Carriage House"
+    ],
+    "lede": "The grand ones, each with its own history and most with a porch.",
+    "features": [
+     "King bed",
+     "Sitting room"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-gardens-hotel": {
+  "rooms": [
+   {
+    "name": "Historic Rooms",
+    "sleeps": 2,
+    "facts": [
+     "Queen bed",
+     "Second floor of the Peggy Mills house"
+    ],
+    "lede": "Wood floors, old moldings and a balcony to share.",
+    "features": [
+     "Shared balcony",
+     "Breakfast cooked to order"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Garden Rooms",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "In a far corner of the garden, with a wide veranda.",
+    "features": [
+     "Outdoor veranda",
+     "Jetted tub",
+     "Breakfast cooked to order"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Treetop Room",
+    "sleeps": 2,
+    "facts": [
+     "Queen bed"
+    ],
+    "lede": "High among the branches, with a balcony of its own.",
+    "features": [
+     "Private balcony",
+     "Jetted tub",
+     "Breakfast cooked to order"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Courtyard Rooms",
+    "sleeps": 3,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Around the fountain, with art by Key West painters.",
+    "features": [
+     "Private veranda",
+     "Rain shower",
+     "Breakfast cooked to order"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Carriage House",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Above the pool, under a vaulted ceiling.",
+    "features": [
+     "Private veranda",
+     "Jetted tub",
+     "Breakfast cooked to order"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Cottages",
+    "sleeps": null,
+    "facts": [
+     "Cottage 3 and Cottage 4 have queen beds and kitchens",
+     "The Poolside Cottage has two king bedrooms"
+    ],
+    "lede": "A small house in the garden, close to the pool.",
+    "features": [
+     "Kitchen in most",
+     "Two take dogs",
+     "Breakfast cooked to order"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Master Suite",
+    "sleeps": null,
+    "facts": [
+     "Four poster bed, separate sitting area"
+    ],
+    "lede": "The best address in the garden, with a white deck above the pool.",
+    "features": [
+     "Private deck",
+     "Breakfast cooked to order"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-gardens-hotel/rooms/master-suite-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-gardens-hotel/rooms/master-suite-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "gasparilla-inn": {
+  "rooms": [
+   {
+    "name": "Standard Guest Room",
+    "sleeps": 2,
+    "facts": [
+     "In the Inn",
+     "King bed or two twins"
+    ],
+    "lede": "Green carpet, painted beds and the porch downstairs.",
+    "features": [
+     "Desk",
+     "Mini fridge"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/rooms/inn-rooms-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 515,
+     "basis": "per night · May 1 to July 4, 2027 · before tax and 15% service"
+    }
+   },
+   {
+    "name": "Standard Cottage Room",
+    "sleeps": null,
+    "facts": [
+     "Two large twins, or a king on request"
+    ],
+    "lede": "A door of your own, a few steps from the Inn.",
+    "features": [
+     "Private entrance",
+     "Can connect"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/rooms/cottage-room-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Guest Room with Lanai",
+    "sleeps": null,
+    "facts": [
+     "In a cottage",
+     "King bed or two twins"
+    ],
+    "lede": "A glassed porch for the first coffee of the day.",
+    "features": [
+     "Glassed lanai",
+     "Microwave"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/rooms/cottage-lanai-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 630,
+     "basis": "per night · May 1 to July 4, 2027 · before tax and 15% service"
+    }
+   },
+   {
+    "name": "Junior Suite",
+    "sleeps": null,
+    "facts": [
+     "In the Inn",
+     "Sitting area with a queen sofa bed"
+    ],
+    "lede": "Extra room for a child, or for wet swimsuits and golf shoes.",
+    "features": [
+     "Sitting area"
+    ],
+    "photos": [],
+    "plungePool": false,
+    "from": {
+     "amount": 710,
+     "basis": "per night · May 1 to July 4, 2027 · before tax and 15% service"
+    }
+   },
+   {
+    "name": "Cottage Suite",
+    "sleeps": null,
+    "facts": [
+     "King bed or two twins, and a queen sofa bed"
+    ],
+    "lede": "A sitting room and a lanai, which suits a family.",
+    "features": [
+     "Glassed lanai",
+     "Sitting room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/rooms/cottage-suite-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 810,
+     "basis": "per night · May 1 to July 4, 2027 · before tax and 15% service"
+    }
+   },
+   {
+    "name": "Terrace and Veranda Suites",
+    "sleeps": null,
+    "facts": [
+     "In the Inn",
+     "King bedroom and living room"
+    ],
+    "lede": "The finest rooms in the Inn, with white wicker outdoors.",
+    "features": [
+     "Private outdoor space"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/gasparilla-inn/rooms/luxury-suites-1"
+    ],
+    "plungePool": false,
+    "from": {
+     "amount": 915,
+     "basis": "per night · May 1 to July 4, 2027 · before tax and 15% service"
+    }
+   }
+  ]
+ },
+ "the-collector-inn": {
+  "rooms": [
+   {
+    "name": "Guestrooms",
+    "sleeps": null,
+    "facts": [
+     "Each one different"
+    ],
+    "lede": "Old houses, so no two are the same: a stained glass window here, a carved bed there.",
+    "features": [
+     "Kitchenette",
+     "Rain shower",
+     "Continental breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-collector-inn/rooms/guestroom-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Suites",
+    "sleeps": null,
+    "facts": [
+     "Each one different"
+    ],
+    "lede": "More space to sit, in rooms with a history.",
+    "features": [
+     "Kitchenette",
+     "Rain shower",
+     "Continental breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-collector-inn/rooms/suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Suite",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms"
+    ],
+    "lede": "For friends on a long weekend.",
+    "features": [
+     "Kitchenette",
+     "Rain shower",
+     "Continental breakfast"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-brazilian-court": {
+  "rooms": [
+   {
+    "name": "Wisteria Guestroom",
+    "sleeps": null,
+    "facts": [
+     "400 sq ft",
+     "King bed",
+     "Some have a patio or terrace"
+    ],
+    "lede": "Wood, shutters and a wall of painted wisteria.",
+    "features": [
+     "Marble bath with jetted tub",
+     "In room dining by Café Boulud"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/rooms/wisteria-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Wisteria Guestroom, Two Beds",
+    "sleeps": null,
+    "facts": [
+     "400 sq ft",
+     "Two beds"
+    ],
+    "lede": "The same room, for friends or a parent and child.",
+    "features": [
+     "Marble bath with jetted tub",
+     "In room dining by Café Boulud"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/rooms/wisteria-double-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Palma Guestroom",
+    "sleeps": null,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "A hand painted palm mural and cane, in a more Mediterranean mood.",
+    "features": [
+     "Marble bath with jetted tub",
+     "In room dining by Café Boulud"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/rooms/palma-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "One Bedroom Suites",
+    "sleeps": null,
+    "facts": [
+     "700 sq ft, or 1,200 with a den",
+     "Wisteria and Palma styles"
+    ],
+    "lede": "A separate living room, and a terrace in some.",
+    "features": [
+     "Marble bath with jetted tub",
+     "In room dining by Café Boulud"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/the-brazilian-court/rooms/palma-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Two and Three Bedroom Suites",
+    "sleeps": null,
+    "facts": [
+     "1,200 to 1,600 sq ft"
+    ],
+    "lede": "For a family that wants doors to close.",
+    "features": [
+     "Marble bath with jetted tub",
+     "In room dining by Café Boulud"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Two Bedroom Lanai Suite",
+    "sleeps": null,
+    "facts": [
+     "1,800 sq ft",
+     "Terrace by the pool"
+    ],
+    "lede": "High ceilings and a patio on the pool. The largest in the hotel.",
+    "features": [
+     "Marble bath with jetted tub",
+     "In room dining by Café Boulud",
+     "Private terrace"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
  }
 }

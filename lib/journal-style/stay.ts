@@ -85,8 +85,8 @@ export function span(from: string, to: string): string {
   return fy === ty && fm === tm ? `${Number(from.split("-")[2])} to ${day(to)}` : `${day(from)} to ${day(to)}`;
 }
 /** US$360, US$445.50: two decimals only when the figure has cents. */
-export type PrintedCurrency = "USD" | "EUR" | "CAD";
-const SIGN: Record<PrintedCurrency, string> = { USD: "US$", EUR: "€", CAD: "CA$" };
+export type PrintedCurrency = "USD" | "EUR" | "CAD" | "ZAR";
+const SIGN: Record<PrintedCurrency, string> = { USD: "US$", EUR: "€", CAD: "CA$", ZAR: "R" };
 export function money(n: number, currency: PrintedCurrency = "USD"): string {
   return `${SIGN[currency]}${n.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;
 }

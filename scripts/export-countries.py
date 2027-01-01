@@ -37,7 +37,8 @@ ATLAS = {"chile": "Chile", "ecuador-galapagos": "Ecuador", "tahiti": "Fr. Polyne
          # Natural Earth has no England or Scotland, only the United Kingdom (the 19 Nov 2026 sync failed on England's chart).
          "england": "United Kingdom", "scotland": "United Kingdom", "spain-isla-mallorca": "Spain"}
 STATES = {"utah": "Utah", "california": "California", "montana": "Montana", "arizona": "Arizona", "hawaii": "Hawaii", "wyoming": "Wyoming",
-          "colorado": "Colorado", "florida": "Florida", "south-carolina": "South Carolina", "alaska": "Alaska", "new-mexico": "New Mexico"}
+          "colorado": "Colorado", "florida": "Florida", "south-carolina": "South Carolina", "alaska": "Alaska", "new-mexico": "New Mexico",
+          "maine": "Maine", "vermont": "Vermont", "massachusetts": "Massachusetts", "rhode-island": "Rhode Island", "connecticut": "Connecticut"}
 NAMES = {"tahiti": "French Polynesia (Tahiti)", "chile": "Chile & Easter Island", "ecuador-galapagos": "Ecuador & Galápagos", "portugal": "Portugal & the Azores", "spain-ibiza": "Ibiza"}
 MON = {m: m[:3] for m in "January February March April May June July August September October November December".split()}
 

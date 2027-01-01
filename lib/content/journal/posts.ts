@@ -14,6 +14,7 @@ import { MARSH_PRIDE_BODY } from "./marsh-pride-topi-boys-masai-mara";
 import { THREE_ASIA_BODY } from "./three-new-asia-stays";
 import { ITALIAN_HERITAGE_BODY } from "./italian-heritage-journey-hidden-hotels";
 import { CHARLESTON_BODY } from "./charleston-around-the-corner";
+import { VISIONARIES_BODY } from "./hotels-built-by-visionaries";
 import { cayugaImg as cy } from "../collections/cayuga";
 import { pathwayHref } from "../pathways/flag";
 
@@ -71,6 +72,62 @@ const GOV_CREDIT = "Photograph: Governors' Camp Collection";
 const ITA = "jwco/journal/italian-heritage-journey-hidden-hotels"; // the blog's featured photograph (Shutterstock, James's licence)
 
 export const POSTS: Record<string, JournalPost> = {
+  "hotels-built-by-visionaries": {
+    slug: "hotels-built-by-visionaries",
+    ledgerId: "WED-2026-000030",
+    shelf: "Field notes",
+    title: "They Could Not Leave the Place Alone: Nine Hotels and the People Who Built Them",
+    seoTitle: "Hotels Built by Visionaries: 9 Founder-Led Stays",
+    description: "Nine small hotels and the people behind them, from Zita Cobb's Fogo Island Inn to polar explorer Børge Ousland's Manshausen: how each began, who it suits and when to go.",
+    dek: "A polar explorer, a man who needed somewhere to work, a seaweed camp in Patagonia and a campsite that got out of hand. The person explains the place better than the room list does.",
+    answer: "Nine founder-led hotels in the Ledger: Fogo Island Inn in Newfoundland (Zita Cobb), The Arctic Hideaway (Håvard Lund) and Manshausen (Børge Ousland) in Norway, Bahía Bustamante Lodge in Patagonia (the Soriano family), the Wickaninnish Inn in Tofino (the McDiarmid family), Ocama in the Dominican Republic (Mark Andrus), Voaara in Madagascar (Philippe and Vi Kjellgren), Lodge at Pine Cove in Ontario (Alex, its owner since 1999) and The Other Side on Eleuthera, which began as a family campsite.",
+    place: "Nine places, six countries",
+    published: "2027-01-01",
+    modified: "2027-01-01",
+    hero: { url: hi("jwco/stays/norway/manshausen/hero", false), alt: "A glass fronted Sea Cabin over dark water with mountains behind, Manshausen, Norway", w: 6016, h: 4016, credit: "Photograph courtesy of Manshausen" },
+    body: VISIONARIES_BODY,
+    figures: [
+      { after: "zita-cobb-fogo-island-a-hotel-that-belongs-to-its-neighbors", layout: "wide", images: [{ url: hi("jwco/stays/fogo-island-inn/hero", false), alt: "Fogo Island Inn on its stilts above the grass, Newfoundland", w: 2000, h: 1333, caption: "Fogo Island Inn, Joe Batt's Arm.", credit: "Fogo Island Inn" }] },
+      { after: "h-vard-lund-fleinv-r-he-only-wanted-somewhere-to-work", layout: "pair", images: [{ url: hi("jwco/stays/norway/the-arctic-hideaway/hero", false), alt: "The tower house on one leg in the snow, The Arctic Hideaway", w: 2400, h: 1418, caption: "The tower house.", credit: "The Arctic Hideaway" }, { url: hi("jwco/stays/norway/the-arctic-hideaway/cabins-on-rocks"), alt: "Small timber houses on the rocks at sunset, The Arctic Hideaway", w: 1600, h: 1200, caption: "One cabin each. The kitchen is shared.", credit: "The Arctic Hideaway" }] },
+      { after: "the-sorianos-patagonia-seaweed-first-guests-later", layout: "wide", images: [{ url: hi("jwco/stays/argentina/bahia-bustamante-lodge/settlement-aerial"), alt: "The old seaweed village between the sea and the steppe, Bahía Bustamante", w: 1600, h: 1200, caption: "The village Lorenzo Soriano built.", credit: "Bahía Bustamante Lodge" }] },
+      { after: "the-mcdiarmids-tofino-forty-years-of-looking-at-one-point", layout: "bleed", images: [{ url: hi("jwco/stays/wickaninnish-inn/g1", false), alt: "A big wave breaking in front of the Wickaninnish Inn, Tofino", w: 5267, h: 3511, caption: "What they built it for.", credit: "Wickaninnish Inn" }] },
+      { after: "mark-andrus-saman-nine-months-with-a-backpack", layout: "pair", images: [{ url: hi("jwco/stays/ocama/hero", false), alt: "A villa and its pool in the forest above Rincón Bay, Ocama", w: 2300, h: 1533, caption: "Eight villas, in the trees.", credit: "Ocama" }, { url: hi("jwco/stays/voaara-madagascar/hero"), alt: "A shaded pool deck facing the sea, Voaara Madagascar", w: 1920, h: 1280, caption: "Voaara, Île Sainte-Marie.", credit: "Voaara" }] },
+      { after: "alex-french-river-the-paddler-who-stayed", layout: "wide", images: [{ url: hi("jwco/stays/lodge-at-pine-cove/hero", false), alt: "A wooden walkway beside the French River at dusk, Lodge at Pine Cove", w: 2150, h: 1419, caption: "The French River at dusk.", credit: "Lodge at Pine Cove" }] },
+      { after: "the-other-side-eleuthera-a-campsite-that-got-out-of-hand", layout: "bleed", images: [{ url: hi("jwco/stays/bahamas/the-other-side/hero", false), alt: "The beach, palms and ocean pool at The Other Side from above, Eleuthera", w: 4000, h: 2250, caption: "The quiet side of the bay.", credit: "The Other Side" }] },
+    ],
+    pull: { text: "Most hotels start with a spreadsheet. The ones I remember start with a person who could not leave a place alone.", after: "what-makes-a-hotel-a-visionary-s-hotel" },
+    close: "James Wild & Co",
+    faqTitle: "Questions About Founder-Led Hotels",
+    planPlace: "a founder-led hotel",
+    faqs: [
+      { q: "What is a founder-led hotel?", a: "A hotel built and shaped by one person or family rather than a chain. Examples in the Ledger are Fogo Island Inn (Zita Cobb), Manshausen (Børge Ousland), The Arctic Hideaway (Håvard Lund) and the Wickaninnish Inn (the McDiarmid family)." },
+      { q: "Who built Fogo Island Inn?", a: "Zita Cobb, through Shorefast, the charity she founded with two of her brothers. Todd Saunders designed it, island makers furnished it, and it opened in 2013. Any surplus goes back to the island." },
+      { q: "Which hotel was founded by a polar explorer?", a: "Manshausen, in Steigen, Norway. Børge Ousland bought the island in 2010 and built it with the architect Snorre Stinessen." },
+      { q: "Which of these hotels is best for whales?", a: "Voaara, on Île Sainte-Marie in Madagascar, where humpback whales pass from June to September. At Ocama, in the Dominican Republic, the season is December to April." },
+      { q: "When is the best time to visit the Wickaninnish Inn?", a: "It depends on what you want. Winter is for storm watching, which the inn was built to face. Summer is for Chesterman Beach and the rainforest trails." },
+      { q: "Has James stayed at all nine?", a: "No. He has stayed at The Other Side on Eleuthera. The other eight are vetted by the house." },
+    ],
+    stays: [
+      { slug: "fogo-island-inn", name: "Fogo Island Inn", line: "Newfoundland, Canada · 29 rooms on stilts", note: "Built with the island, for the island.", image: { url: hi("jwco/stays/fogo-island-inn/g1"), alt: "Fogo Island Inn above the rocks and the sea", w: 1920, h: 1080 } },
+      { slug: "the-arctic-hideaway", name: "The Arctic Hideaway", line: "Fleinvær, Norway · small cabins, shared kitchen", note: "Opened August 2016. No cars, no shops.", image: { url: hi("jwco/stays/norway/the-arctic-hideaway/cabins-on-rocks"), alt: "Timber houses on the rocks, The Arctic Hideaway", w: 1600, h: 1200 } },
+      { slug: "manshausen", name: "Manshausen", line: "Steigen, Norway · seven Sea Cabins and two Towers", note: "A polar explorer's island.", image: { url: hi("jwco/stays/norway/manshausen/hero", false), alt: "A Sea Cabin over the water at dusk, Manshausen", w: 6016, h: 4016 } },
+      { slug: "bahia-bustamante-lodge", name: "Bahía Bustamante Lodge", line: "Patagonia, Argentina · a former seaweed village", note: "From grandfather to grandson.", image: { url: hi("jwco/stays/argentina/bahia-bustamante-lodge/village-by-the-sea", false), alt: "The village houses at Bahía Bustamante", w: 2287, h: 1200 } },
+      { slug: "wickaninnish-inn", name: "Wickaninnish Inn", line: "Tofino, Canada · 75 rooms on a rocky point", note: "Go in winter, for the storms.", image: { url: hi("jwco/stays/wickaninnish-inn/hero", false), alt: "The Wickaninnish Inn on its point from the air", w: 2400, h: 1267 } },
+      { slug: "ocama", name: "Ocama", line: "Samaná, Dominican Republic · eight villas", note: "Each with a pool of its own.", image: { url: hi("jwco/stays/ocama/g1", false), alt: "The forest and beach below Ocama", w: 2400, h: 1599 } },
+      { slug: "voaara-madagascar", name: "Voaara Madagascar", line: "Île Sainte-Marie · seven bungalows and a villa", note: "Humpback whales, June to September.", image: { url: hi("jwco/stays/voaara-madagascar/g1"), alt: "Tables under the trees by the beach, Voaara", w: 1500, h: 1000 } },
+      { slug: "lodge-at-pine-cove", name: "Lodge at Pine Cove", line: "French River, Ontario · 20 cottages", note: "Rebuilt one cottage at a time since 1999.", image: { url: hi("jwco/stays/lodge-at-pine-cove/g1", false), alt: "A cottage in the pines, Lodge at Pine Cove", w: 2150, h: 1419 } },
+      { slug: "the-other-side", name: "The Other Side", line: "Eleuthera, Bahamas · twelve tents, huts, sheds and shacks", note: "James has stayed here.", image: { url: hi("jwco/stays/bahamas/the-other-side/g1"), alt: "The ocean pool at The Other Side, Eleuthera", w: 1086, h: 724 } },
+    ],
+    links: [
+      { label: "Canada", href: "/destinations/usa-canada/canada", line: "Fogo, Tofino and the French River." },
+      { label: "Norway", href: "/destinations/europe/norway", line: "Two islands above the Arctic Circle." },
+      { label: "Plan it with James", href: "/plan", line: "Tell the house which one, and when." },
+      { label: "Meet James", href: "/about/founder", line: "Forty-four years on the road." },
+    ],
+    keywords: ["hotels built by visionaries", "founder-led hotels", "owner-run hotels", "Fogo Island Inn Zita Cobb", "Manshausen Børge Ousland", "The Arctic Hideaway Håvard Lund", "Bahía Bustamante Soriano", "Wickaninnish Inn McDiarmid family", "Ocama Mark Andrus", "Voaara Philippe Kjellgren"],
+    about: ["Fogo Island Inn", "Zita Cobb", "The Arctic Hideaway", "Håvard Lund", "Manshausen", "Børge Ousland", "Bahía Bustamante Lodge", "Wickaninnish Inn", "Ocama", "Voaara Madagascar", "Lodge at Pine Cove", "The Other Side"],
+    approved: false, // James reads it before it is indexed
+  },
   "italian-heritage-journey-hidden-hotels": {
     slug: "italian-heritage-journey-hidden-hotels",
     ledgerId: "WED-2026-000008",

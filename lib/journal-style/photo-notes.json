@@ -35349,5 +35349,145 @@
     "section": "exterior"
    }
   }
+ },
+ "coconut-palm-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The beach and thatched shelter, Coconut Palm Inn, Key Largo",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Hammocks and umbrellas on the sand, Coconut Palm Inn",
+    "section": "exterior"
+   }
+  }
+ },
+ "white-barn-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The barn and gardens of White Barn Inn, Kennebunk",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The garden path at White Barn Inn",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The pool under the trees, White Barn Inn",
+    "section": "pool"
+   },
+   "g3": {
+    "alt": "The pool and autumn woods from the air, White Barn Inn",
+    "section": "exterior"
+   }
+  }
+ },
+ "camden-harbour-inn": {
+  "describe": {
+   "hero": {
+    "alt": "Camden Harbour Inn at dusk, Maine",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A schooner in Camden Harbor with the inn on the hill behind",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The sunroom at Natalie's, Camden Harbour Inn",
+    "section": "dining"
+   },
+   "g3": {
+    "alt": "Schooners in Camden Harbor, Maine",
+    "section": "experiences"
+   }
+  }
+ },
+ "the-claremont": {
+  "describe": {
+   "hero": {
+    "alt": "The Claremont Hotel from its dock at sunset, Southwest Harbor, Maine",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "The porch of The Claremont Hotel above Somes Sound",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Batson River Fish Camp on the dock, The Claremont Hotel",
+    "section": "dining"
+   }
+  }
+ },
+ "the-pitcher-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The Pitcher Inn, Warren, Vermont",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A white horse in a meadow, Mad River Valley, Vermont",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The dining room at The Pitcher Inn",
+    "section": "dining"
+   }
+  }
+ },
+ "chatham-inn": {
+  "describe": {
+   "hero": {
+    "alt": "Hydrangeas on the front path of Chatham Inn, Cape Cod",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "A long beach from the air near Chatham, Cape Cod",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "Boats at sunset, Chatham, Cape Cod",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "The dining room of Cuvée, Chatham Inn",
+    "section": "dining"
+   }
+  }
+ },
+ "castle-hill-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The Agassiz Mansion and Narragansett Bay, Castle Hill Inn, Newport",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Castle Hill Lighthouse on the rocks, Newport",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "White chairs on the lawn at sunset, Castle Hill Inn",
+    "section": "exterior"
+   }
+  }
+ },
+ "mayflower-inn": {
+  "describe": {
+   "hero": {
+    "alt": "The garden and main house, Mayflower Inn and Spa, Washington, Connecticut",
+    "section": "exterior"
+   },
+   "g1": {
+    "alt": "Chairs around the fire pit, Mayflower Inn and Spa",
+    "section": "exterior"
+   },
+   "g2": {
+    "alt": "The inn in snow, Mayflower Inn and Spa",
+    "section": "exterior"
+   },
+   "g3": {
+    "alt": "Wicker chairs on the porch, Mayflower Inn and Spa",
+    "section": "exterior"
+   }
+  }
  }
 }

@@ -1112,6 +1112,14 @@
    "released": false
   },
   {
+   "stay_id": "6b37c4946ced5bafe9a4b930",
+   "slug": "camden-harbour-inn",
+   "name": "Camden Harbour Inn, Camden",
+   "country": "Maine",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8e0",
    "slug": "camp-hwange-muddy-teak",
    "name": "Camp Hwange & Muddy Teak",
@@ -1356,6 +1364,14 @@
    "released": true
   },
   {
+   "stay_id": "6b37c4946ced5bafe9a4b934",
+   "slug": "castle-hill-inn",
+   "name": "Castle Hill Inn, Newport",
+   "country": "Rhode Island",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6a85bfb37f6eb35689bff8e6",
    "slug": "castle-leslie",
    "name": "Castle Leslie Estate",
@@ -1426,6 +1442,14 @@
    "slug": "chamilandu-lodge",
    "name": "Chamilandu Lodge",
    "country": "Zambia",
+   "missing": [],
+   "released": true
+  },
+  {
+   "stay_id": "6b37c4946ced5bafe9a4b933",
+   "slug": "chatham-inn",
+   "name": "Chatham Inn, Cape Cod",
+   "country": "Massachusetts",
    "missing": [],
    "released": true
   },
@@ -1537,6 +1561,14 @@
    "missing": [
     "coordinates"
    ],
+   "released": true
+  },
+  {
+   "stay_id": "6b37c4946ced5bafe9a4b92e",
+   "slug": "coconut-palm-inn",
+   "name": "Coconut Palm Inn, Key Largo",
+   "country": "Florida",
+   "missing": [],
    "released": true
   },
   {
@@ -4066,6 +4098,14 @@
    "released": false
   },
   {
+   "stay_id": "6b37c4946ced5bafe9a4b935",
+   "slug": "mayflower-inn",
+   "name": "Mayflower Inn & Spa, Washington",
+   "country": "Connecticut",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6ae86a86abf66f88c2c86518",
    "slug": "mediterraneo-kastellorizo",
    "name": "Hotel Mediterraneo Kastellorizo",
@@ -6149,6 +6189,14 @@
    "released": false
   },
   {
+   "stay_id": "6b37c4946ced5bafe9a4b931",
+   "slug": "the-claremont",
+   "name": "The Claremont Hotel, Southwest Harbor",
+   "country": "Maine",
+   "missing": [],
+   "released": true
+  },
+  {
    "stay_id": "6b36bd8b6891ba5a8cbf402f",
    "slug": "the-collector-inn",
    "name": "The Collector Inn, St. Augustine",
@@ -6299,6 +6347,14 @@
     "coordinates"
    ],
    "released": false
+  },
+  {
+   "stay_id": "6b37c4946ced5bafe9a4b932",
+   "slug": "the-pitcher-inn",
+   "name": "The Pitcher Inn, Warren",
+   "country": "Vermont",
+   "missing": [],
+   "released": true
   },
   {
    "stay_id": "6aeb22570b842ef5ff2d01f9",
@@ -6843,6 +6899,14 @@
    "missing": [
     "coordinates"
    ],
+   "released": true
+  },
+  {
+   "stay_id": "6b37c4946ced5bafe9a4b92f",
+   "slug": "white-barn-inn",
+   "name": "White Barn Inn, Kennebunk",
+   "country": "Maine",
+   "missing": [],
    "released": true
   },
   {

@@ -2797,6 +2797,38 @@
   {
    "slug": "the-moorings-village",
    "batch": "2026-12-31 library sync"
+  },
+  {
+   "slug": "camden-harbour-inn",
+   "batch": "2027-01-01 library sync"
+  },
+  {
+   "slug": "castle-hill-inn",
+   "batch": "2027-01-01 library sync"
+  },
+  {
+   "slug": "chatham-inn",
+   "batch": "2027-01-01 library sync"
+  },
+  {
+   "slug": "coconut-palm-inn",
+   "batch": "2027-01-01 library sync"
+  },
+  {
+   "slug": "mayflower-inn",
+   "batch": "2027-01-01 library sync"
+  },
+  {
+   "slug": "the-claremont",
+   "batch": "2027-01-01 library sync"
+  },
+  {
+   "slug": "the-pitcher-inn",
+   "batch": "2027-01-01 library sync"
+  },
+  {
+   "slug": "white-barn-inn",
+   "batch": "2027-01-01 library sync"
   }
  ]
 }

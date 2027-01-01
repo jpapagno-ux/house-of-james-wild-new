@@ -2009,6 +2009,92 @@
    "atlasName": "Colombia"
   },
   {
+   "slug": "connecticut",
+   "name": "Connecticut",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2027-000001",
+   "subtitle": "The Litchfield Hills",
+   "leading": "The Litchfield Hills are the country weekend New Yorkers keep to themselves: stone walls, white churches, gardens and woods, about two hours from the city.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/hero",
+    "alt": "Connecticut, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "The Litchfield Hills",
+     "title": "Two hours from New York, and a long way from it",
+     "blocks": [
+      {
+       "p": "Washington is a small Connecticut town in the hills. Walk in the woods, visit a distillery, and come back to a garden and a fire."
+      },
+      {
+       "p": "It works in every season. The gardens are for summer, and winter is for the spa and a good chair."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/g1",
+      "alt": "Connecticut: Two hours from New York, and a long way from it"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "For when you need to stop",
+     "blocks": [
+      {
+       "p": "Come for two or three nights to rest. Or make it the first stop on a New England drive, with Newport and the Maine coast after it."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/g2",
+      "alt": "Connecticut: For when you need to stop"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Drive about two hours from New York City. Bradley (BDL) is about 1 hour 15 minutes away, and Westchester County (HPN) about 1 hour 25 minutes."
+    ],
+    [
+     "Who it suits",
+     "Couples and tired city people."
+    ],
+    [
+     "Signature experiences",
+     "A garden walk, a day in the spa, supper by the bar."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "How far are the Litchfield Hills from New York City?",
+     "a": "About two hours by road."
+    },
+    {
+     "q": "Which airport is best for Washington, Connecticut?",
+     "a": "Bradley International (BDL), about 1 hour 15 minutes away, or Westchester County (HPN), about 1 hour 25 minutes."
+    },
+    {
+     "q": "Where does the house send travelers in Connecticut?",
+     "a": "To Mayflower Inn and Spa in Washington, on 58 acres of gardens and woods."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Bradley International Airport (BDL)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "BDL",
+   "bestShort": "Ask James",
+   "atlasName": "United States of America",
+   "useStays": true,
+   "chartLabel": "Connecticut"
+  },
+  {
    "slug": "croatia",
    "name": "Croatia",
    "region": "europe",
@@ -2746,12 +2832,12 @@
    "months": [],
    "airports": [
     [
-     "Key West International Airport (EYW)",
+     "Miami International Airport (MIA)",
      "Serves 4 stays in the Ledger here"
     ],
     [
-     "Miami International Airport (MIA)",
-     "Serves 3 stays in the Ledger here"
+     "Key West International Airport (EYW)",
+     "Serves 4 stays in the Ledger here"
     ],
     [
      "Fort Myers (RSW)",
@@ -2759,7 +2845,7 @@
     ]
    ],
    "transfers": [],
-   "flyInto": "EYW · MIA",
+   "flyInto": "MIA · EYW",
    "bestShort": "Ask James",
    "atlasName": "United States of America",
    "useStays": true,
@@ -3887,6 +3973,99 @@
    "atlasName": "Madagascar"
   },
   {
+   "slug": "maine",
+   "name": "Maine",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2027-000005",
+   "subtitle": "Harbors, islands and lobster boats",
+   "leading": "Maine is a long, broken coast of harbors, islands and granite. Kennebunk is the easy first stop from Boston, Camden sits under its hills with schooners in the harbor, and Mount Desert Island has Acadia National Park on its doorstep.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/hero",
+    "alt": "Maine, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "Harbors, islands and lobster boats",
+     "title": "Follow the coast north",
+     "blocks": [
+      {
+       "p": "Start in Kennebunk, 90 minutes north of Boston, with a river, a beach and a very good dinner in a barn."
+      },
+      {
+       "p": "Camden is next, a harbor town with sailing on Penobscot Bay and walking in the Camden Hills."
+      },
+      {
+       "p": "Then Mount Desert Island. Southwest Harbor is on the quiet side, across Somes Sound from the crowds."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/g1",
+      "alt": "Maine: Follow the coast north"
+     }
+    },
+    {
+     "eyebrow": "One inn, or three in a row",
+     "title": "A drive that gets better as it goes",
+     "blocks": [
+      {
+       "p": "The three inns make a natural road trip, with two or three nights at each. We can plan the drive, a day under sail and a table at the right hour."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/g1",
+      "alt": "Maine: A drive that gets better as it goes"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Portland (PWM) for Kennebunk and Camden, or to Bangor (BGR) for Mount Desert Island. Boston is about 90 minutes by road from Kennebunk."
+    ],
+    [
+     "Who it suits",
+     "Couples, families and anyone who likes a harbor in the morning."
+    ],
+    [
+     "Signature experiences",
+     "Dinner in the barn at Kennebunk, a sail on Penobscot Bay, a day in Acadia."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Which Maine stay is closest to Boston?",
+     "a": "White Barn Inn in Kennebunk, about 90 minutes by road."
+    },
+    {
+     "q": "Where should you stay for Acadia National Park?",
+     "a": "The Claremont Hotel in Southwest Harbor, on the quieter western side of Mount Desert Island."
+    },
+    {
+     "q": "Can you visit Kennebunk, Camden and Acadia in one trip?",
+     "a": "Yes. They follow the coast north, and two or three nights at each makes an easy week."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Portland International Jetport (PWM)",
+     "Serves 2 stays in the Ledger here"
+    ],
+    [
+     "Bangor International Airport (BGR)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "PWM · BGR",
+   "bestShort": "Ask James",
+   "atlasName": "United States of America",
+   "useStays": true,
+   "chartLabel": "Maine"
+  },
+  {
    "slug": "maldives",
    "name": "Maldives",
    "region": "asia",
@@ -4029,6 +4208,96 @@
    "flyInto": "MLE · DRV",
    "bestShort": "Dec–Apr",
    "atlasName": "Maldives"
+  },
+  {
+   "slug": "massachusetts",
+   "name": "Massachusetts",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2027-000003",
+   "subtitle": "The elbow of Cape Cod",
+   "leading": "Cape Cod bends out into the Atlantic like an arm, and Chatham sits at the elbow. It is a walking village of galleries, shingled houses and fishing boats, with long beaches on the outer shore.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/hero",
+    "alt": "Massachusetts, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "The elbow of Cape Cod",
+     "title": "Chatham, on foot",
+     "blocks": [
+      {
+       "p": "Stay on Main Street and leave the car. Lighthouse Beach and the working harbor are both a walk away, and the shops and galleries are at the door."
+      },
+      {
+       "p": "In season you can go out on Nantucket Sound to look for whales, or take a sailing boat for the evening."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/g1",
+      "alt": "Massachusetts: Chatham, on foot"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "Summer, or the quiet after it",
+     "blocks": [
+      {
+       "p": "Cape Cod is a family summer, and it is lovely for two once the crowds have gone home. We can join it with Newport or the Maine coast."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/g2",
+      "alt": "Massachusetts: Summer, or the quiet after it"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Boston (BOS) or Providence (PVD), each about two hours by road from Chatham. Hyannis (HYA) is about 35 minutes away."
+    ],
+    [
+     "Who it suits",
+     "Couples and food lovers who want a village by the sea."
+    ],
+    [
+     "Signature experiences",
+     "Lighthouse Beach, whale watching, supper on Main Street."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "How do you get to Chatham on Cape Cod?",
+     "a": "Drive about two hours from Boston or Providence, or fly to Hyannis, about 35 minutes away."
+    },
+    {
+     "q": "Can you walk to the beach in Chatham?",
+     "a": "Yes. Lighthouse Beach is a short walk from the village."
+    },
+    {
+     "q": "Where does the house send travelers on Cape Cod?",
+     "a": "To Chatham Inn, an 18 room inn on Main Street."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Boston Logan (BOS)",
+     "Serves 1 stay in the Ledger here"
+    ],
+    [
+     "Providence (PVD)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "BOS · PVD",
+   "bestShort": "Ask James",
+   "atlasName": "United States of America",
+   "useStays": true,
+   "chartLabel": "Massachusetts"
   },
   {
    "slug": "mexico",
@@ -5226,6 +5495,96 @@
    "flyInto": "LIS · OPO",
    "bestShort": "Ask James",
    "atlasName": "Portugal"
+  },
+  {
+   "slug": "rhode-island",
+   "name": "Rhode Island",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2027-000002",
+   "subtitle": "Newport and Narragansett Bay",
+   "leading": "Rhode Island is small, and most of it seems to be water. Newport is the reason to come: sailing, Ocean Drive, the Cliff Walk, and a lighthouse at the mouth of Narragansett Bay that has been lit since 1890.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/hero",
+    "alt": "Rhode Island, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "Newport and Narragansett Bay",
+     "title": "Where the bay meets the Atlantic",
+     "blocks": [
+      {
+       "p": "Stay out on Ocean Drive, on a headland of 40 acres with its own beach and the lighthouse below. The town, with its harbor and old streets, is a short drive back."
+      },
+      {
+       "p": "Spend a day on the bay, walk the Cliff Walk, and be on the lawn when the sun goes down."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/g1",
+      "alt": "Rhode Island: Where the bay meets the Atlantic"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "A sailor's weekend, and everyone else's",
+     "blocks": [
+      {
+       "p": "Newport is good for two nights or five. It joins well with Cape Cod to the east and the Connecticut hills to the west."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/g2",
+      "alt": "Rhode Island: A sailor's weekend, and everyone else's"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Providence (PVD) or Boston (BOS), then drive to Newport."
+    ],
+    [
+     "Who it suits",
+     "Sailors, couples and families who want a beach."
+    ],
+    [
+     "Signature experiences",
+     "Sailing on the bay, the Cliff Walk, sunset from the lawn."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "Where should you stay in Newport for the sea?",
+     "a": "Castle Hill Inn, on a 40 acre headland on Ocean Drive, with a private beach."
+    },
+    {
+     "q": "How old is Castle Hill Lighthouse?",
+     "a": "It was first lit in 1890, and it still guides ships into Narragansett Bay."
+    },
+    {
+     "q": "Is Newport good for families?",
+     "a": "Yes. The beach cottages, beach houses and Harbor Houses at Castle Hill Inn welcome children."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Providence (PVD)",
+     "Serves 1 stay in the Ledger here"
+    ],
+    [
+     "Boston Logan (BOS)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "PVD · BOS",
+   "bestShort": "Ask James",
+   "atlasName": "United States of America",
+   "useStays": true,
+   "chartLabel": "Rhode Island"
   },
   {
    "slug": "rwanda",
@@ -7151,6 +7510,92 @@
    "atlasName": "United States of America",
    "useStays": true,
    "chartLabel": "Utah"
+  },
+  {
+   "slug": "vermont",
+   "name": "Vermont",
+   "region": "usa-canada",
+   "regionName": "USA & Canada",
+   "ledgerId": "DST-2027-000004",
+   "subtitle": "The Mad River Valley",
+   "leading": "Vermont is villages, dairy farms and the Green Mountains. The Mad River Valley has two ski mountains, a river to swim in and, in the village of Warren, an inn where every room tells a different Vermont story.",
+   "hero": {
+    "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/hero",
+    "alt": "Vermont, USA & Canada"
+   },
+   "story": [
+    {
+     "eyebrow": "The Mad River Valley",
+     "title": "A village between two mountains",
+     "blocks": [
+      {
+       "p": "Warren is a small village in the Green Mountains, five minutes from Sugarbush and 15 from Mad River Glen. In winter you ski. In summer you walk, ride and follow the brook."
+      },
+      {
+       "p": "The maples turn from mid September to late October, and the inns fill early."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/g1",
+      "alt": "Vermont: A village between two mountains"
+     }
+    },
+    {
+     "eyebrow": "Who comes here, and why",
+     "title": "Snow, leaves, or nothing at all",
+     "blocks": [
+      {
+       "p": "Vermont suits a long weekend as well as a week. It joins easily with the Maine coast or Cape Cod, and we can plan the drive between them."
+      }
+     ],
+     "image": {
+      "src": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/g2",
+      "alt": "Vermont: Snow, leaves, or nothing at all"
+     }
+    }
+   ],
+   "facts": [
+    [
+     "Getting there",
+     "Fly to Burlington (BTV), then drive south to the Mad River Valley."
+    ],
+    [
+     "Who it suits",
+     "Skiers, walkers and couples who like a village."
+    ],
+    [
+     "Signature experiences",
+     "Skiing at Sugarbush, autumn leaves, a fire in the room."
+    ]
+   ],
+   "faqs": [
+    {
+     "q": "When do the leaves turn in Vermont?",
+     "a": "In the Mad River Valley the peak runs from mid September to late October."
+    },
+    {
+     "q": "Which ski areas are near Warren, Vermont?",
+     "a": "Sugarbush is about five minutes away, and Mad River Glen about 15."
+    },
+    {
+     "q": "Where does the house send travelers in Vermont?",
+     "a": "To The Pitcher Inn in Warren, in the Mad River Valley."
+    }
+   ],
+   "contentStatus": "approved",
+   "months": [],
+   "airports": [
+    [
+     "Burlington International Airport (BTV)",
+     "Serves 1 stay in the Ledger here"
+    ]
+   ],
+   "transfers": [],
+   "flyInto": "BTV",
+   "bestShort": "Ask James",
+   "atlasName": "United States of America",
+   "useStays": true,
+   "chartLabel": "Vermont"
   },
   {
    "slug": "vietnam",

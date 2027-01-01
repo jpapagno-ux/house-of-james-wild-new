@@ -10275,6 +10275,108 @@
    "placeSlug": null
   },
   {
+   "slug": "camden-harbour-inn",
+   "name": "Camden Harbour Inn, Camden",
+   "ledgerId": "STY-2027-000008",
+   "country": "Maine",
+   "countrySlug": "maine",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Twenty rooms on the hill above Camden harbor",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Food lovers",
+    "Sailing"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 44.206,
+    "lng": -69.0614
+   },
+   "airport": "Portland International Jetport (PWM)",
+   "airportDirections": "Fly to Portland, then drive up the coast to Camden.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Rooms run from Superior to Grand Suites with a fireplace. Many look over the harbor. The Camden Harbor Villa is a farmhouse from 1871, for up to six guests."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A sail on Penobscot Bay",
+     "A walk in the Camden Hills with a private guide",
+     "A lobster cooking class"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Natalie's, the inn's restaurant",
+     "A spa",
+     "A concierge who plans your days"
+    ]
+   },
+   "onlyHere": [
+    "Dinner at Natalie's, with the schooners below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Camden Harbour Inn has stood on the hill above the harbor since the late 1800s. It has 20 rooms and suites with names like Siam, Sumatra and New Amsterdam, and a restaurant, Natalie's, with the chef Jose Ochoa in the kitchen."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Portland (PWM), then drive up the coast.",
+    "signature_experiences": "Penobscot Bay under sail, the Camden Hills, Natalie's.",
+    "who_its_for": "Couples who want a harbor town and a good table."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does Camden Harbour Inn have?",
+     "a": "Twenty rooms and suites, and a villa nearby."
+    },
+    {
+     "q": "Is there a restaurant?",
+     "a": "Yes. Natalie's is in the inn."
+    },
+    {
+     "q": "Which rooms have a harbor view?",
+     "a": "The Harbor View rooms and the Bayview Deluxe rooms."
+    },
+    {
+     "q": "Is there somewhere for a family?",
+     "a": "The Camden Harbor Villa, a farmhouse from 1871, takes up to six guests."
+    },
+    {
+     "q": "What can you do in Camden?",
+     "a": "Sail on Penobscot Bay, walk in the Camden Hills with a guide, or learn to cook a lobster."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "camp-hwange-muddy-teak",
    "name": "Camp Hwange & Muddy Teak",
    "ledgerId": "STY-2026-000049",
@@ -12402,6 +12504,107 @@
    "placeSlug": null
   },
   {
+   "slug": "castle-hill-inn",
+   "name": "Castle Hill Inn, Newport",
+   "ledgerId": "STY-2027-000005",
+   "country": "Rhode Island",
+   "countrySlug": "rhode-island",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Newport headland with its own beach and a lighthouse below",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/g2"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Sailing",
+    "Families"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 41.4634,
+    "lng": -71.3605
+   },
+   "airport": "Providence (PVD) or Boston Logan (BOS)",
+   "airportDirections": "Fly to Providence or Boston, then drive to Ocean Drive in Newport.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Sleep in the Agassiz Mansion, in a Harbor House with a deck over the bay, or in a cottage or house on the beach. The mansion is for guests of 12 and over."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A sunset sail on Narragansett Bay",
+     "The Cliff Walk and Ocean Drive",
+     "A short walk to Castle Hill Lighthouse"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A private beach",
+     "Aurelia for dinner, The Lawn Terrace and the Adirondack Bar",
+     "Breakfast and afternoon tea, included"
+    ]
+   },
+   "onlyHere": [
+    "The Turret Suite, with windows all around and the sea on nearly every side."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Castle Hill Inn was the summer house of Alexander Agassiz, a marine biologist at Harvard, on a headland of 40 acres at the mouth of Narragansett Bay. The lighthouse below was lit in 1890. Grace Kelly and Thornton Wilder both stayed. Today the people who work there own the company."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Providence (PVD) or Boston (BOS), then drive to Newport.",
+    "signature_experiences": "The lawn at sunset, a sail on the bay, the walk to the lighthouse.",
+    "who_its_for": "Couples in the mansion, families on the beach."
+   },
+   "faqs": [
+    {
+     "q": "Does Castle Hill Inn have a beach?",
+     "a": "Yes, a private beach for guests."
+    },
+    {
+     "q": "Can children stay at Castle Hill Inn?",
+     "a": "Yes, in the Harbor Houses, Beach Cottages and Beach Houses. The Agassiz Mansion is for guests of 12 and over."
+    },
+    {
+     "q": "Can you walk to Castle Hill Lighthouse?",
+     "a": "Yes. It is a short walk from The Lawn Terrace."
+    },
+    {
+     "q": "Is breakfast included?",
+     "a": "Yes, and so is afternoon tea."
+    },
+    {
+     "q": "Can you bring a dog?",
+     "a": "Yes, in some of the Harbor Houses and Beach Cottages."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "castle-leslie",
    "name": "Castle Leslie Estate",
    "ledgerId": "STY-2026-000055",
@@ -13212,6 +13415,108 @@
    "arrivalHubIds": [
     "6ae6975bbc157255b8d62b02"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "chatham-inn",
+   "name": "Chatham Inn, Cape Cod",
+   "ledgerId": "STY-2027-000004",
+   "country": "Massachusetts",
+   "countrySlug": "massachusetts",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Eighteen rooms on Main Street, a walk from Lighthouse Beach",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Food lovers",
+    "Village walks"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 41.6784,
+    "lng": -69.9526
+   },
+   "airport": "Boston Logan (BOS) or Providence (PVD)",
+   "airportDirections": "About two hours by road from Boston or Providence. Hyannis (HYA) is 35 minutes away.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Rooms run from a queen room of 215 square feet to the Cape Cod Suite. Several have a fireplace. Guests must be 12 or over."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A walk to Lighthouse Beach and the working harbor",
+     "A private whale watch or an evening sail on Nantucket Sound, in season",
+     "Day trips to Nantucket and Martha's Vineyard"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Cuvée Bistro, The Wine Bar and, in summer, The Patio on Main",
+     "Afternoon tea",
+     "A shuttle to the beach, with beach supplies, and free parking"
+    ]
+   },
+   "onlyHere": [
+    "Dinner at Cuvée, then a walk down Main Street to the sea."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Gideon and Reliance Small built this house in 1830, and today it is an inn of 18 rooms on Main Street in Chatham. It is the only Relais & Châteaux property on Cape Cod. In 2027 it is closed from 3 to 26 January, takes arrivals Wednesday to Saturday in February and March, and opens daily from April."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Drive about two hours from Boston (BOS) or Providence (PVD), or fly to Hyannis (HYA), 35 minutes away.",
+    "signature_experiences": "Lighthouse Beach, dinner at Cuvée, whales in season.",
+    "who_its_for": "Couples who want a village, a good dinner and the sea."
+   },
+   "faqs": [
+    {
+     "q": "When is Chatham Inn open in 2027?",
+     "a": "It is closed from 3 to 26 January, takes arrivals Wednesday to Saturday in February and March, and is open daily from April."
+    },
+    {
+     "q": "Can you walk to the beach from Chatham Inn?",
+     "a": "Yes. Lighthouse Beach is a short walk, and there is a beach shuttle with supplies."
+    },
+    {
+     "q": "Does Chatham Inn take children?",
+     "a": "Guests must be 12 or over."
+    },
+    {
+     "q": "Is there a pool or a spa?",
+     "a": "No. The inn has neither, and the beach is a walk away."
+    },
+    {
+     "q": "Is breakfast included?",
+     "a": "It depends on the rate. Ask the house and we will confirm it before you book."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -14617,6 +14922,104 @@
    "arrivalHubIds": [
     "6ae697407f0b8716e065ba14"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "coconut-palm-inn",
+   "name": "Coconut Palm Inn, Key Largo",
+   "ledgerId": "STY-2027-000001",
+   "country": "Florida",
+   "countrySlug": "florida",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Twenty rooms on a quiet beach on Florida Bay",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/coconut-palm-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/coconut-palm-inn/g1"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples",
+    "Families",
+    "Sunsets"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 25.0127,
+    "lng": -80.5174
+   },
+   "airport": "Miami International Airport (MIA)",
+   "airportDirections": "Fly to Miami. The drive to Key Largo takes just over an hour.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "There are garden rooms, rooms with a deck by the beach or a cabana by the water, and suites, some with a kitchen."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Kayaks, paddleboards and fishing gear, free for guests."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "A heated pool facing the bay",
+     "Hammocks on the sand and a bonfire each night",
+     "A marina with 14 slips"
+    ]
+   },
+   "onlyHere": [
+    "The night bonfire on the beach, with the bay going dark behind it."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Coconut Palm Inn is a small hotel of 20 rooms and suites on the bay side of Key Largo, with 450 feet of private beach. Herbert Alley built it in 1947, using rails from the old Flagler railroad that you can still see in some of the rooms. The present owners bought it in 2001."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Miami (MIA), then drive just over an hour to Mile Marker 92.",
+    "signature_experiences": "A paddle on Florida Bay, a hammock in the afternoon, the bonfire.",
+    "who_its_for": "Couples and families who want the Keys without fuss."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does Coconut Palm Inn have?",
+     "a": "Twenty rooms and suites."
+    },
+    {
+     "q": "Does Coconut Palm Inn have a beach?",
+     "a": "Yes, 450 feet of private beach on Florida Bay."
+    },
+    {
+     "q": "How far is Coconut Palm Inn from Miami airport?",
+     "a": "Just over an hour by road."
+    },
+    {
+     "q": "Are kayaks and paddleboards included?",
+     "a": "Yes. Kayaks, paddleboards and fishing gear are free for guests."
+    },
+    {
+     "q": "Can you arrive by boat?",
+     "a": "The inn has a marina with 14 slips. Ask the house and we will check a space for your boat."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -39374,6 +39777,108 @@
    "placeSlug": null
   },
   {
+   "slug": "mayflower-inn",
+   "name": "Mayflower Inn & Spa, Washington",
+   "ledgerId": "STY-2027-000003",
+   "country": "Connecticut",
+   "countrySlug": "connecticut",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "Gardens, woods and a serious spa, two hours from New York",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Rest",
+    "Couples",
+    "Spa days"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 41.6276,
+    "lng": -73.3082
+   },
+   "airport": "Bradley International Airport (BDL)",
+   "airportDirections": "About 1 hour 15 minutes from Bradley, 1 hour 25 minutes from Westchester County (HPN), and two hours by road from New York.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Rooms and suites from 368 to 1,200 square feet, some with a fireplace or a library. Pets are welcome."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Walks in the Litchfield Hills",
+     "Farms, wineries and distilleries nearby",
+     "Apple picking in autumn and skiing in winter"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "The Retreat, a spa of 20,000 square feet",
+     "An outdoor pool and an indoor one",
+     "The Garden Room and the Tap Room"
+    ]
+   },
+   "onlyHere": [
+    "A walk in the garden, then a whole afternoon at The Retreat."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Mayflower Inn & Spa sits on 58 acres of gardens and woods in the Litchfield Hills, about two hours from New York. The Retreat, its spa, has 20,000 square feet. You eat in The Garden Room, or by the bar in the Tap Room."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Drive about two hours from New York, or fly to Bradley (BDL), 1 hour 15 minutes away.",
+    "signature_experiences": "The garden, The Retreat, supper in the Tap Room.",
+    "who_its_for": "Couples and friends who need to rest."
+   },
+   "faqs": [
+    {
+     "q": "How far is Mayflower Inn from New York City?",
+     "a": "About two hours by road."
+    },
+    {
+     "q": "Is there a spa?",
+     "a": "Yes. The Retreat has 20,000 square feet, with an indoor pool."
+    },
+    {
+     "q": "Is there an outdoor pool?",
+     "a": "Yes, as well as the indoor one."
+    },
+    {
+     "q": "Can you bring a dog?",
+     "a": "Yes, the inn is pet friendly."
+    },
+    {
+     "q": "Where do you eat?",
+     "a": "In The Garden Room or the Tap Room. The Café Boulud residency runs through January 2027."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "macakizi",
    "name": "Maçakızı",
    "ledgerId": "STY-2026-000746",
@@ -49796,80 +50301,6 @@
    "placeSlug": null
   },
   {
-   "slug": "rock-house-turks-and-caicos",
-   "name": "Rock House, Turks and Caicos",
-   "ledgerId": "STY-2026-000090",
-   "country": "Turks and Caicos",
-   "countrySlug": "turks-caicos",
-   "regionSlug": "caribbean-mexico",
-   "misfiled": null,
-   "category": "resort",
-   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
-   "quote": null,
-   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
-   "gallery": [
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
-    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
-   ],
-   "bestMonths": null,
-   "bestMonthsNote": null,
-   "bestFor": [
-    "Couples and honeymoons",
-    "Families",
-    "Multi-generational groups"
-   ],
-   "status": "unclassified",
-   "statusDate": null,
-   "coords": {
-    "lat": 21.803,
-    "lng": -72.234
-   },
-   "airport": "Providenciales International Airport (PLS)",
-   "airportDirections": null,
-   "founderNote": null,
-   "rooms": {
-    "paras": [
-     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
-     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
-    ],
-    "items": []
-   },
-   "experiences": {
-    "paras": [],
-    "items": []
-   },
-   "features": {
-    "paras": [
-     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
-     "A jetty that runs 100 feet out into the protected water.",
-     "Suites with private terraces and ocean views, some with their own pool."
-    ],
-    "items": []
-   },
-   "onlyHere": [
-    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
-   ],
-   "why": [
-    {
-     "title": null,
-     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
-    }
-   ],
-   "facts": {},
-   "faqs": [],
-   "reviewed": false,
-   "reserveChild": false,
-   "parentSlug": null,
-   "engine": null,
-   "pathway": null,
-   "volumes": [
-    "stays"
-   ],
-   "arrivalHubIds": [],
-   "placeSlug": null
-  },
-  {
    "slug": "rock-house-harbour-island",
    "name": "Rock House, Harbour Island",
    "ledgerId": "STY-2026-988826",
@@ -49973,6 +50404,80 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "rock-house-turks-and-caicos",
+   "name": "Rock House, Turks and Caicos",
+   "ledgerId": "STY-2026-000090",
+   "country": "Turks and Caicos",
+   "countrySlug": "turks-caicos",
+   "regionSlug": "caribbean-mexico",
+   "misfiled": null,
+   "category": "resort",
+   "tagline": "A cliffside resort on the north shore of Providenciales, with a private beach and jetty below the limestone",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rock-house-turks-and-caicos/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Couples and honeymoons",
+    "Families",
+    "Multi-generational groups"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 21.803,
+    "lng": -72.234
+   },
+   "airport": "Providenciales International Airport (PLS)",
+   "airportDirections": null,
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "46 Mediterranean-style suites and 10 Reserve Villas. Studios and suites: Oceanfront Studio, Ocean View Ridge Studio, Oceanfront Pool View Studio, Oceanfront One Bedroom (1,261 square feet, for up to four, with a terrace and swimming pool), Ocean View Ridge One Bedroom, Ocean View Ridge Two Bedroom and Oceanfront Two Bedroom (1,747 square feet on two levels, for up to six, with an infinity edge pool).",
+     "Reserve Villas with private pools: Ocean View Two Bedroom, Two Bedroom with Den, Three Bedroom, Four Bedroom, Five Bedroom and Ten Bedroom."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "More than 350 feet of private beach at the base of a 25 foot limestone cliff, with a beach club.",
+     "A jetty that runs 100 feet out into the protected water.",
+     "Suites with private terraces and ocean views, some with their own pool."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "The first resort built into the limestone cliffs of Providenciales' north shore, with a beach and jetty of its own below."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "Rock House sits on a 14 acre oceanfront site on the north coast of Providenciales, with 600 feet of frontage and peaks rising to 95 feet above the sea. It takes its mood from Capri and the South of France: Mediterranean-style suites and villas set among ancient trees and limestone cliffs, each looking out to the ocean."
+    }
+   ],
+   "facts": {},
+   "faqs": [],
+   "reviewed": false,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -63819,6 +64324,106 @@
    "placeSlug": null
   },
   {
+   "slug": "the-claremont",
+   "name": "The Claremont Hotel, Southwest Harbor",
+   "ledgerId": "STY-2027-000007",
+   "country": "Maine",
+   "countrySlug": "maine",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "The old white hotel on Somes Sound, near Acadia",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/g2"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Families",
+    "Walkers",
+    "Summer weeks"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 44.2776,
+    "lng": -68.3129
+   },
+   "airport": "Bangor International Airport (BGR)",
+   "airportDirections": "Fly to Bangor, then drive to Mount Desert Island.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "Choose a room in the hotel, or a bungalow, cottage or cabin among the trees. Two houses, Ocean House and Harbor Rose, take a whole family."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [
+     "Days in Acadia National Park.",
+     "A boat charter on the sound."
+    ],
+    "items": []
+   },
+   "features": {
+    "paras": [
+     "A heated pool with cabanas, and a spa.",
+     "Four places to eat and drink: Little Fern, Harry's Bar, Batson River Fish Camp and Buttercup Bakery.",
+     "Croquet."
+    ],
+    "items": []
+   },
+   "onlyHere": [
+    "Supper on the dock at Batson River Fish Camp."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Claremont is a white wooden hotel over a century old, on Somes Sound in Southwest Harbor, close to Acadia National Park. There is croquet on the lawn, a fish camp on the dock and a porch facing the water."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Bangor (BGR), then drive to Mount Desert Island.",
+    "signature_experiences": "Acadia in the morning, croquet in the afternoon, the dock at supper.",
+    "who_its_for": "Families and walkers who want Acadia from the quiet side."
+   },
+   "faqs": [
+    {
+     "q": "Is The Claremont near Acadia National Park?",
+     "a": "Yes. It is in Southwest Harbor on Mount Desert Island, close to the park."
+    },
+    {
+     "q": "Is there a pool?",
+     "a": "Yes, a heated pool with cabanas, for hotel guests only."
+    },
+    {
+     "q": "Does The Claremont have cottages for families?",
+     "a": "Yes. There are cottages and cabins with one or two bedrooms, and two houses with three and four."
+    },
+    {
+     "q": "Is there a resort fee?",
+     "a": "Yes, US$50 a night."
+    },
+    {
+     "q": "Can you bring a dog?",
+     "a": "No. The hotel does not take pets."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
    "slug": "the-collector-inn",
    "name": "The Collector Inn, St. Augustine",
    "ledgerId": "STY-2026-000813",
@@ -65703,6 +66308,107 @@
    "arrivalHubIds": [
     "6ae69740f2dd7e9b4c5ede59"
    ],
+   "placeSlug": null
+  },
+  {
+   "slug": "the-pitcher-inn",
+   "name": "The Pitcher Inn, Warren",
+   "ledgerId": "STY-2027-000006",
+   "country": "Vermont",
+   "countrySlug": "vermont",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "A Vermont village inn where every room tells a different story",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/g2"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Skiers",
+    "Couples",
+    "Autumn leaves"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 44.1146,
+    "lng": -72.8556
+   },
+   "airport": "Burlington International Airport (BTV)",
+   "airportDirections": "From Burlington, take I-89 south to Exit 10, Waterbury, then on to Warren.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "There are nine rooms in the inn, for adults, and two suites in the Red Barn with two bedrooms each. Edgewater House has three bedrooms. Dogs and children under 14 are welcome in the suites and the house."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "Skiing at Sugarbush, five minutes away, and Mad River Glen, 15 minutes",
+     "Kayaking on the Mad River",
+     "Golf, and swimming holes in summer"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "Two places to eat: 275 Main, and Tracks downstairs",
+     "A full country breakfast, included",
+     "A concierge for the mountain and the valley"
+    ]
+   },
+   "onlyHere": [
+    "Tying a fly at the desk in the Trout Room, with Freeman Brook under the porch."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "The Pitcher Inn is in the village of Warren, across from the Warren Store and five minutes from the skiing at Sugarbush. David Sellers and other architects each took a piece of Vermont life and made a room of it: a school, a trout stream, a ski lodge."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Burlington (BTV), then drive south on I-89 and over to Warren.",
+    "signature_experiences": "First tracks at Sugarbush, a fire in the room, breakfast at no great hurry.",
+    "who_its_for": "Skiers, walkers and couples."
+   },
+   "faqs": [
+    {
+     "q": "How many rooms does The Pitcher Inn have?",
+     "a": "Nine rooms in the inn, two suites in the Red Barn, and Edgewater House with three bedrooms."
+    },
+    {
+     "q": "Is breakfast included?",
+     "a": "Yes, a full country breakfast."
+    },
+    {
+     "q": "Can children stay?",
+     "a": "Yes, in the Hayloft and Stable suites and Edgewater House. The rooms in the inn are for adults."
+    },
+    {
+     "q": "How close is the skiing?",
+     "a": "Sugarbush is about five minutes away and Mad River Glen about 15."
+    },
+    {
+     "q": "When are the autumn leaves at their best?",
+     "a": "The inn gives mid September to late October as its peak foliage season."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
    "placeSlug": null
   },
   {
@@ -71403,6 +72109,108 @@
     {
      "q": "What does Voaara Madagascar cost in 2027?",
      "a": "The hotel publishes 2027 rates from €1,425 a night, full board, for two in the Beach Bungalow. The three bedroom villa is from €4,395 for eight."
+    }
+   ],
+   "reviewed": true,
+   "reserveChild": false,
+   "parentSlug": null,
+   "engine": null,
+   "pathway": null,
+   "volumes": [
+    "stays"
+   ],
+   "arrivalHubIds": [],
+   "placeSlug": null
+  },
+  {
+   "slug": "white-barn-inn",
+   "name": "White Barn Inn, Kennebunk",
+   "ledgerId": "STY-2027-000002",
+   "country": "Maine",
+   "countrySlug": "maine",
+   "regionSlug": "usa-canada",
+   "misfiled": null,
+   "category": "hotel",
+   "tagline": "An old Maine inn, dinner in the barn and four houseboats on the river",
+   "quote": null,
+   "hero": "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/hero",
+   "gallery": [
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/g1",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/g2",
+    "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/g3"
+   ],
+   "bestMonths": null,
+   "bestMonthsNote": null,
+   "bestFor": [
+    "Food lovers",
+    "Couples",
+    "Road trips"
+   ],
+   "status": "unclassified",
+   "statusDate": null,
+   "coords": {
+    "lat": 43.3542,
+    "lng": -70.4792
+   },
+   "airport": "Portland International Jetport (PWM)",
+   "airportDirections": "About 25 miles from Portland, or 90 minutes by road from Boston.",
+   "founderNote": null,
+   "rooms": {
+    "paras": [
+     "There are farmhouse rooms and suites in the inn, five cottages, and four houseboats on the Kennebunk River. Guests under 12 are welcome outside the Main Inn."
+    ],
+    "items": []
+   },
+   "experiences": {
+    "paras": [],
+    "items": [
+     "A morning out on a lobster boat",
+     "A cooking class with one of the chefs",
+     "Beaches, lighthouses and the shops of Kennebunkport"
+    ]
+   },
+   "features": {
+    "paras": [],
+    "items": [
+     "White Barn Restaurant, in the barn, and the Little Barn",
+     "A spa, and a pool in season",
+     "Bicycles in summer and snowshoes in winter"
+    ]
+   },
+   "onlyHere": [
+    "A night in a houseboat on the Kennebunk River."
+   ],
+   "why": [
+    {
+     "title": null,
+     "body": "White Barn Inn has been taking in travelers for over 150 years, 90 minutes north of Boston. Dinner is in the barn that gives the inn its name. The inn closes on 3 January 2027 and reopens in spring 2027, with a new casual restaurant and new gathering rooms."
+    }
+   ],
+   "facts": {
+    "how_to_get_there": "Fly to Portland (PWM), about 25 miles away, or drive 90 minutes from Boston.",
+    "signature_experiences": "Dinner in the barn, a lobster boat, a night on the river.",
+    "who_its_for": "Couples and anyone who plans a trip around dinner."
+   },
+   "faqs": [
+    {
+     "q": "When does White Barn Inn reopen?",
+     "a": "In spring 2027. It closes on 3 January 2027 while its casual restaurant and gathering rooms are redone."
+    },
+    {
+     "q": "Where is White Barn Inn?",
+     "a": "In Kennebunk, Maine, about 25 miles from Portland and 90 minutes by road from Boston."
+    },
+    {
+     "q": "Can you stay on a houseboat at White Barn Inn?",
+     "a": "Yes. The inn has four houseboats on the Kennebunk River."
+    },
+    {
+     "q": "Is White Barn Inn good for children?",
+     "a": "Yes, in the cottages and other buildings. The Main Inn is for guests of 12 and over."
+    },
+    {
+     "q": "Is there a resort fee?",
+     "a": "Yes, US$40 a night plus tax. It covers valet parking, bicycles or snowshoes, and seasonal pool and beach amenities."
     }
    ],
    "reviewed": true,

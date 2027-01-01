@@ -27877,5 +27877,975 @@
     "plungePool": false
    }
   ]
+ },
+ "coconut-palm-inn": {
+  "rooms": [
+   {
+    "name": "Cocoplum and Cat Palm Rooms",
+    "sleeps": 2,
+    "facts": [
+     "200 sq ft",
+     "Queen bed"
+    ],
+    "lede": "Small garden rooms with a deck among the palms.",
+    "features": [
+     "Garden deck"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/coconut-palm-inn/rooms/garden-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Bougainvillea Room",
+    "sleeps": 2,
+    "facts": [
+     "215 sq ft",
+     "Queen bed"
+    ],
+    "lede": "On the second floor of the beach house, facing the garden.",
+    "features": [
+     "Wet bar",
+     "Garden view"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Frangipani Room",
+    "sleeps": 2,
+    "facts": [
+     "250 sq ft",
+     "King bed"
+    ],
+    "lede": "A wide deck, with a look at the bay.",
+    "features": [
+     "120 sq ft deck",
+     "Partial bay view"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Spoonbill and Sandpiper Rooms",
+    "sleeps": 2,
+    "facts": [
+     "230 sq ft in Spoonbill",
+     "King bed"
+    ],
+    "lede": "A deck by the beach, with steps down to the sand.",
+    "features": [
+     "Beachside deck",
+     "Bay view, partial in Spoonbill"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/coconut-palm-inn/rooms/beachside-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Bayview Cabana Rooms",
+    "sleeps": 2,
+    "facts": [
+     "220 sq ft in the Beachside",
+     "King bed"
+    ],
+    "lede": "An outdoor cabana of your own, by the beach or by the pool.",
+    "features": [
+     "Private cabana",
+     "Sundeck"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/coconut-palm-inn/rooms/cabana-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Kingfisher Junior Suite",
+    "sleeps": null,
+    "facts": [
+     "300 sq ft",
+     "King bed and queen sleeper"
+    ],
+    "lede": "Room for a child or two, with a screened patio.",
+    "features": [
+     "Screened patio"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Suites",
+    "sleeps": null,
+    "facts": [
+     "Coconut Palm, Thatch Palm, Herb Alley, Henry Flagler, Sunset, Royal Palm and Buccaneer Palm"
+    ],
+    "lede": "The largest places to stay. Coconut Palm has a kitchen and a sunset deck.",
+    "features": [
+     "Kitchen in Coconut Palm",
+     "Kitchenette in Thatch Palm"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/florida/coconut-palm-inn/rooms/suite-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "white-barn-inn": {
+  "rooms": [
+   {
+    "name": "Original Farmhouse Queen",
+    "sleeps": 2,
+    "facts": [
+     "Queen bed",
+     "Guests of 12 and over"
+    ],
+    "lede": "The oldest part of the house, and the most like staying with a friend.",
+    "features": [
+     "In the Main Inn"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/farmhouse-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Deluxe King",
+    "sleeps": 2,
+    "facts": [
+     "Up to 310 sq ft",
+     "King bed",
+     "Guests of 12 and over"
+    ],
+    "lede": "More space, and a big bed.",
+    "features": [
+     "In the Main Inn"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Loft Suite",
+    "sleeps": null,
+    "facts": [
+     "Private entrance"
+    ],
+    "lede": "Your own front door, and a balcony.",
+    "features": [
+     "Balcony"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/loft-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Junior Suites with Fireplace",
+    "sleeps": null,
+    "facts": [
+     "In the inn, or 420 to 620 sq ft outside it"
+    ],
+    "lede": "A gas fire, and a rain shower for two.",
+    "features": [
+     "Gas fireplace",
+     "Rainfall shower",
+     "Soaking tub outside the inn"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/junior-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Tern and Gull Cottages",
+    "sleeps": null,
+    "facts": [
+     "King bed in Tern, queen in Gull"
+    ],
+    "lede": "A small cottage for two.",
+    "features": [
+     "Cottage of your own"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/tern-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/gull-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Loon Cottage",
+    "sleeps": null,
+    "facts": [
+     "Two queen bedrooms, two baths"
+    ],
+    "lede": "Windows all around and two fires. This is the accessible cottage.",
+    "features": [
+     "Two gas fireplaces",
+     "Accessible"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/loon-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "May's and Osprey Cottages",
+    "sleeps": null,
+    "facts": [
+     "Cottages run from 400 to 1,035 sq ft"
+    ],
+    "lede": "Two more cottages in the grounds.",
+    "features": [
+     "Cottage of your own"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Houseboats",
+    "sleeps": null,
+    "facts": [
+     "Four, on the Kennebunk River"
+    ],
+    "lede": "Sleep on the river, with the inn a short way off.",
+    "features": [
+     "On the water",
+     "Living room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/houseboat-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/white-barn-inn/rooms/houseboat-2"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "camden-harbour-inn": {
+  "rooms": [
+   {
+    "name": "Superior Room",
+    "sleeps": 2,
+    "facts": [
+     "Malabar Coast"
+    ],
+    "lede": "The simplest way in.",
+    "features": [
+     "In the inn"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Harbor View Rooms",
+    "sleeps": 2,
+    "facts": [
+     "Six rooms",
+     "King bed or twins"
+    ],
+    "lede": "Deshima and its neighbors look out over the harbor.",
+    "features": [
+     "Harbor view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/rooms/harbor-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Bayview Deluxe Rooms",
+    "sleeps": 2,
+    "facts": [
+     "Sumatra, Delagoa Bay, Bonaire, Cape Colony and Batavia"
+    ],
+    "lede": "Larger, with the boats below.",
+    "features": [
+     "Harbor view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/rooms/bayview-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury Junior Suites",
+    "sleeps": 2,
+    "facts": [
+     "Siam and Taiwan"
+    ],
+    "lede": "A fire for the evening.",
+    "features": [
+     "Fireplace"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Grand Suites",
+    "sleeps": null,
+    "facts": [
+     "Royal Dutch, Surinam and New Amsterdam",
+     "Three rooms"
+    ],
+    "lede": "Three rooms and a fireplace, for a longer stay.",
+    "features": [
+     "Fireplace",
+     "Separate rooms"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "The Camden Harbor Villa",
+    "sleeps": 6,
+    "facts": [
+     "A farmhouse from 1871"
+    ],
+    "lede": "A house to yourselves.",
+    "features": [
+     "Whole house"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/camden-harbour-inn/rooms/villa-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-claremont": {
+  "rooms": [
+   {
+    "name": "Classic King",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "The room to come home to after a day in the park.",
+    "features": [
+     "In the hotel"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/classic-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Signature King",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "A step up, in the hotel.",
+    "features": [
+     "In the hotel"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/signature-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View King",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Ask for this one. You wake to the water.",
+    "features": [
+     "Ocean view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/ocean-view-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Phillips House and Summer House",
+    "sleeps": null,
+    "facts": [
+     "Rooms and suites"
+    ],
+    "lede": "Two houses beside the hotel.",
+    "features": [
+     "Near the hotel"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/summer-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean View Bungalow",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "A fire, a deck and the sea.",
+    "features": [
+     "Gas fireplace",
+     "Kitchenette",
+     "Deck"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/bungalow-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Cottages and Cabins",
+    "sleeps": null,
+    "facts": [
+     "One or two bedrooms",
+     "Ocean or woodland view"
+    ],
+    "lede": "For families who want a kitchen table. The one bedroom ocean cottages have a kitchen and a fireplace.",
+    "features": [
+     "Kitchen and fireplace in the ocean cottages"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/cabin-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ocean House",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms"
+    ],
+    "lede": "A whole house for a family.",
+    "features": [
+     "Whole house"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/ocean-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Harbor Rose",
+    "sleeps": null,
+    "facts": [
+     "Four bedrooms"
+    ],
+    "lede": "The biggest, for two families or three generations.",
+    "features": [
+     "Whole house"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/maine/the-claremont/rooms/harbor-rose-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "the-pitcher-inn": {
+  "rooms": [
+   {
+    "name": "School Room",
+    "sleeps": 2,
+    "facts": [
+     "310 sq ft",
+     "King bed"
+    ],
+    "lede": "A Vermont schoolroom, with a veranda.",
+    "features": [
+     "Veranda",
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/school-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Trout Room",
+    "sleeps": 2,
+    "facts": [
+     "480 sq ft"
+    ],
+    "lede": "A porch over Freeman Brook and a desk for tying flies.",
+    "features": [
+     "Porch over the brook",
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/trout-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Mallard Room",
+    "sleeps": 2,
+    "facts": [
+     "In the inn"
+    ],
+    "lede": "Ducks and the marsh.",
+    "features": [
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/mallard-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Colonial Room",
+    "sleeps": 2,
+    "facts": [
+     "Twin beds or a king"
+    ],
+    "lede": "Old Vermont, with a real wood fire.",
+    "features": [
+     "Wood fireplace",
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/colonial-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Calvin Coolidge Room",
+    "sleeps": 2,
+    "facts": [
+     "In the inn"
+    ],
+    "lede": "Named for the president from Vermont.",
+    "features": [
+     "Balcony",
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/coolidge-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Chester A. Arthur Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed",
+     "Accessible"
+    ],
+    "lede": "The other Vermont president, with a wood stove and a large balcony.",
+    "features": [
+     "Wood stove",
+     "Large balcony",
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/arthur-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Mountain Room",
+    "sleeps": 2,
+    "facts": [
+     "600 sq ft",
+     "King bed"
+    ],
+    "lede": "Built like a fire tower on a summit.",
+    "features": [
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/mountain-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Ski Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "For people who came for the snow.",
+    "features": [
+     "Kitchen",
+     "Wood stove",
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/ski-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Lodge Room",
+    "sleeps": 2,
+    "facts": [
+     "680 sq ft"
+    ],
+    "lede": "The largest room in the inn.",
+    "features": [
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/lodge-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Hayloft and Stable Suites",
+    "sleeps": null,
+    "facts": [
+     "Two bedrooms each, in the Red Barn"
+    ],
+    "lede": "For families, and for the dog.",
+    "features": [
+     "Children welcome",
+     "Dogs welcome",
+     "Full country breakfast"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/hayloft-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/stable-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Edgewater House",
+    "sleeps": null,
+    "facts": [
+     "Three bedrooms"
+    ],
+    "lede": "A whole house in the village.",
+    "features": [
+     "Children welcome",
+     "Dogs welcome"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/vermont/the-pitcher-inn/rooms/edgewater-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "chatham-inn": {
+  "rooms": [
+   {
+    "name": "Queen Guestroom",
+    "sleeps": 2,
+    "facts": [
+     "215 sq ft",
+     "Queen bed"
+    ],
+    "lede": "Small and quiet.",
+    "features": [
+     "Beach shuttle"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "King Guestroom",
+    "sleeps": 2,
+    "facts": [
+     "269 sq ft",
+     "King bed"
+    ],
+    "lede": "A little more room to sit.",
+    "features": [
+     "Beach shuttle"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Signature Queen Fireplace",
+    "sleeps": 2,
+    "facts": [
+     "269 sq ft",
+     "Queen bed"
+    ],
+    "lede": "A fire for the cold months.",
+    "features": [
+     "Fireplace"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Luxury King Fireplace",
+    "sleeps": 2,
+    "facts": [
+     "344 sq ft",
+     "King bed"
+    ],
+    "lede": "Larger, with a fire.",
+    "features": [
+     "Fireplace"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Signature King Fireplace",
+    "sleeps": 2,
+    "facts": [
+     "344 sq ft",
+     "King bed"
+    ],
+    "lede": "A vaulted ceiling and the old beams. This is the one to ask for.",
+    "features": [
+     "Fireplace",
+     "Vaulted ceiling"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/massachusetts/chatham-inn/rooms/signature-king-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Chatham Junior Suite",
+    "sleeps": 3,
+    "facts": [
+     "344 sq ft",
+     "Two bedrooms"
+    ],
+    "lede": "For three.",
+    "features": [
+     "Two bedrooms"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Cape Cod Suite",
+    "sleeps": 4,
+    "facts": [
+     "463 sq ft"
+    ],
+    "lede": "The largest, with a deep tub.",
+    "features": [
+     "Soaking tub"
+    ],
+    "photos": [],
+    "plungePool": false
+   }
+  ]
+ },
+ "castle-hill-inn": {
+  "rooms": [
+   {
+    "name": "Chalet Room",
+    "sleeps": 2,
+    "facts": [
+     "245 sq ft",
+     "Queen bed"
+    ],
+    "lede": "Set apart from the mansion.",
+    "features": [
+     "Breakfast and afternoon tea"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/chalet-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Harbor House",
+    "sleeps": 2,
+    "facts": [
+     "255 sq ft",
+     "Queen bed"
+    ],
+    "lede": "A deck over the bay, among the grasses.",
+    "features": [
+     "Private deck",
+     "Bay view",
+     "Dogs in some"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/harbor-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Chalet Suite",
+    "sleeps": null,
+    "facts": [
+     "280 sq ft"
+    ],
+    "lede": "More space, in the Chalet.",
+    "features": [
+     "Breakfast and afternoon tea"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Beach Cottage",
+    "sleeps": 3,
+    "facts": [
+     "245 to 355 sq ft",
+     "Queen bed and sofa bed"
+    ],
+    "lede": "Open the door and you are on the sand.",
+    "features": [
+     "Deck",
+     "Dogs in some"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/beach-cottage-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Beach House",
+    "sleeps": 4,
+    "facts": [
+     "405 sq ft",
+     "King bed and sofa bed"
+    ],
+    "lede": "Room for a family, with the Atlantic in front.",
+    "features": [
+     "Ocean view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/beach-house-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Agassiz Mansion Rooms",
+    "sleeps": 2,
+    "facts": [
+     "330 to 545 sq ft",
+     "Rose, Bridge, Mrs Agassiz's, Mary Walsh and the Master Bedroom",
+     "Guests of 12 and over"
+    ],
+    "lede": "The old house itself, with wood floors and antiques.",
+    "features": [
+     "In the mansion"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/mansion-1",
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/mansion-2"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Lighthouse Suite",
+    "sleeps": null,
+    "facts": [
+     "555 sq ft"
+    ],
+    "lede": "A living room of your own.",
+    "features": [
+     "Living room"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/lighthouse-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Turret Suite",
+    "sleeps": 2,
+    "facts": [
+     "480 sq ft, on two levels",
+     "Guests of 12 and over"
+    ],
+    "lede": "The top of the mansion, with windows nearly all the way around.",
+    "features": [
+     "Tub with a view"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/rhode-island/castle-hill-inn/rooms/turret-1"
+    ],
+    "plungePool": false
+   }
+  ]
+ },
+ "mayflower-inn": {
+  "rooms": [
+   {
+    "name": "Classic King",
+    "sleeps": 2,
+    "facts": [
+     "368 to 475 sq ft",
+     "King bed"
+    ],
+    "lede": "The first room, and already a large one.",
+    "features": [
+     "Pets welcome"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Premium Guest Room",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "A step up from the Classic.",
+    "features": [
+     "Pets welcome"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Signature King with Fireplace",
+    "sleeps": 2,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "For the winter. There is an accessible Signature King too.",
+    "features": [
+     "Fireplace"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Premium King Suite",
+    "sleeps": null,
+    "facts": [
+     "Suites run from 550 to 1,200 sq ft"
+    ],
+    "lede": "A bedroom and somewhere to sit.",
+    "features": [
+     "King bed"
+    ],
+    "photos": [],
+    "plungePool": false
+   },
+   {
+    "name": "Signature King Suite with Library",
+    "sleeps": null,
+    "facts": [
+     "King bed"
+    ],
+    "lede": "Books, and a chair to read them in.",
+    "features": [
+     "Library"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/rooms/library-suite-1"
+    ],
+    "plungePool": false
+   },
+   {
+    "name": "Mayflower Suite",
+    "sleeps": null,
+    "facts": [
+     "The inn's own suite"
+    ],
+    "lede": "A balcony and a fire.",
+    "features": [
+     "Balcony",
+     "Gas fireplace"
+    ],
+    "photos": [
+     "https://res.cloudinary.com/jhlnq5h5/image/upload/f_auto,q_auto/jwco/stays/connecticut/mayflower-inn/rooms/mayflower-suite-1"
+    ],
+    "plungePool": false
+   }
+  ]
  }
 }
